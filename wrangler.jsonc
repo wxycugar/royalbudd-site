@@ -1,0 +1,8 @@
+{
+  // Cloudflare Workers 纯静态资源托管配置（无 main 入口，仅部署 ./dist）
+  "name": "royalbudd-site",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist"
+  }
+}
