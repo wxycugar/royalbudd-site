@@ -1,38 +1,54 @@
 ---
 // 文件：src/components/Header.astro
-import { sanityClient } from "sanity:client";
+import { getCategoriesByGroup } from "../data/categories";
 
 const whatsappLink = "https://wa.me/8618872711490";
 
-// 动态抓取后台的分类，用于生成下拉菜单
-const categories = await sanityClient.fetch(`*[_type == "category"] | order(_createdAt asc)`);
+// 一级导航聚焦三大核心支柱 + 配套延伸 + 次要分类
+const coreCategories = getCategoriesByGroup('core');
+const supportingCategories = getCategoriesByGroup('supporting');
+const secondaryCategories = getCategoriesByGroup('secondary');
 ---
 
 <header class="fixed w-full top-0 z-50 bg-[#0a0a0a]/90 backdrop-blur-md border-b border-white/5 transition-all duration-300">
   <div class="container mx-auto px-6 h-20 flex items-center justify-between">
-    
+
     <a href="/" class="flex items-center">
       <img src="/images/RB.png" alt="Royalbudd" class="h-16 w-auto object-contain" />
     </a>
 
     <nav class="hidden lg:flex items-center gap-8">
       <a href="/" class="text-sm font-bold text-white hover:text-[#D4AF37] transition-colors uppercase tracking-wider">Home</a>
-      
+
       <div class="group relative py-6">
-        <a href="/products" class="text-sm font-bold text-gray-300 hover:text-[#D4AF37] transition-colors uppercase tracking-wider flex items-center">
+        <a href="/products/" class="text-sm font-bold text-gray-300 hover:text-[#D4AF37] transition-colors uppercase tracking-wider flex items-center">
           Products
           <svg class="w-4 h-4 ml-1 transform group-hover:rotate-180 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
         </a>
-        <div class="absolute top-16 left-0 w-48 bg-[#111111] border border-gray-800 rounded-lg shadow-2xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 transform translate-y-2 group-hover:translate-y-0">
+        <div class="absolute top-16 left-0 w-72 bg-[#111111] border border-gray-800 rounded-lg shadow-2xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 transform translate-y-2 group-hover:translate-y-0">
           <div class="py-2 flex flex-col">
-            <a href="/products" class="px-5 py-3 text-sm text-[#D4AF37] font-bold hover:bg-white/5 transition-colors">All Collection</a>
-            {categories.map((cat: any) => (
-              <a href={`/products/${cat.value}`} class="px-5 py-3 text-sm text-gray-300 hover:text-[#D4AF37] hover:bg-white/5 transition-colors">{cat.title}</a>
+            <a href="/products/" class="px-5 py-3 text-sm text-[#D4AF37] font-bold hover:bg-white/5 transition-colors">All Collection</a>
+
+            <p class="px-5 pt-2 pb-1 text-[10px] font-black text-gray-600 uppercase tracking-widest">Core Pillars</p>
+            {coreCategories.map((cat) => (
+              <a href={`/products/${cat.slug}/`} class="px-5 py-2.5 text-sm text-white font-bold hover:text-[#D4AF37] hover:bg-white/5 transition-colors">{cat.title}</a>
+            ))}
+
+            <div class="my-2 border-t border-gray-800"></div>
+            <p class="px-5 pb-1 text-[10px] font-black text-gray-600 uppercase tracking-widest">Supporting Categories</p>
+            {supportingCategories.map((cat) => (
+              <a href={`/products/${cat.slug}/`} class="px-5 py-2.5 text-sm text-gray-300 hover:text-[#D4AF37] hover:bg-white/5 transition-colors">{cat.title}</a>
+            ))}
+
+            <div class="my-2 border-t border-gray-800"></div>
+            <p class="px-5 pb-1 text-[10px] font-black text-gray-600 uppercase tracking-widest">More Categories</p>
+            {secondaryCategories.map((cat) => (
+              <a href={`/products/${cat.slug}/`} class="px-5 py-2.5 text-sm text-gray-400 hover:text-[#D4AF37] hover:bg-white/5 transition-colors">{cat.title}</a>
             ))}
           </div>
         </div>
       </div>
-      
+
       <div class="group relative py-6">
         <button class="text-sm font-bold text-gray-300 group-hover:text-[#D4AF37] transition-colors uppercase tracking-wider flex items-center">
           Manufacturing
@@ -40,15 +56,15 @@ const categories = await sanityClient.fetch(`*[_type == "category"] | order(_cre
         </button>
         <div class="absolute top-16 left-0 w-56 bg-[#111111] border border-gray-800 rounded-lg shadow-2xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 transform translate-y-2 group-hover:translate-y-0">
           <div class="py-2 flex flex-col">
-            <a href="/manufacturing/china" class="px-5 py-3 text-sm text-gray-300 hover:text-[#D4AF37] hover:bg-white/5 transition-colors">China Base (R&D Hub)</a>
-            <a href="/manufacturing/indonesia" class="px-5 py-3 text-sm text-gray-300 hover:text-[#D4AF37] hover:bg-white/5 transition-colors">Indonesia Base</a>
-            <a href="/manufacturing/bangladesh" class="px-5 py-3 text-sm text-gray-300 hover:text-[#D4AF37] hover:bg-white/5 transition-colors">Bangladesh Base</a>
+            <a href="/manufacturing/china/" class="px-5 py-3 text-sm text-gray-300 hover:text-[#D4AF37] hover:bg-white/5 transition-colors">China Base (R&D Hub)</a>
+            <a href="/manufacturing/indonesia/" class="px-5 py-3 text-sm text-gray-300 hover:text-[#D4AF37] hover:bg-white/5 transition-colors">Indonesia Base</a>
+            <a href="/manufacturing/bangladesh/" class="px-5 py-3 text-sm text-gray-300 hover:text-[#D4AF37] hover:bg-white/5 transition-colors">Bangladesh Base</a>
           </div>
         </div>
       </div>
 
-      <a href="/compliance" class="text-sm font-bold text-gray-300 hover:text-[#D4AF37] transition-colors uppercase tracking-wider">Compliance & ESG</a>
-      <a href="/rd" class="text-sm font-bold text-gray-300 hover:text-[#D4AF37] transition-colors uppercase tracking-wider">R&D</a>
+      <a href="/compliance/" class="text-sm font-bold text-gray-300 hover:text-[#D4AF37] transition-colors uppercase tracking-wider">Compliance & ESG</a>
+      <a href="/rd/" class="text-sm font-bold text-gray-300 hover:text-[#D4AF37] transition-colors uppercase tracking-wider">R&D</a>
 
       <div class="group relative py-6">
         <button class="text-sm font-bold text-gray-300 group-hover:text-[#D4AF37] transition-colors uppercase tracking-wider flex items-center">
@@ -57,8 +73,8 @@ const categories = await sanityClient.fetch(`*[_type == "category"] | order(_cre
         </button>
         <div class="absolute top-16 left-0 w-40 bg-[#111111] border border-gray-800 rounded-lg shadow-2xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 transform translate-y-2 group-hover:translate-y-0">
           <div class="py-2 flex flex-col">
-            <a href="/news" class="px-5 py-3 text-sm text-gray-300 hover:text-[#D4AF37] hover:bg-white/5 transition-colors">Company News</a>
-            <a href="/blog" class="px-5 py-3 text-sm text-gray-300 hover:text-[#D4AF37] hover:bg-white/5 transition-colors">Industry Blog</a>
+            <a href="/news/" class="px-5 py-3 text-sm text-gray-300 hover:text-[#D4AF37] hover:bg-white/5 transition-colors">Company News</a>
+            <a href="/blog/" class="px-5 py-3 text-sm text-gray-300 hover:text-[#D4AF37] hover:bg-white/5 transition-colors">Industry Blog</a>
           </div>
         </div>
       </div>
@@ -80,47 +96,56 @@ const categories = await sanityClient.fetch(`*[_type == "category"] | order(_cre
  <div id="mobile-menu" class="hidden lg:hidden bg-[#0a0a0a] border-t border-gray-800 h-screen overflow-y-auto pb-32 fixed w-full top-20 left-0 z-40">
     <div class="flex flex-col px-6 py-8 space-y-2">
       <a href="/" class="text-lg font-bold text-white border-b border-gray-800 py-3">Home</a>
-      
+
       <div class="border-b border-gray-800 py-3">
         <button class="mobile-dropdown-btn w-full flex justify-between items-center text-lg font-bold text-white focus:outline-none">
           <span>Products</span>
           <svg class="w-5 h-5 text-gray-500 transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
         </button>
-		<div class="mobile-dropdown-content hidden flex-col pl-4 mt-3 space-y-3">
-		  <a href="/products" class="text-sm text-[#D4AF37] font-bold">All Collection</a>
-		  {categories.map((cat: any) => (
-		    <a href={`/products/${cat.value}`} class="text-sm text-gray-400">{cat.title}</a>
-		  ))}
-		</div>
+			<div class="mobile-dropdown-content hidden flex-col pl-4 mt-3 space-y-3">
+			  <a href="/products/" class="text-sm text-[#D4AF37] font-bold">All Collection</a>
+			  <p class="pt-1 text-[10px] font-black text-gray-600 uppercase tracking-widest">Core Pillars</p>
+			  {coreCategories.map((cat) => (
+			    <a href={`/products/${cat.slug}/`} class="text-sm text-white font-semibold">{cat.title}</a>
+			  ))}
+			  <p class="pt-1 text-[10px] font-black text-gray-600 uppercase tracking-widest">Supporting Categories</p>
+			  {supportingCategories.map((cat) => (
+			    <a href={`/products/${cat.slug}/`} class="text-sm text-gray-400">{cat.title}</a>
+			  ))}
+			  <p class="pt-1 text-[10px] font-black text-gray-600 uppercase tracking-widest">More Categories</p>
+			  {secondaryCategories.map((cat) => (
+			    <a href={`/products/${cat.slug}/`} class="text-sm text-gray-500">{cat.title}</a>
+			  ))}
+			</div>
       </div>
-      
+
       <div class="border-b border-gray-800 py-3">
         <button class="mobile-dropdown-btn w-full flex justify-between items-center text-lg font-bold text-white focus:outline-none">
           <span>Manufacturing</span>
           <svg class="w-5 h-5 text-gray-500 transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
         </button>
         <div class="mobile-dropdown-content hidden flex-col pl-4 mt-3 space-y-3">
-          <a href="/manufacturing/china" class="text-sm text-gray-400">China Base (R&D)</a>
-          <a href="/manufacturing/indonesia" class="text-sm text-gray-400">Indonesia Base</a>
-          <a href="/manufacturing/bangladesh" class="text-sm text-gray-400">Bangladesh Base</a>
+          <a href="/manufacturing/china/" class="text-sm text-gray-400">China Base (R&D)</a>
+          <a href="/manufacturing/indonesia/" class="text-sm text-gray-400">Indonesia Base</a>
+          <a href="/manufacturing/bangladesh/" class="text-sm text-gray-400">Bangladesh Base</a>
         </div>
       </div>
-      
-      <a href="/compliance" class="text-lg font-bold text-white border-b border-gray-800 py-3">Compliance & ESG</a>
-      <a href="/rd" class="text-lg font-bold text-white border-b border-gray-800 py-3">R&D</a>
-      
+
+      <a href="/compliance/" class="text-lg font-bold text-white border-b border-gray-800 py-3">Compliance & ESG</a>
+      <a href="/rd/" class="text-lg font-bold text-white border-b border-gray-800 py-3">R&D</a>
+
       <div class="border-b border-gray-800 py-3">
         <button class="mobile-dropdown-btn w-full flex justify-between items-center text-lg font-bold text-white focus:outline-none">
           <span>News & Blog</span>
           <svg class="w-5 h-5 text-gray-500 transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
         </button>
         <div class="mobile-dropdown-content hidden flex-col pl-4 mt-3 space-y-3">
-          <a href="/news" class="text-sm text-gray-400">Company News</a>
-          <a href="/blog" class="text-sm text-gray-400">Industry Blog</a>
+          <a href="/news/" class="text-sm text-gray-400">Company News</a>
+          <a href="/blog/" class="text-sm text-gray-400">Industry Blog</a>
         </div>
       </div>
 
-      <a href="/faq" class="text-lg font-bold text-white border-b border-gray-800 py-3">FAQ</a>
+      <a href="/faq/" class="text-lg font-bold text-white border-b border-gray-800 py-3">FAQ</a>
     </div>
   </div>
 </header>
@@ -150,11 +175,11 @@ const categories = await sanityClient.fetch(`*[_type == "category"] | order(_cre
           dropBtn.addEventListener('click', () => {
               const content = dropBtn.nextElementSibling;
               const svg = dropBtn.querySelector('svg');
-              
+
               // 切换隐藏/显示
               content.classList.toggle('hidden');
               content.classList.toggle('flex');
-              
+
               // 旋转箭头
               svg.classList.toggle('rotate-180');
               svg.classList.toggle('text-[#D4AF37]');
