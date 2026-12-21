@@ -270,7 +270,7 @@ function defaultCartonInfo(meta) {
 
 function formatFobForText(fobRange) {
   if (!fobRange || !Number.isFinite(Number(fobRange.min)) || !Number.isFinite(Number(fobRange.max))) {
-    return 'provided on quotation';
+    return null;
   }
   const symbol = fobRange.currency === 'USD' ? '$' : `${fobRange.currency || ''} `;
   return `${symbol}${Number(fobRange.min).toFixed(2)}–${symbol}${Number(fobRange.max).toFixed(2)} / ${fobRange.unit || 'pc'}`;
@@ -285,12 +285,15 @@ function defaultFaqs(meta, title) {
   const material = cleanText(meta.material || meta.fabric) || 'the specified shell material';
   const size = cleanText(meta.sizeText || meta.capacity || meta.dimensions);
   const fobText = formatFobForText(meta.fobRange);
+  const fobSentence = fobText
+    ? `Reference FOB is ${fobText}.`
+    : 'Pricing is Custom Quote per BOM, confirmed against the approved BOM.';
   const isSchool = meta.targetCategory === 'school-backpacks';
 
   const faqs = [
     {
       question: `What is the MOQ and sample lead time for ${sku}?`,
-      answer: `MOQ for ${sku} is ${moqChina} per style/color in China, with samples in ${sampling} from Jiangmen. Volume production of ${moqIdBd} runs in Indonesia or Bangladesh in ${leadTime} after PPS. Reference FOB is ${fobText}.`,
+      answer: `MOQ for ${sku} is ${moqChina} per style/color in China, with samples in ${sampling} from Jiangmen. Volume production of ${moqIdBd} runs in Indonesia or Bangladesh in ${leadTime} after PPS. ${fobSentence}`,
     },
     {
       question: `Which materials and specifications are available for ${sku}?`,
@@ -340,26 +343,26 @@ export function buildB2BEntry(meta) {
   const b2bDescription = cleanText(meta.b2bDescription) || generateB2bDescription(meta, title);
   const metaDescription = buildMetaDescription(meta, title, b2bDescription);
   const metaTitle = buildMetaTitle(meta, title);
-  const fobRange =
-    meta.fobRange && typeof meta.fobRange === 'object'
-      ? {
-          min: Number(meta.fobRange.min),
-          max: Number(meta.fobRange.max),
-          currency: cleanText(meta.fobRange.currency) || 'USD',
-          unit: cleanText(meta.fobRange.unit) || 'pc',
-          basis: cleanText(meta.fobRange.basis) || 'FOB Shenzhen / Jiangmen',
-          ...(cleanText(meta.fobRange.note)
-            ? { note: cleanText(meta.fobRange.note) }
-            : { note: 'Reference range; final quotation follows the approved BOM, logo method, packaging and order quantity.' }),
-        }
-      : {
-          min: 0,
-          max: 0,
-          currency: 'USD',
-          unit: 'pc',
-          basis: 'TODO — FOB Shenzhen / Jiangmen',
-          note: 'TODO: provide fobRange before --write (required for the FOB Reference Range module).',
-        };
+  const rawFob = meta.fobRange;
+  const hasValidFob =
+    rawFob &&
+    typeof rawFob === 'object' &&
+    Number.isFinite(Number(rawFob.min)) &&
+    Number.isFinite(Number(rawFob.max)) &&
+    Number(rawFob.min) > 0 &&
+    Number(rawFob.max) >= Number(rawFob.min);
+  const fobRange = hasValidFob
+    ? {
+        min: Number(rawFob.min),
+        max: Number(rawFob.max),
+        currency: cleanText(rawFob.currency) || 'USD',
+        unit: cleanText(rawFob.unit) || 'pc',
+        basis: cleanText(rawFob.basis) || 'FOB Shenzhen / Jiangmen',
+        ...(cleanText(rawFob.note)
+          ? { note: cleanText(rawFob.note) }
+          : { note: 'Reference range; final quotation follows the approved BOM, logo method, packaging and order quantity.' }),
+      }
+    : null;
 
   const samplingLeadTime = cleanText(meta.samplingLeadTime) || '7–10 Days';
   const moqChina = cleanText(meta.moqChina) || '300–500 pcs';
@@ -382,6 +385,7 @@ export function buildB2BEntry(meta) {
           answer: cleanText(faq.answer),
         }))
       : defaultFaqs({ ...meta, fobRange }, title);
+
   const quickSpecs = buildQuickSpecs(meta);
 
   const entry = {

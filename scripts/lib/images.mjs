@@ -144,6 +144,26 @@ export async function inspectImage(filePath) {
     }
   }
 
+  // 32x32 归一化灰度缩略图（z-score），用于相似度提示和保守的近重复判断
+  const { data: tdata, info: tinfo } = await sharp(buffer, { failOn: 'none' })
+    .rotate()
+    .resize(32, 32, { fit: 'fill' })
+    .removeAlpha()
+    .toColourspace('srgb')
+    .raw()
+    .toBuffer({ resolveWithObject: true });
+  const tch = tinfo.channels || 3;
+  const tGray = [];
+  for (let i = 0; i < 1024; i++) {
+    const r = tdata[i * tch];
+    const g = tdata[i * tch + 1] ?? r;
+    const b = tdata[i * tch + 2] ?? r;
+    tGray.push(0.299 * r + 0.587 * g + 0.114 * b);
+  }
+  const tMean = tGray.reduce((a, b) => a + b, 0) / 1024;
+  const tStd = Math.sqrt(tGray.reduce((a, b) => a + (b - tMean) ** 2, 0) / 1024) || 1;
+  const thumbVec = tGray.map((v) => (v - tMean) / tStd);
+
   return {
     sourcePath: filePath,
     sourceName: path.basename(filePath),
@@ -154,7 +174,15 @@ export async function inspectImage(filePath) {
     sha256,
     dhash,
     avgColor: [sumR / 64, sumG / 64, sumB / 64],
+    thumbVec,
   };
+}
+
+export function thumbnailCorrelation(a, b) {
+  if (!a || !b || a.length !== b.length) return 0;
+  let dot = 0;
+  for (let i = 0; i < a.length; i++) dot += a[i] * b[i];
+  return dot / a.length;
 }
 
 export function hammingDistance(a, b) {
@@ -171,11 +199,51 @@ export function colorDistance(a, b) {
   );
 }
 
+function toRefList(input) {
+  if (input === null || input === undefined) return [];
+  return (Array.isArray(input) ? input : [input])
+    .map((value) => String(value ?? '').trim())
+    .filter(Boolean);
+}
+
+export function matchesImageRef(filePath, ref) {
+  const base = path.basename(filePath).toLowerCase();
+  const baseNoExt = base.replace(/\.[^.]+$/, '');
+  const r = path.basename(String(ref ?? '').trim().toLowerCase());
+  const rNoExt = r.replace(/\.[^.]+$/, '');
+  if (!r) return false;
+  if (base === r || baseNoExt === r || baseNoExt === rNoExt) return true;
+  if (/^\d+$/.test(r)) {
+    // 序号引用（如 "02" / "2"）匹配 "02-xxx.jpg"，但不会匹配 "20-xxx.jpg"
+    const pattern = new RegExp(`^0*${Number(r)}(?:[-_.\\s]|$)`);
+    return pattern.test(baseNoExt);
+  }
+  return baseNoExt === rNoExt || baseNoExt.startsWith(`${rNoExt}-`) || baseNoExt.startsWith(`${rNoExt}_`);
+}
+
 /**
- * 收集产品目录图片并按角色分配（支持 product.json 的 images 映射；缺省按文件名/顺序推断）
+ * 收集产品目录图片并按角色分配
+ * 支持 product.json 的 images 映射（如 product.json 的 images 映射）；
+ * 支持显式包含/排除：images.include / images.exclude（或顶层 imageInclude / imageExclude），
+ * 引用可以是完整文件名、去扩展名名称或数字序号（如 "02"）。
+ * 缺省按文件名/顺序推断角色。
  */
 export async function collectProductImages(productDir, meta = {}) {
-  const files = await scanImageFiles(productDir);
+  let files = await scanImageFiles(productDir);
+  if (files.length === 0) return { records: [], warnings: [] };
+
+  const imagesSpec = meta.images;
+  const filterSpec =
+    imagesSpec && typeof imagesSpec === 'object' && !Array.isArray(imagesSpec) ? imagesSpec : {};
+  const excludeRefs = [...toRefList(filterSpec.exclude), ...toRefList(meta.imageExclude)];
+  const includeRefs = [...toRefList(filterSpec.include), ...toRefList(meta.imageInclude)];
+
+  if (excludeRefs.length > 0) {
+    files = files.filter((file) => !excludeRefs.some((ref) => matchesImageRef(file, ref)));
+  }
+  if (includeRefs.length > 0) {
+    files = files.filter((file) => includeRefs.some((ref) => matchesImageRef(file, ref)));
+  }
   if (files.length === 0) return { records: [], warnings: [] };
 
   const findFile = (ref) => {
@@ -198,13 +266,13 @@ export async function collectProductImages(productDir, meta = {}) {
     }
   };
 
-  const imagesSpec = meta.images;
-  if (imagesSpec) {
-    if (typeof imagesSpec === 'string') {
-      const f = findFile(imagesSpec);
+  const imagesSpecLocal = meta.images;
+  if (imagesSpecLocal) {
+    if (typeof imagesSpecLocal === 'string') {
+      const f = findFile(imagesSpecLocal);
       if (f) assign(f, 'main');
-    } else if (Array.isArray(imagesSpec)) {
-      for (const item of imagesSpec) {
+    } else if (Array.isArray(imagesSpecLocal)) {
+      for (const item of imagesSpecLocal) {
         if (typeof item === 'string') {
           const f = findFile(item);
           if (f) assign(f, 'gallery');
@@ -214,13 +282,13 @@ export async function collectProductImages(productDir, meta = {}) {
         }
       }
     } else {
-      const mainRef = imagesSpec.main || imagesSpec.mainImage;
+      const mainRef = imagesSpecLocal.main || imagesSpecLocal.mainImage;
       if (mainRef) {
         const f = findFile(typeof mainRef === 'string' ? mainRef : mainRef.file);
         if (f) assign(f, 'main');
       }
-      for (const [key, val] of Object.entries(imagesSpec)) {
-        if (key === 'main' || key === 'mainImage') continue;
+      for (const [key, val] of Object.entries(imagesSpecLocal)) {
+        if (key === 'main' || key === 'mainImage' || key === 'include' || key === 'exclude') continue;
         if (key === 'gallery' || key === 'detail' || key === 'detailImages' || key === 'colors') {
           if (key === 'colors' && val && !Array.isArray(val) && typeof val === 'object') {
             for (const [colorName, fileRef] of Object.entries(val)) {
@@ -327,23 +395,27 @@ export function dedupeImages(records, options = {}) {
     afterExact.push(kept);
   }
 
-  // 2) 近似去重（dHash + 平均色 + 颜色名）
+  // 2) 近似去重（保守策略）：仅当 dHash 极近、平均色极近且归一化缩略图相关性极高时才自动合并；
+  //    这样避免把同款不同视角/不同裁切的图片误合并。其余相近图片只作为相似度提示输出，由
+  //    product.json 的 images.include / images.exclude 显式控制。
   const sorted = [...afterExact].sort((a, b) => qualityScore(b) - qualityScore(a));
   const keptList = [];
   for (const record of sorted) {
     const matchIndex = keptList.findIndex((kept) => {
       if ((kept.colorName || '') !== (record.colorName || '')) return false;
-      if (colorDistance(kept.avgColor, record.avgColor) > colorThreshold) return false;
-      return hammingDistance(kept.dhash, record.dhash) <= dhashThreshold;
+      if (colorDistance(kept.avgColor, record.avgColor) > Math.min(colorThreshold, 15)) return false;
+      if (hammingDistance(kept.dhash, record.dhash) > Math.min(dhashThreshold, 6)) return false;
+      return thumbnailCorrelation(kept.thumbVec, record.thumbVec) >= 0.985;
     });
     if (matchIndex >= 0) {
       const kept = keptList[matchIndex];
       const dist = hammingDistance(kept.dhash, record.dhash);
+      const corr = thumbnailCorrelation(kept.thumbVec, record.thumbVec);
       if (record.role === 'main') kept.role = 'main';
       duplicates.push({
         kept: kept.sourceName,
         dropped: record.sourceName,
-        reason: `dhash=${dist}`,
+        reason: `near-duplicate(corr=${corr.toFixed(3)},dhash=${dist})`,
         role: record.role,
       });
     } else {
@@ -371,7 +443,28 @@ export function dedupeImages(records, options = {}) {
     return (a.colorName || '').localeCompare(b.colorName || '') || a.sourceName.localeCompare(b.sourceName);
   });
 
-  return { kept: keptList, duplicates };
+  // 相似度提示：仅在结果中提示，不自动删除，避免误合并不同视角
+  const nearDuplicateHints = [];
+  for (let i = 0; i < keptList.length; i++) {
+    for (let j = i + 1; j < keptList.length; j++) {
+      const a = keptList[i];
+      const b = keptList[j];
+      const corr = thumbnailCorrelation(a.thumbVec, b.thumbVec);
+      const dhash = hammingDistance(a.dhash, b.dhash);
+      const colorDist = colorDistance(a.avgColor, b.avgColor);
+      if (corr >= 0.85 || (dhash <= 8 && colorDist <= 25)) {
+        nearDuplicateHints.push({
+          a: a.sourceName,
+          b: b.sourceName,
+          correlation: Number(corr.toFixed(3)),
+          dhash,
+          colorDistance: Number(colorDist.toFixed(1)),
+        });
+      }
+    }
+  }
+
+  return { kept: keptList, duplicates, nearDuplicateHints };
 }
 
 /**

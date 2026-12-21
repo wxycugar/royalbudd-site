@@ -64,7 +64,8 @@ export interface PilotProductContent {
   metaDescription: string;
   metaKeywords?: string;
   b2bDescription: string;
-  fobRange: ProductFobRange;
+  /** null 表示自定义报价模式（Custom Quote per BOM） */
+  fobRange: ProductFobRange | null;
   samplingLeadTime: string;
   moqChina: string;
   moqIdBd: string;

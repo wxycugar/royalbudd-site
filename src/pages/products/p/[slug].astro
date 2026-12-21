@@ -45,43 +45,49 @@ function formatFob(range: any) {
 const fob = product.fobRange;
 const fobDisplay = fob ? formatFob(fob) : '';
 
-const jsonLdProduct = hasB2B
-  ? JSON.stringify({
-      '@context': 'https://schema.org',
-      '@type': 'Product',
-      name: product.title,
-      sku: product.sku,
-      mpn: product.sku,
-      brand: { '@type': 'Brand', name: 'Royalbudd' },
-      description: product.b2bDescription || seo.metaDescription || product.title,
-      category: product.category?.title,
+let jsonLdProduct = '';
+if (hasB2B) {
+  const productSchema: Record<string, any> = {
+    '@context': 'https://schema.org',
+    '@type': 'Product',
+    name: product.title,
+    sku: product.sku,
+    mpn: product.sku,
+    brand: { '@type': 'Brand', name: 'Royalbudd' },
+    description: product.b2bDescription || seo.metaDescription || product.title,
+    category: product.category?.title,
+    url: canonicalURL,
+    image: [product.mainImage, ...(product.gallery || [])]
+      .filter(Boolean)
+      .map((img: any) => urlFor(img).width(1200).url()),
+  };
+  if (fob) {
+    productSchema.offers = {
+      '@type': 'AggregateOffer',
+      priceCurrency: fob.currency,
+      lowPrice: fob.min,
+      highPrice: fob.max,
+      availability: 'https://schema.org/InStock',
       url: canonicalURL,
-      image: [product.mainImage, ...(product.gallery || [])]
-        .filter(Boolean)
-        .map((img: any) => urlFor(img).width(1200).url()),
-      ...(fob
-        ? {
-            offers: {
-              '@type': 'AggregateOffer',
-              priceCurrency: fob.currency,
-              lowPrice: fob.min,
-              highPrice: fob.max,
-              availability: 'https://schema.org/InStock',
-              url: canonicalURL,
-            },
-          }
-        : {}),
-      ...(product.b2bSpecs?.length
-        ? {
-            additionalProperty: product.b2bSpecs.map((row: any) => ({
-              '@type': 'PropertyValue',
-              name: row.label,
-              value: row.value,
-            })),
-          }
-        : {}),
-    }).replace(/</g, '\\u003c')
-  : '';
+    };
+  }
+  const additionalProperty = (product.b2bSpecs || []).map((row: any) => ({
+    '@type': 'PropertyValue',
+    name: row.label,
+    value: row.value,
+  }));
+  if (!fob) {
+    additionalProperty.push({
+      '@type': 'PropertyValue',
+      name: 'Pricing',
+      value: 'Custom Quote per BOM',
+    });
+  }
+  if (additionalProperty.length > 0) {
+    productSchema.additionalProperty = additionalProperty;
+  }
+  jsonLdProduct = JSON.stringify(productSchema).replace(/</g, '\\u003c');
+}
 
 const jsonLdFaq =
   hasB2B && product.faqs?.length
@@ -172,7 +178,7 @@ const badgeLabel = stripBadgeIcon(product.tag3, 'BLANK LABEL');
         <span class="text-gray-400 min-w-0 truncate md:max-w-none md:overflow-visible md:whitespace-normal" title={product.title}>{product.title}</span>
       </nav>
 
-      {hasB2B && fob && (
+      {hasB2B && (
         <section class="mb-10" aria-label="Ordering at a Glance">
           <div class="bg-[#111111] border border-[#D4AF37]/30 rounded-2xl p-5 md:p-6">
             <div class="flex items-center justify-between gap-4 mb-4">
@@ -201,8 +207,17 @@ const badgeLabel = stripBadgeIcon(product.tag3, 'BLANK LABEL');
               </div>
               <div class="bg-[#0a0a0a] border border-gray-800 rounded-xl p-4">
                 <span class="block text-[10px] uppercase tracking-widest text-gray-500 font-bold mb-1">FOB Reference Range</span>
-                <span class="block text-[#D4AF37] font-black text-lg">{fobDisplay}</span>
-                <span class="block text-gray-600 text-[10px] mt-1">{fob.basis} · final quote per BOM</span>
+                {fob ? (
+                  <>
+                    <span class="block text-[#D4AF37] font-black text-lg">{fobDisplay}</span>
+                    <span class="block text-gray-600 text-[10px] mt-1">{fob.basis} · final quote per BOM</span>
+                  </>
+                ) : (
+                  <>
+                    <span class="block text-[#D4AF37] font-black text-lg">Custom Quote per BOM</span>
+                    <span class="block text-gray-600 text-[10px] mt-1">Quoted per approved BOM · no fixed FOB range</span>
+                  </>
+                )}
               </div>
             </div>
           </div>
@@ -243,6 +258,8 @@ const badgeLabel = stripBadgeIcon(product.tag3, 'BLANK LABEL');
           <div class="text-3xl font-black text-[#D4AF37] mb-8 border-b border-gray-900 pb-6">
             {fob ? (
               <span>{fobDisplay}<span class="block text-gray-500 text-xs font-semibold tracking-normal mt-2">FOB Reference · {fob.basis} · final quote per BOM</span></span>
+            ) : hasB2B ? (
+              <span>Custom Quote per BOM<span class="block text-gray-500 text-xs font-semibold tracking-normal mt-2">Quoted per approved BOM · no fixed FOB range</span></span>
             ) : (
               product.price || 'Inquire for Price'
             )}

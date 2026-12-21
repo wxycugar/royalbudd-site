@@ -395,7 +395,7 @@ async function processOneProduct({ productDir, args, readClient, categories, exi
   // 1) 图片收集 + 去重
   const imageResult = await collectProductImages(productDir, rawMeta);
   warnings.push(...(imageResult.warnings || []));
-  const { kept, duplicates } = dedupeImages(imageResult.records, {
+  const { kept, duplicates, nearDuplicateHints } = dedupeImages(imageResult.records, {
     dhashThreshold: args.dhashThreshold,
     colorThreshold: args.colorThreshold,
   });
@@ -454,13 +454,22 @@ async function processOneProduct({ productDir, args, readClient, categories, exi
     assertNoTbcInHeading(entry, errors);
     if (!entry.title) errors.push('Generated title is empty.');
     if (!entry.metaTitle) errors.push('Generated metaTitle is empty.');
-    // fobRange 有效性
+    // fobRange 有效性：null / undefined / 空对象 = 自定义报价模式（Custom Quote per BOM），合法且无需警告；
+    // 若提供了对象但数值无效，则按错误/警告处理并回退到自定义报价。
+    const rawFob = meta.fobRange;
+    const providedFob =
+      rawFob !== null &&
+      rawFob !== undefined &&
+      !(typeof rawFob === 'object' && Object.keys(rawFob).length === 0);
     const fob = entry.fobRange;
-    const fobValid = fob && Number.isFinite(fob.min) && Number.isFinite(fob.max) && fob.min > 0 && fob.max >= fob.min;
-    if (!fobValid) {
-      const message = 'fobRange is missing or invalid (need numeric min > 0 and max >= min).';
-      if (args.write) errors.push(`${message} Required before --write.`);
-      else warnings.push(`${message} Draft will contain TODO placeholders.`);
+    const fobValid = Boolean(
+      fob && Number.isFinite(fob.min) && Number.isFinite(fob.max) && fob.min > 0 && fob.max >= fob.min
+    );
+    if (providedFob && !fobValid) {
+      const message =
+        'fobRange was provided but is invalid (need numeric min > 0 and max >= min); falling back to Custom Quote per BOM.';
+      if (args.write) errors.push(message);
+      else warnings.push(message);
     }
     // 与现有 B2B 内容重复检查
     const dup = checkEntryAgainstExisting(entry, existingB2B);
@@ -516,9 +525,11 @@ async function processOneProduct({ productDir, args, readClient, categories, exi
     subCategory,
     seoKeyword,
     mode: args.write ? 'write' : 'dry-run',
+    fobMode: entry?.fobRange ? 'fob-range' : 'custom-quote',
     warnings,
     errors,
     duplicates,
+    nearDuplicateHints,
     images: staged.map((img) => ({
       index: img.index,
       role: img.role,
@@ -585,6 +596,7 @@ async function processOneProduct({ productDir, args, readClient, categories, exi
     entry,
     staged,
     duplicates,
+    nearDuplicateHints,
     warnings,
     errors,
     existingProducts,
@@ -732,6 +744,7 @@ async function run(args) {
       title: r.entry?.title || r.docMeta.title,
       metaTitle: r.entry?.metaTitle || '',
       fobRange: r.entry?.fobRange || null,
+      fobMode: r.entry?.fobRange ? 'fob-range' : 'custom-quote',
       images: r.manifest.images.map((i) => ({
         file: i.outputFilename,
         role: i.role,
@@ -739,6 +752,7 @@ async function run(args) {
         assetId: i.assetId,
       })),
       duplicates: r.duplicates,
+      nearDuplicateHints: r.nearDuplicateHints || [],
       warnings: r.warnings,
       errors: r.errors,
       stageDir: r.productOutDir,
@@ -761,11 +775,17 @@ async function run(args) {
       console.log(`\n── ${p.sku} → /products/p/${p.slug}/ (${p.targetCategory || 'NO CATEGORY'})`);
       console.log(`   Title: ${p.title}`);
       console.log(`   Images: ${p.images.length} staged | duplicates removed: ${p.duplicates.length}`);
+      console.log(`   Pricing mode: ${p.fobMode === 'custom-quote' ? 'Custom Quote per BOM' : 'FOB reference range'}`);
       for (const img of p.images) {
         console.log(`     - ${img.file} [${img.role}${img.colorName ? `:${img.colorName}` : ''}]${img.assetId ? ` asset=${img.assetId}` : ''}`);
       }
       if (p.duplicates.length > 0) {
         for (const d of p.duplicates) console.log(`     dup(${d.reason}): ${d.dropped} -> kept ${d.kept}`);
+      }
+      if (p.nearDuplicateHints && p.nearDuplicateHints.length > 0) {
+        for (const h of p.nearDuplicateHints) {
+          console.log(`     similarity hint: ${h.a} ~ ${h.b} (corr=${h.correlation}, dhash=${h.dhash}, color=${h.colorDistance}) — kept separate; use images.include/exclude to filter explicitly`);
+        }
       }
       if (p.sanityProductId) console.log(`   Sanity product: ${p.sanityProductId}`);
       if (p.b2bAppendedTo) console.log(`   B2B content appended: ${p.b2bAppendedTo}`);

@@ -120,7 +120,7 @@ export interface CatalogProduct {
   seo?: { metaTitle?: string; metaDescription?: string; keywords?: string };
   // ── Step 3 新增 B2B 字段（全部 Optional，仅试点产品有值；老产品为 undefined） ──
   b2bDescription?: string;
-  fobRange?: ProductFobRange;
+  fobRange?: ProductFobRange | null;
   samplingLeadTime?: string;
   moqChina?: string;
   moqIdBd?: string;
