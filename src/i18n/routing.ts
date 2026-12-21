@@ -1,14 +1,5 @@
 import { DEFAULT_LOCALE, SITE_URL, type Locale } from './config';
-
-// 本轮实际生成的 3 款德语试点产品（覆盖 3 大核心类目、固定 FOB 与 Custom Quote 两种形态）
-export const PILOT_PRODUCT_SKUS = ['RB-BP-001', 'BP26004', 'RB-RP-001'] as const;
-export const PILOT_PRODUCT_SLUGS = [
-  'waterproof-business-laptop-backpack-rb-bp-001',
-  'minimalist-unisex-usb',
-  'large-capacity-rpet-backpack-rb-rp-001',
-] as const;
-export const PILOT_PRODUCT_SET = new Set<string>(PILOT_PRODUCT_SLUGS);
-export const PILOT_PRODUCT_SKU_SET = new Set<string>(PILOT_PRODUCT_SKUS);
+import { DE_PRODUCT_OVERLAYS } from './locales/de/products';
 
 export const GERMAN_CORE_CATEGORY_SLUGS = [
   'business-backpacks',
@@ -17,23 +8,44 @@ export const GERMAN_CORE_CATEGORY_SLUGS = [
 ] as const;
 export const GERMAN_CORE_CATEGORY_SET = new Set<string>(GERMAN_CORE_CATEGORY_SLUGS);
 
-// 仅登记本轮已实际生成的德语页面（英文路径 → 德语路径）
-const ROUTE_PAIRS: Array<[string, string]> = [
+export const GERMAN_PRODUCT_SKUS = Object.keys(DE_PRODUCT_OVERLAYS);
+export const GERMAN_PRODUCT_SLUGS = Object.values(DE_PRODUCT_OVERLAYS).map((item) => item.slug);
+export const GERMAN_PRODUCT_SKU_SET = new Set<string>(GERMAN_PRODUCT_SKUS);
+export const GERMAN_PRODUCT_SLUG_SET = new Set<string>(GERMAN_PRODUCT_SLUGS);
+
+// 核心静态页（7 页）
+const CORE_STATIC_PAIRS: Array<[string, string]> = [
   ['/', '/de/'],
-  ['/products/', '/de/products/'],
-  ['/products/business-backpacks/', '/de/products/business-backpacks/'],
-  ['/products/school-backpacks/', '/de/products/school-backpacks/'],
-  ['/products/everyday-travel-backpacks/', '/de/products/everyday-travel-backpacks/'],
   ['/manufacturing/china/', '/de/manufacturing/china/'],
   ['/manufacturing/indonesia/', '/de/manufacturing/indonesia/'],
   ['/manufacturing/bangladesh/', '/de/manufacturing/bangladesh/'],
   ['/compliance/', '/de/compliance/'],
   ['/rd/', '/de/rd/'],
   ['/request-audit/', '/de/request-audit/'],
-  ...PILOT_PRODUCT_SLUGS.map((slug) => [
-    `/products/p/${slug}/`,
-    `/de/products/p/${slug}/`,
-  ] as [string, string]),
+];
+
+// 德语产品列表/类目及分页（全部 7 页：总览 3 页 + Business 2 页 + School 1 页 + Everyday 1 页）
+const LISTING_PAIRS: Array<[string, string]> = [
+  ['/products/', '/de/products/'],
+  ['/products/2/', '/de/products/2/'],
+  ['/products/3/', '/de/products/3/'],
+  ['/products/business-backpacks/', '/de/products/business-backpacks/'],
+  ['/products/business-backpacks/2/', '/de/products/business-backpacks/2/'],
+  ['/products/school-backpacks/', '/de/products/school-backpacks/'],
+  ['/products/everyday-travel-backpacks/', '/de/products/everyday-travel-backpacks/'],
+];
+
+// 全部 29 款 B2B 产品页
+const PRODUCT_PAIRS: Array<[string, string]> = Object.values(DE_PRODUCT_OVERLAYS).map((item) => [
+  `/products/p/${item.slug}/`,
+  `/de/products/p/${item.slug}/`,
+]);
+
+// 仅登记实际已生成的德语页面（英文路径 → 德语路径），共 43 对
+export const ROUTE_PAIRS: Array<[string, string]> = [
+  ...CORE_STATIC_PAIRS,
+  ...LISTING_PAIRS,
+  ...PRODUCT_PAIRS,
 ];
 
 export function normalizeRoute(pathname: string | undefined | null): string {
@@ -106,7 +118,6 @@ export function getLocaleSwitch(
     };
   }
   if (currentLocale === 'de') {
-    // 德语页面只应生成在注册表内；兜底也不指向未生成页面
     return {
       en: { locale: 'en', href: null, active: false, disabled: true },
       de: { locale: 'de', href: normalizeRoute(pathname), active: true, disabled: false },

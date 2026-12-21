@@ -8,7 +8,7 @@ import { DE_CORE_CATEGORY_CONTENT } from './locales/de/coreCategoryContent';
 import { EN_COLOR_NAMES } from './locales/en/colors';
 import { DE_COLOR_NAMES } from './locales/de/colors';
 import { DE_PRODUCT_OVERLAYS } from './locales/de/products';
-import { PILOT_PRODUCT_SET, PILOT_PRODUCT_SKU_SET, GERMAN_CORE_CATEGORY_SET } from './routing';
+import { GERMAN_CORE_CATEGORY_SET, GERMAN_PRODUCT_SKU_SET } from './routing';
 import type { GermanProductOverlay, UiDictionary } from './types';
 
 export function getUi(locale: Locale = DEFAULT_LOCALE): UiDictionary {
@@ -97,7 +97,7 @@ export function hasGermanProductOverlay(sku: string, slug?: string | null): bool
 
 export function isLocalizedProductForLocale(product: { sku?: string; slug?: string }, locale: Locale): boolean {
   if (locale === 'en') return true;
-  return Boolean(product?.slug && PILOT_PRODUCT_SET.has(product.slug) && product?.sku && PILOT_PRODUCT_SKU_SET.has(product.sku) && hasGermanProductOverlay(product.sku, product.slug));
+  return Boolean(product?.slug && product?.sku && hasGermanProductOverlay(product.sku, product.slug));
 }
 
 function paragraphsToPortableText(paragraphs: string[]) {
@@ -203,7 +203,7 @@ export function getPilotProductSlugsFromCatalog(products: Array<Record<string, a
 }
 
 export function isDeferredGermanProduct(sku: string): boolean {
-  return !PILOT_PRODUCT_SKU_SET.has(sku);
+  return !GERMAN_PRODUCT_SKU_SET.has(sku);
 }
 
 export { LOCALES, DEFAULT_LOCALE, type Locale } from './config';
