@@ -24,6 +24,7 @@ import {
   getSanityTokenStatus,
   redactSecrets,
   uploadStagedImage,
+  resolveColorImageBindings,
   buildProductDocument,
   createOrUpdateProduct,
   getWriteClientForScripts,
@@ -90,11 +91,19 @@ Royalbudd Phase 2 — Product onboarding CLI
   product.json 常用字段:
     sku, slug, targetCategory, subCategory, standardTitle, title, feature,
     material / fabric, sizeText / size / dimensions / capacity / laptopFit,
-    lining, weight, colors: [{ name, hex }], moq, sampleTime, leadTime,
+    lining, weight, colors: [{ name, hex, image }], moq, sampleTime, leadTime,
     fobRange: { min, max, currency, unit, basis, note },
     seo: { metaTitle, metaDescription, keywords }, metaTitle, metaDescription,
     b2bDescription, originOptions, customizationOptions, b2bSpecs, cartonInfo,
     compliance, faqs, quickSpecs, images, body, price, tag2, tag3, seoKeyword
+
+  颜色圆点图片绑定（写入 Sanity colors[].image）:
+    - 显式指定: colors: [{ name: "Black", hex: "#000000", image: "05" }]
+      或 images.colors: { "Black": "05-xxx.jpg", "Grey": "07-xxx.jpg" }
+      image 引用支持文件名、去扩展名、数字前缀（如 "05"）、输出文件名或 assetId
+    - 映射匹配: images.colors 也可指向 main/gallery 图片（保留原角色，仅附加颜色）
+    - 自动关联: 单色款自动绑定 mainImage；多色款且保留图片数=颜色数时按输出顺序
+      一一对应；不满足条件时保留未绑定状态并在报告中提示，请补显式映射
 
   图片角色识别:
     - 文件名含 main / front / cover / hero / 主图      → mainImage（最大边 1600px）
@@ -245,6 +254,7 @@ function normalizeColors(rawColors) {
         return {
           name: cleanText(item?.name || item?.color || ''),
           hex: cleanText(item?.hex || item?.value || ''),
+          ...(item?._key ? { _key: item._key } : {}),
           ...(item?.image ? { image: item.image } : {}),
         };
       })
@@ -252,10 +262,33 @@ function normalizeColors(rawColors) {
   }
   if (typeof rawColors === 'object') {
     return Object.entries(rawColors)
-      .map(([name, hex]) => ({ name: cleanText(name), hex: cleanText(typeof hex === 'string' ? hex : hex?.hex || '') }))
+      .map(([name, value]) => {
+        if (typeof value === 'string') return { name: cleanText(name), hex: cleanText(value) };
+        if (value && typeof value === 'object') {
+          return {
+            name: cleanText(value.name || name),
+            hex: cleanText(value.hex || value.value || ''),
+            ...(value._key ? { _key: value._key } : {}),
+            ...(value.image ? { image: value.image } : {}),
+          };
+        }
+        return { name: cleanText(name), hex: '' };
+      })
       .filter((c) => c.name || c.hex);
   }
   return [];
+}
+
+function summarizeColorBindings(bindingResult) {
+  return (bindingResult?.bindings || []).map((b) => ({
+    color: b.name,
+    hex: b.hex,
+    mode: b.mode,
+    index: b.stagedImage?.index ?? null,
+    outputFilename: b.stagedImage?.outputFilename || null,
+    sourceName: b.stagedImage?.sourceName || null,
+    assetId: b.stagedImage?.assetId || null,
+  }));
 }
 
 function resolveTargetCategory(rawMeta, args, warnings) {
@@ -443,6 +476,12 @@ async function processOneProduct({ productDir, args, readClient, categories, exi
     tag3: cleanText(rawMeta.tag3 || ''),
   };
 
+  // 颜色圆点 → 已暂存图片资产绑定（显式映射 / images.colors / 自动兜底）
+  const colorBindingResult = resolveColorImageBindings({ colors: meta.colors, staged });
+  warnings.push(...colorBindingResult.warnings);
+  errors.push(...colorBindingResult.errors);
+  const colorBindingSummary = summarizeColorBindings(colorBindingResult);
+
   let entry = null;
   try {
     entry = buildB2BEntry(meta);
@@ -530,6 +569,7 @@ async function processOneProduct({ productDir, args, readClient, categories, exi
     errors,
     duplicates,
     nearDuplicateHints,
+    colorBindings: colorBindingSummary,
     images: staged.map((img) => ({
       index: img.index,
       role: img.role,
@@ -561,6 +601,7 @@ async function processOneProduct({ productDir, args, readClient, categories, exi
     material: meta.material,
     sizeText: meta.sizeText,
     colors: meta.colors,
+    colorBindings: colorBindingSummary,
     fobRange: entry?.fobRange || meta.fobRange || null,
     ...(entry ? { generatedB2B: entry } : {}),
     bodyPortableText: docMeta.bodyPortableText,
@@ -595,6 +636,7 @@ async function processOneProduct({ productDir, args, readClient, categories, exi
     docMeta,
     entry,
     staged,
+    colorBindings: colorBindingResult,
     duplicates,
     nearDuplicateHints,
     warnings,
@@ -682,10 +724,12 @@ async function run(args) {
             manifestImg.assetUrl = img.assetUrl;
           }
         }
+        result.manifest.colorBindings = summarizeColorBindings(result.colorBindings);
         const doc = buildProductDocument({
           meta: result.docMeta,
           staged: result.staged,
           categoryDoc: result.categoryDoc,
+          colorBindings: result.colorBindings,
         });
         const writeResult = await createOrUpdateProduct(doc, {
           existingId: result.existingId,
@@ -753,6 +797,7 @@ async function run(args) {
       })),
       duplicates: r.duplicates,
       nearDuplicateHints: r.nearDuplicateHints || [],
+      colorBindings: summarizeColorBindings(r.colorBindings),
       warnings: r.warnings,
       errors: r.errors,
       stageDir: r.productOutDir,
@@ -778,6 +823,16 @@ async function run(args) {
       console.log(`   Pricing mode: ${p.fobMode === 'custom-quote' ? 'Custom Quote per BOM' : 'FOB reference range'}`);
       for (const img of p.images) {
         console.log(`     - ${img.file} [${img.role}${img.colorName ? `:${img.colorName}` : ''}]${img.assetId ? ` asset=${img.assetId}` : ''}`);
+      }
+      if (p.colorBindings && p.colorBindings.length > 0) {
+        const boundCount = p.colorBindings.filter((b) => b.outputFilename).length;
+        console.log(`   Color bindings: ${boundCount}/${p.colorBindings.length} bound`);
+        for (const b of p.colorBindings) {
+          const target = b.outputFilename
+            ? `${b.outputFilename}${b.assetId ? ` asset=${b.assetId}` : ''}${b.sourceName ? ` (source ${b.sourceName})` : ''}`
+            : 'UNBOUND';
+          console.log(`     - ${b.color || '(unnamed)'} → ${target} [${b.mode}]`);
+        }
       }
       if (p.duplicates.length > 0) {
         for (const d of p.duplicates) console.log(`     dup(${d.reason}): ${d.dropped} -> kept ${d.kept}`);
