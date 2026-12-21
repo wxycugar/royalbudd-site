@@ -25,5 +25,8 @@
     "sanity": "^5.20.0",
     "styled-components": "^6.4.0",
     "tailwindcss": "^4.2.2"
+  },
+  "devDependencies": {
+    "sharp": "0.34.5"
   }
 }

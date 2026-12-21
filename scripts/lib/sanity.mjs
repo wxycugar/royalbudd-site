@@ -1,0 +1,268 @@
+// Sanity 只读预检、图片资产上传与 product 文档写入
+// 安全约定：Token 仅从环境变量 SANITY_API_TOKEN 读取，任何日志/报错都经过脱敏
+
+import crypto from 'node:crypto';
+import { createClient } from '@sanity/client';
+
+export const SANITY_PROJECT_ID = process.env.SANITY_PROJECT_ID || '518irhg4';
+export const SANITY_DATASET = process.env.SANITY_DATASET || 'production';
+export const SANITY_API_VERSION = '2024-04-10';
+
+export function getSanityTokenStatus() {
+  return {
+    configured: Boolean(process.env.SANITY_API_TOKEN && process.env.SANITY_API_TOKEN.trim()),
+    envName: 'SANITY_API_TOKEN',
+  };
+}
+
+function getWriteToken() {
+  const token = process.env.SANITY_API_TOKEN;
+  if (!token || !token.trim()) {
+    throw new Error('SANITY_API_TOKEN is not configured. Set it in your local environment or .env before using --write.');
+  }
+  return token.trim();
+}
+
+/**
+ * 目标规范类目 → Sanity 原始 category.value / subCategory / B2B 模块文件
+ */
+export const CATEGORY_ROUTING = {
+  'business-backpacks': {
+    rawValue: 'backpacks',
+    defaultSubCategory: 'business backpack',
+    allowedSubCategory: ['business backpack', 'anti theft backpack'],
+    b2bFile: 'src/data/b2bProductContent/business.ts',
+    exportName: 'businessProductContent',
+    label: 'Business Backpacks',
+  },
+  'school-backpacks': {
+    rawValue: 'backpacks',
+    defaultSubCategory: 'school backpack',
+    allowedSubCategory: ['school backpack'],
+    b2bFile: 'src/data/b2bProductContent/school.ts',
+    exportName: 'schoolProductContent',
+    label: 'School & Student Backpacks',
+  },
+  'everyday-travel-backpacks': {
+    rawValue: 'backpacks',
+    defaultSubCategory: 'casual backpack',
+    allowedSubCategory: ['casual backpack'],
+    b2bFile: 'src/data/b2bProductContent/everyday.ts',
+    exportName: 'everydayProductContent',
+    label: 'Everyday & Travel Backpacks',
+  },
+  'laptop-briefcases': {
+    rawValue: 'Laptopbriefcase',
+    defaultSubCategory: null,
+    allowedSubCategory: null,
+    b2bFile: null,
+    exportName: null,
+    label: 'Laptop Briefcases',
+  },
+  'messenger-bags': {
+    rawValue: 'messengerbag',
+    defaultSubCategory: null,
+    allowedSubCategory: null,
+    b2bFile: null,
+    exportName: null,
+    label: 'Messenger Bags',
+  },
+  'sports-and-outdoor-bags': {
+    rawValue: 'sports-and-outdoor-bags',
+    defaultSubCategory: null,
+    allowedSubCategory: ['dry bag', 'running belt fanny pack', 'sports ball bag', 'sports waist pack', 'yoga gym bag'],
+    b2bFile: null,
+    exportName: null,
+    label: 'Sports & Outdoor Bags',
+  },
+  toolkit: {
+    rawValue: 'toolkit',
+    defaultSubCategory: null,
+    allowedSubCategory: null,
+    b2bFile: null,
+    exportName: null,
+    label: 'Tool Bags & Kits',
+  },
+};
+
+export function redactSecrets(input, secrets = []) {
+  let text = typeof input === 'string' ? input : String(input?.message || input);
+  for (const secret of secrets) {
+    if (secret && secret.length > 4) {
+      text = text.split(secret).join('[REDACTED_TOKEN]');
+    }
+  }
+  text = text.replace(/(Bearer\s+)[A-Za-z0-9._~+/-]+/gi, '$1[REDACTED_TOKEN]');
+  text = text.replace(/(token["'\s:=]+)[A-Za-z0-9._~+/-]{8,}/gi, '$1[REDACTED_TOKEN]');
+  text = text.replace(/\bsk[A-Za-z0-9]{20,}\b/g, '[REDACTED_TOKEN]');
+  return text;
+}
+
+export function createReadClient() {
+  return createClient({
+    projectId: SANITY_PROJECT_ID,
+    dataset: SANITY_DATASET,
+    apiVersion: SANITY_API_VERSION,
+    useCdn: false,
+  });
+}
+
+function createWriteClient() {
+  const token = getWriteToken();
+  return createClient({
+    projectId: SANITY_PROJECT_ID,
+    dataset: SANITY_DATASET,
+    apiVersion: SANITY_API_VERSION,
+    useCdn: false,
+    token,
+  });
+}
+
+export async function fetchCategoryDocs(client) {
+  const query = `*[_type == "category"] | order(_createdAt asc){ _id, title, value }`;
+  return client.fetch(query);
+}
+
+export function resolveCategoryDoc(categories, rawValue) {
+  return categories.find((c) => c.value === rawValue) || null;
+}
+
+export async function findExistingProducts(client, { sku, slug }) {
+  const query = `*[_type == "product" && (sku == $sku || slug.current == $slug)]{ _id, sku, "slug": slug.current }`;
+  return client.fetch(query, { sku, slug });
+}
+
+function randomKey() {
+  return crypto.randomBytes(6).toString('hex');
+}
+
+function imageRef(stagedImage) {
+  return {
+    _type: 'image',
+    _key: randomKey(),
+    asset: { _type: 'reference', _ref: stagedImage.assetId },
+  };
+}
+
+export async function uploadStagedImage(client, stagedImage) {
+  const fs = await import('node:fs/promises');
+  const buffer = await fs.readFile(stagedImage.outputPath);
+  const asset = await client.assets.upload('image', buffer, {
+    filename: stagedImage.outputFilename,
+    contentType: 'image/webp',
+  });
+  stagedImage.assetId = asset._id;
+  stagedImage.assetUrl = asset.url;
+  return asset;
+}
+
+export function buildProductDocument({ meta, staged, categoryDoc }) {
+  const main = staged.find((s) => s.role === 'main') || staged[0];
+  if (!main || !main.assetId) {
+    throw new Error('Cannot build product document without a mainImage asset.');
+  }
+  const gallery = staged.filter((s) => s !== main && s.role === 'gallery').map(imageRef);
+  const detailImages = staged.filter((s) => s.role === 'detail').map(imageRef);
+
+  const colorImages = staged.filter((s) => s.role === 'color');
+  const colorsSource = Array.isArray(meta.colors) ? meta.colors : [];
+  const colors = [];
+  const usedImages = new Set();
+  for (const color of colorsSource) {
+    const name = String(color.name || '').trim();
+    const hex = String(color.hex || '').trim();
+    if (!name && !hex) continue;
+    const keyLower = name.toLowerCase();
+    const stagedColor = colorImages.find(
+      (s) => s.colorName && s.colorName.toLowerCase() === keyLower && !usedImages.has(s)
+    );
+    const entry = {
+      _key: color._key || randomKey(),
+      name: name || stagedColor?.colorName || 'Color',
+      hex: hex || '#000000',
+    };
+    if (stagedColor) {
+      usedImages.add(stagedColor);
+      entry.image = imageRef(stagedColor);
+    }
+    colors.push(entry);
+  }
+  // 如有未匹配 colors 的颜色图，附加为无图色点会不完整，仅记录到文档 colors 的补充项
+  for (const stagedColor of colorImages) {
+    if (usedImages.has(stagedColor)) continue;
+    colors.push({
+      _key: randomKey(),
+      name: stagedColor.colorName || 'Color',
+      hex: '#000000',
+      image: imageRef(stagedColor),
+    });
+  }
+
+  const doc = {
+    _type: 'product',
+    title: meta.title,
+    sku: meta.sku,
+    slug: { _type: 'slug', current: meta.slug },
+    category: { _type: 'reference', _ref: categoryDoc._id },
+    mainImage: imageRef(main),
+    gallery,
+    detailImages,
+    colors,
+    price: meta.price ?? '',
+    moq: meta.moq || '300 Pcs',
+    sampleTime: meta.sampleTime || '7–10 days',
+    leadTime: meta.leadTime || '25–30 days',
+    tag2: meta.tag2 || 'SUPPORT ODM/OEM',
+    tag3: meta.tag3 || 'BLANK LABEL',
+  };
+
+  if (meta.subCategory) doc.subCategory = meta.subCategory;
+  if (meta.fabric) doc.fabric = meta.fabric;
+  if (meta.lining) doc.lining = meta.lining;
+  if (meta.capacity) doc.capacity = meta.capacity;
+  if (meta.size) doc.size = meta.size;
+  if (meta.weight) doc.weight = meta.weight;
+
+  if (meta.bodyPortableText && meta.bodyPortableText.length > 0) {
+    doc.body = meta.bodyPortableText;
+  }
+
+  if (meta.seo) {
+    doc.seo = {
+      _type: 'seo',
+      metaTitle: meta.seo.metaTitle || '',
+      metaDescription: meta.seo.metaDescription || '',
+      keywords: meta.seo.keywords || '',
+    };
+  }
+
+  return doc;
+}
+
+export async function createOrUpdateProduct(doc, { existingId = null, update = false } = {}) {
+  const client = createWriteClient();
+  if (existingId) {
+    if (!update) {
+      throw new Error(`Product already exists in Sanity (_id=${existingId}). Pass --update to overwrite.`);
+    }
+    const result = await client.patch(existingId).set(doc).commit();
+    return { _id: result._id, action: 'updated' };
+  }
+  const result = await client.create(doc);
+  return { _id: result._id, action: 'created' };
+}
+
+export async function uploadImagesForProduct(staged, onProgress) {
+  const client = createWriteClient();
+  const uploaded = [];
+  for (const image of staged) {
+    const asset = await uploadStagedImage(client, image);
+    uploaded.push({ filename: image.outputFilename, assetId: asset._id, url: asset.url });
+    if (onProgress) onProgress(image);
+  }
+  return uploaded;
+}
+
+export function getWriteClientForScripts() {
+  return createWriteClient();
+}

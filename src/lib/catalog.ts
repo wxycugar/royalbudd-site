@@ -66,7 +66,12 @@ function matchCategory(slug: string, rawCategory: string, rawSubCategory: string
     case 'business-backpacks':
       return rawCategory === 'backpacks' && (rawSubCategory === 'business backpack' || rawSubCategory === 'anti theft backpack');
     case 'school-backpacks':
-      return rawCategory === 'backpacks' && SCHOOL_BACKPACK_SKUS.has(sku);
+      // 数据驱动优先：backpacks + subCategory "school backpack"（不区分大小写）自动归入学生包；
+      // 同时保留现有 5 款老 SKU 白名单，确保 Phase 1 页面归属零变动。
+      return (
+        rawCategory === 'backpacks' &&
+        (rawSubCategory.toLowerCase() === 'school backpack' || SCHOOL_BACKPACK_SKUS.has(sku))
+      );
     case 'everyday-travel-backpacks':
       return (
         (rawCategory === 'backpacks' && rawSubCategory === 'casual backpack') ||
@@ -115,7 +120,7 @@ export interface CatalogProduct {
   seo?: { metaTitle?: string; metaDescription?: string; keywords?: string };
   // ── Step 3 新增 B2B 字段（全部 Optional，仅试点产品有值；老产品为 undefined） ──
   b2bDescription?: string;
-  fobRange?: ProductFobRange;
+  fobRange?: ProductFobRange | null;
   samplingLeadTime?: string;
   moqChina?: string;
   moqIdBd?: string;

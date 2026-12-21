@@ -856,4 +856,198 @@ export const everydayProductContent: PilotProductContent[] = [
       leadTime: '25–30 days',
     },
   },
+
+  // ─────────────────────────────────────────────────────────────────────────────
+  // RB-RP-001 — RB-RP-001 Large-Capacity Roll-Top RPET Backpack Custom Size — GRS Certified Recycled RPET
+  // ─────────────────────────────────────────────────────────────────────────────
+  {
+    "sku": "RB-RP-001",
+    "slug": "large-capacity-rpet-backpack-rb-rp-001",
+    "title": "RB-RP-001 Large-Capacity Roll-Top RPET Backpack Custom Size — GRS Certified Recycled RPET",
+    "metaTitle": "RB-RP-001 GRS RPET Roll-Top Commuter Backpack | Royalbudd",
+    "metaDescription": "RB-RP-001 large-capacity roll-top backpack in GRS-certified recycled RPET with front elastic bungee drawcord storage. Custom size; 4 colors; OEM/ODM.",
+    "metaKeywords": "GRS RPET roll top backpack OEM, recycled eco backpack manufacturer, large capacity commuter backpack private label, elastic bungee drawcord backpack supplier, waterproof recycled RPET backpack custom",
+    "b2bDescription": "RB-RP-001 is a large-capacity roll-top backpack made from GRS-certified recycled RPET for eco-conscious urban commuters and short-trip carry. A front elastic bungee drawcord system adds quick external storage, while the roll-top closure expands for larger loads; available in Charcoal Grey, Teal, Olive Green and Blue, with high-density waterproof nylon (Optional Nylon Upgrade) and eco waterproof coating options, plus customizable size.",
+    "fobRange": null,
+    "samplingLeadTime": "7–10 Days",
+    "moqChina": "300–500 pcs",
+    "moqIdBd": "3,000+ pcs",
+    "originOptions": [
+      {
+        "code": "CN",
+        "label": "China · Jiangmen R&D Hub",
+        "badge": "Fast-Track Prototyping",
+        "bestFor": "Sampling and small-lot launches of RB-RP-001 (Large-Capacity Roll-Top RPET Backpack) from Jiangmen, with 300–500 pcs pilot quantities and fast logo, color or material iterations.",
+        "moq": "300–500 pcs",
+        "sampling": "7–10 Days (Jiangmen R&D)",
+        "production": "25–30 days",
+        "tariffNote": "China-origin goods enter the US and EU at standard MFN rates; Jiangmen suits fast small-lot launches and sampling iterations."
+      },
+      {
+        "code": "ID",
+        "label": "Indonesia · Central Java Base",
+        "badge": "US 301 Tariff Strategy",
+        "bestFor": "US-bound volume programs for RB-RP-001, keeping 3,000+ pcs orders outside the additional 25% US Section 301 surcharge.",
+        "moq": "3,000+ pcs",
+        "sampling": "7–10 Days (Jiangmen sample)",
+        "production": "25–30 days",
+        "tariffNote": "Indonesian exports remain subject to standard MFN base duty but avoid the 25% Section 301 surcharge; confirm HS code and duty with your broker."
+      },
+      {
+        "code": "BD",
+        "label": "Bangladesh · Dhaka & Sylhet Bases",
+        "badge": "EU / UK 0% Duty (EBA)",
+        "bestFor": "EU/UK volume programs for RB-RP-001, with 0% duty entry under EBA on 3,000+ pcs orders.",
+        "moq": "3,000+ pcs",
+        "sampling": "7–10 Days (Jiangmen sample)",
+        "production": "25–30 days",
+        "tariffNote": "EU/UK EBA duty-free treatment applies to Bangladesh-origin goods under applicable rules of origin; shipping documents are prepared per shipment."
+      }
+    ],
+    "customizationOptions": [
+      {
+        "title": "GRS RPET Fabric & Colorways",
+        "description": "RB-RP-001 is made from GRS-certified recycled RPET as standard; colorways Charcoal Grey, Teal, Olive Green and Blue are available, with GRS transaction certificates issued to the confirmed order scope.",
+        "options": [
+          "Charcoal Grey",
+          "Teal",
+          "Olive Green",
+          "Blue",
+          "Custom RPET color"
+        ]
+      },
+      {
+        "title": "Optional Nylon Upgrade",
+        "description": "Upgrade the shell to high-density waterproof nylon for elevated water resistance and abrasion performance while retaining the roll-top pattern and bungee system.",
+        "options": [
+          "GRS Certified Recycled RPET (standard)",
+          "High-density waterproof nylon (Optional Nylon Upgrade)"
+        ]
+      },
+      {
+        "title": "Eco Waterproof Coating",
+        "description": "Specify an eco waterproof coating on the RPET fabric to improve rain protection; coating type, weight and test target are confirmed on fabric swatches at PPS.",
+        "options": [
+          "Eco waterproof coating",
+          "Standard finish"
+        ]
+      },
+      {
+        "title": "Front Bungee Drawcord System",
+        "description": "Customize bungee cord color, cord thickness and anchor webbing placement on the front panel; the drawcord tension and layout are checked on the sample.",
+        "options": [
+          "Bungee cord color",
+          "Cord thickness",
+          "Anchor placement"
+        ]
+      },
+      {
+        "title": "Roll-Top Closure & Buckle Details",
+        "description": "Roll-top height, webbing strap color and side-release buckle finish can be matched to your brand; roll-top capacity is verified on a 3D mock-up.",
+        "options": [
+          "Roll-top height",
+          "Webbing color",
+          "Buckle finish"
+        ]
+      },
+      {
+        "title": "Logo & Virtual Sampling Confirmation",
+        "description": "Silkscreen, woven label, rubber patch or embroidered logo on the roll-top panel; RB-RP-001 artwork and placement are approved digitally before the Jiangmen sample.",
+        "options": [
+          "Silkscreen",
+          "Woven label",
+          "Rubber patch",
+          "Embroidery"
+        ]
+      }
+    ],
+    "b2bSpecs": [
+      {
+        "label": "Model / SKU",
+        "value": "RB-RP-001"
+      },
+      {
+        "label": "Shell Fabric",
+        "value": "GRS Certified Recycled RPET (standard); Optional Nylon Upgrade (high-density waterproof nylon) available; eco waterproof coating option"
+      },
+      {
+        "label": "Recycled Content Claim",
+        "value": "GRS-certified recycled RPET per source material; recycled content percentage and GRS transaction certificate scope confirmed per order"
+      },
+      {
+        "label": "Lining",
+        "value": "TBC — confirmed upon PPS"
+      },
+      {
+        "label": "Zippers",
+        "value": "TBC — confirmed upon PPS (YKK / SBS options quoted on request)"
+      },
+      {
+        "label": "Water Resistance",
+        "value": "Eco waterproof coating option; coating weight and test rating TBC — confirmed upon PPS"
+      },
+      {
+        "label": "Size & Capacity",
+        "value": "Customizable per buyer specifications; large-capacity roll-top body; final dimensions and liter capacity TBC — confirmed upon PPS"
+      },
+      {
+        "label": "Structure & Pockets",
+        "value": "Roll-top main closure with buckle; front elastic bungee drawcord storage system; padded shoulder straps"
+      },
+      {
+        "label": "Weight",
+        "value": "TBC — confirmed upon PPS"
+      },
+      {
+        "label": "Colors",
+        "value": "Charcoal Grey, Teal, Olive Green, Blue"
+      },
+      {
+        "label": "Compliance & Testing",
+        "value": "GRS certification document per order scope; REACH review at PPS; CPSIA / EN71 testing on request; BSCI, SEDEX & ISO 9001:2015 audited factories"
+      },
+      {
+        "label": "MOQ & Lead Time",
+        "value": "China: 300–500 pcs, 7–10 Days sample; Indonesia / Bangladesh: 3,000+ pcs, 25–30 days after PPS"
+      }
+    ],
+    "cartonInfo": {
+      "unitsPerCarton": "TBC — confirmed upon PPS",
+      "cartonSize": "TBC — confirmed upon PPS",
+      "grossWeight": "TBC — confirmed upon PPS",
+      "netWeight": "TBC — confirmed upon PPS",
+      "cartonsPer20GP": "TBC — confirmed upon PPS",
+      "note": "Carton dimensions, weights and 20GP loading are confirmed after PPS and packaging approval."
+    },
+    "compliance": [
+      "REACH-compliant material review at PPS",
+      "GRS-certified RPET option",
+      "CPSIA / EN71 testing on request",
+      "BSCI, SEDEX & ISO 9001:2015 audited factories"
+    ],
+    "faqs": [
+      {
+        "question": "Is RB-RP-001 made from recycled material?",
+        "answer": "Yes. RB-RP-001 is made from GRS-certified recycled RPET as its standard shell fabric, not virgin polyester. Recycled content percentage and GRS transaction certificate scope are confirmed per order at PPS."
+      },
+      {
+        "question": "What is the function of the front bungee drawcord on RB-RP-001?",
+        "answer": "The elastic bungee drawcord system across the front panel provides quick external storage for light items such as a rain jacket or bottle. Cord color, thickness and anchor placement can be customized and are confirmed on the sample."
+      },
+      {
+        "question": "Which colors and waterproof options are offered?",
+        "answer": "Standard colors are Charcoal Grey, Teal, Olive Green and Blue. An eco waterproof coating is available, and the shell can be upgraded to high-density waterproof nylon via the Optional Nylon Upgrade; finish and coating are confirmed with swatches at PPS."
+      },
+      {
+        "question": "Can RB-RP-001 be customized for size and branding?",
+        "answer": "Yes. Size and capacity are customizable per buyer specifications, and logos can be applied by silkscreen, woven label, rubber patch or embroidery. Final dimensions and logo placement are locked on the PPS sample; pricing is Custom Quote per BOM."
+      }
+    ],
+    "quickSpecs": {
+      "fabric": "GRS Certified Recycled RPET",
+      "size": "Customizable per buyer specifications",
+      "sampleTime": "7–10 days",
+      "leadTime": "25–30 days"
+    }
+  },
 ];
