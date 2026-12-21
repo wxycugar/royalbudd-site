@@ -18,11 +18,14 @@ interface Props {
 }
 
 // ✨ 新增：接收从各个页面传过来的数据，并设置极其专业的“保底默认值”
-const { 
-  title = "Royalbudd | Global Bag Manufacturer & OEM Backpack Factory", 
-  description = "Defining Bag Aesthetics through 20 Years of Global Craftsmanship. We empower global brands with agile supply chains and scalable bases in Indonesia, Bangladesh and China.", 
+const {
+  title = "Royalbudd | Global Bag Manufacturer & OEM Backpack Factory",
+  description = "Defining Bag Aesthetics through 20 Years of Global Craftsmanship. We empower global brands with agile supply chains and scalable bases in Indonesia, Bangladesh and China.",
   keywords = "bag manufacturer, custom bags, OEM backpack factory, Indonesia bag supplier, Bangladesh duty free bags"
 } = Astro.props;
+
+// 规范 canonical（始终使用生产域名 + 当前静态路径）
+const canonicalURL = Astro.site ? new URL(Astro.url.pathname, Astro.site).href : Astro.url.href;
 ---
 
 <!doctype html>
@@ -33,14 +36,16 @@ const {
         <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
         <link rel="icon" href="/favicon.ico" />
         <meta name="generator" content={Astro.generator} />
-        
+        <link rel="canonical" href={canonicalURL} />
+
         <title>{title}</title>
         <meta name="description" content={description} />
         {keywords && <meta name="keywords" content={keywords} />}
-        
+
         <meta property="og:type" content="website" />
         <meta property="og:title" content={title} />
         <meta property="og:description" content={description} />
+        <meta property="og:url" content={canonicalURL} />
         <meta property="og:site_name" content="Royalbudd" />
         <script async src="https://www.googletagmanager.com/gtag/js?id=G-7Z47XLY3S6"></script>
         <script is:inline>

@@ -1,0 +1,1894 @@
+// A 组：Business Backpacks（商务背包）B2B 内容
+// 包含 1 款试点产品 ATSB26001 + 本批批量改造的 10 款 A 组商务背包
+// 规格均基于各 SKU 的 Sanity 原始数据提炼；原数据缺失的数值统一标记 TBC / Est. / 确认于 PPS
+import type { PilotProductContent } from './types';
+
+export const businessProductContent: PilotProductContent[] = [
+  // ─────────────────────────────────────────────────────────────────────────────
+  // 试点：商务电脑背包 ATSB26001（保持试点验收内容不变）
+  // ─────────────────────────────────────────────────────────────────────────────
+  {
+    sku: 'ATSB26001',
+    slug: 'business-mens-laptop',
+    title: 'ATSB26001 Anti-Theft Business Laptop Backpack 15" — Water-Resistant Polyester',
+    metaTitle: 'ATSB26001 Anti-Theft Business Laptop Backpack 15" | Royalbudd',
+    metaDescription:
+      'ATSB26001 anti-theft business laptop backpack: 15" padded sleeve, water-resistant polyester, USB port and reflective strips. 7-day OEM sample; FOB $7.80–$11.50.',
+    metaKeywords:
+      'anti-theft business backpack OEM, 15 inch laptop backpack manufacturer, custom business backpack, USB charging backpack factory, reflective laptop backpack',
+    b2bDescription:
+      'A commuter-ready anti-theft business backpack built for corporate gifting, business retail lines and daily office carry. A padded 15-inch laptop bay, reflective trim and side-mounted USB charging pass-through come standard, while logo, zipper puller and lining details are customized through our Jiangmen R&D hub.',
+    fobRange: {
+      min: 7.8,
+      max: 11.5,
+      currency: 'USD',
+      unit: 'pc',
+      basis: 'FOB Shenzhen / Jiangmen',
+      note: 'Reference range for the standard build at 300–1,000 pcs. Final quotation follows the approved BOM, logo method, packaging and order quantity.',
+    },
+    samplingLeadTime: '7 Days',
+    moqChina: '300–500 pcs',
+    moqIdBd: '3,000+ pcs',
+    originOptions: [
+      {
+        code: 'CN',
+        label: 'China · Jiangmen R&D Hub',
+        badge: 'Fast-Track Prototyping',
+        bestFor:
+          'Pilot runs, multi-color launches and rapid sample iterations with logo or hardware changes. Ideal when you need 300–500 pcs quickly before committing to a volume base.',
+        moq: '300–500 pcs',
+        sampling: '7 days (Jiangmen R&D)',
+        production: '25–30 days',
+        tariffNote:
+          'China-origin goods enter the US and EU at standard MFN rates. Choose Jiangmen when speed, small-lot flexibility and engineering iteration outweigh tariff engineering.',
+      },
+      {
+        code: 'ID',
+        label: 'Indonesia · Central Java Base',
+        badge: 'US 301 Tariff Strategy',
+        bestFor:
+          'US-bound volume programs. Producing this style in Indonesia keeps it outside the additional 25% US Section 301 surcharge, protecting landed margin on large retail and corporate orders.',
+        moq: '3,000+ pcs',
+        sampling: '7 days (Jiangmen sample)',
+        production: '25–30 days',
+        tariffNote:
+          'Indonesian exports remain subject to standard MFN base duty but avoid the 25% Section 301 surcharge. Confirm HS code and current duty treatment with your customs broker.',
+      },
+      {
+        code: 'BD',
+        label: 'Bangladesh · Dhaka & Sylhet Bases',
+        badge: 'EU / UK 0% Duty (EBA)',
+        bestFor:
+          'EU and UK-bound volume programs. Bangladesh production enters the EU and UK duty-free under EBA, removing roughly 9% standard duty from the landed cost of large business lines.',
+        moq: '3,000+ pcs',
+        sampling: '7 days (Jiangmen sample)',
+        production: '25–30 days',
+        tariffNote:
+          'EU/UK EBA duty-free treatment applies to Bangladesh-origin goods under the applicable rules of origin. Documentation is prepared per shipment.',
+      },
+    ],
+    customizationOptions: [
+      {
+        title: 'Logo Application',
+        description:
+          'Metal plate, silkscreen, embroidery or rubber patch — positioned on the front panel, top tab or shoulder strap and confirmed on a virtual proof before sampling.',
+        options: ['Metal plate', 'Silkscreen', 'Embroidery', 'Rubber patch'],
+      },
+      {
+        title: 'Custom Zipper Pulls',
+        description:
+          'Branded molded pullers, metal tags or woven cord pulls with YKK or SBS zipper chains specified to your target market and price point.',
+        options: ['Branded puller', 'YKK zipper', 'SBS zipper'],
+      },
+      {
+        title: 'Custom Lining',
+        description:
+          '210D polyester, ripstop or recycled RPET lining with optional repeat-print logo pattern, contrast piping and personalized care-label set.',
+        options: ['210D polyester', 'RPET lining', 'Printed brand lining'],
+      },
+      {
+        title: 'GRS RPET Fabric Switch',
+        description:
+          'Swap the standard water-resistant polyester shell for GRS-certified recycled RPET with matching hand-feel, coating and color standards.',
+        options: ['GRS RPET 600D', 'GRS RPET 1680D'],
+      },
+      {
+        title: 'Virtual Sampling Confirmation',
+        description:
+          'Tech pack review, 3D virtual mock-up and artwork placement sign-off, followed by a 7-day physical sample from Jiangmen before bulk cutting.',
+        options: ['3D mock-up', 'Artwork proof', 'PPS approval'],
+      },
+    ],
+    b2bSpecs: [
+      { label: 'Model / SKU', value: 'ATSB26001' },
+      {
+        label: 'Shell Fabric',
+        value: '600D water-resistant polyester with PU backing; 1680D ballistic nylon upgrade optional',
+      },
+      {
+        label: 'Lining',
+        value: '210D polyester (recycled RPET or printed brand lining optional)',
+      },
+      { label: 'Zippers', value: 'YKK or SBS — #8 main compartment, #5 front and side pockets' },
+      {
+        label: 'Water Resistance',
+        value: 'Water-repellent finish with PU backing; hydrostatic head tested to 1,500 mm (lab report available)',
+      },
+      {
+        label: 'Laptop Compartment',
+        value: 'Padded sleeve with EVA foam base, fits up to 15" laptop; tablet slip pocket inside',
+      },
+      {
+        label: 'Key Features',
+        value: 'Anti-theft rear pocket, reflective strips, side-mounted USB charging pass-through, padded back panel and luggage strap',
+      },
+      { label: 'Capacity', value: '22 L' },
+      { label: 'Dimensions & Weight', value: '30 × 13 × 45 cm; 0.88 kg net (standard build)' },
+      {
+        label: 'Compliance & Testing',
+        value: 'REACH-compliant materials, GRS-certified RPET option; CPSIA and EN71 testing available for US/EU gift and youth programs; BSCI, SEDEX and ISO 9001:2015 audited factories',
+      },
+      {
+        label: 'MOQ & Lead Time',
+        value: 'China: 300–500 pcs, 7-day sample; Indonesia / Bangladesh: 3,000+ pcs, 25–30 days after PPS',
+      },
+    ],
+    cartonInfo: {
+      unitsPerCarton: '20 pcs / carton',
+      cartonSize: '58 × 42 × 48 cm (placeholder — confirmed after PPS)',
+      grossWeight: '18.5 kg (est.)',
+      netWeight: '17.6 kg (est.)',
+      cartonsPer20GP: '≈ 430 cartons (est.)',
+      note: 'Carton count, box dimensions and weights are quotation placeholders. Final packing data is locked after the pre-production sample and packaging approval.',
+    },
+    compliance: [
+      'REACH (EU)',
+      'GRS-certified RPET option',
+      'CPSIA / EN71 testing on request',
+      'BSCI & ISO 9001:2015 audited factory',
+    ],
+    faqs: [
+      {
+        question: 'Can you apply our logo to this anti-theft business backpack?',
+        answer:
+          'Yes. We support metal plate, silkscreen, embroidery and rubber patch applications. Artwork placement is confirmed on a virtual mock-up before a physical sample is made in Jiangmen in 7 days.',
+      },
+      {
+        question: 'How does the dual-base MOQ work for this style?',
+        answer:
+          'China small-lot production starts at 300–500 pcs for pilot or multi-color orders. For US-bound volume we produce 3,000+ pcs in Indonesia to avoid the 25% Section 301 surcharge; for EU/UK volume we produce 3,000+ pcs in Bangladesh with 0% duty under EBA.',
+      },
+      {
+        question: 'What is included in the FOB reference price?',
+        answer:
+          'The reference range of $7.80–$11.50 per pc covers the standard build with padded 15-inch laptop sleeve, anti-theft rear pocket, reflective strips and USB pass-through. Final pricing depends on shell fabric, zipper brand, lining, logo method, packaging and order quantity.',
+      },
+      {
+        question: 'Which compliance documents are available for this backpack?',
+        answer:
+          'Materials are REACH-compliant, GRS-certified RPET is available as an option, and CPSIA or EN71 testing can be arranged for US/EU gift and youth programs. Our factories hold BSCI, SEDEX and ISO 9001:2015 audits, and test reports are issued to the order specification.',
+      },
+    ],
+    quickSpecs: {
+      moq: '300–500 pcs (China)',
+      fabric: '600D water-resistant polyester',
+      lining: '210D Polyester',
+      capacity: '22 L',
+      size: '30 × 13 × 45 cm',
+      weight: '0.88 kg',
+      sampleTime: '7 days',
+      leadTime: '25–30 days',
+    },
+  },
+
+  // ─────────────────────────────────────────────────────────────────────────────
+  // ATSB26002 — Fashion Women's Anti-Theft Flap Backpack
+  // ─────────────────────────────────────────────────────────────────────────────
+  {
+    sku: 'ATSB26002',
+    slug: 'fashion-womens-backpack',
+    title: 'ATSB26002 Fashion Women\'s Anti-Theft Flap Backpack — PU-Trimmed Polyester',
+    metaTitle: 'ATSB26002 Women\'s Anti-Theft Flap Backpack | Royalbudd',
+    metaDescription:
+      'ATSB26002 women\'s anti-theft backpack, PU-trimmed polyester, magnetic flap, gold-tone hardware and detachable strap. 7–10 day sample; FOB $9.80–$14.20.',
+    metaKeywords:
+      'anti-theft women backpack OEM, PU trimmed polyester backpack, magnetic flap backpack private label, detachable crossbody strap backpack, gold hardware backpack supplier',
+    b2bDescription:
+      'A fashion women\'s anti-theft backpack that pairs a polyester body with PU leather accents, gold-tone clasps and D-rings, a magnetic-snap front flap and a detachable crossbody strap. The detachable white fur pom-pom keychain with pearls gives private-label buyers a ready-to-merchandise statement piece for seasonal drops.',
+    fobRange: {
+      min: 9.8,
+      max: 14.2,
+      currency: 'USD',
+      unit: 'pc',
+      basis: 'FOB Shenzhen / Jiangmen',
+      note: 'Reference range for the standard build at 300–1,000 pcs; final quote depends on PU accent ratio, charm detail, hardware finish and packaging.',
+    },
+    samplingLeadTime: '7–10 Days',
+    moqChina: '300–500 pcs',
+    moqIdBd: '3,000+ pcs',
+    originOptions: [
+      {
+        code: 'CN',
+        label: 'China · Jiangmen R&D Hub',
+        badge: 'Fast-Track Prototyping',
+        bestFor:
+          'Seasonal fashion drops where the pom-pom charm, gold-tone hardware and flap alignment need quick iteration in 300–500 pc trial runs.',
+        moq: '300–500 pcs',
+        sampling: '7–10 days (Jiangmen R&D)',
+        production: '25–30 days',
+        tariffNote: 'China-origin goods enter the US and EU at standard MFN rates; Jiangmen suits smaller, fast-turn fashion programs.',
+      },
+      {
+        code: 'ID',
+        label: 'Indonesia · Central Java Base',
+        badge: 'US 301 Tariff Strategy',
+        bestFor:
+          'US boutique and department-store replenishment of this fashion style in 3,000+ pc volumes, keeping the order outside the 25% US Section 301 surcharge.',
+        moq: '3,000+ pcs',
+        sampling: '7–10 days (Jiangmen sample)',
+        production: '25–30 days',
+        tariffNote: 'Indonesian exports avoid the 25% Section 301 surcharge but remain subject to standard MFN base duty; verify HS code with your broker.',
+      },
+      {
+        code: 'BD',
+        label: 'Bangladesh · Dhaka & Sylhet Bases',
+        badge: 'EU / UK 0% Duty (EBA)',
+        bestFor:
+          'EU/UK fashion accessory buyers planning 3,000+ pc seasonal programs who want duty-free entry under EBA.',
+        moq: '3,000+ pcs',
+        sampling: '7–10 days (Jiangmen sample)',
+        production: '25–30 days',
+        tariffNote: 'EU/UK EBA duty-free treatment applies to Bangladesh-origin goods under the applicable rules of origin; paperwork is prepared per shipment.',
+      },
+    ],
+    customizationOptions: [
+      {
+        title: 'Logo Application',
+        description:
+          'Embroidery, metal plate or heat transfer on the front flap or PU accent panel, positioned around the magnetic snap so the flap still closes flat.',
+        options: ['Embroidery', 'Metal plate', 'Heat transfer'],
+      },
+      {
+        title: 'Pom-Pom Keychain Detail',
+        description:
+          'The white fur pom-pom keychain with pearls is detachable; replace it with your own charm, colorway or remove it for a cleaner seasonal SKU.',
+        options: ['White fur + pearls', 'Brand charm', 'No charm'],
+      },
+      {
+        title: 'PU Accent & Color Blocking',
+        description:
+          'Body and accent colors can be split into a two-tone or tri-tone layout from our PU swatch library to match your seasonal palette.',
+        options: ['PU accent color', 'Body color', 'Color-block layout'],
+      },
+      {
+        title: 'Gold-Tone Hardware & Flap',
+        description:
+          'Gold-tone metal clasps and D-rings are standard; adjust clasp profile, magnetic-snap strength or the detachable strap attachment.',
+        options: ['Gold-tone finish', 'Clasp style', 'Magnetic snap'],
+      },
+      {
+        title: 'Virtual Sampling Confirmation',
+        description:
+          'Flap pattern, charm attachment and embroidery placement are approved as a 3D mock-up before a physical sample is cut at Jiangmen.',
+        options: ['3D mock-up', 'Artwork proof', 'PPS approval'],
+      },
+    ],
+    b2bSpecs: [
+      { label: 'Model / SKU', value: 'ATSB26002' },
+      {
+        label: 'Shell Material',
+        value: 'Polyester body with PU leather accents (material field lists PU; legacy copy cites polyester with PU accents — exact ratio confirmed at PPS)',
+      },
+      { label: 'Lining', value: 'Polyester' },
+      {
+        label: 'Dimensions',
+        value: 'TBC — not stated in source data; final measurements confirmed on PPS sample',
+      },
+      {
+        label: 'Closure & Carry',
+        value: 'Magnetic-snap front flap; adjustable shoulder straps and detachable crossbody strap',
+      },
+      { label: 'Hardware', value: 'Gold-tone metal clasps and D-rings' },
+      { label: 'Decorative Detail', value: 'White fur pom-pom keychain with pearls (detachable)' },
+      { label: 'Security', value: 'Anti-theft design per source specification' },
+      {
+        label: 'Zippers & Weight',
+        value: 'Zipper brand and weight not specified in source — confirmed on PPS sample; YKK / SBS options quoted on request',
+      },
+      {
+        label: 'Colors',
+        value: 'Black, Beige current swatches; legacy copy references a black and brown combination — custom colors available',
+      },
+      {
+        label: 'Compliance & Testing',
+        value: 'REACH review of PU accents and lining at PPS; GRS-certified RPET lining option; CPSIA / EN71 testing on request; BSCI, SEDEX & ISO 9001:2015 audited factories',
+      },
+      {
+        label: 'MOQ & Lead Time',
+        value: '300–500 pcs MOQ; 7–10 day sample (Jiangmen); 25–30 day production after PPS',
+      },
+    ],
+    cartonInfo: {
+      unitsPerCarton: '30 pcs / carton (est.)',
+      cartonSize: 'TBC — confirmed upon PPS',
+      grossWeight: 'TBC — confirmed upon PPS',
+      netWeight: 'TBC — confirmed upon PPS',
+      cartonsPer20GP: 'TBC — confirmed upon PPS',
+      note: 'Carton dimensions, weights and 20GP loading are confirmed after the PPS and packaging approval. Estimates can be issued with the quotation on request.',
+    },
+    compliance: [
+      'REACH review of PU accents & lining at PPS',
+      'GRS-certified RPET lining option',
+      'CPSIA / EN71 testing on request',
+      'BSCI, SEDEX & ISO 9001:2015 audited factories',
+    ],
+    faqs: [
+      {
+        question: 'What material is the ATSB26002 made from?',
+        answer:
+          'The source description lists a polyester body with PU leather accents, while the material field is marked PU. We confirm the exact shell and trim composition against your tech pack and lock it with a material swatch card at PPS.',
+      },
+      {
+        question: 'Does the white pom-pom keychain come attached?',
+        answer:
+          'Yes, the white fur pom-pom keychain with pearls is included as a detachable decorative element. It can be swapped for your own charm, recolored or omitted from the build for OEM orders.',
+      },
+      {
+        question: 'What closure and hardware does this fashion backpack use?',
+        answer:
+          'It has a front flap with magnetic snap closure, gold-tone metal clasps and D-rings, adjustable shoulder straps and a detachable crossbody strap. Hardware finish can be changed to match your line sheet.',
+      },
+      {
+        question: 'How do I order ATSB26002 as a private-label style?',
+        answer:
+          'MOQ is 300–500 pcs depending on customization. Samples take 7–10 days from our Jiangmen hub, bulk production is 25–30 days after PPS, and the reference FOB range is $9.80–$14.20 per pc.',
+      },
+    ],
+    quickSpecs: {
+      moq: '300 Pcs',
+      fabric: 'Polyester + PU accents',
+      lining: 'Polyester',
+      capacity: 'TBC upon PPS',
+      size: 'TBC upon PPS',
+      weight: 'TBC upon PPS',
+      sampleTime: '7–10 days',
+      leadTime: '25–30 days',
+    },
+  },
+
+  // ─────────────────────────────────────────────────────────────────────────────
+  // ATSB26003 — Casual Unisex 16" Laptop Backpack
+  // ─────────────────────────────────────────────────────────────────────────────
+  {
+    sku: 'ATSB26003',
+    slug: 'casual-unisex-laptop',
+    title: 'ATSB26003 Casual Unisex 16" Laptop Backpack — Water-Resistant Polyester',
+    metaTitle: 'ATSB26003 16" Laptop Backpack OEM Manufacturer | Royalbudd',
+    metaDescription:
+      'ATSB26003 16-inch laptop backpack: high-density water-resistant polyester, reflective strip, mesh side pockets. 7–10 day sample; FOB $6.90–$9.80.',
+    metaKeywords:
+      '16 inch laptop backpack OEM, casual unisex backpack manufacturer, reflective strip backpack supplier, high-density polyester backpack custom logo, water resistant laptop backpack China',
+    b2bDescription:
+      'A casual unisex laptop backpack sized to fit up to 16-inch laptops, built from high-density water-resistant polyester with a reflective visibility strip, a main zippered compartment, front pocket and side mesh pockets. It is a practical everyday-carry base for brands that need ODM speed plus custom material, lining and branding options.',
+    fobRange: {
+      min: 6.9,
+      max: 9.8,
+      currency: 'USD',
+      unit: 'pc',
+      basis: 'FOB Shenzhen / Jiangmen',
+      note: 'Reference range for the standard build at 300–1,000 pcs; final quote follows the confirmed polyester denier, lining, reflective trim and logo method.',
+    },
+    samplingLeadTime: '7–10 Days',
+    moqChina: '300–500 pcs',
+    moqIdBd: '3,000+ pcs',
+    originOptions: [
+      {
+        code: 'CN',
+        label: 'China · Jiangmen R&D Hub',
+        badge: 'Fast-Track Prototyping',
+        bestFor:
+          'Launching a 16-inch laptop backpack with a custom lining or reflective-trim change; 300–500 pc pilot production keeps sampling and revisions fast.',
+        moq: '300–500 pcs',
+        sampling: '7–10 days (Jiangmen R&D)',
+        production: '25–30 days',
+        tariffNote: 'China-origin goods enter the US and EU at standard MFN rates; ideal when quick iteration matters more than duty engineering.',
+      },
+      {
+        code: 'ID',
+        label: 'Indonesia · Central Java Base',
+        badge: 'US 301 Tariff Strategy',
+        bestFor:
+          'US campus and electronics-retail programs that need 3,000+ pc volumes of this 16-inch laptop pack without the added 25% Section 301 surcharge.',
+        moq: '3,000+ pcs',
+        sampling: '7–10 days (Jiangmen sample)',
+        production: '25–30 days',
+        tariffNote: 'Indonesian exports remain subject to standard MFN base duty but avoid the 25% Section 301 surcharge; confirm HS code with your broker.',
+      },
+      {
+        code: 'BD',
+        label: 'Bangladesh · Dhaka & Sylhet Bases',
+        badge: 'EU / UK 0% Duty (EBA)',
+        bestFor:
+          'EU/UK retail and corporate programs planning 3,000+ pc laptop-backpack runs with duty-free access under EBA.',
+        moq: '3,000+ pcs',
+        sampling: '7–10 days (Jiangmen sample)',
+        production: '25–30 days',
+        tariffNote: 'EU/UK EBA duty-free treatment applies to Bangladesh-origin goods under the applicable rules of origin; shipment documents are prepared per order.',
+      },
+    ],
+    customizationOptions: [
+      {
+        title: 'Logo Application',
+        description:
+          'Screen print, embroidery or rubber patch on the front pocket or upper panel, placed clear of the reflective strip so visibility is not blocked.',
+        options: ['Screen print', 'Embroidery', 'Rubber patch'],
+      },
+      {
+        title: 'Laptop Sleeve & Lining',
+        description:
+          'The 16-inch laptop bay can be re-lined with padded foam or fleece; choose lining color, pocket dividers and interior label placement.',
+        options: ['Padded sleeve', 'Fleece lining', 'Custom lining color'],
+      },
+      {
+        title: 'Reflective Trim Layout',
+        description:
+          'The standard reflective strip can be extended to shoulder straps or side panels for campus and commuter safety programs.',
+        options: ['Front strip', 'Strap reflective trim', 'Panel accents'],
+      },
+      {
+        title: 'Material & Colorways',
+        description:
+          'Select high-density polyester or upgrade to GRS-certified RPET; current swatches are black, green, gray and blue, and custom colors can be matched.',
+        options: ['High-density polyester', 'GRS RPET option', 'Custom color'],
+      },
+      {
+        title: 'Virtual Sampling Confirmation',
+        description:
+          'Compartment layout, 16-inch sleeve fit and logo position are approved on a 3D mock-up before the 7–10 day Jiangmen sample is made.',
+        options: ['3D mock-up', 'Artwork proof', 'PPS approval'],
+      },
+    ],
+    b2bSpecs: [
+      { label: 'Model / SKU', value: 'ATSB26003' },
+      {
+        label: 'Shell Material',
+        value: 'High-density polyester (fabric field blank in source; body copy specifies high-density polyester — exact denier confirmed at PPS)',
+      },
+      { label: 'Lining', value: 'TBC — not specified in source; confirmed at PPS' },
+      { label: 'Laptop Fit', value: 'Designed to fit up to 16-inch laptops' },
+      { label: 'Pockets', value: 'Main zippered compartment, front pocket, side mesh pockets' },
+      { label: 'Visibility', value: 'Reflective strip for visibility and style' },
+      {
+        label: 'Water Resistance',
+        value: 'Source specifies durability and water resistance; exact coating and test level confirmed at PPS',
+      },
+      {
+        label: 'Dimensions & Weight',
+        value: 'TBC — not stated in source data; measured and confirmed on PPS sample',
+      },
+      {
+        label: 'Colors',
+        value: 'Black, Green, Gray, Blue current swatches; legacy copy references navy blue and black',
+      },
+      {
+        label: 'Zipper & Hardware',
+        value: 'Not specified in source — YKK / SBS options quoted on request',
+      },
+      {
+        label: 'Compliance & Testing',
+        value: 'REACH-compliant material options at PPS; GRS-certified RPET option; CPSIA / EN71 testing on request; BSCI, SEDEX & ISO 9001:2015 audited factories',
+      },
+      {
+        label: 'MOQ & Lead Time',
+        value: '300–500 pcs MOQ; 7–10 day sample (Jiangmen); 25–30 day production after PPS',
+      },
+    ],
+    cartonInfo: {
+      unitsPerCarton: '25 pcs / carton (est.)',
+      cartonSize: 'TBC — confirmed upon PPS',
+      grossWeight: 'TBC — confirmed upon PPS',
+      netWeight: 'TBC — confirmed upon PPS',
+      cartonsPer20GP: 'TBC — confirmed upon PPS',
+      note: 'Carton dimensions, weights and 20GP loading are confirmed after PPS and packaging approval. Estimates are available with the quotation on request.',
+    },
+    compliance: [
+      'REACH-compliant material review at PPS',
+      'GRS-certified RPET option',
+      'CPSIA / EN71 testing on request',
+      'BSCI, SEDEX & ISO 9001:2015 audited factories',
+    ],
+    faqs: [
+      {
+        question: 'Does the ATSB26003 fit a 16-inch laptop?',
+        answer:
+          'Yes, the source specification states the bag is designed to fit up to 16-inch laptops. We validate the padded sleeve against your actual device dimensions on the PPS sample.',
+      },
+      {
+        question: 'What material is the laptop backpack made from?',
+        answer:
+          'The description specifies high-density polyester for durability and water resistance, while the structured fabric field is blank in the source record. We confirm the exact denier and coating with a fabric swatch at PPS.',
+      },
+      {
+        question: 'Can you add reflective trim for commuter safety?',
+        answer:
+          'A reflective strip is standard for visibility and style. For OEM programs we can also extend reflective trim onto shoulder straps or side panels without changing the main pattern.',
+      },
+      {
+        question: 'What are the color and MOQ options for ATSB26003?',
+        answer:
+          'Current swatches are black, green, gray and blue; legacy copy lists navy blue and black, so we confirm your colorway from physical swatches. MOQ is 300 pcs, sampling 7–10 days, production 25–30 days after PPS, with a reference FOB of $6.90–$9.80 per pc.',
+      },
+    ],
+    quickSpecs: {
+      moq: '300 Pcs',
+      fabric: 'High-density water-resistant polyester',
+      lining: 'TBC upon PPS',
+      capacity: 'TBC upon PPS',
+      size: 'Fits 16" laptop',
+      weight: 'TBC upon PPS',
+      sampleTime: '7–10 days',
+      leadTime: '25–30 days',
+    },
+  },
+
+  // ─────────────────────────────────────────────────────────────────────────────
+  // ATSB26004 — Quilted PU Leather Multi-Pocket Anti-Theft Backpack
+  // ─────────────────────────────────────────────────────────────────────────────
+  {
+    sku: 'ATSB26004',
+    slug: 'casual-unisex-multi-pocket',
+    title: 'ATSB26004 Quilted Anti-Theft Multi-Pocket Backpack Medium — PU Leather',
+    metaTitle: 'ATSB26004 Quilted PU Leather Anti-Theft Backpack | Royalbudd',
+    metaDescription:
+      'ATSB26004 quilted PU leather anti-theft backpack with front flap, side pockets and detachable crossbody strap. 7–10 day sample; FOB $10.20–$14.80.',
+    metaKeywords:
+      'quilted PU leather backpack OEM, anti-theft multi pocket backpack manufacturer, quilted backpack private label, silver hardware backpack supplier, PU leather crossbody backpack OEM',
+    b2bDescription:
+      'A medium-capacity unisex multi-pocket backpack in quilted PU leather, combining dual shoulder straps with a top handle and detachable crossbody strap. The front flap closure, side pockets and silver-tone buckles and clasps are aimed at travel-retail and casual unisex collections that want a tactile quilted surface.',
+    fobRange: {
+      min: 10.2,
+      max: 14.8,
+      currency: 'USD',
+      unit: 'pc',
+      basis: 'FOB Shenzhen / Jiangmen',
+      note: 'Reference range for the standard quilted PU build at 300–1,000 pcs; final quote follows quilting density, hardware finish, lining and packaging.',
+    },
+    samplingLeadTime: '7–10 Days',
+    moqChina: '300–500 pcs',
+    moqIdBd: '3,000+ pcs',
+    originOptions: [
+      {
+        code: 'CN',
+        label: 'China · Jiangmen R&D Hub',
+        badge: 'Fast-Track Prototyping',
+        bestFor:
+          'Quilted PU styles where stitching density, flap symmetry and silver-tone hardware need hands-on approval in 300–500 pc launch quantities.',
+        moq: '300–500 pcs',
+        sampling: '7–10 days (Jiangmen R&D)',
+        production: '25–30 days',
+        tariffNote: 'China-origin goods enter the US and EU at standard MFN rates. Jiangmen is suited to smaller quilted-PU runs with close QC.',
+      },
+      {
+        code: 'ID',
+        label: 'Indonesia · Central Java Base',
+        badge: 'US 301 Tariff Strategy',
+        bestFor:
+          'US travel-retail and unisex accessory programs scaling this quilted backpack to 3,000+ pcs while steering clear of the 25% Section 301 surcharge.',
+        moq: '3,000+ pcs',
+        sampling: '7–10 days (Jiangmen sample)',
+        production: '25–30 days',
+        tariffNote: 'Indonesian exports remain subject to standard MFN base duty but avoid the 25% Section 301 surcharge; confirm HS code and duty with your broker.',
+      },
+      {
+        code: 'BD',
+        label: 'Bangladesh · Dhaka & Sylhet Bases',
+        badge: 'EU / UK 0% Duty (EBA)',
+        bestFor:
+          'EU/UK travel and lifestyle retailers ordering 3,000+ pc quilted backpack programs that benefit from 0% duty under EBA.',
+        moq: '3,000+ pcs',
+        sampling: '7–10 days (Jiangmen sample)',
+        production: '25–30 days',
+        tariffNote: 'EU/UK EBA duty-free treatment applies to Bangladesh-origin goods under the applicable rules of origin; documentation is prepared per shipment.',
+      },
+    ],
+    customizationOptions: [
+      {
+        title: 'Logo Application',
+        description:
+          'Metal badge, heat transfer or embossed logo on the quilted front or flap edge; we test the mark against the quilted surface before sampling.',
+        options: ['Metal badge', 'Heat transfer', 'Embossed logo'],
+      },
+      {
+        title: 'Quilted PU & Colorways',
+        description:
+          'Keep the quilted PU texture or adjust quilting density and panel color; current swatches are gray and black, with custom colors available.',
+        options: ['Quilt density', 'Custom color', 'PU finish'],
+      },
+      {
+        title: 'Hardware & Straps',
+        description:
+          'Silver-tone metal buckles and clasps are standard; recolor hardware, tune strap length or confirm the detachable crossbody strap hardware.',
+        options: ['Hardware finish', 'Strap length', 'Detachable crossbody'],
+      },
+      {
+        title: 'Pocket & Interior Layout',
+        description:
+          'Adjust side pocket depth, interior dividers and lining color to suit travel or daily-carry assortments.',
+        options: ['Side pockets', 'Interior dividers', 'Lining color'],
+      },
+      {
+        title: 'Virtual Sampling Confirmation',
+        description:
+          'Quilting pattern, flap alignment and hardware are approved on a virtual mock-up before the physical sample is sewn in Jiangmen.',
+        options: ['3D mock-up', 'Artwork proof', 'PPS approval'],
+      },
+    ],
+    b2bSpecs: [
+      { label: 'Model / SKU', value: 'ATSB26004' },
+      { label: 'Shell Material', value: 'PU leather with quilted texture' },
+      { label: 'Lining', value: 'Polyester' },
+      {
+        label: 'Size / Capacity',
+        value: 'Medium capacity for daily essentials (exact dimensions not stated in source — confirmed on PPS sample)',
+      },
+      {
+        label: 'Carry & Pockets',
+        value: 'Dual shoulder straps, top handle, detachable crossbody strap, front flap closure, side pockets',
+      },
+      { label: 'Hardware', value: 'Silver-tone metal buckles and clasps' },
+      { label: 'Security', value: 'Anti-theft design per source specification' },
+      {
+        label: 'Zipper Brand & Weight',
+        value: 'Not specified in source — confirmed on PPS sample; YKK / SBS options quoted on request',
+      },
+      {
+        label: 'Colors',
+        value: 'Gray, Black current swatches; legacy copy references black with custom colors available',
+      },
+      {
+        label: 'Compliance & Testing',
+        value: 'REACH review of PU and lining at PPS; GRS-certified RPET lining option; CPSIA / EN71 testing on request; BSCI, SEDEX & ISO 9001:2015 audited factories',
+      },
+      {
+        label: 'MOQ & Lead Time',
+        value: '300–500 pcs MOQ; 7–10 day sample (Jiangmen); 25–30 day production after PPS',
+      },
+    ],
+    cartonInfo: {
+      unitsPerCarton: '30 pcs / carton (est.)',
+      cartonSize: 'TBC — confirmed upon PPS',
+      grossWeight: 'TBC — confirmed upon PPS',
+      netWeight: 'TBC — confirmed upon PPS',
+      cartonsPer20GP: 'TBC — confirmed upon PPS',
+      note: 'Carton dimensions, weights and 20GP loading are confirmed after PPS and packaging approval; estimates can be added to the quotation.',
+    },
+    compliance: [
+      'REACH review of quilted PU & lining at PPS',
+      'GRS-certified RPET lining option',
+      'CPSIA / EN71 testing on request',
+      'BSCI, SEDEX & ISO 9001:2015 audited factories',
+    ],
+    faqs: [
+      {
+        question: 'What size is the ATSB26004 quilted backpack?',
+        answer:
+          'The source copy describes it as medium capacity for daily essentials, with no exact centimetre dimensions listed. We confirm final measurements on the PPS sample; the bag carries as a backpack or via the detachable crossbody strap.',
+      },
+      {
+        question: 'Can the quilting pattern be changed for an OEM order?',
+        answer:
+          'Yes. We can tune quilting density and panel layout from your tech pack, and the revised quilt pattern is checked on a virtual mock-up before the physical sample is made.',
+      },
+      {
+        question: 'Which hardware is fitted to the quilted backpack?',
+        answer:
+          'Silver-tone metal buckles and clasps are standard. Hardware color and buckle profile can be changed for your line, and the exact zipper supplier is confirmed at sampling.',
+      },
+      {
+        question: 'What is the sample timeline and MOQ for ATSB26004?',
+        answer:
+          'MOQ is 300 pcs per style/color, sampling takes 7–10 days at our Jiangmen hub, and production is 25–30 days after PPS. The reference FOB is $10.20–$14.80 per pc for the quilted PU build.',
+      },
+    ],
+    quickSpecs: {
+      moq: '300 Pcs',
+      fabric: 'Quilted PU leather',
+      lining: 'Polyester',
+      capacity: 'Medium daily capacity',
+      size: 'TBC upon PPS',
+      weight: 'TBC upon PPS',
+      sampleTime: '7–10 days',
+      leadTime: '25–30 days',
+    },
+  },
+
+  // ─────────────────────────────────────────────────────────────────────────────
+  // ATSB26005 — Minimalist Women's Anti-Theft Backpack with Pom-Pom Detail
+  // ─────────────────────────────────────────────────────────────────────────────
+  {
+    sku: 'ATSB26005',
+    slug: 'minimalist-womens-backpack',
+    title: 'ATSB26005 Minimalist Women\'s Anti-Theft Backpack 28×16×10 cm — PU Leather',
+    metaTitle: 'ATSB26005 Minimalist PU Leather Anti-Theft Backpack | Royalbudd',
+    metaDescription:
+      'ATSB26005 women\'s PU leather anti-theft backpack, approx. 28×16×10 cm, matte black hardware, detachable pom-pom charm. 7–10 day sample; FOB $9.50–$13.80.',
+    metaKeywords:
+      'minimalist PU leather backpack OEM, women anti-theft backpack manufacturer, pom-pom charm backpack private label, matte black hardware backpack supplier, small PU backpack custom logo',
+    b2bDescription:
+      'A compact minimalist women\'s backpack in smooth-finish PU leather, sized around 28 × 16 × 10 cm with dual top handles, adjustable shoulder straps and a detachable pom-pom accessory. Matte black zippers and clasps keep the hardware quiet so the anti-theft silhouette reads clean at retail.',
+    fobRange: {
+      min: 9.5,
+      max: 13.8,
+      currency: 'USD',
+      unit: 'pc',
+      basis: 'FOB Shenzhen / Jiangmen',
+      note: 'Reference range for the standard smooth-PU build at 300–1,000 pcs; final quote follows hardware finish, charm detail, lining and packaging.',
+    },
+    samplingLeadTime: '7–10 Days',
+    moqChina: '300–500 pcs',
+    moqIdBd: '3,000+ pcs',
+    originOptions: [
+      {
+        code: 'CN',
+        label: 'China · Jiangmen R&D Hub',
+        badge: 'Fast-Track Prototyping',
+        bestFor:
+          'Compact PU backpacks with a specific charm or matte-black hardware finish; Jiangmen handles 300–500 pc trial runs and detail revisions quickly.',
+        moq: '300–500 pcs',
+        sampling: '7–10 days (Jiangmen R&D)',
+        production: '25–30 days',
+        tariffNote: 'China-origin goods enter the US and EU at standard MFN rates; Jiangmen suits smaller, detail-driven accessories runs.',
+      },
+      {
+        code: 'ID',
+        label: 'Indonesia · Central Java Base',
+        badge: 'US 301 Tariff Strategy',
+        bestFor:
+          'US boutique chains scaling this minimalist women\'s backpack to 3,000+ pcs for seasonal replenishment without the 25% Section 301 surcharge.',
+        moq: '3,000+ pcs',
+        sampling: '7–10 days (Jiangmen sample)',
+        production: '25–30 days',
+        tariffNote: 'Indonesian exports remain subject to standard MFN base duty but avoid the 25% Section 301 surcharge; confirm HS code with your customs broker.',
+      },
+      {
+        code: 'BD',
+        label: 'Bangladesh · Dhaka & Sylhet Bases',
+        badge: 'EU / UK 0% Duty (EBA)',
+        bestFor:
+          'EU/UK accessories collections placing 3,000+ pc orders of this small PU backpack with duty-free entry under EBA.',
+        moq: '3,000+ pcs',
+        sampling: '7–10 days (Jiangmen sample)',
+        production: '25–30 days',
+        tariffNote: 'EU/UK EBA duty-free treatment applies to Bangladesh-origin goods under the applicable rules of origin; shipping documents are prepared per order.',
+      },
+    ],
+    customizationOptions: [
+      {
+        title: 'Logo Application',
+        description:
+          'Logo printing, embossing or a small metal badge on the smooth PU face; placement is checked against the front profile on a digital proof.',
+        options: ['Logo printing', 'Embossed logo', 'Metal badge'],
+      },
+      {
+        title: 'Detachable Pom-Pom & Charms',
+        description:
+          'Keep the detachable pom-pom or replace it with a branded charm or tassel using the existing handle attachment loop.',
+        options: ['Pom-pom', 'Brand charm', 'Tassel'],
+      },
+      {
+        title: 'Hardware Finish',
+        description:
+          'Matte black metal zippers and clasps are standard; gunmetal, black nickel or gold-tone finishes can be quoted for your range.',
+        options: ['Matte black', 'Gunmetal', 'Gold-tone'],
+      },
+      {
+        title: 'Interior & Labeling',
+        description:
+          'Custom lining, brand label and packaging; adjust card slots or pocket dividers from your tech pack.',
+        options: ['Interior layout', 'Brand label', 'Packaging'],
+      },
+      {
+        title: 'Virtual Sampling Confirmation',
+        description:
+          'Smooth PU finish, charm attachment and hardware color are approved on a virtual mock-up before the 7–10 day Jiangmen sample.',
+        options: ['3D mock-up', 'Artwork proof', 'PPS approval'],
+      },
+    ],
+    b2bSpecs: [
+      { label: 'Model / SKU', value: 'ATSB26005' },
+      { label: 'Shell Material', value: 'High-quality PU leather with smooth finish' },
+      { label: 'Lining', value: 'Polyester' },
+      {
+        label: 'Dimensions',
+        value: 'Approx. 28 × 16 × 10 cm (estimated in source data — final measurements confirmed on PPS)',
+      },
+      {
+        label: 'Carry & Features',
+        value: 'Dual top handles, adjustable shoulder straps, detachable pom-pom accessory, anti-theft design',
+      },
+      { label: 'Hardware', value: 'Matte black metal zippers and clasps' },
+      {
+        label: 'Zipper Brand & Weight',
+        value: 'Not specified in source — confirmed on PPS sample; YKK / SBS options quoted on request',
+      },
+      {
+        label: 'Colors',
+        value: 'Black, Khaki current swatches; legacy copy references black with custom color options',
+      },
+      {
+        label: 'Compliance & Testing',
+        value: 'REACH review of smooth PU and lining at PPS; GRS-certified RPET lining option; CPSIA / EN71 testing on request; BSCI, SEDEX & ISO 9001:2015 audited factories',
+      },
+      {
+        label: 'MOQ & Lead Time',
+        value: '300 pcs MOQ; 7–10 day sample (Jiangmen); 25–30 day production after PPS',
+      },
+    ],
+    cartonInfo: {
+      unitsPerCarton: '40 pcs / carton (est.)',
+      cartonSize: 'TBC — confirmed upon PPS',
+      grossWeight: 'TBC — confirmed upon PPS',
+      netWeight: 'TBC — confirmed upon PPS',
+      cartonsPer20GP: 'TBC — confirmed upon PPS',
+      note: 'Carton dimensions, weights and 20GP loading are confirmed after PPS and packaging approval; estimates are available with the quotation.',
+    },
+    compliance: [
+      'REACH review of smooth PU & lining at PPS',
+      'GRS-certified RPET lining option',
+      'CPSIA / EN71 testing on request',
+      'BSCI, SEDEX & ISO 9001:2015 audited factories',
+    ],
+    faqs: [
+      {
+        question: 'What are the dimensions and carry options of the ATSB26005?',
+        answer:
+          'The source specification lists approximately 28 × 16 × 10 cm with dual top handles and adjustable shoulder straps. Because the source dimension is marked as estimated, we measure and lock final dimensions on the PPS sample.',
+      },
+      {
+        question: 'Can we replace the pom-pom accessory with our own charm?',
+        answer:
+          'Yes. The pom-pom is detachable, so it can be swapped for a branded charm, tassel or metal keyring without changing the bag pattern; the attachment loop remains on the handle.',
+      },
+      {
+        question: 'What hardware finish does the minimalist backpack use?',
+        answer:
+          'The standard build uses matte black metal zippers and clasps. Gunmetal, black nickel or gold-tone hardware can be substituted for OEM orders and is confirmed at sampling.',
+      },
+      {
+        question: 'How do I order the ATSB26005 with a private label?',
+        answer:
+          'MOQ is 300 pcs per style/color. Samples are made in 7–10 days from Jiangmen, mass production takes 25–30 days after PPS, and the FOB reference range for this smooth PU build is $9.50–$13.80 per pc.',
+      },
+    ],
+    quickSpecs: {
+      moq: '300 Pcs',
+      fabric: 'Smooth PU leather',
+      lining: 'Polyester',
+      capacity: 'TBC upon PPS',
+      size: '28 × 16 × 10 cm (est.)',
+      weight: 'TBC upon PPS',
+      sampleTime: '7–10 days',
+      leadTime: '25–30 days',
+    },
+  },
+
+  // ─────────────────────────────────────────────────────────────────────────────
+  // ATSB26006 — Color-Block Tote Anti-Theft Bag
+  // ─────────────────────────────────────────────────────────────────────────────
+  {
+    sku: 'ATSB26006',
+    slug: 'fashion-womens-color-block',
+    title: 'ATSB26006 Color-Block Anti-Theft Tote Bag 30×25×12 cm — PU Leather',
+    metaTitle: 'ATSB26006 PU Leather Color-Block Anti-Theft Tote | Royalbudd',
+    metaDescription:
+      'ATSB26006 color-block PU leather anti-theft tote, approx. 30×25×12 cm, top handle and detachable shoulder strap. 7–10 day sample; FOB $10.80–$15.50.',
+    metaKeywords:
+      'color block tote bag OEM, PU leather anti-theft tote manufacturer, women tote bag private label, patchwork PU tote supplier, detachable shoulder strap tote custom',
+    b2bDescription:
+      'A medium-sized women\'s tote with a color-block patchwork front, top handle and detachable shoulder strap, engineered around an anti-theft layout. Smooth-stitched PU panels and 30 × 25 × 12 cm proportions make it a strong private-label piece for fashion and lifestyle retailers sourcing coordinated tote lines.',
+    fobRange: {
+      min: 10.8,
+      max: 15.5,
+      currency: 'USD',
+      unit: 'pc',
+      basis: 'FOB Shenzhen / Jiangmen',
+      note: 'Reference range for the standard PU patchwork tote at 300–1,000 pcs; final quote depends on panel count, PU grade, strap hardware and packaging.',
+    },
+    samplingLeadTime: '7–10 Days',
+    moqChina: '300–500 pcs',
+    moqIdBd: '3,000+ pcs',
+    originOptions: [
+      {
+        code: 'CN',
+        label: 'China · Jiangmen R&D Hub',
+        badge: 'Fast-Track Prototyping',
+        bestFor:
+          'Color-block tote development where panel color splits and top-handle stitching need fast sampling, starting from 300–500 pcs.',
+        moq: '300–500 pcs',
+        sampling: '7–10 days (Jiangmen R&D)',
+        production: '25–30 days',
+        tariffNote: 'China-origin goods enter the US and EU at standard MFN rates; Jiangmen suits small-lot color-block tote trials.',
+      },
+      {
+        code: 'ID',
+        label: 'Indonesia · Central Java Base',
+        badge: 'US 301 Tariff Strategy',
+        bestFor:
+          'US department-store and boutique tote programs ordering 3,000+ pcs while avoiding the extra 25% Section 301 surcharge.',
+        moq: '3,000+ pcs',
+        sampling: '7–10 days (Jiangmen sample)',
+        production: '25–30 days',
+        tariffNote: 'Indonesian exports remain subject to standard MFN base duty but avoid the 25% Section 301 surcharge; confirm HS code with your broker.',
+      },
+      {
+        code: 'BD',
+        label: 'Bangladesh · Dhaka & Sylhet Bases',
+        badge: 'EU / UK 0% Duty (EBA)',
+        bestFor:
+          'EU/UK lifestyle retailers planning 3,000+ pc color-block tote orders that qualify for duty-free entry under EBA.',
+        moq: '3,000+ pcs',
+        sampling: '7–10 days (Jiangmen sample)',
+        production: '25–30 days',
+        tariffNote: 'EU/UK EBA duty-free treatment applies to Bangladesh-origin goods under the applicable rules of origin; documentation is prepared per shipment.',
+      },
+    ],
+    customizationOptions: [
+      {
+        title: 'Logo & Branding',
+        description:
+          'Logo printing, debossed patch or woven label on the smooth PU front panel; placement is proofed on a virtual mock-up around the patchwork seams.',
+        options: ['Logo printing', 'Debossed patch', 'Woven label'],
+      },
+      {
+        title: 'Color-Block Panels',
+        description:
+          'Choose patchwork panel colors from our PU swatch library; the legacy reference describes beige and brown, while current swatches include gray, blue and black.',
+        options: ['Patchwork colors', 'Solid colorway', 'PU swatch match'],
+      },
+      {
+        title: 'Strap & Carry Setup',
+        description:
+          'Top handle and detachable shoulder strap are standard; adjust strap length, handle drop or add a crossbody option for your market.',
+        options: ['Top handle', 'Detachable shoulder strap', 'Custom strap length'],
+      },
+      {
+        title: 'Interior Layout & Packaging',
+        description:
+          'Reorder interior pockets, add brand lining or gift-ready retail packaging for department-store and boutique tote programs.',
+        options: ['Interior layout', 'Brand lining', 'Retail packaging'],
+      },
+      {
+        title: 'Virtual Sampling Confirmation',
+        description:
+          'Patchwork seam placement, color split and logo position are signed off digitally before the 7–10 day Jiangmen sample is stitched.',
+        options: ['3D mock-up', 'Artwork proof', 'PPS approval'],
+      },
+    ],
+    b2bSpecs: [
+      { label: 'Model / SKU', value: 'ATSB26006' },
+      {
+        label: 'Shell Material',
+        value: 'PU leather with color-block patchwork panels (legacy copy cites beige/brown patchwork; current swatches are gray, blue and black)',
+      },
+      { label: 'Lining', value: 'Polyester' },
+      { label: 'Dimensions', value: 'Approx. 30 × 25 × 12 cm (medium-sized tote, source specification)' },
+      {
+        label: 'Carry & Features',
+        value: 'Top handle, detachable shoulder strap, smooth stitching, anti-theft construction',
+      },
+      {
+        label: 'Zipper Brand & Hardware',
+        value: 'Not specified in source — confirmed on PPS sample; YKK / SBS options quoted on request',
+      },
+      { label: 'Weight', value: 'TBC — not specified in source; confirmed on PPS sample' },
+      {
+        label: 'Colors',
+        value: 'Gray, Blue, Black current swatches; legacy copy references beige and brown patchwork — custom color variants available',
+      },
+      {
+        label: 'Compliance & Testing',
+        value: 'REACH review of PU panels and lining at PPS; GRS-certified RPET lining option; CPSIA / EN71 testing on request; BSCI, SEDEX & ISO 9001:2015 audited factories',
+      },
+      {
+        label: 'MOQ & Lead Time',
+        value: '300 pcs MOQ; 7–10 day sample (Jiangmen); 25–30 day production after PPS',
+      },
+    ],
+    cartonInfo: {
+      unitsPerCarton: '30 pcs / carton (est.)',
+      cartonSize: 'TBC — confirmed upon PPS',
+      grossWeight: 'TBC — confirmed upon PPS',
+      netWeight: 'TBC — confirmed upon PPS',
+      cartonsPer20GP: 'TBC — confirmed upon PPS',
+      note: 'Carton dimensions, weights and 20GP loading are confirmed after PPS and packaging approval; estimates are available on request.',
+    },
+    compliance: [
+      'REACH review of PU panels & lining at PPS',
+      'GRS-certified RPET lining option',
+      'CPSIA / EN71 testing on request',
+      'BSCI, SEDEX & ISO 9001:2015 audited factories',
+    ],
+    faqs: [
+      {
+        question: 'Is the ATSB26006 tote available in beige and brown?',
+        answer:
+          'The legacy description references a beige and brown patchwork, while the current swatch set is gray, blue and black. We can match either direction from PU swatches and lock your final colorway on the PPS sample.',
+      },
+      {
+        question: 'How large is the ATSB26006 tote and how is it carried?',
+        answer:
+          'It is a medium-sized tote measuring approximately 30 × 25 × 12 cm, with a top handle and detachable shoulder strap for hand or shoulder carry. Interior pocket layout can be adjusted from your tech pack.',
+      },
+      {
+        question: 'Does the ATSB26006 include anti-theft features?',
+        answer:
+          'Yes, the tote is specified as an anti-theft style in our source data. We review closure and pocket placement with you during sampling so the final anti-theft layout matches your market requirements.',
+      },
+      {
+        question: 'What is the MOQ and reference FOB for this tote?',
+        answer:
+          'MOQ starts at 300 pcs per style/color, samples take 7–10 days from Jiangmen, and mass production runs 25–30 days after PPS. Reference FOB is $10.80–$15.50 per pc for the standard PU patchwork build.',
+      },
+    ],
+    quickSpecs: {
+      moq: '300 Pcs',
+      fabric: 'Color-block PU leather',
+      lining: 'Polyester',
+      capacity: 'TBC upon PPS',
+      size: '30 × 25 × 12 cm (approx.)',
+      weight: 'TBC upon PPS',
+      sampleTime: '7–10 days',
+      leadTime: '25–30 days',
+    },
+  },
+
+  // ─────────────────────────────────────────────────────────────────────────────
+  // ATSB26007 — Classic Unisex Crackled PU Anti-Theft Flap Backpack
+  // ─────────────────────────────────────────────────────────────────────────────
+  {
+    sku: 'ATSB26007',
+    slug: 'classic-unisex-pu-anti-theft-backpack',
+    title: 'ATSB26007 Classic Crackled PU Anti-Theft Flap Backpack 25×30×10 cm — PU Leather',
+    metaTitle: 'ATSB26007 PU Leather Anti-Theft Flap Backpack | Royalbudd',
+    metaDescription:
+      'ATSB26007 crackled PU leather anti-theft flap backpack, 25×30×10 cm, snap top flap, detachable crossbody strap. 7–10 day sample; FOB $11.50–$16.80.',
+    metaKeywords:
+      'crackled PU leather anti-theft backpack OEM, classic flap backpack manufacturer, detachable crossbody backpack private label, PU backpack custom logo, anti-theft flap bag supplier',
+    b2bDescription:
+      'A structured unisex anti-theft backpack in crackled-finish PU leather, sized at approximately 25 × 30 × 10 cm with a snap-button top flap, front zippered pocket and a detachable crossbody strap. Built for private-label accessories brands that want a heritage-looking commuter silhouette with silver-tone zippers and D-rings, plus full control over logo embossing, labeling and packaging.',
+    fobRange: {
+      min: 11.5,
+      max: 16.8,
+      currency: 'USD',
+      unit: 'pc',
+      basis: 'FOB Shenzhen / Jiangmen',
+      note: 'Reference range for the standard crackled PU build at 300–1,000 pcs; final quote follows PU grade, crackle finish, hardware finish and packaging.',
+    },
+    samplingLeadTime: '7–10 Days',
+    moqChina: '300–500 pcs',
+    moqIdBd: '3,000+ pcs',
+    originOptions: [
+      {
+        code: 'CN',
+        label: 'China · Jiangmen R&D Hub',
+        badge: 'Fast-Track Prototyping',
+        bestFor:
+          'High-finish crackled PU runs where flap alignment, embossing depth and D-ring color are checked closely in Jiangmen before scaling from 300–500 pcs.',
+        moq: '300–500 pcs',
+        sampling: '7–10 days (Jiangmen R&D)',
+        production: '25–30 days',
+        tariffNote: 'China-origin goods enter the US and EU at standard MFN rates; Jiangmen supports smaller runs with detailed hand-finishing checks.',
+      },
+      {
+        code: 'ID',
+        label: 'Indonesia · Central Java Base',
+        badge: 'US 301 Tariff Strategy',
+        bestFor:
+          'US retail replenishment of this unisex PU flap backpack at 3,000+ pcs; Indonesia assembly keeps the order outside the additional 25% US Section 301 surcharge.',
+        moq: '3,000+ pcs',
+        sampling: '7–10 days (Jiangmen sample)',
+        production: '25–30 days',
+        tariffNote: 'Indonesian exports remain subject to standard MFN base duty but avoid the 25% Section 301 surcharge; confirm HS code and duty with your broker.',
+      },
+      {
+        code: 'BD',
+        label: 'Bangladesh · Dhaka & Sylhet Bases',
+        badge: 'EU / UK 0% Duty (EBA)',
+        bestFor:
+          'EU/UK fashion-accessory programs needing 3,000+ pc runs of this PU flap backpack, with 0% duty entry under EBA.',
+        moq: '3,000+ pcs',
+        sampling: '7–10 days (Jiangmen sample)',
+        production: '25–30 days',
+        tariffNote: 'EU/UK EBA duty-free treatment applies to Bangladesh-origin goods under the applicable rules of origin; documents are prepared per shipment.',
+      },
+    ],
+    customizationOptions: [
+      {
+        title: 'Logo Application',
+        description:
+          'Embroidery, heat transfer or woven label on the top flap or front pocket; emblem size and position are marked on the virtual proof before sampling.',
+        options: ['Embroidery', 'Heat transfer', 'Woven label'],
+      },
+      {
+        title: 'Crackled PU & Material Upgrades',
+        description:
+          'Keep the crackled PU finish or upgrade the shell/trim thickness and hand-feel; custom sizing beyond 25 × 30 × 10 cm is supported from a tech pack.',
+        options: ['Crackled PU', 'Material upgrade', 'Custom sizing'],
+      },
+      {
+        title: 'Hardware Finish',
+        description:
+          'Silver-tone zippers and D-rings are standard; switch to matte black, antique brass or gold-tone hardware to match your line sheet.',
+        options: ['Silver-tone', 'Matte black', 'Antique brass'],
+      },
+      {
+        title: 'Interior & Labeling',
+        description:
+          'Custom lining color, interior brand label, care label and hangtag layout are confirmed together with the packaging artwork.',
+        options: ['Custom lining', 'Brand label', 'Hangtag & packaging'],
+      },
+      {
+        title: 'Virtual Sampling Confirmation',
+        description:
+          'Flap pattern, logo placement and hardware color are signed off on a 3D mock-up before a physical sample is cut in Jiangmen.',
+        options: ['3D mock-up', 'Artwork proof', 'PPS approval'],
+      },
+    ],
+    b2bSpecs: [
+      { label: 'Model / SKU', value: 'ATSB26007' },
+      { label: 'Shell Material', value: 'PU leather with crackled texture finish (custom material upgrades available)' },
+      { label: 'Lining', value: 'Polyester' },
+      {
+        label: 'Dimensions',
+        value: 'Approx. 25 × 30 × 10 cm (source dimension; custom sizing supported)',
+      },
+      {
+        label: 'Closure & Pockets',
+        value: 'Top flap with snap buttons, front zippered pocket, detachable crossbody strap',
+      },
+      { label: 'Hardware', value: 'Silver-tone zippers and D-rings' },
+      { label: 'Anti-Theft Feature', value: 'Anti-theft design per source specification' },
+      {
+        label: 'Zipper Brand & Weight',
+        value: 'Not specified in source — confirmed on PPS sample; YKK / SBS options quoted on request',
+      },
+      {
+        label: 'Colors',
+        value: 'Black, Brown, Cream current swatches; legacy copy references black with custom colors available',
+      },
+      {
+        label: 'Compliance & Testing',
+        value: 'REACH review of crackled PU and lining at PPS; GRS-certified RPET lining option; CPSIA / EN71 testing on request; BSCI, SEDEX & ISO 9001:2015 audited factories',
+      },
+      {
+        label: 'MOQ & Lead Time',
+        value: '300 pcs MOQ; 7–10 day sample (Jiangmen); 25–30 day production after PPS',
+      },
+    ],
+    cartonInfo: {
+      unitsPerCarton: '30 pcs / carton (est.)',
+      cartonSize: 'TBC — confirmed upon PPS',
+      grossWeight: 'TBC — confirmed upon PPS',
+      netWeight: 'TBC — confirmed upon PPS',
+      cartonsPer20GP: 'TBC — confirmed upon PPS',
+      note: 'Carton dimensions, weights and 20GP loading are confirmed after PPS and packaging approval; estimates can be supplied with the quotation.',
+    },
+    compliance: [
+      'REACH review of crackled PU & lining at PPS',
+      'GRS-certified RPET lining option',
+      'CPSIA / EN71 testing on request',
+      'BSCI, SEDEX & ISO 9001:2015 audited factories',
+    ],
+    faqs: [
+      {
+        question: 'What hardware comes on the ATSB26007 flap backpack?',
+        answer:
+          'The standard build uses silver-tone zippers and D-rings with a snap-button top flap. You can request matte black, gold-tone or antique brass finishes for OEM orders without changing the pattern.',
+      },
+      {
+        question: 'Can you produce the ATSB26007 in a different size or material?',
+        answer:
+          'Yes. The 25 × 30 × 10 cm size is the source reference; custom sizing and PU finish upgrades are supported from a tech pack or CAD drawing, and the revised dimensions are locked on the PPS.',
+      },
+      {
+        question: 'How is the logo applied to this PU leather backpack?',
+        answer:
+          'Embroidery, heat transfer and woven label placement are supported on the flap or front pocket. We confirm artwork position on a virtual mock-up before the Jiangmen sample is made.',
+      },
+      {
+        question: 'What is the MOQ and sample lead time for ATSB26007?',
+        answer:
+          'MOQ is 300 pcs per style/color, with custom samples in 7–10 days from Jiangmen and bulk production in 25–30 days after PPS. The FOB reference range is $11.50–$16.80 per pc for the standard crackled PU build.',
+      },
+    ],
+    quickSpecs: {
+      moq: '300 Pcs',
+      fabric: 'Crackled PU leather',
+      lining: 'Polyester',
+      capacity: 'TBC upon PPS',
+      size: '25 × 30 × 10 cm (approx.)',
+      weight: 'TBC upon PPS',
+      sampleTime: '7–10 days',
+      leadTime: '25–30 days',
+    },
+  },
+
+  // ─────────────────────────────────────────────────────────────────────────────
+  // BB26001 — 3-Piece Business Backpack, Crossbody & Clutch Set
+  // ─────────────────────────────────────────────────────────────────────────────
+  {
+    sku: 'BB26001',
+    slug: 'business-unisex-multi-pocket',
+    title: 'BB26001 3-Piece Business Backpack Set (Large + Crossbody + Clutch) — High-Density Polyester',
+    metaTitle: 'BB26001 3-Piece Business Backpack Set OEM | Royalbudd',
+    metaDescription:
+      'BB26001 3-piece business set: large backpack, crossbody bag and small clutch in high-density polyester, padded back panel. 7–10 day sample; FOB $11.50–$16.20.',
+    metaKeywords:
+      '3 piece business backpack set OEM, matching crossbody bag and clutch set manufacturer, corporate gift backpack set private label, high density polyester backpack supplier, multi pocket business backpack set',
+    b2bDescription:
+      'A coordinated three-piece business set — a large multi-pocket backpack, medium crossbody bag and small clutch — made in high-density polyester with reinforced stitching and a padded back panel. Designed for private-label corporate gifting, travel retail and business accessory collections that want multiple price points from one matching family.',
+    fobRange: {
+      min: 11.5,
+      max: 16.2,
+      currency: 'USD',
+      unit: 'set',
+      basis: 'FOB Shenzhen / Jiangmen',
+      note: 'Reference range per 3-piece set at 300–1,000 sets; final quote follows piece sizing, material grade, logo method and gift packaging.',
+    },
+    samplingLeadTime: '7–10 Days',
+    moqChina: '300–500 pcs',
+    moqIdBd: '3,000+ pcs',
+    originOptions: [
+      {
+        code: 'CN',
+        label: 'China · Jiangmen R&D Hub',
+        badge: 'Fast-Track Prototyping',
+        bestFor:
+          'Coordinating three matching pieces in one color story for corporate-gift pilots, with 300–500 set trial runs around 300–500 pcs MOQ.',
+        moq: '300–500 pcs',
+        sampling: '7–10 days (Jiangmen R&D)',
+        production: '25–30 days',
+        tariffNote: 'China-origin goods enter the US and EU at standard MFN rates; Jiangmen suits fast-turn gift sets and smaller color assortments.',
+      },
+      {
+        code: 'ID',
+        label: 'Indonesia · Central Java Base',
+        badge: 'US 301 Tariff Strategy',
+        bestFor:
+          'US corporate-gifting and retail programs ordering 3,000+ sets; Indonesia production avoids the extra 25% US Section 301 surcharge.',
+        moq: '3,000+ pcs',
+        sampling: '7–10 days (Jiangmen sample)',
+        production: '25–30 days',
+        tariffNote: 'Indonesian exports remain subject to standard MFN base duty but avoid the 25% Section 301 surcharge; confirm HS code with your broker.',
+      },
+      {
+        code: 'BD',
+        label: 'Bangladesh · Dhaka & Sylhet Bases',
+        badge: 'EU / UK 0% Duty (EBA)',
+        bestFor:
+          'EU/UK corporate gift and travel-retail buyers planning 3,000+ set programs that qualify for duty-free entry under EBA.',
+        moq: '3,000+ pcs',
+        sampling: '7–10 days (Jiangmen sample)',
+        production: '25–30 days',
+        tariffNote: 'EU/UK EBA duty-free treatment applies to Bangladesh-origin goods under the applicable rules of origin; documents are prepared per shipment.',
+      },
+    ],
+    customizationOptions: [
+      {
+        title: 'Logo Application',
+        description:
+          'Logo printing or embroidery across the backpack, crossbody and clutch so all three pieces share one brand mark; thread color is matched to the trim.',
+        options: ['Logo printing', 'Embroidery', 'Matching thread color'],
+      },
+      {
+        title: 'Three-Piece Set Composition',
+        description:
+          'Keep the large backpack + medium crossbody + small clutch combination, or adjust piece sizes and gift-box packaging for a different set tier.',
+        options: ['3-piece set', 'Piece size mix', 'Gift box set'],
+      },
+      {
+        title: 'Trim & Colorway',
+        description:
+          'Black zippers, buckles and black trim are standard; choose body colors, contrast trim colors or gold-tone branding applications.',
+        options: ['Body color', 'Trim contrast', 'Reinforced stitching'],
+      },
+      {
+        title: 'Lining & Labels',
+        description:
+          'Custom interior lining, printed label and care label across all three pieces; packaging artwork is developed alongside the label set.',
+        options: ['Custom lining', 'Brand labels', 'Packaging artwork'],
+      },
+      {
+        title: 'Virtual Sampling Confirmation',
+        description:
+          'The full three-piece set is mocked up digitally for color and trim alignment before samples are sewn in Jiangmen.',
+        options: ['3D mock-up', 'Artwork proof', 'PPS approval'],
+      },
+    ],
+    b2bSpecs: [
+      { label: 'Model / SKU', value: 'BB26001' },
+      { label: 'Shell Material', value: 'High-density polyester with durable weave and reinforced stitching' },
+      { label: 'Lining', value: 'Polyester' },
+      { label: 'Set Contents', value: 'Large backpack, medium crossbody bag, small clutch' },
+      { label: 'Back Panel & Straps', value: 'Padded back panel, adjustable shoulder straps' },
+      { label: 'Pockets', value: 'Multiple zippered compartments' },
+      { label: 'Hardware', value: 'Black zippers and buckles' },
+      {
+        label: 'Dimensions & Weight',
+        value: 'TBC — not stated in source data; confirmed per piece on PPS sample',
+      },
+      {
+        label: 'Colors',
+        value: 'Gray, Red, Black current swatches; legacy copy cites heather gray with black trim and gold branding',
+      },
+      {
+        label: 'Compliance & Testing',
+        value: 'REACH-compliant material review at PPS; GRS-certified RPET option; CPSIA / EN71 testing on request; BSCI, SEDEX & ISO 9001:2015 audited factories',
+      },
+      {
+        label: 'MOQ & Lead Time',
+        value: '300–500 sets MOQ; 7–10 day sample (Jiangmen); 25–30 day production after PPS',
+      },
+    ],
+    cartonInfo: {
+      unitsPerCarton: '20 sets / carton (est.)',
+      cartonSize: 'TBC — confirmed upon PPS',
+      grossWeight: 'TBC — confirmed upon PPS',
+      netWeight: 'TBC — confirmed upon PPS',
+      cartonsPer20GP: 'TBC — confirmed upon PPS',
+      note: 'Carton dimensions, weights and 20GP loading are confirmed after PPS and gift-packaging approval; estimates are available on request.',
+    },
+    compliance: [
+      'REACH-compliant material review at PPS',
+      'GRS-certified RPET option',
+      'CPSIA / EN71 testing on request',
+      'BSCI, SEDEX & ISO 9001:2015 audited factories',
+    ],
+    faqs: [
+      {
+        question: 'What is included in the BB26001 three-piece set?',
+        answer:
+          'The set contains a large backpack, a medium crossbody bag and a small clutch that share the same material family and trim language. Piece sizes and packaging can be adjusted for corporate gift or retail programs.',
+      },
+      {
+        question: 'Can all three pieces carry the same logo?',
+        answer:
+          'Yes. Logo printing or embroidery can be applied to each piece with matched thread color, and we proof the placement across the backpack, crossbody and clutch together.',
+      },
+      {
+        question: 'What material and padding does the backpack use?',
+        answer:
+          'The main backpack uses high-density polyester with a durable weave, reinforced stitching, black zippers and buckles, a padded back panel and adjustable shoulder straps.',
+      },
+      {
+        question: 'What is the MOQ and FOB reference for the set?',
+        answer:
+          'MOQ is 300–500 sets depending on customization. Samples take 7–10 days in Jiangmen, production is 25–30 days after PPS, and the reference FOB range is $11.50–$16.20 per set.',
+      },
+    ],
+    quickSpecs: {
+      moq: '300 Pcs',
+      fabric: 'High-density polyester',
+      lining: 'Polyester',
+      capacity: '3-piece set',
+      size: 'TBC upon PPS',
+      weight: 'TBC upon PPS',
+      sampleTime: '7–10 days',
+      leadTime: '25–30 days',
+    },
+  },
+
+  // ─────────────────────────────────────────────────────────────────────────────
+  // BB26004 — Geometric 3-Piece Business Backpack Set
+  // ─────────────────────────────────────────────────────────────────────────────
+  {
+    sku: 'BB26004',
+    slug: 'business-unisex-multi-pocket-backpack',
+    title: 'BB26004 Geometric 3-Piece Business Backpack Set 30×15×45 cm — Water-Resistant Polyester',
+    metaTitle: 'BB26004 Geometric 3-Piece Business Backpack Set | Royalbudd',
+    metaDescription:
+      'BB26004 geometric 3-piece set: 30×15×45 cm water-resistant polyester backpack plus crossbody and pouch. 7–10 day sample; FOB $11.80–$16.50 / set.',
+    metaKeywords:
+      'geometric business backpack set OEM, 3 piece backpack crossbody pouch manufacturer, water resistant polyester backpack private label, spliced panel backpack supplier, modular business bag set',
+    b2bDescription:
+      'A modular three-piece business set built around a 30 × 15 × 45 cm main backpack with a geometric spliced-panel design, matching crossbody bag and small pouch. High-density water-resistant polyester, a padded back panel and multiple zippered compartments give corporate and travel-retail buyers a coordinated set with stronger visual identity than a plain single backpack.',
+    fobRange: {
+      min: 11.8,
+      max: 16.5,
+      currency: 'USD',
+      unit: 'set',
+      basis: 'FOB Shenzhen / Jiangmen',
+      note: 'Reference range per 3-piece set at 300–1,000 sets; final quote follows panel splicing complexity, fabric grade, logo method and packaging.',
+    },
+    samplingLeadTime: '7–10 Days',
+    moqChina: '300–500 pcs',
+    moqIdBd: '3,000+ pcs',
+    originOptions: [
+      {
+        code: 'CN',
+        label: 'China · Jiangmen R&D Hub',
+        badge: 'Fast-Track Prototyping',
+        bestFor:
+          'Testing spliced geometric panels and coordinated trim across a three-piece set; 300–500 set launch runs are handled from Jiangmen.',
+        moq: '300–500 pcs',
+        sampling: '7–10 days (Jiangmen R&D)',
+        production: '25–30 days',
+        tariffNote: 'China-origin goods enter the US and EU at standard MFN rates; Jiangmen suits design-heavy spliced-panel sampling.',
+      },
+      {
+        code: 'ID',
+        label: 'Indonesia · Central Java Base',
+        badge: 'US 301 Tariff Strategy',
+        bestFor:
+          'US business-gift and travel-retail programs ordering 3,000+ sets of this water-resistant three-piece collection; Indonesia avoids the 25% Section 301 surcharge.',
+        moq: '3,000+ pcs',
+        sampling: '7–10 days (Jiangmen sample)',
+        production: '25–30 days',
+        tariffNote: 'Indonesian exports remain subject to standard MFN base duty but avoid the 25% Section 301 surcharge; confirm HS code and duty with your broker.',
+      },
+      {
+        code: 'BD',
+        label: 'Bangladesh · Dhaka & Sylhet Bases',
+        badge: 'EU / UK 0% Duty (EBA)',
+        bestFor:
+          'EU/UK corporate and travel-retail buyers placing 3,000+ set orders that qualify for 0% duty under EBA.',
+        moq: '3,000+ pcs',
+        sampling: '7–10 days (Jiangmen sample)',
+        production: '25–30 days',
+        tariffNote: 'EU/UK EBA duty-free treatment applies to Bangladesh-origin goods under the applicable rules of origin; shipping documents are prepared per order.',
+      },
+    ],
+    customizationOptions: [
+      {
+        title: 'Logo Application',
+        description:
+          'Embroidery, heat transfer or rubber patch on the geometric panel; spliced seams are kept clear so the logo sits flat.',
+        options: ['Embroidery', 'Heat transfer', 'Rubber patch'],
+      },
+      {
+        title: 'Splicing & Panel Pattern',
+        description:
+          'The geometric spliced panels can be re-mapped in new color blocks or trimmed to a cleaner two-tone layout for your brand direction.',
+        options: ['Spliced colorway', 'Two-tone panels', 'Panel geometry'],
+      },
+      {
+        title: 'Material & Water Resistance',
+        description:
+          'High-density water-resistant polyester is standard; upgrade to GRS-certified RPET shell or a heavier denier for premium programs.',
+        options: ['High-density polyester', 'GRS RPET shell', 'Heavier denier'],
+      },
+      {
+        title: 'Modular Set Pieces',
+        description:
+          'Keep the main backpack + crossbody + pouch configuration or adjust pouch proportions and trim to fit your retail set price.',
+        options: ['3-piece modular set', 'Pouch sizing', 'Coordinated trim'],
+      },
+      {
+        title: 'Virtual Sampling Confirmation',
+        description:
+          'Panel splicing, color blocking and logo position are approved on a 3D proof before the Jiangmen sample is sewn.',
+        options: ['3D mock-up', 'Artwork proof', 'PPS approval'],
+      },
+    ],
+    b2bSpecs: [
+      { label: 'Model / SKU', value: 'BB26004' },
+      { label: 'Shell Material', value: 'High-density polyester with water-resistant finish' },
+      { label: 'Lining', value: 'Polyester' },
+      { label: 'Dimensions', value: 'Approx. 30 × 15 × 45 cm (main backpack, source specification)' },
+      { label: 'Set Contents', value: 'Main backpack, matching crossbody bag, small pouch' },
+      { label: 'Design & Back', value: 'Geometric panel / splicing construction, padded back panel' },
+      { label: 'Pockets', value: 'Multiple zippered compartments' },
+      {
+        label: 'Hardware & Zipper',
+        value: 'Not specified in source — confirmed on PPS; YKK / SBS options quoted on request',
+      },
+      { label: 'Weight', value: 'TBC — not specified in source; confirmed on PPS sample' },
+      {
+        label: 'Colors',
+        value: 'Red, Blue, Black, Gray current swatches; legacy copy lists navy blue',
+      },
+      {
+        label: 'Compliance & Testing',
+        value: 'REACH-compliant material review at PPS; GRS-certified RPET option; CPSIA / EN71 testing on request; BSCI, SEDEX & ISO 9001:2015 audited factories',
+      },
+      {
+        label: 'MOQ & Lead Time',
+        value: '300–500 sets MOQ; 7–10 day sample (Jiangmen); 25–30 day production after PPS',
+      },
+    ],
+    cartonInfo: {
+      unitsPerCarton: '20 sets / carton (est.)',
+      cartonSize: 'TBC — confirmed upon PPS',
+      grossWeight: 'TBC — confirmed upon PPS',
+      netWeight: 'TBC — confirmed upon PPS',
+      cartonsPer20GP: 'TBC — confirmed upon PPS',
+      note: 'Carton dimensions, weights and 20GP loading are confirmed after PPS and packaging approval; estimates can be supplied with the quote.',
+    },
+    compliance: [
+      'REACH-compliant material review at PPS',
+      'GRS-certified RPET option',
+      'CPSIA / EN71 testing on request',
+      'BSCI, SEDEX & ISO 9001:2015 audited factories',
+    ],
+    faqs: [
+      {
+        question: 'How big is the BB26004 main backpack?',
+        answer:
+          'The source specification lists the main backpack at approximately 30 × 15 × 45 cm, with a matching crossbody bag and small pouch included. Exact dimensions of the two accessory pieces are confirmed on the PPS sample.',
+      },
+      {
+        question: 'What does the spliced geometric panel mean for OEM branding?',
+        answer:
+          'The front panel uses geometric splicing, so we keep seams clear of the logo zone when applying embroidery, heat transfer or a rubber patch. Panel colors can be re-mapped to your palette.',
+      },
+      {
+        question: 'Is the BB26004 water-resistant?',
+        answer:
+          'Yes, the high-density polyester shell is specified for durability and water resistance. The exact coating and test level are confirmed with a fabric swatch at PPS.',
+      },
+      {
+        question: 'What is the MOQ and FOB reference for this three-piece set?',
+        answer:
+          'MOQ is 300 sets (300–500 sets program MOQ), samples take 7–10 days at Jiangmen, and bulk production is 25–30 days after PPS approval. The reference FOB is $11.80–$16.50 per set for the standard water-resistant polyester build.',
+      },
+    ],
+    quickSpecs: {
+      moq: '300 Pcs',
+      fabric: 'High-density water-resistant polyester',
+      lining: 'Polyester',
+      capacity: '3-piece set',
+      size: '30 × 15 × 45 cm (main bag)',
+      weight: 'TBC upon PPS',
+      sampleTime: '7–10 days',
+      leadTime: '25–30 days',
+    },
+  },
+
+  // ─────────────────────────────────────────────────────────────────────────────
+  // BP26002 — Minimalist Multi-Compartment Laptop Backpack
+  // ─────────────────────────────────────────────────────────────────────────────
+  {
+    sku: 'BP26002',
+    slug: 'unisex-multi-compartment-backpack-custom',
+    title: 'BP26002 Minimalist Multi-Compartment Laptop Backpack 18×12×7" — Water-Resistant Nylon',
+    metaTitle: 'BP26002 Multi-Compartment Laptop Backpack OEM | Royalbudd',
+    metaDescription:
+      'BP26002 multi-compartment laptop backpack, approx. 18×12×7", water-resistant nylon, padded laptop sleeve, front zip pocket. 7–10 day sample; FOB $7.20–$10.40.',
+    metaKeywords:
+      'multi compartment laptop backpack OEM, minimalist nylon backpack manufacturer, water resistant backpack private label, padded laptop sleeve backpack supplier, unisex daypack custom logo',
+    b2bDescription:
+      'A lightweight multi-compartment backpack sized at approximately 18 × 12 × 7 inches for daily carry and travel, with a padded laptop sleeve, multiple internal organizer compartments and a front zippered pocket. The water-resistant nylon shell and minimalist silhouette suit distributor and retailer programs looking for a clean unisex daypack.',
+    fobRange: {
+      min: 7.2,
+      max: 10.4,
+      currency: 'USD',
+      unit: 'pc',
+      basis: 'FOB Shenzhen / Jiangmen',
+      note: 'Reference range for the standard build at 300–1,000 pcs; final quote follows confirmed shell fiber (nylon vs polyester), lining, sleeve padding and logo method.',
+    },
+    samplingLeadTime: '7–10 Days',
+    moqChina: '300–500 pcs',
+    moqIdBd: '3,000+ pcs',
+    originOptions: [
+      {
+        code: 'CN',
+        label: 'China · Jiangmen R&D Hub',
+        badge: 'Fast-Track Prototyping',
+        bestFor:
+          'Pilot orders where the padded laptop sleeve depth and internal organizer layout need quick adjustment before a 300–500 pc rollout.',
+        moq: '300–500 pcs',
+        sampling: '7–10 days (Jiangmen R&D)',
+        production: '25–30 days',
+        tariffNote: 'China-origin goods enter the US and EU at standard MFN rates; Jiangmen is suited to fast, small-lot daypack iterations.',
+      },
+      {
+        code: 'ID',
+        label: 'Indonesia · Central Java Base',
+        badge: 'US 301 Tariff Strategy',
+        bestFor:
+          'US distributor and retail replenishment of this minimalist daypack at 3,000+ pcs, steering clear of the 25% US Section 301 surcharge.',
+        moq: '3,000+ pcs',
+        sampling: '7–10 days (Jiangmen sample)',
+        production: '25–30 days',
+        tariffNote: 'Indonesian exports remain subject to standard MFN base duty but avoid the 25% Section 301 surcharge; confirm HS code with your broker.',
+      },
+      {
+        code: 'BD',
+        label: 'Bangladesh · Dhaka & Sylhet Bases',
+        badge: 'EU / UK 0% Duty (EBA)',
+        bestFor:
+          'EU/UK wholesale and travel-retail programs ordering 3,000+ pc daypack runs that qualify for duty-free entry under EBA.',
+        moq: '3,000+ pcs',
+        sampling: '7–10 days (Jiangmen sample)',
+        production: '25–30 days',
+        tariffNote: 'EU/UK EBA duty-free treatment applies to Bangladesh-origin goods under the applicable rules of origin; documents are prepared per shipment.',
+      },
+    ],
+    customizationOptions: [
+      {
+        title: 'Logo Application',
+        description:
+          'Embossed leather patch, embroidery or woven label on the front panel; the minimalist face keeps branding clean and legible.',
+        options: ['Leather patch', 'Embroidery', 'Woven label'],
+      },
+      {
+        title: 'Nylon & Contrast Trim',
+        description:
+          'Keep the water-resistant nylon body or add brown leather-style contrast accents; custom colors can be matched from swatches.',
+        options: ['Water-resistant nylon', 'Contrast accents', 'Custom color'],
+      },
+      {
+        title: 'Laptop Sleeve & Organizer',
+        description:
+          'Tune the padded laptop sleeve and internal compartment dividers; maximum laptop size is confirmed against your reference device at PPS.',
+        options: ['Padded sleeve', 'Divider layout', 'Fleece lining'],
+      },
+      {
+        title: 'Material Confirmation & RPET',
+        description:
+          'Switch shell or lining to GRS-certified RPET for sustainable collections; source lists polyester and nylon, so the final fiber is agreed on the tech pack.',
+        options: ['GRS RPET shell', 'RPET lining', 'Material confirmation'],
+      },
+      {
+        title: 'Virtual Sampling Confirmation',
+        description:
+          'Compartment layout, patch position and material swatches are approved digitally before sampling in Jiangmen.',
+        options: ['3D mock-up', 'Artwork proof', 'PPS approval'],
+      },
+    ],
+    b2bSpecs: [
+      { label: 'Model / SKU', value: 'BP26002' },
+      {
+        label: 'Shell Material',
+        value: 'Water-resistant nylon per description (material field reads Polyester — exact shell fiber confirmed at PPS)',
+      },
+      { label: 'Lining', value: 'TBC — not specified in source; confirmed at PPS' },
+      {
+        label: 'Dimensions',
+        value: 'Approx. 18 × 12 × 7 inches (≈ 45.7 × 30.5 × 17.8 cm) (source specification)',
+      },
+      {
+        label: 'Laptop Storage',
+        value: 'Padded laptop sleeve (maximum laptop size not stated in source — confirmed with your device at PPS)',
+      },
+      { label: 'Pockets', value: 'Multiple internal compartments, front zippered pocket' },
+      {
+        label: 'Weight',
+        value: 'Lightweight construction (exact weight not stated in source — confirmed on PPS sample)',
+      },
+      {
+        label: 'Colors',
+        value: 'Gray, Black current swatches; legacy copy references beige with brown leather accents',
+      },
+      {
+        label: 'Hardware & Zipper',
+        value: 'Not specified in source — YKK / SBS options quoted on request',
+      },
+      {
+        label: 'Compliance & Testing',
+        value: 'REACH-compliant material options at PPS; GRS-certified RPET option; CPSIA / EN71 testing on request; BSCI, SEDEX & ISO 9001:2015 audited factories',
+      },
+      {
+        label: 'MOQ & Lead Time',
+        value: '300–500 pcs MOQ; 7–10 day sample (Jiangmen); 25–30 day production after PPS',
+      },
+    ],
+    cartonInfo: {
+      unitsPerCarton: '25 pcs / carton (est.)',
+      cartonSize: 'TBC — confirmed upon PPS',
+      grossWeight: 'TBC — confirmed upon PPS',
+      netWeight: 'TBC — confirmed upon PPS',
+      cartonsPer20GP: 'TBC — confirmed upon PPS',
+      note: 'Carton dimensions, weights and 20GP loading are confirmed after PPS and packaging approval; estimates can be provided on request.',
+    },
+    compliance: [
+      'REACH-compliant material review at PPS',
+      'GRS-certified RPET option',
+      'CPSIA / EN71 testing on request',
+      'BSCI, SEDEX & ISO 9001:2015 audited factories',
+    ],
+    faqs: [
+      {
+        question: 'What are the exact external dimensions of BP26002?',
+        answer:
+          'The source specification lists approximately 18 × 12 × 7 inches (about 45.7 × 30.5 × 17.8 cm). Because these are nominal figures, we measure the final bag and confirm tolerances on the PPS sample.',
+      },
+      {
+        question: 'What laptop size fits the padded sleeve?',
+        answer:
+          'A padded laptop sleeve is included, but the source does not state a maximum laptop size. Share your target device dimensions and we will validate the sleeve fit on the first sample.',
+      },
+      {
+        question: 'Is the shell nylon or polyester?',
+        answer:
+          'The product description specifies durable water-resistant nylon, while the material field is recorded as polyester. We treat this as a material-confirmation item and lock the shell fiber and coating with a swatch at PPS.',
+      },
+      {
+        question: 'What is the MOQ and FOB reference for BP26002?',
+        answer:
+          'MOQ is 300 pcs (up to 500 pcs depending on customization), with a 7–10 day sample and 25–30 day production after PPS. The reference FOB range is $7.20–$10.40 per pc for the standard lightweight build.',
+      },
+    ],
+    quickSpecs: {
+      moq: '300 Pcs',
+      fabric: 'Water-resistant nylon (confirm at PPS)',
+      lining: 'TBC upon PPS',
+      capacity: 'TBC upon PPS',
+      size: '18 × 12 × 7" (approx.)',
+      weight: 'Lightweight (TBC upon PPS)',
+      sampleTime: '7–10 days',
+      leadTime: '25–30 days',
+    },
+  },
+
+  // ─────────────────────────────────────────────────────────────────────────────
+  // BP26003 — Three-Compartment 15.6" Laptop Backpack
+  // ─────────────────────────────────────────────────────────────────────────────
+  {
+    sku: 'BP26003',
+    slug: 'multifunctional-multi-compartment',
+    title: 'BP26003 Three-Compartment Laptop Backpack 15.6" — Water-Resistant Nylon',
+    metaTitle: 'BP26003 15.6" Three-Compartment Laptop Backpack OEM | Royalbudd',
+    metaDescription:
+      'BP26003 three-compartment 15.6" laptop backpack in water-resistant nylon with top/side grab handles and padded straps. 7–10 day sample; FOB $7.60–$10.80.',
+    metaKeywords:
+      'three compartment laptop backpack OEM, 15.6 inch laptop backpack manufacturer, water resistant nylon backpack private label, grab handle backpack supplier, minimalist laptop backpack custom',
+    b2bDescription:
+      'A three-compartment everyday and travel backpack designed around a streamlined minimalist shell, with a padded bay for laptops up to 15.6 inches. Water-resistant nylon, top and side grab handles and padded shoulder straps make it an easy OEM base for brands that want organized carry with a clean silhouette.',
+    fobRange: {
+      min: 7.6,
+      max: 10.8,
+      currency: 'USD',
+      unit: 'pc',
+      basis: 'FOB Shenzhen / Jiangmen',
+      note: 'Reference range for the standard build at 300–1,000 pcs; final quote follows confirmed shell fiber, compartment construction, lining and logo method.',
+    },
+    samplingLeadTime: '7–10 Days',
+    moqChina: '300–500 pcs',
+    moqIdBd: '3,000+ pcs',
+    originOptions: [
+      {
+        code: 'CN',
+        label: 'China · Jiangmen R&D Hub',
+        badge: 'Fast-Track Prototyping',
+        bestFor:
+          'Refining a three-compartment layout and grab-handle placement from tech pack; 300–500 pc pilots are produced quickly in Jiangmen.',
+        moq: '300–500 pcs',
+        sampling: '7–10 days (Jiangmen R&D)',
+        production: '25–30 days',
+        tariffNote: 'China-origin goods enter the US and EU at standard MFN rates; Jiangmen fits design-led pilots before a volume split.',
+      },
+      {
+        code: 'ID',
+        label: 'Indonesia · Central Java Base',
+        badge: 'US 301 Tariff Strategy',
+        bestFor:
+          'US travel and electronics-retail programs ordering 3,000+ pcs of this 15.6-inch laptop backpack without the added 25% US Section 301 surcharge.',
+        moq: '3,000+ pcs',
+        sampling: '7–10 days (Jiangmen sample)',
+        production: '25–30 days',
+        tariffNote: 'Indonesian exports remain subject to standard MFN base duty but avoid the 25% Section 301 surcharge; confirm HS code and duty with your broker.',
+      },
+      {
+        code: 'BD',
+        label: 'Bangladesh · Dhaka & Sylhet Bases',
+        badge: 'EU / UK 0% Duty (EBA)',
+        bestFor:
+          'EU/UK retail and corporate programs placing 3,000+ pc orders for this three-compartment pack with 0% duty under EBA.',
+        moq: '3,000+ pcs',
+        sampling: '7–10 days (Jiangmen sample)',
+        production: '25–30 days',
+        tariffNote: 'EU/UK EBA duty-free treatment applies to Bangladesh-origin goods under the applicable rules of origin; paperwork is prepared per shipment.',
+      },
+    ],
+    customizationOptions: [
+      {
+        title: 'Logo Application',
+        description:
+          'Debossed metal plate, embroidery or clean screen print on the upper panel, aligned with the top handle and main zipper line.',
+        options: ['Metal plate', 'Embroidery', 'Screen print'],
+      },
+      {
+        title: 'Three-Compartment Layout',
+        description:
+          'Keep the three main compartments or rebalance front and back volumes; dividers and laptop sleeve padding can be tuned to your assortment.',
+        options: ['3 main compartments', 'Divider layout', 'Laptop sleeve'],
+      },
+      {
+        title: 'Grab Handles & Straps',
+        description:
+          'Top handle, side grab handles and padded shoulder straps are standard; adjust handle drop or add a trolley sleeve or chest strap option.',
+        options: ['Top handle', 'Side grab handles', 'Padded shoulder straps'],
+      },
+      {
+        title: 'Nylon & Color Upgrade',
+        description:
+          'Switch to GRS-certified RPET or a heavier denier; current swatches are gray, cream, pink and black, and custom color matching is available.',
+        options: ['GRS RPET option', 'Custom color', 'Water-resistant finish'],
+      },
+      {
+        title: 'Virtual Sampling Confirmation',
+        description:
+          'Compartment volumes, handle placement and logo position are checked on a 3D mock-up before the 7–10 day sample is cut.',
+        options: ['3D mock-up', 'Artwork proof', 'PPS approval'],
+      },
+    ],
+    b2bSpecs: [
+      { label: 'Model / SKU', value: 'BP26003' },
+      {
+        label: 'Shell Material',
+        value: 'Water-resistant nylon per description (material field reads Polyester — exact shell fiber confirmed at PPS)',
+      },
+      { label: 'Lining', value: 'Polyester' },
+      { label: 'Laptop Fit', value: 'Suitable for laptops up to 15.6 inches' },
+      { label: 'Compartments', value: 'Three main compartments; streamlined minimalist aesthetic' },
+      { label: 'Carry', value: 'Top handle, side grab handles, padded shoulder straps' },
+      {
+        label: 'Dimensions & Weight',
+        value: 'TBC — not stated in source data; measured and confirmed on PPS sample',
+      },
+      {
+        label: 'Colors',
+        value: 'Gray, Cream, Pink, Black current swatches; legacy copy mentions pastel mint green and neutral tones',
+      },
+      {
+        label: 'Hardware & Zipper',
+        value: 'Not specified in source — YKK / SBS options quoted on request',
+      },
+      {
+        label: 'Compliance & Testing',
+        value: 'REACH-compliant material options at PPS; GRS-certified RPET option; CPSIA / EN71 testing on request; BSCI, SEDEX & ISO 9001:2015 audited factories',
+      },
+      {
+        label: 'MOQ & Lead Time',
+        value: '300–500 pcs MOQ; 7–10 day sample (Jiangmen); 25–30 day production after PPS',
+      },
+    ],
+    cartonInfo: {
+      unitsPerCarton: '25 pcs / carton (est.)',
+      cartonSize: 'TBC — confirmed upon PPS',
+      grossWeight: 'TBC — confirmed upon PPS',
+      netWeight: 'TBC — confirmed upon PPS',
+      cartonsPer20GP: 'TBC — confirmed upon PPS',
+      note: 'Carton dimensions, weights and 20GP loading are confirmed after PPS and packaging approval; estimates are available with the quotation.',
+    },
+    compliance: [
+      'REACH-compliant material review at PPS',
+      'GRS-certified RPET option',
+      'CPSIA / EN71 testing on request',
+      'BSCI, SEDEX & ISO 9001:2015 audited factories',
+    ],
+    faqs: [
+      {
+        question: 'Which laptop sizes fit the BP26003?',
+        answer:
+          'The source specification states it accommodates laptops up to 15.6 inches along with daily essentials and travel gear. We check the padded bay against your reference device at sampling.',
+      },
+      {
+        question: 'What makes BP26003 different from a standard daypack?',
+        answer:
+          'It uses three main compartments inside a streamlined minimalist shell, plus top and side grab handles for quick lifting from overhead bins or car seats. Those three zones can be re-proportioned for your line.',
+      },
+      {
+        question: 'Is the shell nylon or polyester confirmed?',
+        answer:
+          'The description calls for durable water-resistant nylon, while the material field is recorded as polyester. We lock the final fiber, denier and water-resistant finish with a swatch card at PPS.',
+      },
+      {
+        question: 'What is the MOQ and FOB reference for BP26003?',
+        answer:
+          'MOQ is 300–500 pcs per color/design, samples are ready in 7–10 days from Jiangmen, and bulk production is 25–30 days after PPS. Reference FOB is $7.60–$10.80 per pc for the standard three-compartment build.',
+      },
+    ],
+    quickSpecs: {
+      moq: '300 Pcs',
+      fabric: 'Water-resistant nylon (confirm at PPS)',
+      lining: 'Polyester',
+      capacity: 'Fits 15.6" laptop',
+      size: 'TBC upon PPS',
+      weight: 'TBC upon PPS',
+      sampleTime: '7–10 days',
+      leadTime: '25–30 days',
+    },
+  },
+];

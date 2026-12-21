@@ -1,0 +1,49 @@
+# Royalbudd Phase 1 - 301 permanent redirects
+# 旧 URL（不规范大小写/下划线/无分隔符）→ 规范全小写短横线 URL
+# Cloudflare Workers Static Assets 读取 dist/_redirects（由 public/_redirects 构建复制）
+# 每条同时提供不带尾斜杠与带尾斜杠变体，确保外部旧链接直接 301 到最终地址
+
+# ===== 旧分类页 → 规范核心/配套类目 =====
+/products/backpacks /products/ 301
+/products/backpacks/ /products/ 301
+/products/backpacks/2 /products/ 301
+/products/backpacks/2/ /products/ 301
+/products/backpacks/business-backpack /products/business-backpacks/ 301
+/products/backpacks/business-backpack/ /products/business-backpacks/ 301
+/products/backpacks/anti-theft-backpack /products/business-backpacks/ 301
+/products/backpacks/anti-theft-backpack/ /products/business-backpacks/ 301
+/products/backpacks/casual-backpack /products/everyday-travel-backpacks/ 301
+/products/backpacks/casual-backpack/ /products/everyday-travel-backpacks/ 301
+
+/products/Laptopbriefcase /products/laptop-briefcases/ 301
+/products/Laptopbriefcase/ /products/laptop-briefcases/ 301
+/products/messengerbag /products/messenger-bags/ 301
+/products/messengerbag/ /products/messenger-bags/ 301
+/products/Rolling_backpack /products/everyday-travel-backpacks/ 301
+/products/Rolling_backpack/ /products/everyday-travel-backpacks/ 301
+/products/travel_tote_bags /products/everyday-travel-backpacks/ 301
+/products/travel_tote_bags/ /products/everyday-travel-backpacks/ 301
+/products/diaper_bag /products/ 301
+/products/diaper_bag/ /products/ 301
+
+# ===== 遗留演示页 → Everyday & Travel Backpacks =====
+/products/demo /products/everyday-travel-backpacks/ 301
+/products/demo/ /products/everyday-travel-backpacks/ 301
+
+# ===== 混入大写字母的产品 slug → 全小写短横线 =====
+/products/p/Multifunctional-multi-compartment /products/p/multifunctional-multi-compartment/ 301
+/products/p/Multifunctional-multi-compartment/ /products/p/multifunctional-multi-compartment/ 301
+/products/p/business-unisex-multi-pocket-Backpack /products/p/business-unisex-multi-pocket-backpack/ 301
+/products/p/business-unisex-multi-pocket-Backpack/ /products/p/business-unisex-multi-pocket-backpack/ 301
+/products/p/classic-unisex-pu-Anti-theft-backpack /products/p/classic-unisex-pu-anti-theft-backpack/ 301
+/products/p/classic-unisex-pu-Anti-theft-backpack/ /products/p/classic-unisex-pu-anti-theft-backpack/ 301
+
+# ===== 重名重复产品（LS260607）→ 保留条目 LS260606 =====
+/products/p/professional-women-s-laptop-tote-bag-private-label /products/p/professional-womens-laptop-tote-bag/ 301
+/products/p/professional-women-s-laptop-tote-bag-private-label/ /products/p/professional-womens-laptop-tote-bag/ 301
+
+# ===== 含大写/下划线的文章 slug → 全小写短横线 =====
+/post/2026_Bag_Sourcing_Trends /post/2026-bag-sourcing-trends/ 301
+/post/2026_Bag_Sourcing_Trends/ /post/2026-bag-sourcing-trends/ 301
+/post/Supply_Chain_Resilience /post/supply-chain-resilience/ 301
+/post/Supply_Chain_Resilience/ /post/supply-chain-resilience/ 301

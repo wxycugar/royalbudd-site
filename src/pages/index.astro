@@ -10,40 +10,28 @@ import CoreCategories from '../components/CoreCategories.astro';
 import ManufacturingStrength from '../components/ManufacturingStrength.astro';
 import FinalCTA from '../components/FinalCTA.astro';
 
-// ✨ 新增：引入 Sanity 客户端，准备抓取后台数据
-import { sanityClient } from "sanity:client";
-
-// ✨ 新增：去后台“SEO 弹药库”抓取首页设置好的数据
-const homeData = await sanityClient.fetch(`
-  *[_type == "homePage"][0]{
-    seo {
-      metaTitle,
-      metaDescription,
-      keywords
-    }
-  }
-`);
-
-// 提取 SEO 数据（如果后台没填，Layout 里的“保底默认词”会自动顶上）
-const seo = homeData?.seo || {};
+// 首页 TDK：突出 OEM 商务/学生背包定位、江门研发、印尼/孟加拉关税优势及 BSCI/GRS 认证
+const pageTitle = 'Royalbudd | OEM Business & School Backpack Manufacturer (China R&D, Duty-Free ID & BD)';
+const pageDescription = 'OEM backpack manufacturer: Jiangmen, China R&D hub for 7–10 day sampling, duty-free mass production in Indonesia & Bangladesh, BSCI & GRS certified. MOQ 300.';
+const pageKeywords = 'OEM backpack manufacturer, business backpack manufacturer, school backpack supplier, custom travel backpack, backpack factory China, Indonesia bag factory, Bangladesh backpack manufacturer, BSCI, GRS';
 ---
 
-<Layout 
-  title={seo.metaTitle} 
-  description={seo.metaDescription} 
-  keywords={seo.keywords}
+<Layout
+  title={pageTitle}
+  description={pageDescription}
+  keywords={pageKeywords}
 >
   <main>
     <Hero />
-    
+
     <TrustBar />
-    
+
     <GlobalFootprint />
-    
+
     <CoreCategories />
-    
+
     <ManufacturingStrength />
-    
+
     <FinalCTA />
   </main>
 

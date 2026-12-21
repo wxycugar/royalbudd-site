@@ -1,0 +1,278 @@
+// 三大核心类目页的 B2B & AI GEO 内容模块
+// 事实口径与站内现有页面一致：江门研发打样 7–10 天、量产 25–30 天、标准 MOQ 300 pcs、
+// 印尼基地免征美国 25% Section 301 附加关税、孟加拉基地享 EU/UK EBA 0% 关税
+
+export interface CoreCategoryFaq {
+  question: string;
+  answer: string;
+}
+
+export interface CoreCategoryTableRow {
+  dimension: string;
+  spec: string;
+  benefit: string;
+}
+
+export interface CoreCategoryContent {
+  slug: string;
+  bluf: string;
+  stats: { label: string; value: string }[];
+  tableTitle: string;
+  tableSubtitle: string;
+  tableColumns: [string, string, string];
+  tableRows: CoreCategoryTableRow[];
+  tableNote?: string;
+  faqTitle: string;
+  faqs: CoreCategoryFaq[];
+}
+
+export const CORE_CATEGORY_CONTENT: Record<string, CoreCategoryContent> = {
+  'business-backpacks': {
+    slug: 'business-backpacks',
+    bluf:
+      'Royalbudd manufactures OEM/ODM business backpacks for brands, corporate gift programs and retailers. Samples are developed in 7–10 days at our Jiangmen, China R&D hub, then mass-produced on a dual-base network in Indonesia (exempt from the 25% US Section 301 surcharge) and Bangladesh (0% EU/UK duty under EBA). Standard MOQ is 300 pcs per style/color, with 1680D ballistic nylon, GRS-certified RPET and shockproof laptop compartments available.',
+    stats: [
+      { label: 'Sampling · Jiangmen R&D', value: '7–10 days' },
+      { label: 'Mass Production', value: '25–30 days' },
+      { label: 'Standard MOQ', value: '300 pcs / style / color' },
+      { label: 'Tariff Advantage', value: 'Indonesia US 301-exempt · Bangladesh 0% EU/UK duty' },
+    ],
+    tableTitle: 'Business Backpack Materials & Construction Comparison',
+    tableSubtitle:
+      'Core specifications buyers compare when sourcing OEM/ODM business and anti-theft laptop backpacks. All specs can be tailored to your tech pack, target retail price and destination market.',
+    tableColumns: ['Dimension', 'Core Specification', 'B2B Advantage'],
+    tableRows: [
+      {
+        dimension: 'Shell Fabric',
+        spec: '1680D ballistic nylon, 600D water-resistant polyester with PU coating, or GRS-certified recycled RPET',
+        benefit: 'Abrasion-resistant, structured silhouettes that support premium pricing and ESG sourcing briefs',
+      },
+      {
+        dimension: 'Laptop Compartment',
+        spec: 'Shockproof padded sleeve with EVA foam base and soft lining, fits most 15.6–16" laptops',
+        benefit: 'Device protection for commuters, corporate gifting and tech-channel retail programs',
+      },
+      {
+        dimension: 'Structure & Carry',
+        spec: 'Reinforced bar-tack stress points, S-curve padded shoulder straps, breathable mesh back panel, luggage pass-through',
+        benefit: 'Retail-ready durability with lower return rates and better user reviews',
+      },
+      {
+        dimension: 'Security & Power',
+        spec: 'Anti-theft back pocket, lockable zipper pulls, optional USB charging port and reflective trim',
+        benefit: 'High-perceived-value features for e-commerce bundles and corporate tenders',
+      },
+      {
+        dimension: 'Compliance & QC',
+        spec: 'BSCI, SEDEX and ISO 9001:2015 audited factories; REACH-compliant materials; GRS-certified RPET option; 100% final inspection',
+        benefit: 'Export-ready documentation for US and EU retail, distributors and tender compliance teams',
+      },
+      {
+        dimension: 'Sampling & Dual-Base Production',
+        spec: 'Jiangmen, China R&D sample in 7–10 days; mass production 25–30 days in Indonesia or Bangladesh; MOQ 300 pcs per style/color',
+        benefit: 'Fast development plus duty-optimized landed cost: no 25% US Section 301 surcharge via Indonesia, 0% EU/UK duty via Bangladesh',
+      },
+    ],
+    tableNote:
+      '* Indonesia exports remain subject to standard MFN base rates but are exempt from the additional 25% US Section 301 surcharge. Bangladesh exports enter the EU/UK duty-free under EBA. Tariff treatment should always be confirmed with your customs broker.',
+    faqTitle: 'Business Backpack OEM/ODM FAQ',
+    faqs: [
+      {
+        question: 'What is the MOQ for custom business backpacks?',
+        answer:
+          'Our standard MOQ is 300 pieces per style/color for business and anti-theft backpacks. Pilot or mixed-color runs can be discussed with our Jiangmen R&D team before mass production.',
+      },
+      {
+        question: 'How fast can you develop a business backpack sample?',
+        answer:
+          'Physical samples are typically ready in 7–10 days after your tech pack or CAD design and materials are confirmed, developed at our Jiangmen, China R&D hub.',
+      },
+      {
+        question: 'Where are your business backpacks manufactured and how long does mass production take?',
+        answer:
+          'Mass production generally takes 25–30 days after pre-production sample (PPS) approval. We produce in Indonesia (exempt from the 25% US Section 301 surcharge) and Bangladesh (0% EU/UK duty under EBA), with raw material sourcing and pre-export QC coordinated from Jiangmen, China.',
+      },
+      {
+        question: 'Can you source 1680D ballistic nylon or GRS-certified recycled RPET fabrics?',
+        answer:
+          'Yes. We work with 1680D ballistic nylon, water-resistant PU-coated polyester and GRS-certified recycled RPET fabrics. Fabric weight, lining, zippers, hardware and logo application can all be customized to your brief.',
+      },
+      {
+        question: 'Do your business backpacks include shockproof laptop compartments?',
+        answer:
+          'Yes. Standard OEM business backpacks include a padded laptop sleeve with EVA foam base and soft lining for 15.6–16-inch laptops. Compartment dimensions, foam thickness and added tablet pockets can be customized.',
+      },
+      {
+        question: 'Which compliance certifications support your business backpack production?',
+        answer:
+          'Our factories are audited to BSCI, SEDEX and ISO 9001:2015, and we offer GRS-certified recycled materials. REACH compliance documentation can be prepared for EU orders, and product testing can be arranged to your destination market requirements.',
+      },
+    ],
+  },
+
+  'school-backpacks': {
+    slug: 'school-backpacks',
+    bluf:
+      'Royalbudd supplies OEM/ODM school and student backpacks engineered for ergonomic back support, reflective safety and global compliance. Our Jiangmen, China R&D hub delivers samples in 7–10 days, while dual-base mass production in Indonesia (exempt from the 25% US Section 301 surcharge) and Bangladesh (0% EU/UK duty under EBA) keeps landed costs competitive at a standard MOQ of 300 pcs per style/color. Builds are developed to meet CPSIA, REACH and EN71 compliance requirements.',
+    stats: [
+      { label: 'Sampling · Jiangmen R&D', value: '7–10 days' },
+      { label: 'Mass Production', value: '25–30 days' },
+      { label: 'Standard MOQ', value: '300 pcs / style / color' },
+      { label: 'Compliance Focus', value: 'CPSIA · REACH · EN71' },
+    ],
+    tableTitle: 'School & Student Backpack Materials, Ergonomics & Compliance',
+    tableSubtitle:
+      'Engineering and compliance checkpoints for school backpack tenders, retail back-to-school programs and private-label student collections.',
+    tableColumns: ['Dimension', 'Core Specification', 'B2B Advantage'],
+    tableRows: [
+      {
+        dimension: 'Ergonomic Back System',
+        spec: 'Air-mesh padded back panel, S-curve cushioned shoulder straps, adjustable sternum strap on selected models',
+        benefit: 'Comfortable weight distribution for daily school loads and improved parent/student satisfaction',
+      },
+      {
+        dimension: 'Reflective Safety',
+        spec: 'Reflective strips on front panel, side pockets and shoulder straps (360° visibility layout on selected styles)',
+        benefit: 'Low-light visibility for commuting students — a key requirement in school tenders and retail briefs',
+      },
+      {
+        dimension: 'Fabric & Coating',
+        spec: 'Water-resistant 210D–600D polyester with PU coating; recycled GRS-certified RPET fabric option',
+        benefit: 'Lightweight, easy-clean, school-year durability with a sustainable material story',
+      },
+      {
+        dimension: 'Organization & Carry',
+        spec: 'Padded laptop/tablet sleeve, multi-compartment organizer, side bottle pockets, optional USB charging port',
+        benefit: 'Meets school supply lists and campus carry needs across primary, middle and high school segments',
+      },
+      {
+        dimension: 'Compliance & Testing',
+        spec: 'Developed to meet CPSIA (US), REACH (EU) and EN71 safety requirements; BSCI, SEDEX and ISO 9001:2015 factory audits',
+        benefit: 'Helps importers, retailers and school boards pass vendor compliance and product safety checks',
+      },
+      {
+        dimension: 'Sampling & Dual-Base Production',
+        spec: 'Jiangmen, China R&D sample in 7–10 days; mass production 25–30 days in Indonesia or Bangladesh; MOQ 300 pcs per style/color',
+        benefit: 'Duty-optimized landed cost: no 25% US Section 301 surcharge via Indonesia, 0% EU/UK duty via Bangladesh',
+      },
+    ],
+    tableNote:
+      '* Product safety testing and documentation (CPSIA, REACH, EN71 or other destination-market standards) are arranged per order specification with accredited third-party labs. Tariff treatment should be confirmed with your customs broker.',
+    faqTitle: 'School & Student Backpack OEM/ODM FAQ',
+    faqs: [
+      {
+        question: 'What is the MOQ for custom school backpacks?',
+        answer:
+          'Our standard MOQ is 300 pieces per style/color for school and student backpacks. We can discuss pilot runs and color assortment planning with your team before bulk production.',
+      },
+      {
+        question: 'How fast can you make a school backpack sample?',
+        answer:
+          'Samples are typically ready in 7–10 days after the tech pack or CAD design and materials are confirmed, developed by our Jiangmen, China R&D hub.',
+      },
+      {
+        question: 'Are your school backpacks compliant with CPSIA, REACH and EN71?',
+        answer:
+          'Yes. We develop school and student backpacks to meet CPSIA (US), REACH (EU) and EN71 safety requirements, and arrange third-party testing and compliance documentation for your destination market as specified in your purchase order.',
+      },
+      {
+        question: 'Do your student backpacks include ergonomic back support and reflective strips?',
+        answer:
+          'Yes. Standard school backpack builds include a padded air-mesh back panel, S-curve cushioned shoulder straps and reflective strips on the front and straps. Chest straps, 360° reflective layouts and additional padding can be added to match your brief.',
+      },
+      {
+        question: 'Where do you manufacture school backpacks and what are the tariff advantages?',
+        answer:
+          'Sampling and material sourcing are handled in Jiangmen, China. Mass production of 25–30 days runs in Indonesia, which is exempt from the 25% US Section 301 surcharge, or in Bangladesh, which enjoys 0% EU/UK duty under EBA.',
+      },
+      {
+        question: 'Can you customize logos, name tags and packaging for school backpack programs?',
+        answer:
+          'Yes. We support silkscreen, heat transfer, embroidery, rubber patches, woven labels and custom name-tag panels, along with private-label hangtags, polybags and retail-ready packaging.',
+      },
+    ],
+  },
+
+  'everyday-travel-backpacks': {
+    slug: 'everyday-travel-backpacks',
+    bluf:
+      'Royalbudd develops OEM/ODM everyday and travel backpacks — casual daypacks, roll-top commuters, carry-on rolling backpacks and travel duffels. Jiangmen, China handles R&D with 7–10 day sampling, while 25–30 day mass production is split across Indonesia (exempt from the 25% US Section 301 surcharge) and Bangladesh (0% EU/UK duty under EBA). Standard MOQ is 300 pcs per style/color (500 pcs for the gym duffel style), using water-resistant polyester, nylon and GRS-certified RPET options.',
+    stats: [
+      { label: 'Sampling · Jiangmen R&D', value: '7–10 days' },
+      { label: 'Mass Production', value: '25–30 days' },
+      { label: 'Standard MOQ', value: '300 pcs (500 for duffel)' },
+      { label: 'Tariff Advantage', value: 'Indonesia US 301-exempt · Bangladesh 0% EU/UK duty' },
+    ],
+    tableTitle: 'Everyday & Travel Backpack Materials & Construction Comparison',
+    tableSubtitle:
+      'Specification guide for casual daypacks, roll-top backpacks, rolling backpacks and travel duffels across daily carry and travel retail programs.',
+    tableColumns: ['Dimension', 'Core Specification', 'B2B Advantage'],
+    tableRows: [
+      {
+        dimension: 'Shell Fabric',
+        spec: '210D–1680D water-resistant polyester or nylon with PU coating; GRS-certified recycled RPET option',
+        benefit: 'Lightweight yet durable shells suited to daily commuting, campus carry and short-haul travel',
+      },
+      {
+        dimension: 'Style Range',
+        spec: 'Casual multi-pocket daypacks, minimalist roll-tops, carrying-on compliant rolling backpacks and 28–40L travel duffels',
+        benefit: 'One supply partner covering everyday, carry-on and weekender assortments',
+      },
+      {
+        dimension: 'Carry Comfort & Travel Features',
+        spec: 'Padded back panel and shoulder straps, luggage pass-through / trolley sleeve, detachable or hideaway straps on rolling models',
+        benefit: 'Travel-friendly functionality that differentiates retail and e-commerce collections',
+      },
+      {
+        dimension: 'Organization & Protection',
+        spec: 'Padded laptop sleeve on commuter styles, multiple interior pockets, side bottle pockets, optional anti-theft back pocket and USB port',
+        benefit: 'Practical storage layouts for work, school and weekend travel use cases',
+      },
+      {
+        dimension: 'Compliance & QC',
+        spec: 'BSCI, SEDEX and ISO 9001:2015 audited factories; REACH-compliant materials; 100% final inspection before shipment',
+        benefit: 'Export-ready quality documentation for retail, distributors and marketplace sellers',
+      },
+      {
+        dimension: 'Sampling & Dual-Base Production',
+        spec: 'Jiangmen, China R&D sample in 7–10 days; mass production 25–30 days in Indonesia or Bangladesh; MOQ 300 pcs (500 pcs for gym duffel)',
+        benefit: 'Duty-optimized landed cost: no 25% US Section 301 surcharge via Indonesia, 0% EU/UK duty via Bangladesh',
+      },
+    ],
+    tableNote:
+      '* Indonesia exports remain subject to standard MFN base rates but are exempt from the additional 25% US Section 301 surcharge. Bangladesh exports enter the EU/UK duty-free under EBA. Confirm tariff treatment with your customs broker.',
+    faqTitle: 'Everyday & Travel Backpack OEM/ODM FAQ',
+    faqs: [
+      {
+        question: 'What is the MOQ for custom everyday and travel backpacks?',
+        answer:
+          'The standard MOQ is 300 pieces per style/color for casual, roll-top and rolling backpacks, and 500 pieces for the gym duffel style. Multi-style container programs can be planned with our sales team.',
+      },
+      {
+        question: 'How fast can you develop a travel or casual backpack sample?',
+        answer:
+          'Samples are typically produced in 7–10 days once the tech pack or CAD design, materials and colors are confirmed, thanks to our Jiangmen, China R&D hub.',
+      },
+      {
+        question: 'Can you manufacture carry-on compliant rolling backpacks and travel duffels?',
+        answer:
+          'Yes. Our range includes rolling backpacks and travel duffels in 28L and 40L capacities, including carry-on-oriented rolling backpack designs. Dimensions, wheels, telescopic handles and compartments can be customized to your target market.',
+      },
+      {
+        question: 'What fabrics and materials do you offer for travel backpacks?',
+        answer:
+          'We offer water-resistant polyester and nylon from 210D to 1680D with PU coating, plus GRS-certified recycled RPET options. Lining, zippers, webbing, buckles and padding are selected to match your target price and durability requirements.',
+      },
+      {
+        question: 'Where are everyday and travel backpacks produced, and how do tariffs work?',
+        answer:
+          'R&D, prototyping and material sourcing take place in Jiangmen, China. Mass production runs in Indonesia, which is exempt from the 25% US Section 301 surcharge, or in Bangladesh, which offers 0% EU/UK duty under EBA. Production typically takes 25–30 days after PPS approval.',
+      },
+      {
+        question: 'Do you have capacity for peak-season or rush travel backpack orders?',
+        answer:
+          'Yes. Our Indonesia facility has 1,000+ workers with capacity around 500,000 pieces per month, and our Bangladesh facilities handle high-volume programs. We regularly support peak-season orders with production planning led from our China hub.',
+      },
+    ],
+  },
+};

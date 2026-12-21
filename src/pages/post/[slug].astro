@@ -6,17 +6,17 @@ import { PortableText } from "astro-portabletext";
 import PortableTextImage from '../../components/PortableTextImage.astro';
 import { sanityClient } from "sanity:client";
 import imageUrlBuilder from "@sanity/image-url";
+import { getPosts } from '../../lib/catalog';
 
 const builder = imageUrlBuilder(sanityClient);
 function urlFor(source) { return source ? builder.image(source).auto('format').url() : ''; }
 
 export async function getStaticPaths() {
-  const posts = await sanityClient.fetch(`*[_type == "post"]{ "params": { "slug": slug.current } }`);
-  return posts;
+  const posts = await getPosts();
+  return posts.map((post) => ({ params: { slug: post.slug }, props: { post } }));
 }
 
-const { slug } = Astro.params;
-const post = await sanityClient.fetch(`*[_type == "post" && slug.current == $slug][0]`, { slug });
+const { post } = Astro.props;
 
 if (!post) return Astro.redirect('/404');
 

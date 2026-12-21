@@ -1,136 +1,134 @@
 ---
 // 文件：src/pages/products/[...page].astro
-// 功能：统一服务端分页控制器（三级路由）
+// 功能：统一静态分页控制器（三级路由，类目 URL 统一为全小写短横线）
 // - /products                      → 所有产品第 1 页
 // - /products/2                    → 所有产品第 N 页
-// - /products/backpacks            → 对应分类第 1 页
-// - /products/backpacks/2          → 对应分类第 N 页
-// - /products/backpacks/yoga-gym-bag       → 二级子分类第 1 页
-// - /products/backpacks/yoga-gym-bag/2     → 二级子分类第 N 页
+// - /products/business-backpacks   → 核心类目第 1 页
+// - /products/business-backpacks/2 → 核心类目第 N 页
+// - /products/sports-and-outdoor-bags/dry-bag/      → 二级子分类第 1 页
+// - /products/sports-and-outdoor-bags/dry-bag/2/    → 二级子分类第 N 页
 
 import Layout from '../../layouts/Layout.astro';
 import TreeSidebar from '../../components/TreeSidebar.astro';
+import CoreCategoryGeo from '../../components/CoreCategoryGeo.astro';
 import { sanityClient } from "sanity:client";
 import imageUrlBuilder from "@sanity/image-url";
+import { CATEGORY_DEFS, CORE_CATEGORY_SLUGS, getCategoryBySlug, getChildCategoryBySlug } from '../../data/categories';
+import { CORE_CATEGORY_CONTENT } from '../../data/coreCategoryContent';
+import { getCatalog, type CatalogProduct } from '../../lib/catalog';
 
 const builder = imageUrlBuilder(sanityClient);
-function urlFor(source: any) { return builder.image(source).auto('format'); }
 
 const PAGE_SIZE = 12;
 
 // —————————————————————————————————————————————————————————————————————————————
 // 1. URL 解析：将 [...page] 参数拆解为 (分类标识, 二级分类标识, 页码)
 // —————————————————————————————————————————————————————————————————————————————
-const raw = Astro.params.page;          // undefined | "2" | "backpacks" | "backpacks/2" | "backpacks/yoga-gym-bag" | "backpacks/yoga-gym-bag/2"
+const raw = Astro.params.page;          // undefined | "2" | "business-backpacks" | "business-backpacks/2" | "sports-and-outdoor-bags/dry-bag"
 const segments = raw ? raw.split('/').filter(Boolean) : [];
 
-let catSlug = null;       // null = 显示全部分类
-let subCatSlug = null;    // null = 未指定二级分类
+let catSlug: string | null = null;       // null = 显示全部分类
+let subCatSlug: string | null = null;    // null = 未指定二级分类
 let pageNum = 1;
 
 if (segments.length === 0) {
-  // /products
+  // /products/
   pageNum = 1;
 } else if (segments.length === 1) {
   if (/^\d+$/.test(segments[0])) {
-    // /products/2 — 全部分类第 N 页
+    // /products/2/ — 全部分类第 N 页
     pageNum = parseInt(segments[0], 10);
   } else {
-    // /products/backpacks — 分类第一页
+    // /products/{category}/
     catSlug = segments[0];
   }
 } else if (segments.length === 2) {
   if (/^\d+$/.test(segments[1])) {
-    // /products/backpacks/2 — 分类第 N 页
+    // /products/{category}/2/
     catSlug = segments[0];
     pageNum = parseInt(segments[1], 10);
   } else {
-    // /products/backpacks/yoga-gym-bag — 二级子分类第一页
+    // /products/{category}/{subcategory}/
     catSlug = segments[0];
     subCatSlug = segments[1];
   }
 } else if (segments.length >= 3) {
-  // /products/backpacks/yoga-gym-bag/2 — 二级子分类第 N 页
+  // /products/{category}/{subcategory}/2/
   catSlug = segments[0];
   subCatSlug = segments[1];
   pageNum = parseInt(segments[2], 10) || 1;
 }
 
 // —————————————————————————————————————————————————————————————————————————————
-// 2. 抓取数据（分类 + 产品）
+// 2. 读取规范化产品目录（字段清洗、去重、类目归属统一在 catalog 层完成）
 // —————————————————————————————————————————————————————————————————————————————
-const categories = await sanityClient.fetch(`*[_type == "category"] | order(_createdAt asc) { title, value }`);
+const { products: catalogProducts } = await getCatalog();
 
-// ⚠️ 空值保护：subCatSlug 在过滤产品前与 subCategory 字段比较
-const subCatDecoded = subCatSlug
-  ? subCatSlug.replace(/-/g, ' ')   // 将 slug（如 "yoga-gym-bag"）还原为显示名
-  : null;
+const currentCategory = getCategoryBySlug(catSlug);
+const currentSubCategory = getChildCategoryBySlug(catSlug, subCatSlug);
 
-let allProducts;
-if (catSlug && subCatDecoded) {
-  // 二级子分类筛选：同时匹配 category 和 subCategory
-  allProducts = await sanityClient.fetch(
-    `*[_type == "product" && category->value == $catSlug && subCategory == $subCatDecoded] | order(_createdAt desc) { ..., category->{title, value} }`,
-    { catSlug, subCatDecoded }
+let filteredProducts: CatalogProduct[];
+if (catSlug && subCatSlug) {
+  filteredProducts = catalogProducts.filter(
+    (p) => p.categorySlugs.includes(catSlug as string) && p.subCategorySlug === subCatSlug
   );
 } else if (catSlug) {
-  // 一级分类筛选
-  allProducts = await sanityClient.fetch(
-    `*[_type == "product" && category->value == $catSlug] | order(_createdAt desc) { ..., category->{title, value} }`,
-    { catSlug }
-  );
+  filteredProducts = catalogProducts.filter((p) => p.categorySlugs.includes(catSlug as string));
 } else {
-  // 全部分类
-  allProducts = await sanityClient.fetch(
-    `*[_type == "product"] | order(_createdAt desc) { ..., category->{title, value} }`
-  );
+  filteredProducts = catalogProducts;
 }
 
 // —————————————————————————————————————————————————————————————————————————————
 // 3. 分页计算
 // —————————————————————————————————————————————————————————————————————————————
-const totalProducts = allProducts.length;
+const totalProducts = filteredProducts.length;
 const totalPages = Math.max(1, Math.ceil(totalProducts / PAGE_SIZE));
 pageNum = Math.max(1, Math.min(pageNum, totalPages));
 
 const start = (pageNum - 1) * PAGE_SIZE;
-const pageProducts = allProducts.slice(start, start + PAGE_SIZE);
+const pageProducts = filteredProducts.slice(start, start + PAGE_SIZE);
 
-// 辅助函数：构建页码链接
-function pageUrl(n) {
+// 辅助函数：构建页码链接（统一带尾斜杠，与静态产物路径一致）
+function pageUrl(n: number) {
   if (catSlug && subCatSlug) {
-    if (n <= 1) return `/products/${catSlug}/${subCatSlug}`;
-    return `/products/${catSlug}/${subCatSlug}/${n}`;
+    if (n <= 1) return `/products/${catSlug}/${subCatSlug}/`;
+    return `/products/${catSlug}/${subCatSlug}/${n}/`;
   }
   if (catSlug) {
-    if (n <= 1) return `/products/${catSlug}`;
-    return `/products/${catSlug}/${n}`;
+    if (n <= 1) return `/products/${catSlug}/`;
+    return `/products/${catSlug}/${n}/`;
   }
-  if (n <= 1) return '/products';
-  return `/products/${n}`;
+  if (n <= 1) return '/products/';
+  return `/products/${n}/`;
 }
 
-// 当前分类对象（用于 SEO 标题）
-const currentCategory = catSlug
-  ? categories.find(c => c.value === catSlug)
-  : null;
+// —————————————————————————————————————————————————————————————————————————————
+// 3.5 页面 TDK 与核心类目 GEO 内容
+// —————————————————————————————————————————————————————————————————————————————
+const isCoreCategoryPage =
+  !!catSlug && !subCatSlug && pageNum === 1 && CORE_CATEGORY_SLUGS.includes(catSlug);
+const coreContent = isCoreCategoryPage && catSlug ? CORE_CATEGORY_CONTENT[catSlug] : null;
 
-const seoTitleParts = [];
-if (subCatSlug) {
-  seoTitleParts.push(subCatDecoded);
+let seoTitle = 'All Bag Products | OEM Bag Manufacturer | Royalbudd';
+let seoDescription = 'Browse Royalbudd OEM/ODM bags: business, school, everyday & travel backpacks, laptop briefcases, messenger bags, sports & outdoor bags and tool bags.';
+let seoKeywords = 'OEM bag manufacturer, custom backpack manufacturer, business backpack factory, bag supplier China';
+
+if (currentSubCategory && currentCategory) {
+  seoTitle = `${currentSubCategory.title} - ${currentCategory.title} | Royalbudd`;
+  seoDescription = `OEM/ODM ${currentSubCategory.title.toLowerCase()} within our ${currentCategory.title} range. Jiangmen, China R&D, 7–10 day sampling, 300-pc MOQ and dual-base production in Indonesia and Bangladesh.`;
+  seoKeywords = `${currentSubCategory.title}, ${currentCategory.title}, OEM bag manufacturer, custom bags China`;
+  if (pageNum > 1) seoTitle += ` - Page ${pageNum}`;
+} else if (currentCategory) {
+  seoTitle = currentCategory.metaTitle;
+  seoDescription = currentCategory.metaDescription;
+  seoKeywords = `${currentCategory.title}, OEM bag manufacturer, custom bags China, Jiangmen bag factory, Indonesia bag factory, Bangladesh bag factory`;
+  if (pageNum > 1) seoTitle += ` - Page ${pageNum}`;
+} else if (!catSlug && pageNum > 1) {
+  seoTitle = `All Bag Products - Page ${pageNum} | Royalbudd`;
 }
-if (currentCategory) {
-  seoTitleParts.push(currentCategory.title);
-}
-seoTitleParts.push('Royalbudd');
-const seoTitle = seoTitleParts.length > 1
-  ? seoTitleParts.join(' - ')
-  : currentCategory
-    ? `${currentCategory.title} - Royalbudd`
-    : 'Product Collection - Royalbudd';
 
 // 预计算分页按钮：哪些页码需要显示，哪些需要省略号
-const paginationButtons = [];
+const paginationButtons: { type: string; num: number | null }[] = [];
 for (let n = 1; n <= totalPages; n++) {
   const show =
     n === 1 ||
@@ -147,50 +145,40 @@ for (let n = 1; n <= totalPages; n++) {
 }
 
 // —————————————————————————————————————————————————————————————————————————————
-// 4. getStaticPaths — 构建所有静态路径
+// 4. getStaticPaths — 仅生成规范化后的静态路径（旧路径由 public/_redirects 做 301）
 // —————————————————————————————————————————————————————————————————————————————
 export async function getStaticPaths() {
   const PAGE_SIZE = 12;
-  const [allCats, allProds] = await Promise.all([
-    sanityClient.fetch(`*[_type == "category"] | order(_createdAt asc) { title, value }`),
-    sanityClient.fetch(`*[_type == "product"] | order(_createdAt desc) { ..., category->{title, value} }`),
-  ]);
+  const { products } = await getCatalog();
+  const paths: { params: { page: string | undefined } }[] = [];
 
-  const catValues = allCats.map(c => c.value);
-  const paths = [];
-
-  // 4a. 全部分类分页
-  const mainTotal = Math.ceil(allProds.length / PAGE_SIZE);
-  for (let i = 1; i <= Math.max(mainTotal, 1); i++) {
-    paths.push({
-      params: { page: i === 1 ? undefined : String(i) },
-    });
+  // 4a. 全部产品分页：/products/、/products/2/ ...
+  const mainTotal = Math.max(1, Math.ceil(products.length / PAGE_SIZE));
+  for (let i = 1; i <= mainTotal; i++) {
+    paths.push({ params: { page: i === 1 ? undefined : String(i) } });
   }
 
-  // 4b. 每个分类的分页
-  for (const catVal of catValues) {
-    const catProds = allProds.filter(p => p.category?.value === catVal);
-    const catTotal = Math.ceil(catProds.length / PAGE_SIZE);
-    for (let i = 1; i <= Math.max(catTotal, 1); i++) {
-      paths.push({
-        params: { page: i === 1 ? catVal : `${catVal}/${i}` },
-      });
+  // 4b. 规范类目 + 子分类分页
+  for (const cat of CATEGORY_DEFS) {
+    const catProducts = products.filter((p) => p.categorySlugs.includes(cat.slug));
+    if (catProducts.length > 0) {
+      const catTotal = Math.max(1, Math.ceil(catProducts.length / PAGE_SIZE));
+      for (let i = 1; i <= catTotal; i++) {
+        paths.push({
+          params: { page: i === 1 ? cat.slug : `${cat.slug}/${i}` },
+        });
+      }
     }
 
-    // 4c. ⚠️ 二级子分类分页（严格过滤 null ）
-    const subProds = allProds.filter(
-      p => p.category?.value === catVal && p.subCategory
-    );
-    // 收集该分类下所有唯一的 subCategory
-    const subSet = new Set(subProds.map(p => p.subCategory).filter(Boolean));
-    for (const subRaw of subSet) {
-      // 将 subCategory 显示名转为 URL slug
-      const subSlug = subRaw.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
-      const filtered = subProds.filter(p => p.subCategory === subRaw);
-      const subTotal = Math.ceil(filtered.length / PAGE_SIZE);
-      for (let i = 1; i <= Math.max(subTotal, 1); i++) {
+    for (const child of cat.children) {
+      const childProducts = catProducts.filter((p) => p.subCategorySlug === child.slug);
+      if (childProducts.length === 0) continue;
+      const childTotal = Math.max(1, Math.ceil(childProducts.length / PAGE_SIZE));
+      for (let i = 1; i <= childTotal; i++) {
         paths.push({
-          params: { page: i === 1 ? `${catVal}/${subSlug}` : `${catVal}/${subSlug}/${i}` },
+          params: {
+            page: i === 1 ? `${cat.slug}/${child.slug}` : `${cat.slug}/${child.slug}/${i}`,
+          },
         });
       }
     }
@@ -200,19 +188,19 @@ export async function getStaticPaths() {
 }
 ---
 
-<Layout title={seoTitle}>
+<Layout title={seoTitle} description={seoDescription} keywords={seoKeywords}>
   <main class="bg-[#0a0a0a] min-h-screen pt-32 pb-24">
     <div class="container mx-auto px-6 max-w-7xl">
 
       <!-- 顶部标题区 -->
-      <div class="max-w-3xl mb-12">
-        {subCatSlug ? (
+      <div class={`${coreContent ? 'max-w-4xl' : 'max-w-3xl'} mb-12`}>
+        {currentSubCategory ? (
           <>
             <h1 class="text-5xl font-black text-white mb-6 tracking-tighter uppercase">
-              <span class="text-[#D4AF37]">{subCatDecoded}</span>
+              <span class="text-[#D4AF37]">{currentSubCategory.title}</span>
             </h1>
             <p class="text-gray-500 text-lg leading-relaxed">
-              Browse our {subCatDecoded} collection under {currentCategory?.title || ''}.
+              Browse our {currentSubCategory.title.toLowerCase()} collection under {currentCategory?.title || ''}.
             </p>
           </>
         ) : currentCategory ? (
@@ -220,7 +208,22 @@ export async function getStaticPaths() {
             <h1 class="text-5xl font-black text-white mb-6 tracking-tighter uppercase">
               <span class="text-[#D4AF37]">{currentCategory.title}</span>
             </h1>
-            <p class="text-gray-500 text-lg leading-relaxed">Browse our {currentCategory.title.toLowerCase()} collection. Engineered for performance and durability.</p>
+            <p class="text-gray-500 text-lg leading-relaxed">{currentCategory.intro}</p>
+
+            {coreContent && (
+              <div class="mt-8 bg-[#111111] border border-[#D4AF37]/30 rounded-2xl p-6 md:p-8">
+                <span class="inline-block px-3 py-1 bg-[#D4AF37]/10 border border-[#D4AF37]/30 text-[#D4AF37] text-[10px] font-black tracking-[0.2em] uppercase rounded-full mb-4">BLUF · Buyer Summary</span>
+                <p class="text-gray-300 text-base md:text-lg leading-relaxed">{coreContent.bluf}</p>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-6">
+                  {coreContent.stats.map((stat) => (
+                    <div class="bg-[#0a0a0a] border border-gray-800 rounded-xl p-4">
+                      <span class="block text-[10px] uppercase tracking-widest text-gray-500 font-bold mb-1">{stat.label}</span>
+                      <span class="block text-[#D4AF37] font-bold text-sm leading-snug">{stat.value}</span>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            )}
           </>
         ) : (
           <>
@@ -247,17 +250,17 @@ export async function getStaticPaths() {
             <nav class="flex items-center text-gray-600 text-[11px] uppercase tracking-widest mb-8 border-b border-gray-900 pb-5 whitespace-nowrap overflow-hidden">
               <a href="/" class="hover:text-[#D4AF37]">Home</a>
               <span class="mx-3 text-gray-800">/</span>
-              <a href="/products" class="hover:text-[#D4AF37]">Products</a>
+              <a href="/products/" class="hover:text-[#D4AF37]">Products</a>
               {catSlug && (
                 <>
                   <span class="mx-3 text-gray-800">/</span>
-                  <a href={`/products/${catSlug}`} class="hover:text-[#D4AF37]">{currentCategory?.title || catSlug}</a>
+                  <a href={`/products/${catSlug}/`} class="hover:text-[#D4AF37]">{currentCategory?.title || catSlug}</a>
                 </>
               )}
-              {subCatSlug && (
+              {currentSubCategory && (
                 <>
                   <span class="mx-3 text-gray-800">/</span>
-                  <span class="text-gray-400 truncate max-w-[200px]">{subCatDecoded}</span>
+                  <span class="text-gray-400 truncate max-w-[200px]">{currentSubCategory.title}</span>
                 </>
               )}
             </nav>
@@ -283,7 +286,7 @@ export async function getStaticPaths() {
           {pageProducts.length > 0 ? (
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="product-grid">
               {pageProducts.map(item => (
-                <a href={`/products/p/${item.slug.current}`}
+                <a href={`/products/p/${item.slug}/`}
                    class="product-card group bg-[#111111] border border-gray-800 rounded-3xl overflow-hidden hover:border-[#D4AF37]/50 transition-all duration-500 block">
 
                   <div class="aspect-square p-8 flex items-center justify-center relative bg-gradient-to-b from-gray-900/40 to-transparent">
@@ -329,7 +332,7 @@ export async function getStaticPaths() {
           ) : (
             <div class="text-center py-20">
               <svg class="w-16 h-16 text-gray-800 mx-auto mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M20 13V6a2 2 0 00-2-2H6a2 2 0 00-2-2v7m16 0v5a2 2 0 01-2 2H6a2 2 0 01-2-2v-5m16 0h-2.586a1 1 0 00-.707.293l-2.414 2.414a1 1 0 01-.707.293h-3.172a1 1 0 01-.707-.293l-2.414-2.414A1 1 0 006.586 13H4"></path></svg>
-              <h3 class="text-xl font-bold text-gray-500">No products found in this {subCatDecoded ? 'sub-category' : 'category'}.</h3>
+              <h3 class="text-xl font-bold text-gray-500">No products found in this {currentSubCategory ? 'sub-category' : 'category'}.</h3>
             </div>
           )}
 
@@ -387,12 +390,14 @@ export async function getStaticPaths() {
           <!-- 分页信息（SEO 友好） -->
           {totalPages > 1 && (
             <p class="text-center text-gray-700 text-xs mt-6 tracking-wider">
-              {subCatDecoded ? `Sub-category: ${subCatDecoded}` : catSlug ? `Category: ${catSlug}` : 'All Products'} — Page {pageNum} of {totalPages} ({totalProducts} products)
+              {currentSubCategory ? `Sub-category: ${currentSubCategory.title}` : currentCategory ? `Category: ${currentCategory.title}` : 'All Products'} — Page {pageNum} of {totalPages} ({totalProducts} products)
             </p>
           )}
 
         </div>
       </div>
+
+      {coreContent && <CoreCategoryGeo content={coreContent} />}
     </div>
   </main>
 </Layout>

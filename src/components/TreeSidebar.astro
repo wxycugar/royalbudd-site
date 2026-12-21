@@ -3,8 +3,9 @@
 // 功能：双端自适应树状分类组件
 // - PC：左侧 260px 固定宽度的垂直树状列表
 // - 移动端：全屏抽屉（由页面中的内联按钮唤起）
+// 分类结构统一来自 src/data/categories.ts（全小写短横线 URL）
 
-import { sanityClient } from "sanity:client";
+import { CATEGORY_DEFS } from "../data/categories";
 
 export interface Props {
   currentCatSlug?: string | null;
@@ -13,39 +14,12 @@ export interface Props {
 
 const { currentCatSlug = null, currentSubCatSlug = null } = Astro.props;
 
-// —————————————————————————————————————————————————————————————————————————————
-// 1. 从 Sanity 获取分类和产品的 subCategory 数据
-// —————————————————————————————————————————————————————————————————————————————
-const categories = await sanityClient.fetch(
-  `*[_type == "category"] | order(_createdAt asc) { title, value }`
-);
-
-// 只抓取那些有 subCategory 的产品，用于构建树
-const subData = await sanityClient.fetch(
-  `*[_type == "product" && defined(subCategory)]{ subCategory, "catVal": category->value }`
-);
-
-// —————————————————————————————————————————————————————————————————————————————
-// 2. 构建「分类 → 子分类」树
-// —————————————————————————————————————————————————————————————————————————————
-// subMap: { categoryValue: [unique subCategory strings] }
-const subMap = {};
-for (const item of subData) {
-  if (!item.catVal || !item.subCategory) continue;               // ⚠️ 双层空值保护
-  if (!subMap[item.catVal]) subMap[item.catVal] = [];
-  // 去重
-  if (!subMap[item.catVal].includes(item.subCategory)) {
-    subMap[item.catVal].push(item.subCategory);
-  }
-}
-
-// —————————————————————————————————————————————————————————————————————————————
-// 3. Slug 化辅助函数
-// —————————————————————————————————————————————————————————————————————————————
-function slugify(str: string): string {
-  if (!str) return '';
-  return str.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
-}
+// 统一类目树：支柱类目 → 配套类目 → 次要类目
+const categories = CATEGORY_DEFS.map((cat) => ({
+  slug: cat.slug,
+  title: cat.title,
+  children: cat.children,
+}));
 ---
 
 <!-- ============ PC 侧边栏 (lg 以上) ============ -->
@@ -58,7 +32,7 @@ function slugify(str: string): string {
     <nav class="space-y-1">
       <!-- 「全部产品」入口 -->
       <a
-        href="/products"
+        href="/products/"
         class={`block px-3 py-2 rounded-lg text-sm font-bold transition-all ${
           !currentCatSlug
             ? 'bg-[#D4AF37]/10 text-[#D4AF37] border border-[#D4AF37]/30'
@@ -69,15 +43,15 @@ function slugify(str: string): string {
       </a>
 
       {categories.map((cat) => {
-        const subs = subMap[cat.value] || [];
+        const subs = cat.children;
         const hasSubCategories = subs.length > 0;
-        const isActiveCat = currentCatSlug === cat.value;
+        const isActiveCat = currentCatSlug === cat.slug;
 
         // — 没有子分类 → 普通 <a> 链接 —
         if (!hasSubCategories) {
           return (
             <a
-              href={`/products/${cat.value}`}
+              href={`/products/${cat.slug}/`}
               class={`block px-3 py-2 rounded-lg text-sm font-bold transition-all ${
                 isActiveCat
                   ? 'bg-[#D4AF37]/10 text-[#D4AF37] border border-[#D4AF37]/30'
@@ -115,7 +89,7 @@ function slugify(str: string): string {
             {/* 子分类列表 */}
             <div class="ml-3 mt-1 border-l border-gray-800 pl-3 space-y-1">
               <a
-                href={`/products/${cat.value}`}
+                href={`/products/${cat.slug}/`}
                 class={`block px-3 py-1.5 rounded-md text-xs font-semibold transition-all ${
                   isActiveCat && !currentSubCatSlug
                     ? 'text-[#D4AF37] bg-[#D4AF37]/5'
@@ -125,18 +99,17 @@ function slugify(str: string): string {
                 — All {cat.title}
               </a>
               {subs.map((sub) => {
-                const subSlug = slugify(sub);
-                const isActiveSub = currentSubCatSlug === subSlug;
+                const isActiveSub = currentSubCatSlug === sub.slug;
                 return (
                   <a
-                    href={`/products/${cat.value}/${subSlug}`}
+                    href={`/products/${cat.slug}/${sub.slug}/`}
                     class={`block px-3 py-1.5 rounded-md text-xs font-semibold transition-all ${
                       isActiveSub
                         ? 'text-[#D4AF37] bg-[#D4AF37]/5'
                         : 'text-gray-500 hover:text-gray-300 hover:bg-[#111111]'
                     }`}
                   >
-                    {sub}
+                    {sub.title}
                   </a>
                 );
               })}
@@ -179,7 +152,7 @@ function slugify(str: string): string {
   <!-- 抽屉内容（与桌面完全相同的树） -->
   <nav class="flex-1 overflow-y-auto px-6 py-6 space-y-1">
     <a
-      href="/products"
+      href="/products/"
       class={`block px-3 py-3 rounded-lg text-sm font-bold transition-all ${
         !currentCatSlug
           ? 'bg-[#D4AF37]/10 text-[#D4AF37] border border-[#D4AF37]/30'
@@ -191,14 +164,14 @@ function slugify(str: string): string {
     </a>
 
     {categories.map((cat) => {
-      const subs = subMap[cat.value] || [];
+      const subs = cat.children;
       const hasSubCategories = subs.length > 0;
-      const isActiveCat = currentCatSlug === cat.value;
+      const isActiveCat = currentCatSlug === cat.slug;
 
       if (!hasSubCategories) {
         return (
           <a
-            href={`/products/${cat.value}`}
+            href={`/products/${cat.slug}/`}
             class={`block px-3 py-3 rounded-lg text-sm font-bold transition-all ${
               isActiveCat
                 ? 'bg-[#D4AF37]/10 text-[#D4AF37] border border-[#D4AF37]/30'
@@ -230,7 +203,7 @@ function slugify(str: string): string {
           </summary>
           <div class="ml-4 mt-1 border-l border-gray-800 pl-3 space-y-1">
             <a
-              href={`/products/${cat.value}`}
+              href={`/products/${cat.slug}/`}
               class={`block px-3 py-2 rounded-md text-xs font-semibold transition-all ${
                 isActiveCat && !currentSubCatSlug
                   ? 'text-[#D4AF37] bg-[#D4AF37]/5'
@@ -241,11 +214,10 @@ function slugify(str: string): string {
               — All {cat.title}
             </a>
             {subs.map((sub) => {
-              const subSlug = slugify(sub);
-              const isActiveSub = currentSubCatSlug === subSlug;
+              const isActiveSub = currentSubCatSlug === sub.slug;
               return (
                 <a
-                  href={`/products/${cat.value}/${subSlug}`}
+                  href={`/products/${cat.slug}/${sub.slug}/`}
                   class={`block px-3 py-2 rounded-md text-xs font-semibold transition-all ${
                     isActiveSub
                       ? 'text-[#D4AF37] bg-[#D4AF37]/5'
@@ -253,7 +225,7 @@ function slugify(str: string): string {
                   }`}
                   onclick="document.getElementById('categoryDrawer').close()"
                 >
-                  {sub}
+                  {sub.title}
                 </a>
               );
             })}
