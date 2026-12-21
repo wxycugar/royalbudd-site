@@ -1,0 +1,31 @@
+// 德语颜色名称映射（仅用于展示层，不修改 Sanity 原始颜色名）
+export const DE_COLOR_NAMES: Record<string, string> = {
+  Black: 'Schwarz',
+  Grey: 'Grau',
+  Gray: 'Grau',
+  'Navy Blue': 'Marineblau',
+  Pink: 'Rosa',
+  'Off-White': 'Off-White',
+  Khaki: 'Khaki',
+  'Olive Green': 'Olivgrün',
+  Beige: 'Beige',
+  'Dusty Pink': 'Altrosa',
+  'Vintage Tan': 'Vintage Cognac',
+  'Dark Brown': 'Dunkelbraun',
+  Espresso: 'Espresso',
+  Caramel: 'Karamell',
+  'Charcoal Grey': 'Anthrazitgrau',
+  Teal: 'Petrol',
+  Blue: 'Blau',
+  White: 'Weiß',
+  Red: 'Rot',
+  Green: 'Grün',
+  Brown: 'Braun',
+  Yellow: 'Gelb',
+  Orange: 'Orange',
+  Purple: 'Violett',
+  Silver: 'Silber',
+  Gold: 'Gold',
+};
+
+export default DE_COLOR_NAMES;

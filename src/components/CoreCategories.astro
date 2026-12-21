@@ -1,27 +1,31 @@
 ---
 // 文件：src/components/CoreCategories.astro
-// 首页核心类目展示：聚焦三大核心支柱（Business / School / Everyday & Travel），
-// 商务公文包与邮差包作为配套延伸，工具包等非核心杂项仅作弱化文字入口
 import imageUrlBuilder from "@sanity/image-url";
 import { sanityClient } from "sanity:client";
-import { getCategoriesByGroup } from "../data/categories";
+import type { Locale } from '../i18n/config';
+import { localePath } from '../i18n/config';
+import { getCategoriesByGroupLocalized, getLocalizedPilotProducts, getUi } from '../i18n';
 import { getCatalog } from "../lib/catalog";
 
+interface Props {
+  locale?: Locale;
+}
+const { locale = 'en' } = Astro.props;
+const t = getUi(locale).home.categories;
 const builder = imageUrlBuilder(sanityClient);
 
-const coreCategories = getCategoriesByGroup('core');
-const supportingCategories = getCategoriesByGroup('supporting');
-const secondaryCategories = getCategoriesByGroup('secondary');
+const coreCategories = getCategoriesByGroupLocalized(locale, 'core');
+const supportingCategories = getCategoriesByGroupLocalized(locale, 'supporting');
+const secondaryCategories = getCategoriesByGroupLocalized(locale, 'secondary');
 
 let products: any[] = [];
 try {
   const catalog = await getCatalog();
-  products = catalog.products;
+  products = locale === 'de' ? getLocalizedPilotProducts(catalog.products, 'de') : catalog.products;
 } catch (error) {
   console.error("无法连接到 Sanity 获取数据:", error);
 }
 
-// 每个核心支柱取第一个带主图的产品作为卡片视觉，避免沿用旧 Sanity 分类链接与图文错位
 const pillars = coreCategories.map((cat) => {
   const catProducts = products.filter((p) => p.categorySlugs.includes(cat.slug));
   const representative = catProducts.find((p) => p.mainImage);
@@ -31,20 +35,24 @@ const pillars = coreCategories.map((cat) => {
     description: cat.cardDescription,
     tag: cat.cardTag,
     image: representative?.mainImage || null,
-    href: `/products/${cat.slug}/`,
+    href: localePath(locale, `/products/${cat.slug}/`),
     count: catProducts.length,
   };
 });
 
-const supportingLinks = supportingCategories.map((cat) => ({
-  title: cat.title,
-  href: `/products/${cat.slug}/`,
-}));
+const supportingLinks = locale === 'en'
+  ? supportingCategories.map((cat) => ({
+      title: cat.title,
+      href: localePath(locale, `/products/${cat.slug}/`),
+    }))
+  : [];
 
-const secondaryLinks = secondaryCategories.map((cat) => ({
-  title: cat.title,
-  href: `/products/${cat.slug}/`,
-}));
+const secondaryLinks = locale === 'en'
+  ? secondaryCategories.map((cat) => ({
+      title: cat.title,
+      href: localePath(locale, `/products/${cat.slug}/`),
+    }))
+  : [];
 ---
 
 <section class="py-24 bg-[#111111]" id="categories">
@@ -52,13 +60,13 @@ const secondaryLinks = secondaryCategories.map((cat) => ({
 
     <div class="flex flex-col md:flex-row justify-between items-end mb-12">
       <div class="max-w-2xl">
-        <h2 class="text-[#D4AF37] font-bold tracking-wider text-sm mb-4 uppercase">Core Manufacturing Capabilities</h2>
+        <h2 class="text-[#D4AF37] font-bold tracking-wider text-sm mb-4 uppercase">{t.eyebrow}</h2>
         <h3 class="text-3xl md:text-5xl font-bold text-white leading-tight">
-          Engineered for Every Demand.
+          {t.title}
         </h3>
       </div>
-      <a href="/products/" class="mt-6 md:mt-0 text-[#D4AF37] hover:text-white font-semibold flex items-center transition-colors group">
-        View Full Catalog
+      <a href={localePath(locale, '/products/')} class="mt-6 md:mt-0 text-[#D4AF37] hover:text-white font-semibold flex items-center transition-colors group">
+        {t.viewCatalog}
         <svg class="w-5 h-5 ml-2 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
       </a>
     </div>
@@ -97,32 +105,38 @@ const secondaryLinks = secondaryCategories.map((cat) => ({
 
               <div class="border-l-2 border-[#D4AF37] pl-3">
                 <h4 class="text-xl font-bold text-white mb-1">{cat.title}</h4>
-                <p class="text-gray-400 text-xs">{cat.subtitle} · {cat.count} styles</p>
+                <p class="text-gray-400 text-xs">{cat.subtitle} · {cat.count} {locale === 'de' ? (cat.count === 1 ? 'Modell' : 'Modelle') : t.stylesLabel}</p>
               </div>
             </div>
           </a>
         ))
       ) : (
         <div class="col-span-3 text-center text-gray-500 py-10">
-           Loading categories from CMS or no data available...
+           {t.empty}
         </div>
       )}
     </div>
 
-    <div class="mt-10 flex flex-col gap-3 text-sm">
-      <div class="flex flex-wrap items-center gap-x-5 gap-y-2">
-        <span class="text-[10px] font-black text-gray-600 uppercase tracking-[0.2em]">Supporting Categories</span>
-        {supportingLinks.map((cat) => (
-          <a href={cat.href} class="text-gray-300 hover:text-[#D4AF37] font-semibold transition-colors">{cat.title}</a>
-        ))}
+    {(supportingLinks.length > 0 || secondaryLinks.length > 0) && (
+      <div class="mt-10 flex flex-col gap-3 text-sm">
+        {supportingLinks.length > 0 && (
+          <div class="flex flex-wrap items-center gap-x-5 gap-y-2">
+            <span class="text-[10px] font-black text-gray-600 uppercase tracking-[0.2em]">{t.supportingLabel}</span>
+            {supportingLinks.map((cat) => (
+              <a href={cat.href} class="text-gray-300 hover:text-[#D4AF37] font-semibold transition-colors">{cat.title}</a>
+            ))}
+          </div>
+        )}
+        {secondaryLinks.length > 0 && (
+          <div class="flex flex-wrap items-center gap-x-5 gap-y-2">
+            <span class="text-[10px] font-black text-gray-600 uppercase tracking-[0.2em]">{t.specialtyLabel}</span>
+            {secondaryLinks.map((cat) => (
+              <a href={cat.href} class="text-gray-500 hover:text-[#D4AF37] transition-colors">{cat.title}</a>
+            ))}
+          </div>
+        )}
       </div>
-      <div class="flex flex-wrap items-center gap-x-5 gap-y-2">
-        <span class="text-[10px] font-black text-gray-600 uppercase tracking-[0.2em]">Specialty</span>
-        {secondaryLinks.map((cat) => (
-          <a href={cat.href} class="text-gray-500 hover:text-[#D4AF37] transition-colors">{cat.title}</a>
-        ))}
-      </div>
-    </div>
+    )}
 
   </div>
 </section>

@@ -1,45 +1,43 @@
 ---
 // 文件：src/components/TreeSidebar.astro
-// 功能：双端自适应树状分类组件
-// - PC：左侧 260px 固定宽度的垂直树状列表
-// - 移动端：全屏抽屉（由页面中的内联按钮唤起）
-// 分类结构统一来自 src/data/categories.ts（全小写短横线 URL）
-
-import { CATEGORY_DEFS } from "../data/categories";
+import type { Locale } from '../i18n/config';
+import { localePath } from '../i18n/config';
+import { getCategoryDefs, getUi, formatMessage } from '../i18n';
 
 export interface Props {
   currentCatSlug?: string | null;
   currentSubCatSlug?: string | null;
+  locale?: Locale;
 }
 
-const { currentCatSlug = null, currentSubCatSlug = null } = Astro.props;
-
-// 统一类目树：支柱类目 → 配套类目 → 次要类目
-const categories = CATEGORY_DEFS.map((cat) => ({
+const { currentCatSlug = null, currentSubCatSlug = null, locale = 'en' } = Astro.props;
+const t = getUi(locale).listing;
+const categories = getCategoryDefs(locale).map((cat) => ({
   slug: cat.slug,
   title: cat.title,
   children: cat.children,
 }));
+const allProductsHref = localePath(locale, '/products/');
 ---
 
 <!-- ============ PC 侧边栏 (lg 以上) ============ -->
 <aside class="hidden lg:block w-[260px] flex-shrink-0">
   <div class="sticky top-32">
     <h3 class="text-[10px] font-black text-gray-500 uppercase tracking-[0.2em] mb-6">
-      🗂 Categories
+      {t.categoriesTitle}
     </h3>
 
     <nav class="space-y-1">
       <!-- 「全部产品」入口 -->
       <a
-        href="/products/"
+        href={allProductsHref}
         class={`block px-3 py-2 rounded-lg text-sm font-bold transition-all ${
           !currentCatSlug
             ? 'bg-[#D4AF37]/10 text-[#D4AF37] border border-[#D4AF37]/30'
             : 'text-gray-400 hover:text-white hover:bg-[#111111] border border-transparent'
         }`}
       >
-        All Products
+        {t.allProductsLabel}
       </a>
 
       {categories.map((cat) => {
@@ -47,11 +45,10 @@ const categories = CATEGORY_DEFS.map((cat) => ({
         const hasSubCategories = subs.length > 0;
         const isActiveCat = currentCatSlug === cat.slug;
 
-        // — 没有子分类 → 普通 <a> 链接 —
         if (!hasSubCategories) {
           return (
             <a
-              href={`/products/${cat.slug}/`}
+              href={localePath(locale, `/products/${cat.slug}/`)}
               class={`block px-3 py-2 rounded-lg text-sm font-bold transition-all ${
                 isActiveCat
                   ? 'bg-[#D4AF37]/10 text-[#D4AF37] border border-[#D4AF37]/30'
@@ -63,8 +60,6 @@ const categories = CATEGORY_DEFS.map((cat) => ({
           );
         }
 
-        // — 有子分类 → <details> 可折叠节点 —
-        // 如果当前分类被选中, 默认展开
         return (
           <details class="group" open={isActiveCat}>
             <summary
@@ -75,7 +70,6 @@ const categories = CATEGORY_DEFS.map((cat) => ({
               }`}
             >
               <span>{cat.title}</span>
-              {/* 折叠箭头 — 仅在存在子分类时显示 */}
               {hasSubCategories && (
                 <svg
                   class="w-3.5 h-3.5 transition-transform duration-200 group-open:rotate-90 text-gray-600"
@@ -86,23 +80,22 @@ const categories = CATEGORY_DEFS.map((cat) => ({
               )}
             </summary>
 
-            {/* 子分类列表 */}
             <div class="ml-3 mt-1 border-l border-gray-800 pl-3 space-y-1">
               <a
-                href={`/products/${cat.slug}/`}
+                href={localePath(locale, `/products/${cat.slug}/`)}
                 class={`block px-3 py-1.5 rounded-md text-xs font-semibold transition-all ${
                   isActiveCat && !currentSubCatSlug
                     ? 'text-[#D4AF37] bg-[#D4AF37]/5'
                     : 'text-gray-500 hover:text-gray-300 hover:bg-[#111111]'
                 }`}
               >
-                — All {cat.title}
+                {formatMessage(t.allCategoryPrefix, { category: cat.title })}
               </a>
               {subs.map((sub) => {
                 const isActiveSub = currentSubCatSlug === sub.slug;
                 return (
                   <a
-                    href={`/products/${cat.slug}/${sub.slug}/`}
+                    href={localePath(locale, `/products/${cat.slug}/${sub.slug}/`)}
                     class={`block px-3 py-1.5 rounded-md text-xs font-semibold transition-all ${
                       isActiveSub
                         ? 'text-[#D4AF37] bg-[#D4AF37]/5'
@@ -121,9 +114,7 @@ const categories = CATEGORY_DEFS.map((cat) => ({
   </div>
 </aside>
 
-<!-- ============ 移动端按钮已被移到 [...page].astro 产品网格上方 ============ -->
-
-<!-- ============ 移动端：全屏抽屉 dialog（z-[60] 确保高于底部 StickyCTA 的 z-50） ============ -->
+<!-- ============ 移动端：全屏抽屉 dialog ============ -->
 <dialog
   id="categoryDrawer"
   class="fixed inset-0 z-[60] m-0 h-full w-full max-w-full max-h-full
@@ -133,15 +124,15 @@ const categories = CATEGORY_DEFS.map((cat) => ({
          translate-x-[-100%] open:translate-x-0"
   onclick="if (event.target === this) this.close()"
 >
-  <!-- 抽屉头部 -->
   <div class="flex items-center justify-between px-6 pt-6 pb-4 border-b border-gray-900">
     <h3 class="text-sm font-black text-white uppercase tracking-[0.2em]">
-      🗂 Categories
+      {t.categoriesTitle}
     </h3>
     <button
       class="w-10 h-10 flex items-center justify-center rounded-full bg-gray-900 text-gray-400 hover:text-white transition-colors"
       onclick="document.getElementById('categoryDrawer').close()"
-      aria-label="Close categories"
+      aria-label={t.closeCategories}
+      type="button"
     >
       <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
@@ -149,10 +140,9 @@ const categories = CATEGORY_DEFS.map((cat) => ({
     </button>
   </div>
 
-  <!-- 抽屉内容（与桌面完全相同的树） -->
   <nav class="flex-1 overflow-y-auto px-6 py-6 space-y-1">
     <a
-      href="/products/"
+      href={allProductsHref}
       class={`block px-3 py-3 rounded-lg text-sm font-bold transition-all ${
         !currentCatSlug
           ? 'bg-[#D4AF37]/10 text-[#D4AF37] border border-[#D4AF37]/30'
@@ -160,7 +150,7 @@ const categories = CATEGORY_DEFS.map((cat) => ({
       }`}
       onclick="document.getElementById('categoryDrawer').close()"
     >
-      All Products
+      {t.allProductsLabel}
     </a>
 
     {categories.map((cat) => {
@@ -171,7 +161,7 @@ const categories = CATEGORY_DEFS.map((cat) => ({
       if (!hasSubCategories) {
         return (
           <a
-            href={`/products/${cat.slug}/`}
+            href={localePath(locale, `/products/${cat.slug}/`)}
             class={`block px-3 py-3 rounded-lg text-sm font-bold transition-all ${
               isActiveCat
                 ? 'bg-[#D4AF37]/10 text-[#D4AF37] border border-[#D4AF37]/30'
@@ -203,7 +193,7 @@ const categories = CATEGORY_DEFS.map((cat) => ({
           </summary>
           <div class="ml-4 mt-1 border-l border-gray-800 pl-3 space-y-1">
             <a
-              href={`/products/${cat.slug}/`}
+              href={localePath(locale, `/products/${cat.slug}/`)}
               class={`block px-3 py-2 rounded-md text-xs font-semibold transition-all ${
                 isActiveCat && !currentSubCatSlug
                   ? 'text-[#D4AF37] bg-[#D4AF37]/5'
@@ -211,13 +201,13 @@ const categories = CATEGORY_DEFS.map((cat) => ({
               }`}
               onclick="document.getElementById('categoryDrawer').close()"
             >
-              — All {cat.title}
+              {formatMessage(t.allCategoryPrefix, { category: cat.title })}
             </a>
             {subs.map((sub) => {
               const isActiveSub = currentSubCatSlug === sub.slug;
               return (
                 <a
-                  href={`/products/${cat.slug}/${sub.slug}/`}
+                  href={localePath(locale, `/products/${cat.slug}/${sub.slug}/`)}
                   class={`block px-3 py-2 rounded-md text-xs font-semibold transition-all ${
                     isActiveSub
                       ? 'text-[#D4AF37] bg-[#D4AF37]/5'
@@ -236,7 +226,6 @@ const categories = CATEGORY_DEFS.map((cat) => ({
   </nav>
 </dialog>
 
-<!-- ============ 抽屉 CSS：slide-in 动画 ============ -->
 <style is:global>
   #categoryDrawer {
     transition: transform 0.3s ease-out;
@@ -245,18 +234,15 @@ const categories = CATEGORY_DEFS.map((cat) => ({
   #categoryDrawer[open] {
     transform: translateX(0);
   }
-  /* 移除 dialog 原生 backdrop */
   #categoryDrawer::backdrop {
     background: rgba(0, 0, 0, 0.6);
     backdrop-filter: blur(4px);
   }
-  /* 移除 <details> 默认三角箭头 */
   #categoryDrawer summary::marker,
   #categoryDrawer summary::-webkit-details-marker {
     display: none;
     content: '';
   }
-  /* 移除 PC 侧边栏 details 默认三角箭头 */
   .category-sidebar summary::marker,
   .category-sidebar summary::-webkit-details-marker {
     display: none;

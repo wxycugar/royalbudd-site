@@ -6,30 +6,39 @@ import '../styles/global.css';
 
 // 2. 引入各个核心组件
 import Header from '../components/Header.astro';
-import Footer from '../components/Footer.astro'; // <--- 臣帮您把丢失的页脚找回来了
+import Footer from '../components/Footer.astro';
 import StickyCTA from '../components/StickyCTA.astro';
 import QuoteModal from '../components/QuoteModal.astro';
+import { getLocaleFromPath, type Locale } from '../i18n/config';
+import { getHreflangLinks } from '../i18n/routing';
+import { getUi } from '../i18n';
 
-// ✨ 新增：定义 Layout 能够接收的 SEO 属性 (用问号代表可选，页面不传也不会报错)
 interface Props {
   title?: string;
   description?: string;
   keywords?: string;
+  locale?: Locale;
 }
 
-// ✨ 新增：接收从各个页面传过来的数据，并设置极其专业的“保底默认值”
 const {
   title = "Royalbudd | Global Bag Manufacturer & OEM Backpack Factory",
   description = "Defining Bag Aesthetics through 20 Years of Global Craftsmanship. We empower global brands with agile supply chains and scalable bases in Indonesia, Bangladesh and China.",
-  keywords = "bag manufacturer, custom bags, OEM backpack factory, Indonesia bag supplier, Bangladesh duty free bags"
+  keywords = "bag manufacturer, custom bags, OEM backpack factory, Indonesia bag supplier, Bangladesh duty free bags",
+  locale: localeProp
 } = Astro.props;
 
+const pathname = Astro.url.pathname;
+const locale: Locale = localeProp || getLocaleFromPath(pathname);
+
 // 规范 canonical（始终使用生产域名 + 当前静态路径）
-const canonicalURL = Astro.site ? new URL(Astro.url.pathname, Astro.site).href : Astro.url.href;
+const canonicalURL = Astro.site ? new URL(pathname, Astro.site).href : Astro.url.href;
+const siteOrigin = Astro.site ? Astro.site.toString() : 'https://www.royalbudd.com';
+const hreflangLinks = getHreflangLinks(pathname, siteOrigin);
+const ui = getUi(locale);
 ---
 
 <!doctype html>
-<html lang="en" class="scroll-smooth">
+<html lang={locale} class="scroll-smooth">
     <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width" />
@@ -37,6 +46,9 @@ const canonicalURL = Astro.site ? new URL(Astro.url.pathname, Astro.site).href :
         <link rel="icon" href="/favicon.ico" />
         <meta name="generator" content={Astro.generator} />
         <link rel="canonical" href={canonicalURL} />
+        {hreflangLinks.map((link) => (
+            <link rel="alternate" hreflang={link.hreflang} href={link.href} />
+        ))}
 
         <title>{title}</title>
         <meta name="description" content={description} />
@@ -47,6 +59,7 @@ const canonicalURL = Astro.site ? new URL(Astro.url.pathname, Astro.site).href :
         <meta property="og:description" content={description} />
         <meta property="og:url" content={canonicalURL} />
         <meta property="og:site_name" content="Royalbudd" />
+        <meta property="og:locale" content={locale === 'de' ? 'de_DE' : 'en_US'} />
         <script async src="https://www.googletagmanager.com/gtag/js?id=G-7Z47XLY3S6"></script>
         <script is:inline>
         window.dataLayer = window.dataLayer || [];
@@ -56,21 +69,21 @@ const canonicalURL = Astro.site ? new URL(Astro.url.pathname, Astro.site).href :
         gtag('config', 'G-7Z47XLY3S6');
         </script>
     </head>
-    
+
     <body class="bg-[#0a0a0a] pt-20 flex flex-col min-h-screen text-white">
-        
-        <Header />
-        
+
+        <Header locale={locale} />
+
         <main class="flex-grow">
             <slot />
         </main>
-        
-        <Footer />
-        
-        <StickyCTA />
 
-        <QuoteModal />
-        
+        <Footer locale={locale} />
+
+        <StickyCTA locale={locale} />
+
+        <QuoteModal locale={locale} />
+
     </body>
 </html>
 
@@ -79,5 +92,10 @@ const canonicalURL = Astro.site ? new URL(Astro.url.pathname, Astro.site).href :
         margin: 0;
         width: 100%;
         height: 100%;
+    }
+    /* 仅德语页面启用自动断词，缓解德语复合长词溢出；英文页面保持原样 */
+    html[lang="de"] {
+        -webkit-hyphens: auto;
+        hyphens: auto;
     }
 </style>

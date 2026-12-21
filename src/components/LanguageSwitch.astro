@@ -1,0 +1,40 @@
+---
+import type { Locale } from '../i18n/config';
+import { getLocaleSwitch } from '../i18n/routing';
+import { getUi } from '../i18n';
+
+interface Props {
+  locale?: Locale;
+  compact?: boolean;
+}
+
+const { locale = 'en', compact = false } = Astro.props;
+const t = getUi(locale).languageSwitcher;
+const switchState = getLocaleSwitch(Astro.url.pathname, locale);
+const sizeClass = compact ? 'text-[10px]' : 'text-[11px]';
+---
+
+<div
+  class={`language-switch inline-flex items-center gap-1.5 ${sizeClass} font-bold uppercase tracking-wider whitespace-nowrap`}
+  aria-label={t.label}
+>
+  {switchState.en.active ? (
+    <span aria-current="page" class="px-1.5 py-1 rounded text-white bg-white/5">{t.en}</span>
+  ) : switchState.en.disabled ? (
+    <span class="px-1.5 py-1 rounded text-gray-600 cursor-not-allowed" aria-disabled="true">{t.en}</span>
+  ) : (
+    <a href={switchState.en.href || '/'} hreflang="en" class="px-1.5 py-1 rounded text-gray-400 hover:text-[#D4AF37] transition-colors">{t.en}</a>
+  )}
+  <span class="text-gray-700" aria-hidden="true">|</span>
+  {switchState.de.active ? (
+    <span aria-current="page" class="px-1.5 py-1 rounded text-white bg-white/5">{t.de}</span>
+  ) : switchState.de.disabled || !switchState.de.href ? (
+    <span
+      class="px-1.5 py-1 rounded text-gray-600 cursor-not-allowed"
+      aria-disabled="true"
+      title={t.unavailableTitle}
+    >{t.de}</span>
+  ) : (
+    <a href={switchState.de.href} hreflang="de" class="px-1.5 py-1 rounded text-gray-400 hover:text-[#D4AF37] transition-colors">{t.de}</a>
+  )}
+</div>
