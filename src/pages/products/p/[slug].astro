@@ -28,6 +28,29 @@ if (!product) return Astro.redirect('/404');
 
 const galleryImages = product.gallery ? [product.mainImage, ...product.gallery] : [product.mainImage];
 
+function imageKey(image: any) {
+  return String(image?.asset?._ref || image?.asset?._id || '').trim();
+}
+const mainImageSrc = urlFor(product.mainImage).width(1200).url();
+const mainImageKey = imageKey(product.mainImage);
+const galleryItems = galleryImages.map((img: any) => ({
+  fullSrc: urlFor(img).width(1200).url(),
+  thumbSrc: urlFor(img).width(200).url(),
+  imageKey: imageKey(img),
+}));
+const colorItems = (Array.isArray(product.colors) ? product.colors : []).map((color: any) => ({
+  name: color?.name || color?.hex || 'Color',
+  hex: color?.hex || '#000000',
+  imageSrc: color?.image ? urlFor(color.image).width(1200).url() : '',
+  imageKey: color?.image ? imageKey(color.image) : '',
+}));
+// 初始态一致性：仅当颜色圆点绑定的图片与默认主图一致时，才给该圆点加默认选中环
+const initialActiveColorIndex = colorItems.findIndex(
+  (item: any) =>
+    Boolean(item.imageSrc) &&
+    (item.imageKey && mainImageKey ? item.imageKey === mainImageKey : item.imageSrc === mainImageSrc)
+);
+
 // ✨ 核心 SEO 提取与保底逻辑
 const seo = product.seo || {};
 const pageTitle = seo.metaTitle || `${product.title} - Royalbudd`;
@@ -232,17 +255,19 @@ const badgeLabel = stripBadgeIcon(product.tag3, 'BLANK LABEL');
 
               <img
                 id="mainImage"
-                src={urlFor(product.mainImage).width(1200).url()}
+                src={mainImageSrc}
+                data-image-key={mainImageKey}
                 alt={product.title}
                 class="relative z-10 w-full h-full object-contain drop-shadow-[0_20px_50px_rgba(0,0,0,0.6)] transition-all duration-300"
               />
             </div>
 
             <div class="grid grid-cols-4 gap-4" id="galleryThumbs">
-              {galleryImages.map((img, index) => (
+              {galleryItems.map((item, index) => (
                 <div class={`gallery-thumb ${index === 0 ? 'active' : ''} bg-[#111111] border border-gray-800 rounded-xl p-2 cursor-pointer aspect-square flex items-center justify-center transition-all`}
-                     data-full-src={urlFor(img).width(1200).url()}>
-                  <img src={urlFor(img).width(200).url()} alt="Thumb" class="object-contain w-full h-full pointer-events-none"/>
+                     data-full-src={item.fullSrc}
+                     data-image-key={item.imageKey}>
+                  <img src={item.thumbSrc} alt="Thumb" class="object-contain w-full h-full pointer-events-none"/>
                 </div>
               ))}
             </div>
@@ -265,18 +290,29 @@ const badgeLabel = stripBadgeIcon(product.tag3, 'BLANK LABEL');
             )}
           </div>
 
-          {product.colors && product.colors.length > 0 && (
+          {colorItems.length > 0 && (
             <div class="mb-10">
               <h3 class="text-gray-500 text-xs font-bold uppercase tracking-widest mb-4">Colors</h3>
               <div class="flex gap-3">
-                {product.colors.map((color, index) => (
-                  <button
-                    class={`color-swatch w-8 h-8 rounded-full border border-gray-700 ring-2 ring-offset-2 ring-offset-[#0a0a0a] transition-all cursor-pointer ${index === 0 ? 'ring-gray-400' : 'ring-transparent hover:ring-gray-600'}`}
-                    style={`background-color: ${color.hex}`}
-                    title={color.name}
-                    data-color-src={color.image ? urlFor(color.image).width(1200).url() : ''}
-                  ></button>
-                ))}
+                {colorItems.map((item, index) => {
+                  const hasImage = Boolean(item.imageSrc);
+                  const isInitiallyActive = index === initialActiveColorIndex;
+                  return (
+                    <button
+                      type="button"
+                      class={`color-swatch w-8 h-8 rounded-full border border-gray-700 ring-2 ring-offset-2 ring-offset-[#0a0a0a] transition-all ${hasImage ? 'cursor-pointer' : 'opacity-50 cursor-not-allowed'} ${isInitiallyActive ? 'ring-gray-400' : 'ring-transparent'} ${hasImage && !isInitiallyActive ? 'hover:ring-gray-600' : ''}`}
+                      style={`background-color: ${item.hex}`}
+                      title={hasImage ? item.name : `${item.name} — image not available`}
+                      aria-label={hasImage ? `View ${item.name} color` : `${item.name} color image not available`}
+                      aria-pressed={isInitiallyActive ? 'true' : 'false'}
+                      aria-disabled={hasImage ? 'false' : 'true'}
+                      data-has-image={hasImage ? 'true' : 'false'}
+                      data-color-name={item.name}
+                      data-color-src={item.imageSrc}
+                      data-image-key={item.imageKey}
+                    ></button>
+                  );
+                })}
               </div>
             </div>
           )}
@@ -530,38 +566,79 @@ const badgeLabel = stripBadgeIcon(product.tag3, 'BLANK LABEL');
   <script is:inline>
     document.addEventListener('DOMContentLoaded', () => {
         const mainImage = document.getElementById('mainImage');
-        const thumbs = document.querySelectorAll('#galleryThumbs .gallery-thumb');
-        const colorSwatches = document.querySelectorAll('.color-swatch');
+        if (!mainImage) return;
+        const thumbs = Array.from(document.querySelectorAll('#galleryThumbs .gallery-thumb'));
+        const colorSwatches = Array.from(document.querySelectorAll('.color-swatch'));
+        const THUMB_ACTIVE_CLASSES = ['active', 'border-gray-500', 'ring-2', 'ring-[#D4AF37]'];
 
-        // 缩略图点击事件
-        thumbs.forEach(thumb => {
-            thumb.addEventListener('click', function() {
+        const getImageKey = (el) => (el && el.dataset && el.dataset.imageKey) || '';
+        const getImageSrc = (el) => {
+            if (!el || !el.dataset) return '';
+            return el.dataset.fullSrc || el.dataset.colorSrc || '';
+        };
+        const sameImage = (a, b) => {
+            const aKey = getImageKey(a);
+            const bKey = getImageKey(b);
+            if (aKey && bKey) return aKey === bKey;
+            const aSrc = getImageSrc(a);
+            const bSrc = getImageSrc(b);
+            return Boolean(aSrc && bSrc && aSrc === bSrc);
+        };
+
+        const setMainImage = (src, imageKey) => {
+            if (!src) return;
+            mainImage.src = src;
+            if (imageKey) mainImage.dataset.imageKey = imageKey;
+            else delete mainImage.dataset.imageKey;
+        };
+
+        const clearThumbActive = () => {
+            thumbs.forEach((t) => t.classList.remove(...THUMB_ACTIVE_CLASSES));
+        };
+        const activateThumb = (thumb) => {
+            thumb.classList.add(...THUMB_ACTIVE_CLASSES);
+        };
+
+        const setSwatchActive = (activeSwatch) => {
+            colorSwatches.forEach((c) => {
+                const isActive = c === activeSwatch;
+                const hasImage = c.dataset.hasImage === 'true';
+                c.classList.toggle('ring-gray-400', isActive);
+                c.classList.toggle('ring-transparent', !isActive);
+                c.classList.toggle('hover:ring-gray-600', hasImage && !isActive);
+                c.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+            });
+        };
+
+        // 缩略图点击：切换主图，并反向高亮对应相同图片的颜色圆点（无匹配则清除圆点高亮）
+        thumbs.forEach((thumb) => {
+            thumb.addEventListener('click', function () {
                 const newSrc = this.getAttribute('data-full-src');
-                if(newSrc) mainImage.src = newSrc;
+                if (!newSrc) return;
+                setMainImage(newSrc, getImageKey(this));
+                clearThumbActive();
+                activateThumb(this);
 
-                // 激活当前小图样式
-                thumbs.forEach(t => t.classList.remove('active', 'border-gray-500', 'ring-2', 'ring-[#D4AF37]'));
-                this.classList.add('active', 'border-gray-500', 'ring-2', 'ring-[#D4AF37]');
-
-                // 清除颜色的激活状态
-                colorSwatches.forEach(c => c.classList.remove('ring-gray-400'));
+                const matchedSwatch = colorSwatches.find(
+                    (c) => c.dataset.hasImage === 'true' && sameImage(c, this)
+                );
+                setSwatchActive(matchedSwatch || null);
             });
         });
 
-        // 颜色按钮点击事件
-        colorSwatches.forEach(swatch => {
-            swatch.addEventListener('click', function() {
+        // 颜色圆点点击：仅绑定了图片的圆点可切换主图，并同步高亮对应缩略图
+        colorSwatches.forEach((swatch) => {
+            swatch.addEventListener('click', function () {
+                const hasImage = this.dataset.hasImage === 'true';
                 const colorSrc = this.getAttribute('data-color-src');
-                if(colorSrc) {
-                    mainImage.src = colorSrc;
-                }
+                if (!hasImage || !colorSrc) return;
 
-                // 激活当前颜色样式
-                colorSwatches.forEach(c => c.classList.remove('ring-gray-400'));
-                this.classList.add('ring-gray-400');
-
-                // 清除缩略图的激活状态
-                thumbs.forEach(t => t.classList.remove('active', 'border-gray-500', 'ring-2', 'ring-[#D4AF37]'));
+                setMainImage(colorSrc, getImageKey(this));
+                setSwatchActive(this);
+                clearThumbActive();
+                thumbs.forEach((thumb) => {
+                    if (sameImage(thumb, this)) activateThumb(thumb);
+                });
             });
         });
     });

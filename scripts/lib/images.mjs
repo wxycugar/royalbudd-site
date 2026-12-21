@@ -246,12 +246,17 @@ export async function collectProductImages(productDir, meta = {}) {
   }
   if (files.length === 0) return { records: [], warnings: [] };
 
+  const warnings = [];
   const findFile = (ref) => {
     if (!ref) return null;
-    const target = path.resolve(productDir, String(ref));
+    const refText = String(ref).trim();
+    const target = path.resolve(productDir, refText);
     if (files.includes(target)) return target;
-    const base = path.basename(String(ref)).toLowerCase();
-    return files.find((f) => path.basename(f).toLowerCase() === base) || null;
+    const base = path.basename(refText).toLowerCase();
+    const exact = files.find((f) => path.basename(f).toLowerCase() === base);
+    if (exact) return exact;
+    const loose = files.filter((f) => matchesImageRef(f, refText));
+    return loose.length > 0 ? loose[0] : null;
   };
 
   const assignments = new Map(); // filePath -> { role, colorName? }
@@ -292,17 +297,38 @@ export async function collectProductImages(productDir, meta = {}) {
         if (key === 'gallery' || key === 'detail' || key === 'detailImages' || key === 'colors') {
           if (key === 'colors' && val && !Array.isArray(val) && typeof val === 'object') {
             for (const [colorName, fileRef] of Object.entries(val)) {
-              const f = findFile(typeof fileRef === 'string' ? fileRef : fileRef.file);
-              if (f) assign(f, 'color', colorName);
+              const refValue =
+                typeof fileRef === 'string'
+                  ? fileRef
+                  : fileRef?.file || fileRef?.path || fileRef?.src || '';
+              const f = findFile(refValue);
+              if (f) {
+                assign(f, 'color', colorName);
+              } else {
+                warnings.push(
+                  `images.colors["${colorName}"] references "${refValue || '(empty)'}" but no matching included image was found.`
+                );
+              }
             }
           } else {
             const role = key === 'gallery' ? 'gallery' : key === 'colors' ? 'color' : 'detail';
             const list = Array.isArray(val) ? val : [val];
             for (const entry of list) {
-              const fileRef = typeof entry === 'string' ? entry : entry?.file;
+              const fileRef =
+                typeof entry === 'string'
+                  ? entry
+                  : entry?.file || entry?.path || entry?.src || '';
               const f = findFile(fileRef);
-              if (!f) continue;
-              const colorName = entry && typeof entry === 'object' ? entry.color || entry.name : undefined;
+              if (!f) {
+                if (key === 'colors') {
+                  warnings.push(
+                    `images.colors entry references "${fileRef || '(empty)'}" but no matching included image was found.`
+                  );
+                }
+                continue;
+              }
+              const colorName =
+                entry && typeof entry === 'object' ? entry.color || entry.name || entry.colorName : undefined;
               assign(f, role, colorName);
             }
           }
@@ -331,7 +357,6 @@ export async function collectProductImages(productDir, meta = {}) {
 
   // 文件名重复不同路径去重处理：相同 basename 保留先出现者并记录警告
   const seenNames = new Set();
-  const warnings = [];
   entries = entries.filter((e) => {
     const name = path.basename(e.file).toLowerCase();
     if (seenNames.has(name)) {
