@@ -1891,4 +1891,192 @@ export const businessProductContent: PilotProductContent[] = [
       leadTime: '25–30 days',
     },
   },
+
+  // ─────────────────────────────────────────────────────────────────────────────
+  // RB-BP-001 — RB-BP-001 Waterproof Business Laptop Backpack Custom Size — Waterproof Polyester
+  // ─────────────────────────────────────────────────────────────────────────────
+  {
+    "sku": "RB-BP-001",
+    "slug": "waterproof-business-laptop-backpack-rb-bp-001",
+    "title": "RB-BP-001 Waterproof Business Laptop Backpack Custom Size — Waterproof Polyester",
+    "metaTitle": "RB-BP-001 Waterproof Business Laptop Backpack | Royalbudd",
+    "metaDescription": "RB-BP-001 waterproof business laptop backpack with side carry handle, rear luggage strap and large-opening multi-compartment storage. Custom size; OEM/ODM.",
+    "metaKeywords": "waterproof business laptop backpack OEM, minimalist business backpack manufacturer, custom size laptop backpack, side carry handle backpack, luggage strap backpack",
+    "b2bDescription": "RB-BP-001 is a minimalist black waterproof business laptop backpack built for daily commutes and business travel. It combines a side carry handle for horizontal carry or backpack dual use, a rear luggage strap for sliding over rolling luggage, and a large-opening main compartment with laptop and multi-compartment organization. Waterproof Polyester is the standard shell, with an Optional Nylon Upgrade and GRS-certified RPET fabric available for customization; size and laptop fit are customizable per buyer specifications and target laptop dimensions.",
+    "fobRange": null,
+    "samplingLeadTime": "7–10 Days",
+    "moqChina": "300–500 pcs",
+    "moqIdBd": "3,000+ pcs",
+    "originOptions": [
+      {
+        "code": "CN",
+        "label": "China · Jiangmen R&D Hub",
+        "badge": "Fast-Track Prototyping",
+        "bestFor": "Sampling and small-lot launches of RB-BP-001 (Waterproof Business Laptop Backpack) from Jiangmen, with 300–500 pcs pilot quantities and fast logo, color or material iterations.",
+        "moq": "300–500 pcs",
+        "sampling": "7–10 Days (Jiangmen R&D)",
+        "production": "25–30 days",
+        "tariffNote": "China-origin goods enter the US and EU at standard MFN rates; Jiangmen suits fast small-lot launches and sampling iterations."
+      },
+      {
+        "code": "ID",
+        "label": "Indonesia · Central Java Base",
+        "badge": "US 301 Tariff Strategy",
+        "bestFor": "US-bound volume programs for RB-BP-001, keeping 3,000+ pcs orders outside the additional 25% US Section 301 surcharge.",
+        "moq": "3,000+ pcs",
+        "sampling": "7–10 Days (Jiangmen sample)",
+        "production": "25–30 days",
+        "tariffNote": "Indonesian exports remain subject to standard MFN base duty but avoid the 25% Section 301 surcharge; confirm HS code and duty with your broker."
+      },
+      {
+        "code": "BD",
+        "label": "Bangladesh · Dhaka & Sylhet Bases",
+        "badge": "EU / UK 0% Duty (EBA)",
+        "bestFor": "EU/UK volume programs for RB-BP-001, with 0% duty entry under EBA on 3,000+ pcs orders.",
+        "moq": "3,000+ pcs",
+        "sampling": "7–10 Days (Jiangmen sample)",
+        "production": "25–30 days",
+        "tariffNote": "EU/UK EBA duty-free treatment applies to Bangladesh-origin goods under applicable rules of origin; shipping documents are prepared per shipment."
+      }
+    ],
+    "customizationOptions": [
+      {
+        "title": "Optional Nylon Upgrade",
+        "description": "Upgrade the standard Waterproof Polyester shell to a custom nylon fabric with a different hand-feel and surface finish; fabric weight, color and coating are confirmed with a material swatch at PPS.",
+        "options": [
+          "Waterproof Polyester (standard)",
+          "Optional Nylon Upgrade"
+        ]
+      },
+      {
+        "title": "GRS RPET Fabric Option",
+        "description": "Switch the shell or lining to GRS-certified recycled RPET while keeping the waterproof business silhouette; GRS documentation is issued to the scope of your order.",
+        "options": [
+          "GRS RPET shell",
+          "GRS RPET lining"
+        ]
+      },
+      {
+        "title": "Logo Application",
+        "description": "Metal plate, silkscreen, embroidery or rubber patch on the minimalist front panel or side tab; artwork placement is confirmed on a virtual proof before sampling.",
+        "options": [
+          "Metal plate",
+          "Silkscreen",
+          "Embroidery",
+          "Rubber patch"
+        ]
+      },
+      {
+        "title": "Custom Lining & Organizer",
+        "description": "Specify lining color, laptop sleeve dimensions and multi-compartment organizer layout to match your target laptop size and buyer requirements.",
+        "options": [
+          "Custom lining",
+          "Laptop sleeve sizing",
+          "Organizer layout"
+        ]
+      },
+      {
+        "title": "Side Carry & Travel Details",
+        "description": "Adjust side carry handle color, rear luggage strap, zipper pulls and hardware finish to match your range; details are confirmed on a 3D mock-up.",
+        "options": [
+          "Side carry handle",
+          "Rear luggage strap",
+          "Zipper pulls & hardware"
+        ]
+      },
+      {
+        "title": "Virtual Sampling Confirmation",
+        "description": "Tech pack review, 3D mock-up and artwork sign-off before a physical sample is made at Jiangmen; size, structure and logo placement are locked on the PPS.",
+        "options": [
+          "3D mock-up",
+          "Artwork proof",
+          "PPS approval"
+        ]
+      }
+    ],
+    "b2bSpecs": [
+      {
+        "label": "Model / SKU",
+        "value": "RB-BP-001"
+      },
+      {
+        "label": "Shell Fabric",
+        "value": "Waterproof Polyester (standard); Optional Nylon Upgrade or GRS-certified RPET available via customizationOptions"
+      },
+      {
+        "label": "Lining",
+        "value": "TBC — confirmed upon PPS"
+      },
+      {
+        "label": "Zippers",
+        "value": "TBC — confirmed upon PPS (YKK / SBS options quoted on request)"
+      },
+      {
+        "label": "Water Resistance",
+        "value": "Waterproof polyester shell per source material; coating weight and test rating TBC — confirmed upon PPS"
+      },
+      {
+        "label": "Size & Laptop Fit",
+        "value": "Customizable per buyer specifications and target laptop size; final dimensions TBC — confirmed upon PPS"
+      },
+      {
+        "label": "Structure & Carry",
+        "value": "Minimalist black silhouette; side carry handle for horizontal carry / backpack dual use; rear luggage strap; large-opening main compartment with laptop and multi-compartment organization"
+      },
+      {
+        "label": "Capacity & Weight",
+        "value": "TBC — confirmed upon PPS"
+      },
+      {
+        "label": "Colors",
+        "value": "Black"
+      },
+      {
+        "label": "Compliance & Testing",
+        "value": "REACH-compliant material review at PPS; GRS-certified RPET option; CPSIA / EN71 testing on request; BSCI, SEDEX & ISO 9001:2015 audited factories"
+      },
+      {
+        "label": "MOQ & Lead Time",
+        "value": "China: 300–500 pcs, 7–10 Days sample; Indonesia / Bangladesh: 3,000+ pcs, 25–30 days after PPS"
+      }
+    ],
+    "cartonInfo": {
+      "unitsPerCarton": "TBC — confirmed upon PPS",
+      "cartonSize": "TBC — confirmed upon PPS",
+      "grossWeight": "TBC — confirmed upon PPS",
+      "netWeight": "TBC — confirmed upon PPS",
+      "cartonsPer20GP": "TBC — confirmed upon PPS",
+      "note": "Carton dimensions, weights and 20GP loading are confirmed after PPS and packaging approval."
+    },
+    "compliance": [
+      "REACH-compliant material review at PPS",
+      "GRS-certified RPET option",
+      "CPSIA / EN71 testing on request",
+      "BSCI, SEDEX & ISO 9001:2015 audited factories"
+    ],
+    "faqs": [
+      {
+        "question": "What material is the RB-BP-001 backpack made from?",
+        "answer": "The standard shell is Waterproof Polyester. For OEM/ODM orders, the shell can be upgraded to custom nylon (Optional Nylon Upgrade) or switched to GRS-certified RPET. Fabric weight, coating and color are confirmed with a material swatch at PPS."
+      },
+      {
+        "question": "Can RB-BP-001 be sized to fit our target laptop?",
+        "answer": "Yes. Size and laptop compartment dimensions are customizable per buyer specifications and target laptop size. Share your tech pack or device dimensions and we will confirm final measurements on the PPS sample; no fixed dimensions are pre-set for this style."
+      },
+      {
+        "question": "What carry and travel features does RB-BP-001 include?",
+        "answer": "RB-BP-001 has a side carry handle supporting horizontal carry or backpack dual use, a rear luggage strap for sliding over a rolling suitcase handle, and a large-opening main compartment with laptop and multi-compartment organization."
+      },
+      {
+        "question": "How is RB-BP-001 priced?",
+        "answer": "This style is quoted per BOM (Custom Quote per BOM) rather than a fixed FOB range, because shell choice (Waterproof Polyester, Optional Nylon Upgrade or GRS RPET), size customization and branding affect cost. Share your target quantity and tech pack for a quotation and sample plan."
+      }
+    ],
+    "quickSpecs": {
+      "fabric": "Waterproof Polyester",
+      "size": "Custom Size",
+      "sampleTime": "7–10 days",
+      "leadTime": "25–30 days"
+    }
+  },
 ];
