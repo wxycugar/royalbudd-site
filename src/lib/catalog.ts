@@ -4,14 +4,14 @@
 import { sanityClient } from "sanity:client";
 import { CATEGORY_DEFS } from "../data/categories";
 import {
-  PILOT_PRODUCT_CONTENT,
+  B2B_PRODUCT_CONTENT,
   type ProductFobRange,
   type OriginOption,
   type CustomizationOption,
   type ProductSpecRow,
   type CartonInfo,
   type PilotFaq,
-} from "../data/pilotProductContent";
+} from "../data/b2bProductContent";
 
 export function normalizeSlug(input: unknown): string {
   return String(input ?? '')
@@ -146,8 +146,8 @@ function normalizeProduct(raw: any): CatalogProduct {
   // URL slug 统一为全小写短横线
   const slug = normalizeSlug(raw.slugCurrent);
 
-  // 试点 B2B 内容（仅匹配到的 2 款产品生效）
-  const pilot = PILOT_PRODUCT_CONTENT.find((item) => item.sku === sku && item.slug === slug);
+  // B2B 产品内容（按 SKU + 规范化 slug 匹配；未匹配到的老产品保持原有兜底渲染）
+  const pilot = B2B_PRODUCT_CONTENT.find((item) => item.sku === sku && item.slug === slug);
 
   // 标题与文本字段清理（去首尾/连续空格）；试点产品使用标准化 B2B 标题公式
   let title = cleanText(raw.title);
