@@ -88,6 +88,25 @@ pageNum = Math.max(1, Math.min(pageNum, totalPages));
 const start = (pageNum - 1) * PAGE_SIZE;
 const pageProducts = filteredProducts.slice(start, start + PAGE_SIZE);
 
+// 卡片展示层标题格式化（仅用于列表卡片，不修改 Sanity 数据、详情页 H1 或 SEO title）
+function escapeRegExp(value: string) {
+  return value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+}
+function formatCardTitle(title: string, sku?: string | null) {
+  let text = String(title || '').trim();
+  const skuText = String(sku || '').trim();
+  if (skuText) {
+    const skuPrefix = new RegExp(`^${escapeRegExp(skuText)}(?:\\s*[:—–-]\\s*|\\s+)`, 'i');
+    text = text.replace(skuPrefix, '').trim();
+  }
+  text = text.replace(/\s+Custom Size\s*[—–-]\s*.*$/i, '').trim();
+  return text || String(title || '').trim();
+}
+const pageCards = pageProducts.map((item) => ({
+  ...item,
+  cardTitle: formatCardTitle(item.title, item.sku),
+}));
+
 // 辅助函数：构建页码链接（统一带尾斜杠，与静态产物路径一致）
 function pageUrl(n: number) {
   if (catSlug && subCatSlug) {
@@ -285,11 +304,11 @@ export async function getStaticPaths() {
           <!-- 产品网格 -->
           {pageProducts.length > 0 ? (
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="product-grid">
-              {pageProducts.map(item => (
+              {pageCards.map(item => (
                 <a href={`/products/p/${item.slug}/`}
-                   class="product-card group bg-[#111111] border border-gray-800 rounded-3xl overflow-hidden hover:border-[#D4AF37]/50 transition-all duration-500 block">
+                   class="product-card group bg-[#111111] border border-gray-800 rounded-3xl overflow-hidden hover:border-[#D4AF37]/50 transition-all duration-500 flex flex-col h-full">
 
-                  <div class="aspect-square p-8 flex items-center justify-center relative bg-gradient-to-b from-gray-900/40 to-transparent">
+                  <div class="aspect-square p-8 flex items-center justify-center relative bg-gradient-to-b from-gray-900/40 to-transparent shrink-0">
                     {item.mainImage ? (
                       <img
     src={builder.image(item.mainImage).width(800).auto('format').quality(80).url()}
@@ -310,12 +329,20 @@ export async function getStaticPaths() {
                     </div>
                   </div>
 
-                  <div class="p-8 border-t border-gray-900 bg-[#0d0d0d]">
-                    <div class="mb-4">
-                      <span class="text-xs font-black text-gray-600 uppercase tracking-widest mb-2 block">{item.category?.title || 'General'}</span>
-                      <h3 class="text-xl font-bold text-white group-hover:text-[#D4AF37] transition-colors line-clamp-2 leading-tight">{item.title}</h3>
+                  <div class="p-8 border-t border-gray-900 bg-[#0d0d0d] flex flex-col flex-1">
+                    <div class="mb-6">
+                      <div class="flex items-center gap-2 mb-2 min-w-0">
+                        <span class="text-[11px] font-black text-gray-500 uppercase tracking-wider truncate">{item.category?.title || 'General'}</span>
+                        {item.sku && (
+                          <>
+                            <span class="text-gray-700 text-[11px] shrink-0" aria-hidden="true">·</span>
+                            <span class="shrink-0 rounded-md border border-[#D4AF37]/25 bg-[#D4AF37]/10 px-1.5 py-0.5 text-[10px] font-black text-[#D4AF37] uppercase tracking-wider leading-none">{item.sku}</span>
+                          </>
+                        )}
+                      </div>
+                      <h3 class="text-xl font-bold text-white group-hover:text-[#D4AF37] transition-colors leading-snug break-words">{item.cardTitle}</h3>
                     </div>
-                    <div class="flex justify-between items-end mt-8 border-t border-gray-800/50 pt-4">
+                    <div class="flex justify-between items-end mt-auto border-t border-gray-800/50 pt-4">
                       <div>
                         <span class="text-gray-500 text-[10px] uppercase font-bold tracking-widest block mb-1">Target Price</span>
                         <span class="text-[#D4AF37] font-black text-xl">{item.price || 'Inquire'}</span>
