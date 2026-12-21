@@ -1,18 +1,51 @@
 ---
 // 文件：src/components/Footer.astro
+import type { Locale } from '../i18n/config';
+import { localePath } from '../i18n/config';
+import { getUi } from '../i18n';
+
+interface Props {
+  locale?: Locale;
+}
+
+const { locale = 'en' } = Astro.props;
 const currentYear = new Date().getFullYear();
+const t = getUi(locale).footer;
+const isDe = locale === 'de';
+
+const productLinks: Array<{ href: string; label: string; topBorder?: boolean }> = isDe
+  ? [
+      { href: localePath(locale, '/products/'), label: t.links.allProducts },
+      { href: localePath(locale, '/products/business-backpacks/'), label: t.links['business-backpacks'] },
+      { href: localePath(locale, '/products/school-backpacks/'), label: t.links['school-backpacks'] },
+      { href: localePath(locale, '/products/everyday-travel-backpacks/'), label: t.links['everyday-travel-backpacks'] },
+      { href: localePath(locale, '/rd/'), label: t.links.rd, topBorder: true },
+      { href: localePath(locale, '/compliance/'), label: t.links.compliance },
+      { href: localePath(locale, '/request-audit/'), label: getUi(locale).header.contactInquiry },
+    ]
+  : [
+      { href: '/products/', label: t.links.allProducts },
+      { href: '/products/business-backpacks/', label: t.links['business-backpacks'] },
+      { href: '/products/school-backpacks/', label: t.links['school-backpacks'] },
+      { href: '/products/everyday-travel-backpacks/', label: t.links['everyday-travel-backpacks'] },
+      { href: '/products/laptop-briefcases/', label: t.links['laptop-briefcases'] },
+      { href: '/products/messenger-bags/', label: t.links['messenger-bags'] },
+      { href: '/rd/', label: t.links.rd, topBorder: true },
+      { href: '/compliance/', label: t.links.compliance },
+      { href: '/faq/', label: t.links.faq },
+    ];
 ---
 
 <footer class="bg-[#050505] text-gray-400 py-16 border-t border-gray-900">
   <div class="container mx-auto px-6">
     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
-      
+
       <div class="col-span-1 lg:col-span-1">
-        <a href="/" class="block mb-6">
+        <a href={localePath(locale, '/')} class="block mb-6">
           <img src="/images/RB.png" alt="Royalbudd" class="h-16 w-auto object-contain" />
         </a>
         <p class="text-sm leading-relaxed mb-6">
-          A leading global bag manufacturer specializing in high-performance outdoor gear, maternity bags, and premium urban lifestyle accessories.
+          {t.description}
         </p>
         <div class="flex gap-4">
           <div class="w-8 h-8 rounded bg-gray-800 flex items-center justify-center hover:bg-[#D4AF37] transition-colors cursor-pointer text-white">In</div>
@@ -21,55 +54,55 @@ const currentYear = new Date().getFullYear();
       </div>
 
       <div>
-        <h4 class="text-white font-bold mb-6 uppercase text-sm tracking-widest">Products</h4>
+        <h4 class="text-white font-bold mb-6 uppercase text-sm tracking-widest">{t.productsTitle}</h4>
         <ul class="space-y-3 text-sm">
-          <li><a href="/products/" class="hover:text-[#D4AF37] transition-colors">All Products</a></li>
-          <li><a href="/products/business-backpacks/" class="hover:text-[#D4AF37] transition-colors">Business Backpacks</a></li>
-          <li><a href="/products/school-backpacks/" class="hover:text-[#D4AF37] transition-colors">School &amp; Student Backpacks</a></li>
-          <li><a href="/products/everyday-travel-backpacks/" class="hover:text-[#D4AF37] transition-colors">Everyday &amp; Travel Backpacks</a></li>
-          <li><a href="/products/laptop-briefcases/" class="hover:text-[#D4AF37] transition-colors">Laptop Briefcases</a></li>
-          <li><a href="/products/messenger-bags/" class="hover:text-[#D4AF37] transition-colors">Messenger Bags</a></li>
-          <li class="pt-2 border-t border-gray-900"><a href="/rd/" class="hover:text-[#D4AF37] transition-colors">R&D Center (China)</a></li>
-          <li><a href="/compliance/" class="hover:text-[#D4AF37] transition-colors">Compliance &amp; ESG</a></li>
-          <li><a href="/faq/" class="hover:text-[#D4AF37] transition-colors">FAQ &amp; Support</a></li>
+          {productLinks.map((link) => (
+            <li class={link.topBorder ? 'pt-2 border-t border-gray-900' : ''}>
+              <a href={link.href} class="hover:text-[#D4AF37] transition-colors">{link.label}</a>
+            </li>
+          ))}
         </ul>
       </div>
 
       <div class="col-span-1 lg:col-span-2 grid grid-cols-1 md:grid-cols-2 gap-8">
         <div>
-          <h4 class="text-white font-bold mb-6 uppercase text-sm tracking-widest">China R&D Hub</h4>
+          <h4 class="text-white font-bold mb-6 uppercase text-sm tracking-widest">{t.chinaHubTitle}</h4>
           <p class="text-sm leading-relaxed">
-            Jiangmen, Guangdong, China<br/>
-            The Center of Material Sourcing & Bag Innovation.
+            {t.chinaHubLine1}<br/>
+            {t.chinaHubLine2}
           </p>
         </div>
         <div>
-          <h4 class="text-white font-bold mb-6 uppercase text-sm tracking-widest">SE Asia Bases</h4>
+          <h4 class="text-white font-bold mb-6 uppercase text-sm tracking-widest">{t.seaTitle}</h4>
           <p class="text-sm leading-relaxed">
-            Dhaka, Bangladesh<br/>
-            Central Java, Indonesia<br/>
-            <span class="text-[#D4AF37]">Bypass US 301 Tariffs & 0% EU Duty</span>
+            {t.seaLine1}<br/>
+            {t.seaLine2}<br/>
+            <span class="text-[#D4AF37]">{t.seaBenefit}</span>
           </p>
         </div>
       </div>
     </div>
 
     <div class="pt-8 border-t border-gray-900 flex flex-col md:flex-row justify-between items-center gap-6">
-      
+
       <div class="text-xs flex flex-col md:flex-row items-center gap-3 text-center md:text-left">
-        <span>&copy; {currentYear} Royalbudd Manufacturing Group. All Rights Reserved.</span>
-        <span class="hidden md:inline text-gray-700">|</span>
-        <a href="/privacy/" class="hover:text-[#D4AF37] transition-colors">Privacy Policy</a>
+        <span>&copy; {currentYear} {isDe ? 'Royalbudd' : 'Royalbudd Manufacturing Group'}. {t.rights}</span>
+        {!isDe && (
+          <>
+            <span class="hidden md:inline text-gray-700">|</span>
+            <a href="/privacy/" class="hover:text-[#D4AF37] transition-colors">{t.privacy}</a>
+          </>
+        )}
         <span class="hidden md:inline text-gray-700">|</span>
         <span>
-          Partner:
+          {t.partner}
           <a
             href="https://orviabag.com"
             target="_blank"
             rel="noopener"
             class="hover:text-[#D4AF37] transition-colors"
-            title="Leather Wallet Manufacturer - orviabag.com"
-          >Leather Wallet Manufacturer</a>
+            title={t.partnerTitle}
+          >{t.partnerLink}</a>
         </span>
       </div>
 

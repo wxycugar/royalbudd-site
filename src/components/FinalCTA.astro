@@ -1,5 +1,13 @@
 ---
-// 文件：src/components/FinalCTA.astro
+// src/components/FinalCTA.astro
+import type { Locale } from '../i18n/config';
+import { getUi } from '../i18n';
+
+interface Props {
+  locale?: Locale;
+}
+const { locale = 'en' } = Astro.props;
+const t = getUi(locale).home.finalCta;
 ---
 
 <section class="relative py-20 bg-[#D4AF37]">
@@ -7,20 +15,20 @@
 
   <div class="container mx-auto px-6 relative z-10 text-center">
     <h2 class="text-black text-4xl md:text-5xl font-extrabold mb-6 leading-tight">
-      Ready to Optimize Your Supply Chain?
+      {t.title}
     </h2>
     <p class="text-black/80 text-xl mb-10 max-w-2xl mx-auto font-medium">
-      Partner with Royalbudd to leverage 20+ years of manufacturing expertise and tariff-free Southeast Asian production.
+      {t.body}
     </p>
 
     <div class="flex flex-col sm:flex-row justify-center gap-4">
-      <button onclick="window.openQuoteModal()" class="bg-black text-white px-10 py-4 rounded-full font-bold text-lg hover:bg-gray-900 transition-all shadow-xl hover:-translate-y-1 cursor-pointer">
-        Request a Quote Now
+      <button onclick="window.openQuoteModal()" class="bg-black text-white px-10 py-4 rounded-full font-bold text-lg hover:bg-gray-900 transition-all shadow-xl hover:-translate-y-1 cursor-pointer" type="button">
+        {t.button}
       </button>
     </div>
 
     <p class="mt-8 text-black/60 text-sm font-semibold uppercase tracking-widest">
-      Response within 12 Hours • Free Prototyping for Partners
+      {t.note}
     </p>
   </div>
 </section>

@@ -1,92 +1,119 @@
 ---
 // 文件：src/components/Header.astro
-import { getCategoriesByGroup } from "../data/categories";
+import { getCategoriesByGroupLocalized, getUi } from '../i18n';
+import { localePath, type Locale } from '../i18n/config';
+import LanguageSwitch from './LanguageSwitch.astro';
 
-const whatsappLink = "https://wa.me/8618872711490";
+interface Props {
+  locale?: Locale;
+}
 
-// 一级导航聚焦三大核心支柱 + 配套延伸 + 次要分类
-const coreCategories = getCategoriesByGroup('core');
-const supportingCategories = getCategoriesByGroup('supporting');
-const secondaryCategories = getCategoriesByGroup('secondary');
+const { locale = 'en' } = Astro.props;
+const ui = getUi(locale);
+const t = ui.header;
+const whatsappLink = 'https://wa.me/8618872711490';
+
+// 德语仅展示已翻译的三大核心类目；英文保持原有全部分类与导航结构
+const coreCategories = getCategoriesByGroupLocalized(locale, 'core');
+const supportingCategories = locale === 'en' ? getCategoriesByGroupLocalized(locale, 'supporting') : [];
+const secondaryCategories = locale === 'en' ? getCategoriesByGroupLocalized(locale, 'secondary') : [];
+const isDe = locale === 'de';
+const desktopNavClass = isDe ? 'hidden lg:flex items-center gap-4 xl:gap-6' : 'hidden lg:flex items-center gap-8';
+const desktopLinkClass = `font-bold text-gray-300 hover:text-[#D4AF37] transition-colors uppercase tracking-wider whitespace-nowrap ${isDe ? 'text-[13px] xl:text-sm' : 'text-sm'}`;
+const productMenuClass = isDe ? 'w-72' : 'w-72';
+const manufacturingMenuClass = isDe ? 'w-64' : 'w-56';
 ---
 
 <header class="fixed w-full top-0 z-50 bg-[#0a0a0a]/90 backdrop-blur-md border-b border-white/5 transition-all duration-300">
-  <div class="container mx-auto px-6 h-20 flex items-center justify-between">
+  <div class="container mx-auto px-5 xl:px-6 h-20 flex items-center justify-between gap-4">
 
-    <a href="/" class="flex items-center">
+    <a href={localePath(locale, '/')} class="flex items-center shrink-0">
       <img src="/images/RB.png" alt="Royalbudd" class="h-16 w-auto object-contain" />
     </a>
 
-    <nav class="hidden lg:flex items-center gap-8">
-      <a href="/" class="text-sm font-bold text-white hover:text-[#D4AF37] transition-colors uppercase tracking-wider">Home</a>
+    <nav class={desktopNavClass}>
+      <a href={localePath(locale, '/')} class={`${desktopLinkClass} ${isDe ? '' : 'text-white'}`}>{t.home}</a>
 
       <div class="group relative py-6">
-        <a href="/products/" class="text-sm font-bold text-gray-300 hover:text-[#D4AF37] transition-colors uppercase tracking-wider flex items-center">
-          Products
-          <svg class="w-4 h-4 ml-1 transform group-hover:rotate-180 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+        <a href={localePath(locale, '/products/')} class={`${desktopLinkClass} flex items-center`}>
+          {t.products}
+          <svg class="w-4 h-4 ml-1 transform group-hover:rotate-180 transition-transform shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
         </a>
-        <div class="absolute top-16 left-0 w-72 bg-[#111111] border border-gray-800 rounded-lg shadow-2xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 transform translate-y-2 group-hover:translate-y-0">
+        <div class={`absolute top-16 left-0 ${productMenuClass} bg-[#111111] border border-gray-800 rounded-lg shadow-2xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 transform translate-y-2 group-hover:translate-y-0`}>
           <div class="py-2 flex flex-col">
-            <a href="/products/" class="px-5 py-3 text-sm text-[#D4AF37] font-bold hover:bg-white/5 transition-colors">All Collection</a>
+            <a href={localePath(locale, '/products/')} class="px-5 py-3 text-sm text-[#D4AF37] font-bold hover:bg-white/5 transition-colors">{t.allCollection}</a>
 
-            <p class="px-5 pt-2 pb-1 text-[10px] font-black text-gray-600 uppercase tracking-widest">Core Pillars</p>
+            <p class="px-5 pt-2 pb-1 text-[10px] font-black text-gray-600 uppercase tracking-widest">{t.corePillars}</p>
             {coreCategories.map((cat) => (
-              <a href={`/products/${cat.slug}/`} class="px-5 py-2.5 text-sm text-white font-bold hover:text-[#D4AF37] hover:bg-white/5 transition-colors">{cat.title}</a>
+              <a href={localePath(locale, `/products/${cat.slug}/`)} class="px-5 py-2.5 text-sm text-white font-bold hover:text-[#D4AF37] hover:bg-white/5 transition-colors">{cat.title}</a>
             ))}
 
-            <div class="my-2 border-t border-gray-800"></div>
-            <p class="px-5 pb-1 text-[10px] font-black text-gray-600 uppercase tracking-widest">Supporting Categories</p>
-            {supportingCategories.map((cat) => (
-              <a href={`/products/${cat.slug}/`} class="px-5 py-2.5 text-sm text-gray-300 hover:text-[#D4AF37] hover:bg-white/5 transition-colors">{cat.title}</a>
-            ))}
+            {supportingCategories.length > 0 && (
+              <>
+                <div class="my-2 border-t border-gray-800"></div>
+                <p class="px-5 pb-1 text-[10px] font-black text-gray-600 uppercase tracking-widest">{t.supportingCategories}</p>
+                {supportingCategories.map((cat) => (
+                  <a href={localePath(locale, `/products/${cat.slug}/`)} class="px-5 py-2.5 text-sm text-gray-300 hover:text-[#D4AF37] hover:bg-white/5 transition-colors">{cat.title}</a>
+                ))}
+              </>
+            )}
 
-            <div class="my-2 border-t border-gray-800"></div>
-            <p class="px-5 pb-1 text-[10px] font-black text-gray-600 uppercase tracking-widest">More Categories</p>
-            {secondaryCategories.map((cat) => (
-              <a href={`/products/${cat.slug}/`} class="px-5 py-2.5 text-sm text-gray-400 hover:text-[#D4AF37] hover:bg-white/5 transition-colors">{cat.title}</a>
-            ))}
+            {secondaryCategories.length > 0 && (
+              <>
+                <div class="my-2 border-t border-gray-800"></div>
+                <p class="px-5 pb-1 text-[10px] font-black text-gray-600 uppercase tracking-widest">{t.moreCategories}</p>
+                {secondaryCategories.map((cat) => (
+                  <a href={localePath(locale, `/products/${cat.slug}/`)} class="px-5 py-2.5 text-sm text-gray-400 hover:text-[#D4AF37] hover:bg-white/5 transition-colors">{cat.title}</a>
+                ))}
+              </>
+            )}
           </div>
         </div>
       </div>
 
       <div class="group relative py-6">
-        <button class="text-sm font-bold text-gray-300 group-hover:text-[#D4AF37] transition-colors uppercase tracking-wider flex items-center">
-          Manufacturing
-          <svg class="w-4 h-4 ml-1 transform group-hover:rotate-180 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+        <button class={`${desktopLinkClass} flex items-center`} type="button">
+          {t.manufacturing}
+          <svg class="w-4 h-4 ml-1 transform group-hover:rotate-180 transition-transform shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
         </button>
-        <div class="absolute top-16 left-0 w-56 bg-[#111111] border border-gray-800 rounded-lg shadow-2xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 transform translate-y-2 group-hover:translate-y-0">
+        <div class={`absolute top-16 left-0 ${manufacturingMenuClass} bg-[#111111] border border-gray-800 rounded-lg shadow-2xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 transform translate-y-2 group-hover:translate-y-0`}>
           <div class="py-2 flex flex-col">
-            <a href="/manufacturing/china/" class="px-5 py-3 text-sm text-gray-300 hover:text-[#D4AF37] hover:bg-white/5 transition-colors">China Base (R&D Hub)</a>
-            <a href="/manufacturing/indonesia/" class="px-5 py-3 text-sm text-gray-300 hover:text-[#D4AF37] hover:bg-white/5 transition-colors">Indonesia Base</a>
-            <a href="/manufacturing/bangladesh/" class="px-5 py-3 text-sm text-gray-300 hover:text-[#D4AF37] hover:bg-white/5 transition-colors">Bangladesh Base</a>
+            <a href={localePath(locale, '/manufacturing/china/')} class="px-5 py-3 text-sm text-gray-300 hover:text-[#D4AF37] hover:bg-white/5 transition-colors">{t.chinaBase}</a>
+            <a href={localePath(locale, '/manufacturing/indonesia/')} class="px-5 py-3 text-sm text-gray-300 hover:text-[#D4AF37] hover:bg-white/5 transition-colors">{t.indonesiaBase}</a>
+            <a href={localePath(locale, '/manufacturing/bangladesh/')} class="px-5 py-3 text-sm text-gray-300 hover:text-[#D4AF37] hover:bg-white/5 transition-colors">{t.bangladeshBase}</a>
           </div>
         </div>
       </div>
 
-      <a href="/compliance/" class="text-sm font-bold text-gray-300 hover:text-[#D4AF37] transition-colors uppercase tracking-wider">Compliance & ESG</a>
-      <a href="/rd/" class="text-sm font-bold text-gray-300 hover:text-[#D4AF37] transition-colors uppercase tracking-wider">R&D</a>
+      <a href={localePath(locale, '/compliance/')} class={desktopLinkClass}>{t.complianceEsg}</a>
+      <a href={localePath(locale, '/rd/')} class={desktopLinkClass}>{t.rd}</a>
 
-      <div class="group relative py-6">
-        <button class="text-sm font-bold text-gray-300 group-hover:text-[#D4AF37] transition-colors uppercase tracking-wider flex items-center">
-          News & Blog
-          <svg class="w-4 h-4 ml-1 transform group-hover:rotate-180 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
-        </button>
-        <div class="absolute top-16 left-0 w-40 bg-[#111111] border border-gray-800 rounded-lg shadow-2xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 transform translate-y-2 group-hover:translate-y-0">
-          <div class="py-2 flex flex-col">
-            <a href="/news/" class="px-5 py-3 text-sm text-gray-300 hover:text-[#D4AF37] hover:bg-white/5 transition-colors">Company News</a>
-            <a href="/blog/" class="px-5 py-3 text-sm text-gray-300 hover:text-[#D4AF37] hover:bg-white/5 transition-colors">Industry Blog</a>
+      {isDe ? (
+        <a href={localePath(locale, '/request-audit/')} class={desktopLinkClass}>{t.contactInquiry}</a>
+      ) : (
+        <div class="group relative py-6">
+          <button class={`${desktopLinkClass} flex items-center`} type="button">
+            {t.newsBlog}
+            <svg class="w-4 h-4 ml-1 transform group-hover:rotate-180 transition-transform shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </button>
+          <div class="absolute top-16 left-0 w-40 bg-[#111111] border border-gray-800 rounded-lg shadow-2xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 transform translate-y-2 group-hover:translate-y-0">
+            <div class="py-2 flex flex-col">
+              <a href="/news/" class="px-5 py-3 text-sm text-gray-300 hover:text-[#D4AF37] hover:bg-white/5 transition-colors">{t.companyNews}</a>
+              <a href="/blog/" class="px-5 py-3 text-sm text-gray-300 hover:text-[#D4AF37] hover:bg-white/5 transition-colors">{t.industryBlog}</a>
+            </div>
           </div>
         </div>
-      </div>
+      )}
     </nav>
 
-    <div class="hidden lg:block">
-      <a href={whatsappLink} target="_blank" rel="noopener noreferrer" class="flex items-center px-6 py-2.5 bg-green-600 text-white font-bold text-sm uppercase tracking-wider rounded-full hover:bg-green-500 transition-colors shadow-[0_0_15px_rgba(22,163,74,0.3)]">
-        WhatsApp
+    <div class="hidden lg:flex items-center gap-4 shrink-0">
+      <LanguageSwitch locale={locale} />
+      <a href={whatsappLink} target="_blank" rel="noopener noreferrer" class="flex items-center px-5 xl:px-6 py-2.5 bg-green-600 text-white font-bold text-sm uppercase tracking-wider rounded-full hover:bg-green-500 transition-colors shadow-[0_0_15px_rgba(22,163,74,0.3)] whitespace-nowrap">
+        {t.whatsapp}
       </a>
     </div>
 
-    <button id="mobile-menu-btn" class="lg:hidden text-gray-300 hover:text-[#D4AF37] transition-colors focus:outline-none">
+    <button id="mobile-menu-btn" class="lg:hidden text-gray-300 hover:text-[#D4AF37] transition-colors focus:outline-none" aria-label={isDe ? 'Menü' : 'Menu'} type="button">
       <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
         <path id="menu-icon-path" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
       </svg>
@@ -95,64 +122,82 @@ const secondaryCategories = getCategoriesByGroup('secondary');
 
  <div id="mobile-menu" class="hidden lg:hidden bg-[#0a0a0a] border-t border-gray-800 h-screen overflow-y-auto pb-32 fixed w-full top-20 left-0 z-40">
     <div class="flex flex-col px-6 py-8 space-y-2">
-      <a href="/" class="text-lg font-bold text-white border-b border-gray-800 py-3">Home</a>
-
-      <div class="border-b border-gray-800 py-3">
-        <button class="mobile-dropdown-btn w-full flex justify-between items-center text-lg font-bold text-white focus:outline-none">
-          <span>Products</span>
-          <svg class="w-5 h-5 text-gray-500 transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
-        </button>
-			<div class="mobile-dropdown-content hidden flex-col pl-4 mt-3 space-y-3">
-			  <a href="/products/" class="text-sm text-[#D4AF37] font-bold">All Collection</a>
-			  <p class="pt-1 text-[10px] font-black text-gray-600 uppercase tracking-widest">Core Pillars</p>
-			  {coreCategories.map((cat) => (
-			    <a href={`/products/${cat.slug}/`} class="text-sm text-white font-semibold">{cat.title}</a>
-			  ))}
-			  <p class="pt-1 text-[10px] font-black text-gray-600 uppercase tracking-widest">Supporting Categories</p>
-			  {supportingCategories.map((cat) => (
-			    <a href={`/products/${cat.slug}/`} class="text-sm text-gray-400">{cat.title}</a>
-			  ))}
-			  <p class="pt-1 text-[10px] font-black text-gray-600 uppercase tracking-widest">More Categories</p>
-			  {secondaryCategories.map((cat) => (
-			    <a href={`/products/${cat.slug}/`} class="text-sm text-gray-500">{cat.title}</a>
-			  ))}
-			</div>
+      <div class="flex items-center justify-between border-b border-gray-800 py-3">
+        <span class="text-sm font-bold text-gray-400 uppercase tracking-widest">{ui.languageSwitcher.label}</span>
+        <LanguageSwitch locale={locale} />
       </div>
 
+      <a href={localePath(locale, '/')} class="text-lg font-bold text-white border-b border-gray-800 py-3">{t.home}</a>
+
       <div class="border-b border-gray-800 py-3">
-        <button class="mobile-dropdown-btn w-full flex justify-between items-center text-lg font-bold text-white focus:outline-none">
-          <span>Manufacturing</span>
+        <button class="mobile-dropdown-btn w-full flex justify-between items-center text-lg font-bold text-white focus:outline-none" type="button">
+          <span>{t.products}</span>
           <svg class="w-5 h-5 text-gray-500 transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
         </button>
         <div class="mobile-dropdown-content hidden flex-col pl-4 mt-3 space-y-3">
-          <a href="/manufacturing/china/" class="text-sm text-gray-400">China Base (R&D)</a>
-          <a href="/manufacturing/indonesia/" class="text-sm text-gray-400">Indonesia Base</a>
-          <a href="/manufacturing/bangladesh/" class="text-sm text-gray-400">Bangladesh Base</a>
+          <a href={localePath(locale, '/products/')} class="text-sm text-[#D4AF37] font-bold">{t.allCollection}</a>
+          <p class="pt-1 text-[10px] font-black text-gray-600 uppercase tracking-widest">{t.corePillars}</p>
+          {coreCategories.map((cat) => (
+            <a href={localePath(locale, `/products/${cat.slug}/`)} class="text-sm text-white font-semibold">{cat.title}</a>
+          ))}
+          {supportingCategories.length > 0 && (
+            <>
+              <p class="pt-1 text-[10px] font-black text-gray-600 uppercase tracking-widest">{t.supportingCategories}</p>
+              {supportingCategories.map((cat) => (
+                <a href={localePath(locale, `/products/${cat.slug}/`)} class="text-sm text-gray-400">{cat.title}</a>
+              ))}
+            </>
+          )}
+          {secondaryCategories.length > 0 && (
+            <>
+              <p class="pt-1 text-[10px] font-black text-gray-600 uppercase tracking-widest">{t.moreCategories}</p>
+              {secondaryCategories.map((cat) => (
+                <a href={localePath(locale, `/products/${cat.slug}/`)} class="text-sm text-gray-500">{cat.title}</a>
+              ))}
+            </>
+          )}
         </div>
       </div>
 
-      <a href="/compliance/" class="text-lg font-bold text-white border-b border-gray-800 py-3">Compliance & ESG</a>
-      <a href="/rd/" class="text-lg font-bold text-white border-b border-gray-800 py-3">R&D</a>
-
       <div class="border-b border-gray-800 py-3">
-        <button class="mobile-dropdown-btn w-full flex justify-between items-center text-lg font-bold text-white focus:outline-none">
-          <span>News & Blog</span>
+        <button class="mobile-dropdown-btn w-full flex justify-between items-center text-lg font-bold text-white focus:outline-none" type="button">
+          <span>{t.manufacturing}</span>
           <svg class="w-5 h-5 text-gray-500 transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
         </button>
         <div class="mobile-dropdown-content hidden flex-col pl-4 mt-3 space-y-3">
-          <a href="/news/" class="text-sm text-gray-400">Company News</a>
-          <a href="/blog/" class="text-sm text-gray-400">Industry Blog</a>
+          <a href={localePath(locale, '/manufacturing/china/')} class="text-sm text-gray-400">{t.chinaBaseMobile}</a>
+          <a href={localePath(locale, '/manufacturing/indonesia/')} class="text-sm text-gray-400">{t.indonesiaBase}</a>
+          <a href={localePath(locale, '/manufacturing/bangladesh/')} class="text-sm text-gray-400">{t.bangladeshBase}</a>
         </div>
       </div>
 
-      <a href="/faq/" class="text-lg font-bold text-white border-b border-gray-800 py-3">FAQ</a>
+      <a href={localePath(locale, '/compliance/')} class="text-lg font-bold text-white border-b border-gray-800 py-3">{t.complianceEsg}</a>
+      <a href={localePath(locale, '/rd/')} class="text-lg font-bold text-white border-b border-gray-800 py-3">{t.rd}</a>
+
+      {isDe ? (
+        <a href={localePath(locale, '/request-audit/')} class="text-lg font-bold text-white border-b border-gray-800 py-3">{t.contactInquiry}</a>
+      ) : (
+        <>
+          <div class="border-b border-gray-800 py-3">
+            <button class="mobile-dropdown-btn w-full flex justify-between items-center text-lg font-bold text-white focus:outline-none" type="button">
+              <span>{t.newsBlog}</span>
+              <svg class="w-5 h-5 text-gray-500 transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+            </button>
+            <div class="mobile-dropdown-content hidden flex-col pl-4 mt-3 space-y-3">
+              <a href="/news/" class="text-sm text-gray-400">{t.companyNews}</a>
+              <a href="/blog/" class="text-sm text-gray-400">{t.industryBlog}</a>
+            </div>
+          </div>
+
+          <a href="/faq/" class="text-lg font-bold text-white border-b border-gray-800 py-3">{t.faq}</a>
+        </>
+      )}
     </div>
   </div>
 </header>
 
 <script is:inline>
   document.addEventListener('DOMContentLoaded', () => {
-      // 1. 处理汉堡包菜单打开/关闭
       const btn = document.getElementById('mobile-menu-btn');
       const menu = document.getElementById('mobile-menu');
       const iconPath = document.getElementById('menu-icon-path');
@@ -160,7 +205,7 @@ const secondaryCategories = getCategoriesByGroup('secondary');
       if(btn && menu && iconPath) {
           btn.addEventListener('click', () => {
             menu.classList.toggle('hidden');
-            document.body.classList.toggle('overflow-hidden'); // 防止背景穿透滑动
+            document.body.classList.toggle('overflow-hidden');
             if (menu.classList.contains('hidden')) {
               iconPath.setAttribute('d', 'M4 6h16M4 12h16M4 18h16');
             } else {
@@ -169,18 +214,13 @@ const secondaryCategories = getCategoriesByGroup('secondary');
           });
       }
 
-      // 2. 处理手机端子菜单手风琴折叠
       const dropdownBtns = document.querySelectorAll('.mobile-dropdown-btn');
       dropdownBtns.forEach(dropBtn => {
           dropBtn.addEventListener('click', () => {
               const content = dropBtn.nextElementSibling;
               const svg = dropBtn.querySelector('svg');
-
-              // 切换隐藏/显示
               content.classList.toggle('hidden');
               content.classList.toggle('flex');
-
-              // 旋转箭头
               svg.classList.toggle('rotate-180');
               svg.classList.toggle('text-[#D4AF37]');
           });

@@ -1,0 +1,11 @@
+---
+import ProductsListView from '../../../views/ProductsListView.astro';
+import { getListingStaticPaths } from '../../../lib/productRoutes';
+
+export async function getStaticPaths() {
+  return getListingStaticPaths('de');
+}
+
+const pageParam = Astro.params.page;
+---
+<ProductsListView locale="de" pageParam={pageParam} />

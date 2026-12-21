@@ -1,0 +1,33 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Hero from '../components/Hero.astro';
+import TrustBar from '../components/TrustBar.astro';
+import GlobalFootprint from '../components/GlobalFootprint.astro';
+import CoreCategories from '../components/CoreCategories.astro';
+import ManufacturingStrength from '../components/ManufacturingStrength.astro';
+import FinalCTA from '../components/FinalCTA.astro';
+import type { Locale } from '../i18n/config';
+import { getUi } from '../i18n';
+
+interface Props {
+  locale?: Locale;
+}
+const { locale = 'en' } = Astro.props;
+const seo = getUi(locale).home.seo;
+---
+
+<Layout
+  locale={locale}
+  title={seo.title}
+  description={seo.description}
+  keywords={seo.keywords}
+>
+  <main>
+    <Hero locale={locale} />
+    <TrustBar locale={locale} />
+    <GlobalFootprint locale={locale} />
+    <CoreCategories locale={locale} />
+    <ManufacturingStrength locale={locale} />
+    <FinalCTA locale={locale} />
+  </main>
+</Layout>

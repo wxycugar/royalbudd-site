@@ -1,0 +1,11 @@
+---
+import ProductDetailView from '../../../../views/ProductDetailView.astro';
+import { getProductDetailStaticPaths } from '../../../../lib/productRoutes';
+
+export async function getStaticPaths() {
+  return getProductDetailStaticPaths('de');
+}
+
+const slugParam = Astro.params.slug;
+---
+<ProductDetailView locale="de" slugParam={slugParam} />

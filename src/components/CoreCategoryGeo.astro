@@ -1,12 +1,16 @@
 ---
 // 三大核心类目页的 B2B & AI GEO 模块：材质工艺对比表 + 高频 FAQ + FAQPage JSON-LD
 import type { CoreCategoryContent } from '../data/coreCategoryContent';
+import type { Locale } from '../i18n/config';
+import { getUi } from '../i18n';
 
 interface Props {
   content: CoreCategoryContent;
+  locale?: Locale;
 }
 
-const { content } = Astro.props;
+const { content, locale = 'en' } = Astro.props;
+const t = getUi(locale).coreCategoryGeo;
 const [col1, col2, col3] = content.tableColumns;
 
 const faqSchema = {
@@ -28,7 +32,7 @@ const faqJson = JSON.stringify(faqSchema).replace(/</g, '\\u003c');
 <section class="mt-20" aria-labelledby="geo-spec-title">
   <!-- 材质与工艺对比表 -->
   <div class="bg-[#111111] border border-gray-800 rounded-3xl p-6 md:p-10">
-    <span class="text-[#D4AF37] text-[10px] font-black tracking-[0.3em] uppercase mb-4 block">B2B Specification Guide</span>
+    <span class="text-[#D4AF37] text-[10px] font-black tracking-[0.3em] uppercase mb-4 block">{t.specGuide}</span>
     <h2 id="geo-spec-title" class="text-2xl md:text-3xl font-black text-white tracking-tight mb-3">{content.tableTitle}</h2>
     <p class="text-gray-400 text-sm md:text-base leading-relaxed max-w-3xl mb-8">{content.tableSubtitle}</p>
 
@@ -61,7 +65,7 @@ const faqJson = JSON.stringify(faqSchema).replace(/</g, '\\u003c');
   <!-- 行业高频 FAQ -->
   <div class="mt-16" aria-labelledby="geo-faq-title">
     <div class="mb-8">
-      <span class="text-[#D4AF37] text-[10px] font-black tracking-[0.3em] uppercase mb-3 block">B2B Buyer FAQ</span>
+      <span class="text-[#D4AF37] text-[10px] font-black tracking-[0.3em] uppercase mb-3 block">{t.buyerFaq}</span>
       <h2 id="geo-faq-title" class="text-2xl md:text-3xl font-black text-white tracking-tight">{content.faqTitle}</h2>
     </div>
 

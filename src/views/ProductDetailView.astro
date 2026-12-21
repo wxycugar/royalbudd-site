@@ -1,0 +1,691 @@
+---
+// 产品详情共享视图（英文与德语共用；德语仅渲染有完整覆盖层的试点产品）
+import Layout from '../layouts/Layout.astro';
+import FinalCTA from '../components/FinalCTA.astro';
+import { PortableText } from "astro-portabletext";
+import PortableTextImage from '../components/PortableTextImage.astro';
+import { sanityClient } from "sanity:client";
+import imageUrlBuilder from "@sanity/image-url";
+import { getCatalog, normalizeSlug } from '../lib/catalog';
+import { getUi, formatMessage, getLocalizedProductBySlug } from '../i18n';
+import { localePath, SITE_URL, type Locale } from '../i18n/config';
+
+interface Props {
+  locale?: Locale;
+  slugParam?: string;
+}
+
+const { locale = 'en', slugParam } = Astro.props;
+const t = getUi(locale).productDetail;
+const isDe = locale === 'de';
+
+const builder = imageUrlBuilder(sanityClient);
+function urlFor(source: any) { return builder.image(source).auto('format'); }
+
+const { products } = await getCatalog();
+const product = getLocalizedProductBySlug(products, normalizeSlug(slugParam), locale);
+if (!product) return Astro.redirect('/404');
+
+const galleryImages = product.gallery ? [product.mainImage, ...product.gallery] : [product.mainImage];
+
+function imageKey(image: any) {
+  return String(image?.asset?._ref || image?.asset?._id || '').trim();
+}
+const mainImageSrc = urlFor(product.mainImage).width(1200).url();
+const mainImageKey = imageKey(product.mainImage);
+const galleryItems = galleryImages.map((img: any) => ({
+  fullSrc: urlFor(img).width(1200).url(),
+  thumbSrc: urlFor(img).width(200).url(),
+  imageKey: imageKey(img),
+}));
+const colorItems = (Array.isArray(product.colors) ? product.colors : []).map((color: any) => ({
+  name: color?.name || color?.hex || (isDe ? 'Farbe' : 'Color'),
+  hex: color?.hex || '#000000',
+  imageSrc: color?.image ? urlFor(color.image).width(1200).url() : '',
+  imageKey: color?.image ? imageKey(color.image) : '',
+}));
+const initialActiveColorIndex = colorItems.findIndex(
+  (item: any) =>
+    Boolean(item.imageSrc) &&
+    (item.imageKey && mainImageKey ? item.imageKey === mainImageKey : item.imageSrc === mainImageSrc)
+);
+
+const seo = product.seo || {};
+const pageTitle = seo.metaTitle || `${product.title} - Royalbudd`;
+const canonicalURL = new URL(Astro.url.pathname, Astro.site || SITE_URL).href;
+
+const hasB2B = Boolean(
+  product.fobRange || product.b2bSpecs?.length || product.faqs?.length || product.originOptions?.length
+);
+
+function formatFob(range: any) {
+  if (!range) return '';
+  if (isDe) {
+    const fmt = (n: number) => Number(n).toLocaleString('de-DE', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+    return `${fmt(range.min)}–${fmt(range.max)} ${range.currency || 'USD'} / ${range.unit}`;
+  }
+  const symbol = range.currency === 'USD' ? '$' : `${range.currency} `;
+  return `${symbol}${Number(range.min).toFixed(2)}–${symbol}${Number(range.max).toFixed(2)} / ${range.unit}`;
+}
+const fob = product.fobRange;
+const fobDisplay = fob ? formatFob(fob) : '';
+
+let jsonLdProduct = '';
+if (hasB2B) {
+  const productSchema: Record<string, any> = {
+    '@context': 'https://schema.org',
+    '@type': 'Product',
+    name: product.title,
+    sku: product.sku,
+    mpn: product.sku,
+    brand: { '@type': 'Brand', name: 'Royalbudd' },
+    description: product.b2bDescription || seo.metaDescription || product.title,
+    category: product.category?.title,
+    url: canonicalURL,
+    image: [product.mainImage, ...(product.gallery || [])]
+      .filter(Boolean)
+      .map((img: any) => urlFor(img).width(1200).url()),
+  };
+  if (fob) {
+    productSchema.offers = {
+      '@type': 'AggregateOffer',
+      priceCurrency: fob.currency,
+      lowPrice: fob.min,
+      highPrice: fob.max,
+      availability: 'https://schema.org/InStock',
+      url: canonicalURL,
+    };
+  }
+  const additionalProperty = (product.b2bSpecs || []).map((row: any) => ({
+    '@type': 'PropertyValue',
+    name: row.label,
+    value: row.value,
+  }));
+  if (!fob) {
+    additionalProperty.push({
+      '@type': 'PropertyValue',
+      name: isDe ? 'Preisgestaltung' : 'Pricing',
+      value: t.customQuote,
+    });
+  }
+  if (additionalProperty.length > 0) {
+    productSchema.additionalProperty = additionalProperty;
+  }
+  jsonLdProduct = JSON.stringify(productSchema).replace(/</g, '\\u003c');
+}
+
+const jsonLdFaq =
+  hasB2B && product.faqs?.length
+    ? JSON.stringify({
+        '@context': 'https://schema.org',
+        '@type': 'FAQPage',
+        mainEntity: product.faqs.map((faq: any) => ({
+          '@type': 'Question',
+          name: faq.question,
+          acceptedAnswer: { '@type': 'Answer', text: faq.answer },
+        })),
+      }).replace(/</g, '\\u003c')
+    : '';
+
+const toAbsoluteUrl = (path: string) => new URL(path, Astro.site || SITE_URL).href;
+const categorySlugForCrumb = isDe
+  ? (product.categorySlugs || []).find((s: string) => ['business-backpacks', 'school-backpacks', 'everyday-travel-backpacks'].includes(s)) || product.category?.value
+  : product.category?.value;
+const categoryCrumb = categorySlugForCrumb
+  ? {
+      name: product.category?.title || categorySlugForCrumb,
+      url: localePath(locale, `/products/${categorySlugForCrumb}/`),
+    }
+  : null;
+const breadcrumbListItems: any[] = [
+  { '@type': 'ListItem', position: 1, name: t.breadcrumbHome, item: toAbsoluteUrl(localePath(locale, '/')) },
+  { '@type': 'ListItem', position: 2, name: t.breadcrumbProducts, item: toAbsoluteUrl(localePath(locale, '/products/')) },
+];
+if (categoryCrumb) {
+  breadcrumbListItems.push({
+    '@type': 'ListItem',
+    position: 3,
+    name: categoryCrumb.name,
+    item: toAbsoluteUrl(categoryCrumb.url),
+  });
+}
+breadcrumbListItems.push({
+  '@type': 'ListItem',
+  position: categoryCrumb ? 4 : 3,
+  name: product.title,
+  item: canonicalURL,
+});
+const jsonLdBreadcrumb = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: breadcrumbListItems,
+}).replace(/</g, '\\u003c');
+
+const quickSpecRows = [
+  { label: t.quickSpecs.moq, value: product.moq },
+  { label: t.quickSpecs.sampleTime, value: product.sampleTime },
+  { label: t.quickSpecs.leadTime, value: product.leadTime },
+  { label: t.quickSpecs.fabric, value: product.fabric },
+  { label: t.quickSpecs.lining, value: product.lining },
+  { label: t.quickSpecs.capacity, value: product.capacity },
+  { label: t.quickSpecs.size, value: product.size },
+  { label: t.quickSpecs.weight, value: product.weight },
+];
+const quickSpecsLeft = quickSpecRows.slice(0, 4);
+const quickSpecsRight = quickSpecRows.slice(4);
+
+function stripBadgeIcon(value: unknown, fallback: string) {
+  const cleaned = String(value ?? '')
+    .replace(/^[\p{Extended_Pictographic}\uFE0F\u200D\s]+/u, '')
+    .trim();
+  return cleaned || fallback;
+}
+const badgeSupportLabel = isDe ? t.badgeSupport : stripBadgeIcon(product.tag2, t.badgeSupport);
+const badgeLabel = isDe ? t.badgeBlank : stripBadgeIcon(product.tag3, t.badgeBlank);
+const fobReferenceLine = fob
+  ? `${formatMessage(t.fobReferenceLinePrefix, { basis: fob.basis })}${t.fobNoteSuffix}`
+  : '';
+const thumbAlt = isDe ? 'Vorschaubild' : 'Thumb';
+const breadcrumbAria = isDe ? 'Brotkrümelnavigation' : 'Breadcrumb';
+---
+
+<Layout
+  locale={locale}
+  title={pageTitle}
+  description={seo.metaDescription}
+  keywords={seo.keywords}
+>
+  <main class="bg-[#0a0a0a] min-h-screen pt-28 pb-24">
+    <div class="container mx-auto px-6 max-w-7xl">
+
+      <nav aria-label={breadcrumbAria} class="flex items-center text-gray-600 text-[11px] uppercase tracking-widest mb-10 border-b border-gray-900 pb-5 whitespace-nowrap overflow-hidden">
+        <a href={localePath(locale, '/')} class="hover:text-[#D4AF37] shrink-0">{t.breadcrumbHome}</a>
+        <span class="mx-3 text-gray-800 shrink-0">/</span>
+        <a href={localePath(locale, '/products/')} class="hover:text-[#D4AF37] shrink-0">{t.breadcrumbProducts}</a>
+        {categoryCrumb && (
+          <>
+            <span class="mx-3 text-gray-800 shrink-0">/</span>
+            <a href={categoryCrumb.url} class="hover:text-[#D4AF37] shrink-0">{categoryCrumb.name}</a>
+          </>
+        )}
+        <span class="mx-3 text-gray-800 shrink-0">/</span>
+        <span class="text-gray-400 min-w-0 truncate md:max-w-none md:overflow-visible md:whitespace-normal" title={product.title}>{product.title}</span>
+      </nav>
+
+      {hasB2B && (
+        <section class="mb-10" aria-label={t.orderingAtAGlance}>
+          <div class="bg-[#111111] border border-[#D4AF37]/30 rounded-2xl p-5 md:p-6">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+              <span class="text-[#D4AF37] text-[10px] font-black tracking-[0.25em] uppercase">{t.orderingAtAGlance}</span>
+              <span class="text-[10px] text-gray-600 uppercase tracking-widest">{t.orderingTag}</span>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+              <div class="bg-[#0a0a0a] border border-gray-800 rounded-xl p-4 min-w-0">
+                <span class="block text-[10px] uppercase tracking-widest text-gray-500 font-bold mb-1">{t.chinaSampling}</span>
+                <span class="block text-white font-black text-lg break-words">{product.samplingLeadTime || '7 Days'}</span>
+                <span class="block text-gray-600 text-[10px] mt-1 break-words">{t.chinaSamplingSub}</span>
+              </div>
+              <div class="bg-[#0a0a0a] border border-gray-800 rounded-xl p-4 min-w-0">
+                <span class="block text-[10px] uppercase tracking-widest text-gray-500 font-bold mb-1">{t.dualMoq}</span>
+                <div class="space-y-1 text-white font-bold text-sm leading-snug">
+                  <div class="flex items-baseline justify-between gap-3">
+                    <span class="text-gray-400 text-xs font-semibold shrink-0">{t.china}</span>
+                    <span class="whitespace-nowrap text-right">{product.moqChina || '300–500 pcs'}</span>
+                  </div>
+                  <div class="flex items-baseline justify-between gap-3">
+                    <span class="text-gray-400 text-xs font-semibold shrink-0">{t.idBdDutyFree}</span>
+                    <span class="whitespace-nowrap text-right">{product.moqIdBd || '3,000+ pcs'}</span>
+                  </div>
+                </div>
+                <span class="block text-gray-600 text-[10px] mt-1 break-words">{t.dualMoqSub}</span>
+              </div>
+              <div class="bg-[#0a0a0a] border border-gray-800 rounded-xl p-4 min-w-0">
+                <span class="block text-[10px] uppercase tracking-widest text-gray-500 font-bold mb-1">{t.fobReferenceRange}</span>
+                {fob ? (
+                  <>
+                    <span class="block text-[#D4AF37] font-black text-lg break-words">{fobDisplay}</span>
+                    <span class="block text-gray-600 text-[10px] mt-1 break-words">{fob.basis} · {t.fobNoteSuffix}</span>
+                  </>
+                ) : (
+                  <>
+                    <span class="block text-[#D4AF37] font-black text-lg break-words">{t.customQuote}</span>
+                    <span class="block text-gray-600 text-[10px] mt-1 break-words">{t.customQuoteSub}</span>
+                  </>
+                )}
+              </div>
+            </div>
+          </div>
+        </section>
+      )}
+
+      <div class="flex flex-col lg:flex-row gap-12 lg:gap-16 items-start mb-24">
+
+        <div class="w-full lg:w-1/2 flex flex-col">
+            <div class="relative bg-[#111111] border border-gray-800 rounded-2xl p-6 md:p-12 aspect-square flex items-center justify-center overflow-hidden mb-6">
+              <div class="absolute inset-0 bg-gradient-to-b from-gray-900/40 to-transparent opacity-60"></div>
+
+              <img
+                id="mainImage"
+                src={mainImageSrc}
+                data-image-key={mainImageKey}
+                alt={product.title}
+                class="relative z-10 w-full h-full object-contain drop-shadow-[0_20px_50px_rgba(0,0,0,0.6)] transition-all duration-300"
+              />
+            </div>
+
+            <div class="grid grid-cols-4 gap-4" id="galleryThumbs">
+              {galleryItems.map((item, index) => (
+                <div class={`gallery-thumb ${index === 0 ? 'active' : ''} bg-[#111111] border border-gray-800 rounded-xl p-2 cursor-pointer aspect-square flex items-center justify-center transition-all`}
+                     data-full-src={item.fullSrc}
+                     data-image-key={item.imageKey}>
+                  <img src={item.thumbSrc} alt={thumbAlt} class="object-contain w-full h-full pointer-events-none"/>
+                </div>
+              ))}
+            </div>
+        </div>
+
+        <div class="w-full lg:w-1/2 flex flex-col justify-start pt-0 lg:pt-2">
+          <h1 class="text-2xl lg:text-3xl font-bold text-gray-100 mb-4 leading-[1.3] md:leading-[1.25] max-w-xl break-words">
+            {product.title}
+          </h1>
+          {product.b2bDescription && (
+            <p class="text-gray-400 text-sm leading-relaxed mb-6 max-w-xl">{product.b2bDescription}</p>
+          )}
+          <div class="text-3xl font-black text-[#D4AF37] mb-8 border-b border-gray-900 pb-6 break-words">
+            {fob ? (
+              <span>{fobDisplay}<span class="block text-gray-500 text-xs font-semibold tracking-normal mt-2">{fobReferenceLine}</span></span>
+            ) : hasB2B ? (
+              <span>{t.customQuote}<span class="block text-gray-500 text-xs font-semibold tracking-normal mt-2">{t.customQuoteSub}</span></span>
+            ) : (
+              product.price || (isDe ? 'Preis auf Anfrage' : 'Inquire for Price')
+            )}
+          </div>
+
+          {colorItems.length > 0 && (
+            <div class="mb-10">
+              <h3 class="text-gray-500 text-xs font-bold uppercase tracking-widest mb-4">{t.colors}</h3>
+              <div class="flex flex-wrap gap-3">
+                {colorItems.map((item, index) => {
+                  const hasImage = Boolean(item.imageSrc);
+                  const isInitiallyActive = index === initialActiveColorIndex;
+                  const viewLabel = formatMessage(t.colorViewLabel, { name: item.name });
+                  const unavailableLabel = formatMessage(t.colorUnavailableLabel, { name: item.name });
+                  const unavailableTitle = formatMessage(t.colorUnavailableTitle, { name: item.name });
+                  return (
+                    <button
+                      type="button"
+                      class={`color-swatch w-8 h-8 rounded-full border border-gray-700 ring-2 ring-offset-2 ring-offset-[#0a0a0a] transition-all ${hasImage ? 'cursor-pointer' : 'opacity-50 cursor-not-allowed'} ${isInitiallyActive ? 'ring-gray-400' : 'ring-transparent'} ${hasImage && !isInitiallyActive ? 'hover:ring-gray-600' : ''}`}
+                      style={`background-color: ${item.hex}`}
+                      title={hasImage ? item.name : unavailableTitle}
+                      aria-label={hasImage ? viewLabel : unavailableLabel}
+                      aria-pressed={isInitiallyActive ? 'true' : 'false'}
+                      aria-disabled={hasImage ? 'false' : 'true'}
+                      data-has-image={hasImage ? 'true' : 'false'}
+                      data-color-name={item.name}
+                      data-color-src={item.imageSrc}
+                      data-image-key={item.imageKey}
+                    ></button>
+                  );
+                })}
+              </div>
+            </div>
+          )}
+
+          <div class="bg-[#111111] border border-gray-800 rounded-2xl p-7 mb-10">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-y-5 md:gap-y-0 md:divide-x md:divide-gray-800/60">
+              <div class="flex flex-col gap-5 md:pr-8 lg:pr-10">
+                {quickSpecsLeft.map((item) => (
+                  <div class="flex items-baseline justify-between gap-4 border-b border-gray-800/60 pb-2 last:border-b-0 last:pb-0">
+                    <span class="text-gray-500 text-[10px] uppercase tracking-widest font-semibold shrink-0 whitespace-nowrap">{item.label}</span>
+                    <span class="min-w-0 text-gray-200 font-bold text-sm leading-snug text-right break-words [overflow-wrap:anywhere]">{item.value || '-'}</span>
+                  </div>
+                ))}
+              </div>
+              <div class="flex flex-col gap-5 md:pl-8 lg:pl-10">
+                {quickSpecsRight.map((item) => (
+                  <div class="flex items-baseline justify-between gap-4 border-b border-gray-800/60 pb-2 last:border-b-0 last:pb-0">
+                    <span class="text-gray-500 text-[10px] uppercase tracking-widest font-semibold shrink-0 whitespace-nowrap">{item.label}</span>
+                    <span class="min-w-0 text-gray-200 font-bold text-sm leading-snug text-right break-words [overflow-wrap:anywhere]">{item.value || '-'}</span>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap gap-3 mb-10">
+            <span class="bg-[#1a1a1a] border border-gray-700 text-gray-400 px-3 py-1.5 rounded text-xs font-semibold">{t.skuLabel}: {product.sku}</span>
+            <span class="bg-[#D4AF37]/10 border border-[#D4AF37]/40 text-[#D4AF37] px-3 py-1.5 rounded text-xs font-bold tracking-wider flex items-center">
+                <svg class="w-3.5 h-3.5 mr-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                {badgeSupportLabel}
+            </span>
+            <span class="bg-[#1a1a1a] border border-gray-800 text-gray-300 px-3 py-1.5 rounded text-xs font-semibold tracking-wider flex items-center">
+                <svg class="w-3.5 h-3.5 mr-1.5 text-gray-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"></path></svg>
+                {badgeLabel}
+            </span>
+          </div>
+
+          <button
+            type="button"
+            class="w-full bg-gradient-to-r from-[#D4AF37] to-[#AA8529] text-black font-black text-lg py-5 rounded-xl uppercase tracking-widest hover:-translate-y-1 transition-all shadow-[0_10px_30px_rgba(212,175,55,0.2)]"
+            onclick={hasB2B ? 'window.openQuoteModal && window.openQuoteModal()' : undefined}
+          >
+            {t.sendInquiry}
+          </button>
+        </div>
+      </div>
+
+      {product.originOptions && product.originOptions.length > 0 && (
+        <section class="mb-20" aria-labelledby="origin-fit-title">
+          <div class="mb-8">
+            <span class="text-[#D4AF37] text-[10px] font-black tracking-[0.3em] uppercase mb-3 block">{t.origin.eyebrow}</span>
+            <h2 id="origin-fit-title" class="text-2xl md:text-3xl font-black text-white tracking-tight">{t.origin.title}</h2>
+            <p class="text-gray-500 text-sm md:text-base leading-relaxed mt-3 max-w-3xl">
+              {t.origin.intro}
+            </p>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            {product.originOptions.map((opt: any) => (
+              <div class="bg-[#111111] border border-gray-800 rounded-2xl p-6 flex flex-col hover:border-[#D4AF37]/40 transition-colors min-w-0">
+                <div class="flex items-center justify-between gap-3 mb-4 flex-wrap">
+                  <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-[#D4AF37]/10 border border-[#D4AF37]/30 text-[#D4AF37] text-xs font-black">{opt.code}</span>
+                  <span class="text-[10px] font-bold uppercase tracking-wider text-[#D4AF37] bg-[#D4AF37]/10 border border-[#D4AF37]/20 px-2 py-1 rounded text-right">{opt.badge}</span>
+                </div>
+                <h3 class="text-white font-bold text-lg mb-2">{opt.label}</h3>
+                <p class="text-gray-400 text-sm leading-relaxed mb-5 flex-grow">{opt.bestFor}</p>
+                <dl class="space-y-2 text-xs border-t border-gray-800 pt-4">
+                  <div class="flex justify-between gap-3">
+                    <dt class="text-gray-500 uppercase tracking-wider font-semibold">{t.origin.moq}</dt>
+                    <dd class="text-gray-200 font-bold text-right">{opt.moq}</dd>
+                  </div>
+                  <div class="flex justify-between gap-3">
+                    <dt class="text-gray-500 uppercase tracking-wider font-semibold">{t.origin.sampling}</dt>
+                    <dd class="text-gray-200 font-bold text-right">{opt.sampling}</dd>
+                  </div>
+                  <div class="flex justify-between gap-3">
+                    <dt class="text-gray-500 uppercase tracking-wider font-semibold">{t.origin.production}</dt>
+                    <dd class="text-gray-200 font-bold text-right">{opt.production}</dd>
+                  </div>
+                </dl>
+                <p class="text-gray-600 text-xs leading-relaxed mt-4">{opt.tariffNote}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
+
+      {product.customizationOptions && product.customizationOptions.length > 0 && (
+        <section class="mb-20" aria-labelledby="customization-title">
+          <div class="mb-8">
+            <span class="text-[#D4AF37] text-[10px] font-black tracking-[0.3em] uppercase mb-3 block">{t.customization.eyebrow}</span>
+            <h2 id="customization-title" class="text-2xl md:text-3xl font-black text-white tracking-tight">{t.customization.title}</h2>
+            <p class="text-gray-500 text-sm md:text-base leading-relaxed mt-3 max-w-3xl">
+              {t.customization.intro}
+            </p>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            {product.customizationOptions.map((opt: any) => (
+              <div class="bg-[#111111] border border-gray-800 rounded-2xl p-6 hover:border-[#D4AF37]/40 transition-colors flex flex-col">
+                <h3 class="text-white font-bold text-lg mb-3">{opt.title}</h3>
+                <p class="text-gray-400 text-sm leading-relaxed flex-grow">{opt.description}</p>
+                {opt.options && opt.options.length > 0 && (
+                  <div class="flex flex-wrap gap-2 mt-5 pt-4 border-t border-gray-800">
+                    {opt.options.map((item: string) => (
+                      <span class="text-[11px] font-semibold text-gray-300 bg-[#0a0a0a] border border-gray-700 px-2.5 py-1 rounded">{item}</span>
+                    ))}
+                  </div>
+                )}
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
+
+      {(product.b2bSpecs?.length || product.cartonInfo) && (
+        <section class="mb-20" aria-labelledby="specs-carton-title">
+          <div class="mb-8">
+            <span class="text-[#D4AF37] text-[10px] font-black tracking-[0.3em] uppercase mb-3 block">{t.specs.eyebrow}</span>
+            <h2 id="specs-carton-title" class="text-2xl md:text-3xl font-black text-white tracking-tight">{t.specs.title}</h2>
+          </div>
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 items-start">
+            {product.b2bSpecs && product.b2bSpecs.length > 0 && (
+              <div class="lg:col-span-2 bg-[#111111] border border-gray-800 rounded-2xl overflow-hidden">
+                <table class="w-full text-left border-collapse">
+                  <tbody>
+                    {product.b2bSpecs.map((spec: any) => (
+                      <tr class="border-b border-gray-800/70 last:border-b-0 align-top">
+                        <th scope="row" class="py-4 px-5 md:px-6 text-gray-500 text-[11px] font-bold uppercase tracking-widest w-2/5 md:w-1/3 break-words">{spec.label}</th>
+                        <td class="py-4 px-5 md:px-6 text-gray-200 text-sm leading-relaxed break-words">{spec.value}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            )}
+            <div class="space-y-6">
+              {product.cartonInfo && (
+                <div class="bg-[#111111] border border-gray-800 rounded-2xl p-6">
+                  <span class="text-[#D4AF37] text-[10px] font-black tracking-[0.25em] uppercase mb-4 block">{t.specs.cartonEyebrow}</span>
+                  <dl class="space-y-3 text-sm">
+                    <div class="flex justify-between gap-4 border-b border-gray-800/60 pb-2">
+                      <dt class="text-gray-500 text-xs uppercase tracking-wider font-semibold">{t.specs.unitsPerCarton}</dt>
+                      <dd class="text-gray-200 font-bold text-right">{product.cartonInfo.unitsPerCarton}</dd>
+                    </div>
+                    <div class="flex justify-between gap-4 border-b border-gray-800/60 pb-2">
+                      <dt class="text-gray-500 text-xs uppercase tracking-wider font-semibold">{t.specs.cartonSize}</dt>
+                      <dd class="text-gray-200 font-bold text-right text-xs leading-relaxed">{product.cartonInfo.cartonSize}</dd>
+                    </div>
+                    <div class="flex justify-between gap-4 border-b border-gray-800/60 pb-2">
+                      <dt class="text-gray-500 text-xs uppercase tracking-wider font-semibold">{t.specs.grossWeight}</dt>
+                      <dd class="text-gray-200 font-bold text-right">{product.cartonInfo.grossWeight}</dd>
+                    </div>
+                    {product.cartonInfo.netWeight && (
+                      <div class="flex justify-between gap-4 border-b border-gray-800/60 pb-2">
+                        <dt class="text-gray-500 text-xs uppercase tracking-wider font-semibold">{t.specs.netWeight}</dt>
+                        <dd class="text-gray-200 font-bold text-right">{product.cartonInfo.netWeight}</dd>
+                      </div>
+                    )}
+                    {product.cartonInfo.cartonsPer20GP && (
+                      <div class="flex justify-between gap-4">
+                        <dt class="text-gray-500 text-xs uppercase tracking-wider font-semibold">{t.specs.loading20GP}</dt>
+                        <dd class="text-gray-200 font-bold text-right">{product.cartonInfo.cartonsPer20GP}</dd>
+                      </div>
+                    )}
+                  </dl>
+                  {product.cartonInfo.note && (
+                    <p class="text-gray-600 text-xs leading-relaxed mt-4">{product.cartonInfo.note}</p>
+                  )}
+                </div>
+              )}
+              {product.compliance && product.compliance.length > 0 && (
+                <div class="bg-[#111111] border border-gray-800 rounded-2xl p-6">
+                  <span class="text-[#D4AF37] text-[10px] font-black tracking-[0.25em] uppercase mb-4 block">{t.specs.complianceEyebrow}</span>
+                  <div class="flex flex-wrap gap-2">
+                    {product.compliance.map((item: string) => (
+                      <span class="text-xs font-semibold text-gray-300 bg-[#0a0a0a] border border-gray-700 px-3 py-1.5 rounded">{item}</span>
+                    ))}
+                  </div>
+                </div>
+              )}
+            </div>
+          </div>
+        </section>
+      )}
+
+      <div class="mt-24 pt-16 border-t border-gray-900">
+        <h2 class="text-2xl md:text-3xl font-bold text-white tracking-wide mb-12">{product.b2bSpecs?.length ? t.overview.withSpecsTitle : t.overview.specsTitle}</h2>
+
+        <div class="max-w-4xl mx-auto">
+
+            {product.body && (
+                <div class="royal-rich-text mb-16">
+                    <PortableText
+                        value={product.body}
+                        components={{ type: { image: PortableTextImage } }}
+                    />
+                </div>
+            )}
+
+            {product.detailImages && product.detailImages.length > 0 && (
+                <div class="flex flex-col w-full rounded-2xl overflow-hidden border border-gray-800 shadow-2xl bg-black">
+                    {product.detailImages.map(img => (
+                        <img
+                            src={urlFor(img).width(1200).url()}
+                            alt={t.overview.detailAlt}
+                            class="w-full block"
+                            style="margin: 0; padding: 0;"
+                        />
+                    ))}
+                </div>
+            )}
+        </div>
+      </div>
+
+      {product.faqs && product.faqs.length > 0 && (
+        <section class="mt-20 pt-16 border-t border-gray-900" aria-labelledby="product-faq-title">
+          <div class="mb-8">
+            <span class="text-[#D4AF37] text-[10px] font-black tracking-[0.3em] uppercase mb-3 block">{t.faq.eyebrow}</span>
+            <h2 id="product-faq-title" class="text-2xl md:text-3xl font-black text-white tracking-tight">{t.faq.title}</h2>
+          </div>
+          <div class="space-y-4 max-w-4xl">
+            {product.faqs.map((faq: any) => (
+              <details class="group bg-[#111111] border border-gray-800 rounded-2xl overflow-hidden open:border-[#D4AF37]/50 transition-colors">
+                <summary class="w-full text-left px-6 md:px-8 py-6 flex justify-between items-center cursor-pointer list-none [&::-webkit-details-marker]:hidden">
+                  <span class="text-base md:text-lg font-bold text-gray-200 pr-8">{faq.question}</span>
+                  <svg class="w-6 h-6 text-[#D4AF37] shrink-0 transition-transform duration-300 group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                  </svg>
+                </summary>
+                <div class="px-6 md:px-8 pb-6 text-gray-400 text-sm md:text-base leading-relaxed">
+                  {faq.answer}
+                </div>
+              </details>
+            ))}
+          </div>
+        </section>
+      )}
+
+      {hasB2B && jsonLdProduct && (
+        <script type="application/ld+json" is:inline set:html={jsonLdProduct} />
+      )}
+      {jsonLdFaq && (
+        <script type="application/ld+json" is:inline set:html={jsonLdFaq} />
+      )}
+      <script type="application/ld+json" is:inline set:html={jsonLdBreadcrumb} />
+
+    </div>
+  </main>
+
+  <FinalCTA locale={locale} />
+
+  <script is:inline>
+    document.addEventListener('DOMContentLoaded', () => {
+        const mainImage = document.getElementById('mainImage');
+        if (!mainImage) return;
+        const thumbs = Array.from(document.querySelectorAll('#galleryThumbs .gallery-thumb'));
+        const colorSwatches = Array.from(document.querySelectorAll('.color-swatch'));
+        const THUMB_ACTIVE_CLASSES = ['active', 'border-gray-500', 'ring-2', 'ring-[#D4AF37]'];
+
+        const getImageKey = (el) => (el && el.dataset && el.dataset.imageKey) || '';
+        const getImageSrc = (el) => {
+            if (!el || !el.dataset) return '';
+            return el.dataset.fullSrc || el.dataset.colorSrc || '';
+        };
+        const sameImage = (a, b) => {
+            const aKey = getImageKey(a);
+            const bKey = getImageKey(b);
+            if (aKey && bKey) return aKey === bKey;
+            const aSrc = getImageSrc(a);
+            const bSrc = getImageSrc(b);
+            return Boolean(aSrc && bSrc && aSrc === bSrc);
+        };
+
+        const setMainImage = (src, imageKey) => {
+            if (!src) return;
+            mainImage.src = src;
+            if (imageKey) mainImage.dataset.imageKey = imageKey;
+            else delete mainImage.dataset.imageKey;
+        };
+
+        const clearThumbActive = () => {
+            thumbs.forEach((t) => t.classList.remove(...THUMB_ACTIVE_CLASSES));
+        };
+        const activateThumb = (thumb) => {
+            thumb.classList.add(...THUMB_ACTIVE_CLASSES);
+        };
+
+        const setSwatchActive = (activeSwatch) => {
+            colorSwatches.forEach((c) => {
+                const isActive = c === activeSwatch;
+                const hasImage = c.dataset.hasImage === 'true';
+                c.classList.toggle('ring-gray-400', isActive);
+                c.classList.toggle('ring-transparent', !isActive);
+                c.classList.toggle('hover:ring-gray-600', hasImage && !isActive);
+                c.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+            });
+        };
+
+        thumbs.forEach((thumb) => {
+            thumb.addEventListener('click', function () {
+                const newSrc = this.getAttribute('data-full-src');
+                if (!newSrc) return;
+                setMainImage(newSrc, getImageKey(this));
+                clearThumbActive();
+                activateThumb(this);
+
+                const matchedSwatch = colorSwatches.find(
+                    (c) => c.dataset.hasImage === 'true' && sameImage(c, this)
+                );
+                setSwatchActive(matchedSwatch || null);
+            });
+        });
+
+        colorSwatches.forEach((swatch) => {
+            swatch.addEventListener('click', function () {
+                const hasImage = this.dataset.hasImage === 'true';
+                const colorSrc = this.getAttribute('data-color-src');
+                if (!hasImage || !colorSrc) return;
+
+                setMainImage(colorSrc, getImageKey(this));
+                setSwatchActive(this);
+                clearThumbActive();
+                thumbs.forEach((thumb) => {
+                    if (sameImage(thumb, this)) activateThumb(thumb);
+                });
+            });
+        });
+    });
+  </script>
+
+  <style is:global>
+    .gallery-thumb.active {
+        border-color: #gray-500;
+        --tw-ring-opacity: 1;
+        --tw-ring-color: rgb(212 175 55 / var(--tw-ring-opacity));
+        box-shadow: var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);
+    }
+
+    .royal-rich-text { color: #d1d5db; line-height: 1.8; font-size: 1.125rem; }
+    .royal-rich-text p { margin-bottom: 1.5em; }
+    .royal-rich-text h1, .royal-rich-text h2, .royal-rich-text h3 { color: #ffffff; font-weight: bold; margin-top: 2em; margin-bottom: 1em; line-height: 1.3; }
+    .royal-rich-text h2 { font-size: 1.8rem; }
+    .royal-rich-text h3 { font-size: 1.5rem; }
+    .royal-rich-text ul { list-style-type: disc; padding-left: 1.5em; margin-bottom: 1.5em; }
+    .royal-rich-text ol { list-style-type: decimal; padding-left: 1.5em; margin-bottom: 1.5em; }
+    .royal-rich-text li { margin-bottom: 0.5em; }
+    .royal-rich-text strong { color: #ffffff; font-weight: 800; }
+    .royal-rich-text a { color: #D4AF37; text-decoration: underline; text-underline-offset: 4px; }
+
+  .royal-rich-text img {
+      margin: 0 !important;
+      padding: 0 !important;
+      border-radius: 0 !important;
+      display: block !important;
+      width: 100% !important;
+  }
+
+  .royal-rich-text p:has(img) {
+      margin: 0 !important;
+      padding: 0 !important;
+  }
+  </style>
+</Layout>
