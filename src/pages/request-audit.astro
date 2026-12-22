@@ -116,20 +116,18 @@ import FinalCTA from '../components/FinalCTA.astro';
             </div>
           </div>
 
-          <!-- ===== RIGHT: Web3Forms Request Form (2/5 width on desktop) ===== -->
+          <!-- ===== RIGHT: Inquiry Request Form (2/5 width on desktop) ===== -->
           <div class="lg:col-span-2">
             <div class="bg-[#111111] border border-gray-800 rounded-2xl p-8 sticky top-32">
               <h3 class="text-2xl font-black text-white mb-2">Submit Your Request</h3>
               <p class="text-gray-500 text-sm mb-8">Fill in the form and our team will follow up within 24 hours.</p>
 
-              <form action="https://api.web3forms.com/submit" method="POST">
-
-                <!-- Web3Forms Access Key — replace with your actual key -->
-                <!-- TODO: Replace YOUR_ACCESS_KEY_HERE with your Web3Forms access key -->
-                <input type="hidden" name="access_key" value="322fd0d9-be5f-4416-97a1-ffdf8365af21" />
+              <form action="/api/inquiry" method="POST">
+                <input type="hidden" name="form_type" value="audit" />
+                <input type="hidden" name="locale" value="en" />
 
                 <!-- Honeypot (anti-spam) -->
-                <input type="checkbox" name="botcheck" class="hidden" style="display:none;" />
+                <input type="checkbox" name="botcheck" class="hidden" style="display:none;" tabindex="-1" autocomplete="off" aria-hidden="true" />
 
                 <!-- Company Name -->
                 <div class="mb-5">

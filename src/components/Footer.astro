@@ -21,7 +21,7 @@ const productLinks: Array<{ href: string; label: string; topBorder?: boolean }> 
       { href: localePath(locale, '/products/everyday-travel-backpacks/'), label: t.links['everyday-travel-backpacks'] },
       { href: localePath(locale, '/rd/'), label: t.links.rd, topBorder: true },
       { href: localePath(locale, '/compliance/'), label: t.links.compliance },
-      { href: localePath(locale, '/request-audit/'), label: getUi(locale).header.contactInquiry },
+      { href: localePath(locale, '/contact/'), label: getUi(locale).header.contactInquiry },
     ]
   : [
       { href: '/products/', label: t.links.allProducts },
@@ -33,6 +33,7 @@ const productLinks: Array<{ href: string; label: string; topBorder?: boolean }> 
       { href: '/rd/', label: t.links.rd, topBorder: true },
       { href: '/compliance/', label: t.links.compliance },
       { href: '/faq/', label: t.links.faq },
+      { href: localePath(locale, '/contact/'), label: getUi(locale).header.contactInquiry },
     ];
 ---
 

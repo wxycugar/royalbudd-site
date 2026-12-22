@@ -1,0 +1,400 @@
+---
+// 独立联系与询盘页共享视图（英文 / 德语）
+import Layout from '../layouts/Layout.astro';
+import FinalCTA from '../components/FinalCTA.astro';
+import LogoMoldTimeline from '../components/LogoMoldTimeline.astro';
+import { getUi } from '../i18n';
+import type { Locale } from '../i18n/config';
+
+interface Props {
+  locale?: Locale;
+}
+
+const { locale = 'en' } = Astro.props;
+const ui = getUi(locale);
+const whatsappHref = ui.stickyCta.whatsappHref;
+
+const copy = locale === 'de'
+  ? {
+      seo: {
+        title: 'Kontakt & Anfrage | Royalbudd Taschenherstellung',
+        description:
+          'Kontakt zu Royalbudd: OEM/ODM-Anfragen, Musterfertigung und Serienproduktion. E-Mail bert@royalbudd.com, Werk PT Playworks Industry Indonesia in Zentraljava oder Anfrageformular.',
+        keywords:
+          'Kontakt Royalbudd, Taschenhersteller Anfrage, OEM Taschenhersteller Kontakt, Musterfertigung Rucksack, PT Playworks Industry Indonesia',
+      },
+      hero: {
+        eyebrow: 'Kontakt & Anfrage',
+        title: 'Kontakt & Anfrage',
+        intro:
+          'Senden Sie uns Artikelnummer, Zielmarkt und geschätzte Stückzahl. Unser Team in Jiangmen und Indonesien prüft Ihre Anforderungen und meldet sich mit den nächsten Schritten für Muster und Serienfertigung.',
+      },
+      contact: {
+        heading: 'Direkte Kontaktaufnahme',
+        emailLabel: 'E-Mail',
+        emailNote: 'Offizielle Anfrageadresse für OEM/ODM- und Musteranfragen.',
+        whatsappLabel: 'WhatsApp',
+        whatsappButton: 'WhatsApp öffnen',
+        whatsappNote: 'Direkter Kontakt für kurze Rückfragen.',
+        indonesiaLabel: 'Werk Indonesien',
+        indonesiaName: 'PT Playworks Industry Indonesia',
+        addressLabel: 'Adresse',
+        address: 'JL. RAYA TEGAL-PEMALANG KM10, DESA/KELURAHAN MARIBAYA, KEC. KRAMAT, KAB. TEGAL, Indonesia',
+        contactLabel: 'Ansprechpartner',
+        contactPerson: 'Geschäftsführer: Han Yuquan',
+        phoneLabel: 'Telefon',
+        phone: '+62 812-1674-5764',
+        phoneLocal: 'Lokal: 0812-1674-5764',
+        indonesiaNote: 'Skalierbare OEM/ODM-Serienfertigung — MOQ 500 Stk. pro Modell.',
+        jiangmenLabel: 'F&E und Musterfertigung Jiangmen',
+        jiangmenText:
+          'Eigene F&E und schnelle Musterfertigung in Jiangmen, Guangdong, China. Physische Muster in 7–15 Werktagen nach Mustergebühr und Artwork-Freigabe; MOQ China 200 Stk. pro Modell.',
+      },
+      form: {
+        title: 'Anfrage senden',
+        intro: 'Mit * markierte Felder sind Pflichtfelder. Wir verwenden Ihre Angaben ausschließlich zur Bearbeitung Ihrer Anfrage.',
+        labels: {
+          name: 'Name',
+          company: 'Unternehmen',
+          country: 'Land',
+          email: 'E-Mail',
+          phone: 'Telefon / WhatsApp',
+          sku: 'Artikelnummer / Modell (SKU)',
+          quantity: 'Geschätzte Stückzahl',
+          targetMarket: 'Zielmarkt',
+          message: 'Individualisierung / Nachricht',
+        },
+        placeholders: {
+          company: 'Ihr Unternehmensname',
+          country: 'z. B. Deutschland',
+          email: 'name@unternehmen.de',
+          phone: '+49 ... oder WhatsApp-Nummer',
+          sku: 'z. B. ATSB26001',
+          quantity: 'z. B. 200 Stk. (China) / 500 Stk. (Indonesien)',
+          targetMarket: 'z. B. EU, USA, UK',
+          message: 'Logo-Verfahren, Materialien, Verpackung, Zielpreis oder weitere Anforderungen ...',
+        },
+        skuHint: 'Wird beim Aufruf über eine Produktseite automatisch vorbelegt und kann angepasst werden.',
+        moqHint: 'MOQ: China 200 Stk. / Modell · Indonesien 500 Stk. / Modell',
+        submit: 'Anfrage senden',
+        sending: 'Wird gesendet ...',
+        success: 'Vielen Dank. Ihre Anfrage ist eingegangen; unser Team meldet sich bei Ihnen.',
+        invalid: 'Bitte prüfen Sie die Pflichtfelder und die E-Mail-Adresse.',
+        error: 'Ihre Anfrage konnte nicht gesendet werden. Bitte versuchen Sie es erneut oder schreiben Sie an bert@royalbudd.com.',
+        privacyNote: 'Ihre Angaben werden ausschließlich zur Bearbeitung Ihrer Anfrage verwendet.',
+      },
+    }
+  : {
+      seo: {
+        title: 'Contact & Inquiry | Royalbudd Bag Manufacturing',
+        description:
+          'Contact Royalbudd for OEM/ODM bag manufacturing inquiries, sampling and production. Email bert@royalbudd.com, reach our Indonesia factory PT Playworks Industry Indonesia in Central Java, or send an inquiry online.',
+        keywords:
+          'contact Royalbudd, bag manufacturer inquiry, OEM bag supplier contact, custom backpack sampling, PT Playworks Industry Indonesia',
+      },
+      hero: {
+        eyebrow: 'Contact & Inquiry',
+        title: 'Contact & Inquiry',
+        intro:
+          'Send us your SKU, target market and estimated volume. Our team in Jiangmen and Indonesia will review your requirements and reply with the next steps for sampling and production.',
+      },
+      contact: {
+        heading: 'Direct Contact',
+        emailLabel: 'Email',
+        emailNote: 'Official inquiry inbox for OEM/ODM and sample requests.',
+        whatsappLabel: 'WhatsApp',
+        whatsappButton: 'Open WhatsApp',
+        whatsappNote: 'Direct channel for short questions.',
+        indonesiaLabel: 'Indonesia Factory',
+        indonesiaName: 'PT Playworks Industry Indonesia',
+        addressLabel: 'Address',
+        address: 'JL. RAYA TEGAL-PEMALANG KM10, DESA/KELURAHAN MARIBAYA, KEC. KRAMAT, KAB. TEGAL, Indonesia',
+        contactLabel: 'Contact',
+        contactPerson: 'Dir: Han Yuquan',
+        phoneLabel: 'Phone',
+        phone: '+62 812-1674-5764',
+        phoneLocal: 'Local: 0812-1674-5764',
+        indonesiaNote: 'Scalable OEM/ODM mass production — MOQ 500 pcs per style.',
+        jiangmenLabel: 'Jiangmen R&D & Sampling Hub',
+        jiangmenText:
+          'Original R&D and agile sampling in Jiangmen, Guangdong, China. Physical samples in 7–15 working days after sample fee and artwork confirmation; China MOQ 200 pcs per style.',
+      },
+      form: {
+        title: 'Send an Inquiry',
+        intro: 'Fields marked with * are required. We use your details only to respond to this request.',
+        labels: {
+          name: 'Name',
+          company: 'Company',
+          country: 'Country',
+          email: 'Email',
+          phone: 'Phone / WhatsApp',
+          sku: 'Product SKU / Style',
+          quantity: 'Estimated Quantity',
+          targetMarket: 'Target Market',
+          message: 'Customization Requirements / Message',
+        },
+        placeholders: {
+          company: 'Your company name',
+          country: 'e.g. United States',
+          email: 'you@company.com',
+          phone: '+1 ... or WhatsApp number',
+          sku: 'e.g. ATSB26001',
+          quantity: 'e.g. 200 pcs (China) / 500 pcs (Indonesia)',
+          targetMarket: 'e.g. US, EU, UK',
+          message: 'Logo method, materials, packaging, target price or other requirements...',
+        },
+        skuHint: 'Prefilled automatically when arriving from a product page; you can edit it.',
+        moqHint: 'MOQ: China 200 pcs / style · Indonesia 500 pcs / style',
+        submit: 'Send Inquiry',
+        sending: 'Sending...',
+        success: 'Thank you. Your inquiry has been sent; our team will get back to you.',
+        invalid: 'Please check the required fields and your email address.',
+        error: 'Your inquiry could not be sent. Please try again or email bert@royalbudd.com.',
+        privacyNote: 'Your information is used only to process this inquiry.',
+      },
+    };
+---
+
+<Layout
+  locale={locale}
+  title={copy.seo.title}
+  description={copy.seo.description}
+  keywords={copy.seo.keywords}
+>
+  <main class="bg-[#0a0a0a] min-h-screen pt-28 pb-24">
+    <div class="container mx-auto px-6 max-w-7xl">
+
+      <section class="relative overflow-hidden border-b border-gray-900 pb-14 mb-14">
+        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[700px] h-[420px] bg-[#D4AF37]/5 blur-[120px] rounded-full pointer-events-none"></div>
+        <div class="relative z-10 max-w-3xl">
+          <span class="inline-block py-1.5 px-4 border border-[#D4AF37]/30 bg-[#D4AF37]/5 text-[#D4AF37] text-[10px] font-black tracking-[0.3em] uppercase rounded-full mb-6">
+            {copy.hero.eyebrow}
+          </span>
+          <h1 class="text-4xl md:text-6xl font-black text-white mb-6 tracking-tighter leading-tight uppercase">
+            {copy.hero.title}
+          </h1>
+          <p class="text-gray-400 text-lg leading-relaxed">
+            {copy.hero.intro}
+          </p>
+        </div>
+      </section>
+
+      <div class="grid grid-cols-1 lg:grid-cols-5 gap-10 lg:gap-12 items-start">
+
+        <!-- Direct contact cards -->
+        <aside class="lg:col-span-2 space-y-5">
+          <h2 class="text-[#D4AF37] text-xs font-black tracking-[0.25em] uppercase">{copy.contact.heading}</h2>
+
+          <!-- Email -->
+          <div class="bg-[#111111] border border-gray-800 rounded-2xl p-6">
+            <span class="block text-[10px] uppercase tracking-widest text-gray-500 font-bold mb-2">{copy.contact.emailLabel}</span>
+            <a href="mailto:bert@royalbudd.com" class="text-white text-lg font-bold hover:text-[#D4AF37] transition-colors break-all">bert@royalbudd.com</a>
+            <p class="text-gray-500 text-sm leading-relaxed mt-2">{copy.contact.emailNote}</p>
+          </div>
+
+          <!-- WhatsApp -->
+          <div class="bg-[#111111] border border-gray-800 rounded-2xl p-6">
+            <span class="block text-[10px] uppercase tracking-widest text-gray-500 font-bold mb-3">{copy.contact.whatsappLabel}</span>
+            <a href={whatsappHref} target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 bg-[#25D366] text-white px-5 py-3 rounded-xl font-bold text-sm hover:bg-[#1ebe5b] transition-colors">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.246 2.248 3.484 5.232 3.484 8.412-.003 6.557-5.338 11.892-11.893 11.892-1.997-.001-3.951-.5-5.688-1.448l-6.309 1.656zm6.29-4.143c1.589.951 3.227 1.456 4.934 1.457 5.233 0 9.491-4.258 9.493-9.491.001-2.533-1.003-4.915-2.822-6.733-1.82-1.817-4.201-2.821-6.738-2.821-5.231 0-9.49 4.256-9.492 9.491-.001 1.9.544 3.46 1.576 4.955l-1.031 3.766 3.882-1.018z"/></svg>
+              {copy.contact.whatsappButton}
+            </a>
+            <p class="text-gray-500 text-sm leading-relaxed mt-3">{copy.contact.whatsappNote}</p>
+          </div>
+
+          <!-- Indonesia factory -->
+          <div class="bg-[#111111] border border-gray-800 rounded-2xl p-6">
+            <span class="block text-[10px] uppercase tracking-widest text-gray-500 font-bold mb-2">{copy.contact.indonesiaLabel}</span>
+            <h3 class="text-white font-bold text-lg mb-4">{copy.contact.indonesiaName}</h3>
+            <dl class="space-y-3 text-sm">
+              <div>
+                <dt class="text-gray-500 text-[10px] uppercase tracking-widest font-semibold">{copy.contact.addressLabel}</dt>
+                <dd class="text-gray-300 leading-relaxed uppercase mt-1">{copy.contact.address}</dd>
+              </div>
+              <div>
+                <dt class="text-gray-500 text-[10px] uppercase tracking-widest font-semibold">{copy.contact.contactLabel}</dt>
+                <dd class="text-gray-300 mt-1">{copy.contact.contactPerson}</dd>
+              </div>
+              <div>
+                <dt class="text-gray-500 text-[10px] uppercase tracking-widest font-semibold">{copy.contact.phoneLabel}</dt>
+                <dd class="text-gray-300 mt-1">
+                  <a href="tel:+6281216745764" class="hover:text-[#D4AF37] transition-colors">{copy.contact.phone}</a>
+                  <span class="block text-gray-500 text-xs mt-0.5">{copy.contact.phoneLocal}</span>
+                </dd>
+              </div>
+            </dl>
+            <p class="text-gray-500 text-sm leading-relaxed mt-4">{copy.contact.indonesiaNote}</p>
+          </div>
+
+          <!-- Jiangmen R&D -->
+          <div class="bg-[#111111] border border-gray-800 rounded-2xl p-6">
+            <span class="block text-[10px] uppercase tracking-widest text-gray-500 font-bold mb-2">{copy.contact.jiangmenLabel}</span>
+            <p class="text-gray-300 text-sm leading-relaxed">{copy.contact.jiangmenText}</p>
+          </div>
+        </aside>
+
+        <!-- Inquiry form -->
+        <section class="lg:col-span-3">
+          <div class="bg-[#111111] border border-gray-800 rounded-2xl p-6 md:p-8">
+            <h2 class="text-2xl md:text-3xl font-black text-white mb-2">{copy.form.title}</h2>
+            <p class="text-gray-500 text-sm leading-relaxed mb-7">{copy.form.intro}</p>
+
+            <form
+              id="inquiry-form"
+              action="/api/inquiry"
+              method="POST"
+              class="space-y-5"
+              data-sending={copy.form.sending}
+              data-success={copy.form.success}
+              data-invalid={copy.form.invalid}
+              data-error={copy.form.error}
+            >
+              <input type="hidden" name="locale" value={locale} />
+              <input type="hidden" name="form_type" value="inquiry" />
+              <input type="hidden" name="source_page" id="inquiry-source-page" value="" />
+
+              <!-- Honeypot -->
+              <div class="hidden" aria-hidden="true">
+                <label for="inquiry-website">Website</label>
+                <input type="text" id="inquiry-website" name="website" tabindex="-1" autocomplete="off" />
+              </div>
+
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                <div>
+                  <label for="inquiry-name" class="block text-gray-300 text-xs font-semibold uppercase tracking-wider mb-2">{copy.form.labels.name} <span class="text-[#D4AF37]">*</span></label>
+                  <input type="text" id="inquiry-name" name="name" required maxlength="200" class="w-full bg-[#1a1a1a] border border-gray-700 rounded-lg py-3 px-4 text-white placeholder-gray-600 focus:outline-none focus:ring-2 focus:ring-[#D4AF37] focus:border-transparent transition-all text-sm" />
+                </div>
+                <div>
+                  <label for="inquiry-company" class="block text-gray-300 text-xs font-semibold uppercase tracking-wider mb-2">{copy.form.labels.company} <span class="text-[#D4AF37]">*</span></label>
+                  <input type="text" id="inquiry-company" name="company" required maxlength="200" placeholder={copy.form.placeholders.company} class="w-full bg-[#1a1a1a] border border-gray-700 rounded-lg py-3 px-4 text-white placeholder-gray-600 focus:outline-none focus:ring-2 focus:ring-[#D4AF37] focus:border-transparent transition-all text-sm" />
+                </div>
+                <div>
+                  <label for="inquiry-country" class="block text-gray-300 text-xs font-semibold uppercase tracking-wider mb-2">{copy.form.labels.country} <span class="text-[#D4AF37]">*</span></label>
+                  <input type="text" id="inquiry-country" name="country" required maxlength="120" placeholder={copy.form.placeholders.country} class="w-full bg-[#1a1a1a] border border-gray-700 rounded-lg py-3 px-4 text-white placeholder-gray-600 focus:outline-none focus:ring-2 focus:ring-[#D4AF37] focus:border-transparent transition-all text-sm" />
+                </div>
+                <div>
+                  <label for="inquiry-email" class="block text-gray-300 text-xs font-semibold uppercase tracking-wider mb-2">{copy.form.labels.email} <span class="text-[#D4AF37]">*</span></label>
+                  <input type="email" id="inquiry-email" name="email" required maxlength="254" placeholder={copy.form.placeholders.email} class="w-full bg-[#1a1a1a] border border-gray-700 rounded-lg py-3 px-4 text-white placeholder-gray-600 focus:outline-none focus:ring-2 focus:ring-[#D4AF37] focus:border-transparent transition-all text-sm" />
+                </div>
+                <div>
+                  <label for="inquiry-phone" class="block text-gray-300 text-xs font-semibold uppercase tracking-wider mb-2">{copy.form.labels.phone} <span class="text-[#D4AF37]">*</span></label>
+                  <input type="tel" id="inquiry-phone" name="phone" required maxlength="80" placeholder={copy.form.placeholders.phone} class="w-full bg-[#1a1a1a] border border-gray-700 rounded-lg py-3 px-4 text-white placeholder-gray-600 focus:outline-none focus:ring-2 focus:ring-[#D4AF37] focus:border-transparent transition-all text-sm" />
+                </div>
+                <div>
+                  <label for="inquiry-sku" class="block text-gray-300 text-xs font-semibold uppercase tracking-wider mb-2">{copy.form.labels.sku}</label>
+                  <input type="text" id="inquiry-sku" name="sku" maxlength="120" placeholder={copy.form.placeholders.sku} class="w-full bg-[#1a1a1a] border border-gray-700 rounded-lg py-3 px-4 text-white placeholder-gray-600 focus:outline-none focus:ring-2 focus:ring-[#D4AF37] focus:border-transparent transition-all text-sm" />
+                  <p class="text-gray-600 text-xs leading-relaxed mt-1.5">{copy.form.skuHint}</p>
+                </div>
+                <div>
+                  <label for="inquiry-quantity" class="block text-gray-300 text-xs font-semibold uppercase tracking-wider mb-2">{copy.form.labels.quantity}</label>
+                  <input type="text" id="inquiry-quantity" name="quantity" maxlength="120" placeholder={copy.form.placeholders.quantity} class="w-full bg-[#1a1a1a] border border-gray-700 rounded-lg py-3 px-4 text-white placeholder-gray-600 focus:outline-none focus:ring-2 focus:ring-[#D4AF37] focus:border-transparent transition-all text-sm" />
+                  <p class="text-gray-600 text-xs leading-relaxed mt-1.5">{copy.form.moqHint}</p>
+                </div>
+                <div>
+                  <label for="inquiry-target-market" class="block text-gray-300 text-xs font-semibold uppercase tracking-wider mb-2">{copy.form.labels.targetMarket}</label>
+                  <input type="text" id="inquiry-target-market" name="target_market" maxlength="120" placeholder={copy.form.placeholders.targetMarket} class="w-full bg-[#1a1a1a] border border-gray-700 rounded-lg py-3 px-4 text-white placeholder-gray-600 focus:outline-none focus:ring-2 focus:ring-[#D4AF37] focus:border-transparent transition-all text-sm" />
+                </div>
+              </div>
+
+              <div>
+                <label for="inquiry-message" class="block text-gray-300 text-xs font-semibold uppercase tracking-wider mb-2">{copy.form.labels.message} <span class="text-[#D4AF37]">*</span></label>
+                <textarea id="inquiry-message" name="message" rows="5" required maxlength="5000" placeholder={copy.form.placeholders.message} class="w-full bg-[#1a1a1a] border border-gray-700 rounded-lg py-3 px-4 text-white placeholder-gray-600 focus:outline-none focus:ring-2 focus:ring-[#D4AF37] focus:border-transparent transition-all text-sm resize-vertical"></textarea>
+              </div>
+
+              <button
+                type="submit"
+                id="inquiry-submit"
+                class="w-full bg-[#D4AF37] text-gray-900 font-black py-4 px-10 rounded-xl hover:bg-[#C5A028] transition duration-300 shadow-lg text-base tracking-wide uppercase disabled:opacity-60 disabled:cursor-not-allowed"
+              >
+                {copy.form.submit}
+              </button>
+
+              <p id="inquiry-status" role="status" aria-live="polite" class="hidden text-sm leading-relaxed"></p>
+
+              <p class="text-gray-600 text-xs leading-relaxed">
+                {copy.form.privacyNote}
+                {locale === 'en' && <a href="/privacy/" class="text-[#D4AF37] underline hover:text-[#C5A028]">Privacy Policy</a>}
+              </p>
+            </form>
+          </div>
+        </section>
+      </div>
+
+      <section class="mt-16">
+        <LogoMoldTimeline locale={locale} open />
+      </section>
+    </div>
+  </main>
+
+  <FinalCTA locale={locale} />
+
+  <script is:inline>
+    document.addEventListener('DOMContentLoaded', () => {
+      const form = document.getElementById('inquiry-form');
+      if (!form) return;
+
+      const skuInput = document.getElementById('inquiry-sku');
+      if (skuInput) {
+        const params = new URLSearchParams(window.location.search);
+        const sku = (params.get('sku') || '').trim();
+        if (sku && !skuInput.value) skuInput.value = sku;
+      }
+
+      const sourceInput = document.getElementById('inquiry-source-page');
+      if (sourceInput) sourceInput.value = window.location.href;
+
+      const submitBtn = document.getElementById('inquiry-submit');
+      const statusEl = document.getElementById('inquiry-status');
+
+      const setStatus = (message, isError) => {
+        if (!statusEl) return;
+        statusEl.textContent = message;
+        statusEl.classList.remove('hidden', 'text-green-400', 'text-red-400');
+        statusEl.classList.add(isError ? 'text-red-400' : 'text-green-400');
+      };
+
+      form.addEventListener('submit', async (event) => {
+        event.preventDefault();
+        const defaultLabel = submitBtn ? submitBtn.textContent : '';
+        if (submitBtn) {
+          submitBtn.disabled = true;
+          submitBtn.textContent = form.dataset.sending || 'Sending...';
+        }
+        if (statusEl) {
+          statusEl.classList.add('hidden');
+          statusEl.textContent = '';
+        }
+
+        const formData = new FormData(form);
+        const payload = {};
+        formData.forEach((value, key) => {
+          if (typeof value === 'string') payload[key] = value;
+        });
+
+        try {
+          const response = await fetch('/api/inquiry', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+            body: JSON.stringify(payload),
+          });
+          if (response.ok) {
+            setStatus(form.dataset.success || 'Thank you. Your inquiry has been sent.', false);
+            form.reset();
+            if (sourceInput) sourceInput.value = window.location.href;
+          } else if (response.status === 400) {
+            setStatus(form.dataset.invalid || 'Please check the required fields and your email address.', true);
+          } else {
+            setStatus(form.dataset.error || 'Your inquiry could not be sent. Please try again.', true);
+          }
+        } catch (error) {
+          setStatus(form.dataset.error || 'Your inquiry could not be sent. Please try again.', true);
+        } finally {
+          if (submitBtn) {
+            submitBtn.disabled = false;
+            submitBtn.textContent = defaultLabel;
+          }
+        }
+      });
+    });
+  </script>
+</Layout>

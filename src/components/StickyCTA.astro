@@ -1,6 +1,6 @@
 ---
 // src/components/StickyCTA.astro
-import type { Locale } from '../i18n/config';
+import { localePath, type Locale } from '../i18n/config';
 import { getUi } from '../i18n';
 
 interface Props {
@@ -22,9 +22,9 @@ const t = getUi(locale).stickyCta;
       {t.whatsappLabel}
     </a>
 
-    <button onclick="window.openQuoteModal()" class="flex-1 flex items-center justify-center bg-[#D4AF37] text-gray-900 py-3 rounded-xl font-black text-sm uppercase tracking-wider cursor-pointer" type="button">
+    <a href={localePath(locale, '/contact/')} class="flex-1 flex items-center justify-center bg-[#D4AF37] text-gray-900 py-3 rounded-xl font-black text-sm uppercase tracking-wider cursor-pointer">
       {t.inquiryLabel}
-    </button>
+    </a>
 
   </div>
 </div>

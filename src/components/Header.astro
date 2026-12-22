@@ -88,9 +88,7 @@ const manufacturingMenuClass = isDe ? 'w-64' : 'w-56';
       <a href={localePath(locale, '/compliance/')} class={desktopLinkClass}>{t.complianceEsg}</a>
       <a href={localePath(locale, '/rd/')} class={desktopLinkClass}>{t.rd}</a>
 
-      {isDe ? (
-        <a href={localePath(locale, '/request-audit/')} class={desktopLinkClass}>{t.contactInquiry}</a>
-      ) : (
+      {!isDe && (
         <div class="group relative py-6">
           <button class={`${desktopLinkClass} flex items-center`} type="button">
             {t.newsBlog}
@@ -104,6 +102,7 @@ const manufacturingMenuClass = isDe ? 'w-64' : 'w-56';
           </div>
         </div>
       )}
+      <a href={localePath(locale, '/contact/')} class={desktopLinkClass}>{t.contactInquiry}</a>
     </nav>
 
     <div class="hidden lg:flex items-center gap-4 shrink-0">
@@ -174,9 +173,7 @@ const manufacturingMenuClass = isDe ? 'w-64' : 'w-56';
       <a href={localePath(locale, '/compliance/')} class="text-lg font-bold text-white border-b border-gray-800 py-3">{t.complianceEsg}</a>
       <a href={localePath(locale, '/rd/')} class="text-lg font-bold text-white border-b border-gray-800 py-3">{t.rd}</a>
 
-      {isDe ? (
-        <a href={localePath(locale, '/request-audit/')} class="text-lg font-bold text-white border-b border-gray-800 py-3">{t.contactInquiry}</a>
-      ) : (
+      {!isDe && (
         <>
           <div class="border-b border-gray-800 py-3">
             <button class="mobile-dropdown-btn w-full flex justify-between items-center text-lg font-bold text-white focus:outline-none" type="button">
@@ -192,6 +189,7 @@ const manufacturingMenuClass = isDe ? 'w-64' : 'w-56';
           <a href="/faq/" class="text-lg font-bold text-white border-b border-gray-800 py-3">{t.faq}</a>
         </>
       )}
+      <a href={localePath(locale, '/contact/')} class="text-lg font-bold text-white border-b border-gray-800 py-3">{t.contactInquiry}</a>
     </div>
   </div>
 </header>

@@ -369,13 +369,12 @@ const breadcrumbAria = isDe ? 'Brotkrümelnavigation' : 'Breadcrumb';
             </span>
           </div>
 
-          <button
-            type="button"
-            class="w-full bg-gradient-to-r from-[#D4AF37] to-[#AA8529] text-black font-black text-lg py-5 rounded-xl uppercase tracking-widest hover:-translate-y-1 transition-all shadow-[0_10px_30px_rgba(212,175,55,0.2)]"
-            onclick={hasB2B ? 'window.openQuoteModal && window.openQuoteModal()' : undefined}
+          <a
+            href={`${localePath(locale, '/contact/')}?sku=${encodeURIComponent(product.sku)}`}
+            class="w-full text-center bg-gradient-to-r from-[#D4AF37] to-[#AA8529] text-black font-black text-lg py-5 rounded-xl uppercase tracking-widest hover:-translate-y-1 transition-all shadow-[0_10px_30px_rgba(212,175,55,0.2)] block"
           >
             {t.sendInquiry}
-          </button>
+          </a>
         </div>
       </div>
 

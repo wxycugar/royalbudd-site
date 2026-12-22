@@ -13,7 +13,7 @@ export const GERMAN_PRODUCT_SLUGS = Object.values(DE_PRODUCT_OVERLAYS).map((item
 export const GERMAN_PRODUCT_SKU_SET = new Set<string>(GERMAN_PRODUCT_SKUS);
 export const GERMAN_PRODUCT_SLUG_SET = new Set<string>(GERMAN_PRODUCT_SLUGS);
 
-// 核心静态页（7 页）
+// 核心静态页（8 页）
 const CORE_STATIC_PAIRS: Array<[string, string]> = [
   ['/', '/de/'],
   ['/manufacturing/china/', '/de/manufacturing/china/'],
@@ -22,6 +22,7 @@ const CORE_STATIC_PAIRS: Array<[string, string]> = [
   ['/compliance/', '/de/compliance/'],
   ['/rd/', '/de/rd/'],
   ['/request-audit/', '/de/request-audit/'],
+  ['/contact/', '/de/contact/'],
 ];
 
 // 德语产品列表/类目及分页（全部 7 页：总览 3 页 + Business 2 页 + School 1 页 + Everyday 1 页）
@@ -41,7 +42,7 @@ const PRODUCT_PAIRS: Array<[string, string]> = Object.values(DE_PRODUCT_OVERLAYS
   `/de/products/p/${item.slug}/`,
 ]);
 
-// 仅登记实际已生成的德语页面（英文路径 → 德语路径），共 43 对
+// 仅登记实际已生成的德语页面（英文路径 → 德语路径），共 44 对
 export const ROUTE_PAIRS: Array<[string, string]> = [
   ...CORE_STATIC_PAIRS,
   ...LISTING_PAIRS,
