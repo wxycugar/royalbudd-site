@@ -3,6 +3,7 @@
 import Layout from '../layouts/Layout.astro';
 import FinalCTA from '../components/FinalCTA.astro';
 import { sanityClient } from "sanity:client";
+import { normalizeLegacyText } from '../lib/legacyCopy';
 
 // 抓取后台 FAQ 数据
 const query = `*[_type == "faqPage"][0]`;
@@ -13,12 +14,17 @@ const seo = pageData.seo || {};
 const pageTitle = seo.metaTitle || "FAQ & Knowledge Base | Royalbudd Bag Manufacturing";
 
 const heroTitle = pageData.heroTitle || "Frequently Asked Questions";
-const faqs = pageData.faqs && pageData.faqs.length > 0 ? pageData.faqs : [
-  { question: "What is your Minimum Order Quantity (MOQ)?", answer: "Our standard MOQ is 300 pieces per style/color. However, for specialized tactical or cooler bags requiring custom fabrics, the MOQ may vary." },
-  { question: "What is your sample lead time?", answer: "Thanks to our Jiangmen R&D Hub, we can turnaround physical prototypes in 7 to 10 days once the CAD design and materials are confirmed." },
+const rawFaqs = pageData.faqs && pageData.faqs.length > 0 ? pageData.faqs : [
+  { question: "What is your Minimum Order Quantity (MOQ)?", answer: "Our standard MOQ is 200 pcs per style in Jiangmen, China, 500 pcs per style in Central Java, Indonesia, and 3,000+ pcs per style in Bangladesh." },
+  { question: "What is your sample and bulk lead time?", answer: "Our Jiangmen original R&D hub produces physical samples in 7–15 working days after sample fee and artwork confirmation. Bulk production takes 30–55 working days after sample approval and deposit." },
   { question: "Do you offer OEM and ODM services?", answer: "Yes, 100%. We provide full-scale OEM manufacturing based on your tech packs, as well as ODM services where our in-house design team develops collections for your brand." },
-  { question: "Where are your factories located?", answer: "Our R&D and complex prototyping center is in Jiangmen, China. Our mass production facilities are strategically located in Indonesia and Bangladesh to offer zero-tariff and GSP advantages." }
+  { question: "Where are your factories located?", answer: "Our original R&D and agile sampling center is in Jiangmen, China. Our scalable OEM/ODM mass production facility, PT Playworks Industry Indonesia, is in Central Java, Indonesia, and our Bangladesh facilities support EU/UK EBA duty-free volume programs." }
 ];
+const faqs = rawFaqs.map((faq: any) => ({
+  ...faq,
+  question: normalizeLegacyText(faq.question),
+  answer: normalizeLegacyText(faq.answer),
+}));
 ---
 
 <Layout 

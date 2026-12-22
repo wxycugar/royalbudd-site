@@ -10,7 +10,7 @@ export const schoolProductOverlays: Record<string, GermanProductOverlay> = {
     cardTitle: 'USB-Lade-Schulrucksack 15,6″ — Wasserabweisendes Nylon',
     metaTitle: 'BP26004 USB-Lade-Schulrucksack 15,6″ | Royalbudd',
     metaDescription:
-      'BP26004 USB-Lade-Schulrucksack: 15,6″ Laptopfach, wasserabweisendes Nylon, optionale Reflektoren, ausgelegt für CPSIA, REACH und EN71. OEM-Muster in 7 Tagen.',
+      'BP26004 USB-Lade-Schulrucksack: 15,6″ Laptopfach, wasserabweisendes Nylon, optionale Reflektoren, ausgelegt für CPSIA, REACH und EN71. OEM-Muster in 7–15 Werktagen.',
     metaKeywords:
       'Schulrucksack OEM Hersteller, Studentenrucksack Lieferant, Schulrucksack mit USB-Ladeanschluss, CPSIA EN71 Schulrucksack, individueller Schulrucksack China',
     b2bDescription:
@@ -25,33 +25,34 @@ export const schoolProductOverlays: Record<string, GermanProductOverlay> = {
       currency: 'USD',
       unit: 'Stk.',
       basis: 'FOB Shenzhen / Jiangmen',
-      note: 'Referenzspanne für die Standardausführung bei 300–1.000 Stk. Das finale Angebot richtet sich nach bestätigtem Stoff, Logo-Verfahren, Compliance-Prüfungen und Verpackung.',
+      note: 'Referenzspanne für die Standardausführung bei 200–1.000 Stk. Das finale Angebot richtet sich nach bestätigtem Stoff, Logo-Verfahren, Compliance-Prüfungen und Verpackung.',
     },
-    samplingLeadTime: '7 Tage',
-    moqChina: '300–500 Stk.',
-    moqIdBd: '3.000+ Stk.',
+    samplingLeadTime: '7–15 Werktage',
+    moqChina: '200 Stk.',
+    moqId: '500 Stk.',
+    moqBd: '3.000+ Stk.',
     originOptions: [
       {
         code: 'CN',
-        label: 'China · F&E-Zentrum Jiangmen',
-        badge: 'Schnelle Musterfertigung',
+        label: 'China · Jiangmen – eigene Entwicklung & schnelle Musterfertigung',
+        badge: 'Eigene Entwicklung & schnelle Musterfertigung',
         bestFor:
-          'Pilotchargen, Farbaufteilungen nach Klassenstufe und Logoentwicklung für Schulausschreibungen mit 300–500 Stk. aus Jiangmen.',
-        moq: '300–500 Stk.',
-        sampling: '7 Tage (F&E Jiangmen)',
-        production: '25–30 Tage',
+          'Pilotchargen, Farbaufteilungen nach Klassenstufe und Logoentwicklung für Schulausschreibungen mit 200 Stk. aus Jiangmen.',
+        moq: '200 Stk.',
+        sampling: '7–15 Werktage (F&E Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Ursprungsgüter aus China unterliegen in den USA und der EU den regulären MFN-Zollsätzen. Jiangmen eignet sich für kurze Entwicklungszeiten, Kleinserien und Compliance-Prüfungen vor der Serienfertigung.',
       },
       {
         code: 'ID',
-        label: 'Indonesien · Standort Zentraljava',
-        badge: 'US Section 301-Strategie',
+        label: 'Indonesien · Zentraljava – skalierbare OEM/ODM-Serienfertigung',
+        badge: 'Skalierbare OEM/ODM-Serienfertigung',
         bestFor:
           'Back-to-School- und Campus-Handelsvolumen für den US-Markt. Die Fertigung in Indonesien vermeidet den zusätzlichen 25 %-Zuschlag nach US Section 301 bei Großbestellungen.',
-        moq: '3.000+ Stk.',
-        sampling: '7 Tage (Muster aus Jiangmen)',
-        production: '25–30 Tage',
+        moq: '500 Stk.',
+        sampling: '7–15 Werktage (Muster aus Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301. HS-Code und aktuelle Zollbehandlung bitte mit Ihrem Zollbroker bestätigen.',
       },
@@ -62,8 +63,8 @@ export const schoolProductOverlays: Record<string, GermanProductOverlay> = {
         bestFor:
           'Schulhandel, Uniformprogramme und Ausschreibungen in der EU/UK. Die Fertigung in Bangladesch ist im Rahmen von EU EBA zollfrei in die EU und das Vereinigte Königreich.',
         moq: '3.000+ Stk.',
-        sampling: '7 Tage (Muster aus Jiangmen)',
-        production: '25–30 Tage',
+        sampling: '7–15 Werktage (Muster aus Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Die zollfreie Behandlung nach EU EBA gilt für Waren mit Ursprung in Bangladesch nach den anwendbaren Ursprungsregeln. Die Dokumentation wird pro Lieferung erstellt.',
       },
@@ -96,7 +97,7 @@ export const schoolProductOverlays: Record<string, GermanProductOverlay> = {
       {
         title: 'Bestätigung im virtuellen Sampling',
         description:
-          'Prüfung des Tech Packs, 3D-Mock-up und Freigabe der Artwork-Platzierung, gefolgt von einem physischen Muster in 7 Tagen aus Jiangmen vor dem Zuschnitt der Serie.',
+          'Prüfung des Tech Packs, 3D-Mock-up und Freigabe der Artwork-Platzierung, gefolgt von einem physischen Muster in 7–15 Werktagen aus Jiangmen vor dem Zuschnitt der Serie.',
         options: ['3D-Mock-up', 'Artwork-Proof', 'PPS-Freigabe'],
       },
       {
@@ -137,7 +138,7 @@ export const schoolProductOverlays: Record<string, GermanProductOverlay> = {
       {
         label: 'MOQ & Lieferzeit',
         value:
-          'China: 300–500 Stk., Muster in 7 Tagen; Indonesien / Bangladesch: 3.000+ Stk., 25–30 Tage nach PPS',
+          'China: 200 Stk., Muster in 7–15 Werktagen; Indonesien: 500 Stk., Serienfertigung in 30–55 Werktagen nach Musterfreigabe & Anzahlung; Bangladesch: 3.000+ Stk., Serienfertigung in 30–55 Werktagen nach Musterfreigabe & Anzahlung',
       },
     ],
     cartonInfo: {
@@ -169,7 +170,7 @@ export const schoolProductOverlays: Record<string, GermanProductOverlay> = {
       {
         question: 'Wie hoch ist die MOQ und wie funktioniert die Produktion an zwei Standorten?',
         answer:
-          'Die Produktion in China beginnt bei 300–500 Stk. mit einem Muster in 7 Tagen aus Jiangmen. Für Großmengen produzieren Indonesien und Bangladesch 3.000+ Stk. in 25–30 Tagen nach PPS-Freigabe: Indonesien vermeidet die zusätzlichen 25 % US Section 301-Zölle, Bangladesch bietet 0 % EU/UK-Zoll im Rahmen von EU EBA.',
+          'Die Produktion in China beginnt bei 200 Stk. pro Modell mit einem Muster in 7–15 Werktagen aus Jiangmen. Für Großmengen produziert Indonesien ab 500 Stk. pro Modell und Bangladesch ab 3.000 Stk. pro Modell in 30–55 Werktagen nach Musterfreigabe & Anzahlung: Indonesien vermeidet die zusätzlichen 25 % US Section 301-Zölle, Bangladesch bietet 0 % EU/UK-Zoll im Rahmen von EU EBA.',
       },
       {
         question: 'Welche Leistungen umfasst die FOB-Referenz für BP26004?',
@@ -178,14 +179,14 @@ export const schoolProductOverlays: Record<string, GermanProductOverlay> = {
       },
     ],
     quickSpecs: {
-      moq: '300–500 Stk. (China)',
+      moq: '200 Stk.',
       fabric: 'Wasserabweisendes Nylon',
       lining: '210D Polyester',
       capacity: '20 L',
       size: '29 × 13 × 43 cm',
       weight: '0,62 kg',
-      sampleTime: '7 Tage',
-      leadTime: '25–30 Tage',
+      sampleTime: '7–15 Werktage',
+      leadTime: '30–55 Werktage',
     },
   },
 
@@ -196,7 +197,7 @@ export const schoolProductOverlays: Record<string, GermanProductOverlay> = {
     cardTitle: 'Lässiger Damen-Schulrucksack mit mehreren Fächern 15″-Laptop — Oxford-Gewebe & PU-Besatz',
     metaTitle: 'BB26003 Damen-Schulrucksack 15″ OEM/ODM | Royalbudd',
     metaDescription:
-      'BB26003 Damen-Schulrucksack aus Oxford-Gewebe mit PU-Akzenten, passend für 15-Zoll-Laptops, gepolstertes atmungsaktives Rückenpanel. Muster in 7–10 Tagen; FOB 6,80–9,60 USD.',
+      'BB26003 Damen-Schulrucksack aus Oxford-Gewebe mit PU-Akzenten, passend für 15-Zoll-Laptops, gepolstertes atmungsaktives Rückenpanel. Muster in 7–15 Werktagen; FOB 6,80–9,60 USD.',
     metaKeywords:
       'Damen-Schulrucksack OEM, Oxford-Gewebe Rucksack Hersteller, 15-Zoll-Laptop-Rucksack Private Label, Schulrucksack Lieferant, Schulrucksack mit PU-Besatz individuelles Logo',
     b2bDescription:
@@ -211,33 +212,34 @@ export const schoolProductOverlays: Record<string, GermanProductOverlay> = {
       currency: 'USD',
       unit: 'Stk.',
       basis: 'FOB Shenzhen / Jiangmen',
-      note: 'Referenzspanne für die Standardausführung aus Oxford-Gewebe und PU bei 300–1.000 Stk. Das finale Angebot richtet sich nach bestätigter Oberstofffaser, PU-Besatzanteil, Polsterung, Logo-Verfahren und Verpackung.',
+      note: 'Referenzspanne für die Standardausführung aus Oxford-Gewebe und PU bei 200–1.000 Stk. Das finale Angebot richtet sich nach bestätigter Oberstofffaser, PU-Besatzanteil, Polsterung, Logo-Verfahren und Verpackung.',
     },
-    samplingLeadTime: '7–10 Tage',
-    moqChina: '300–500 Stk.',
-    moqIdBd: '3.000+ Stk.',
+    samplingLeadTime: '7–15 Werktage',
+    moqChina: '200 Stk.',
+    moqId: '500 Stk.',
+    moqBd: '3.000+ Stk.',
     originOptions: [
       {
         code: 'CN',
-        label: 'China · F&E-Zentrum Jiangmen',
-        badge: 'Schnelle Musterfertigung',
+        label: 'China · Jiangmen – eigene Entwicklung & schnelle Musterfertigung',
+        badge: 'Eigene Entwicklung & schnelle Musterfertigung',
         bestFor:
-          'Back-to-School-Pilotprogramme sowie Farb- und Logotests für diesen Damen-Rucksack aus Oxford-Gewebe mit 300–500 Stk. aus Jiangmen vor der Hochsaison.',
-        moq: '300–500 Stk.',
-        sampling: '7–10 Tage (F&E Jiangmen)',
-        production: '25–30 Tage',
+          'Back-to-School-Pilotprogramme sowie Farb- und Logotests für diesen Damen-Rucksack aus Oxford-Gewebe mit 200 Stk. aus Jiangmen vor der Hochsaison.',
+        moq: '200 Stk.',
+        sampling: '7–15 Werktage (F&E Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Ursprungsgüter aus China unterliegen in den USA und der EU den regulären MFN-Zollsätzen; Jiangmen eignet sich für kleine Schul-Testbestellungen und kurzfristige Farbänderungen.',
       },
       {
         code: 'ID',
-        label: 'Indonesien · Standort Zentraljava',
-        badge: 'US Section 301-Strategie',
+        label: 'Indonesien · Zentraljava – skalierbare OEM/ODM-Serienfertigung',
+        badge: 'Skalierbare OEM/ODM-Serienfertigung',
         bestFor:
-          'Back-to-School- und Campus-Handelsprogramme für den US-Markt, die diesen 15-Zoll-Schulrucksack auf 3.000+ Stk. skalieren und den zusätzlichen 25 %-Zuschlag nach US Section 301 vermeiden.',
-        moq: '3.000+ Stk.',
-        sampling: '7–10 Tage (Muster aus Jiangmen)',
-        production: '25–30 Tage',
+          'Back-to-School- und Campus-Handelsprogramme für den US-Markt, die diesen 15-Zoll-Schulrucksack auf 500 Stk. skalieren und den zusätzlichen 25 %-Zuschlag nach US Section 301 vermeiden.',
+        moq: '500 Stk.',
+        sampling: '7–15 Werktage (Muster aus Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301; HS-Code und Zollbehandlung bitte mit Ihrem Zollbroker bestätigen.',
       },
@@ -248,8 +250,8 @@ export const schoolProductOverlays: Record<string, GermanProductOverlay> = {
         bestFor:
           'Back-to-School-Handel und Uniformprogramme in der EU/UK mit 3.000+ Stk. dieses Schulrucksacks und 0 % Zoll im Rahmen von EU EBA.',
         moq: '3.000+ Stk.',
-        sampling: '7–10 Tage (Muster aus Jiangmen)',
-        production: '25–30 Tage',
+        sampling: '7–15 Werktage (Muster aus Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Die zollfreie Behandlung nach EU EBA gilt für Waren mit Ursprung in Bangladesch nach den anwendbaren Ursprungsregeln; Compliance- und Versanddokumente werden pro Auftrag erstellt.',
       },
@@ -316,7 +318,7 @@ export const schoolProductOverlays: Record<string, GermanProductOverlay> = {
       {
         label: 'MOQ & Lieferzeit',
         value:
-          'MOQ 300–500 Stk.; Muster in 7–10 Tagen (Jiangmen); Serienfertigung 25–30 Tage nach PPS',
+          'MOQ 200 Stk.; Muster in 7–15 Werktagen (Jiangmen); Serienfertigung 30–55 Werktage nach Musterfreigabe & Anzahlung',
       },
     ],
     cartonInfo: {
@@ -353,18 +355,18 @@ export const schoolProductOverlays: Record<string, GermanProductOverlay> = {
       {
         question: 'Welche Mindestbestellmenge (MOQ) gilt für Back-to-School-Bestellungen des BB26003?',
         answer:
-          'Die MOQ für Ihre Bestellung liegt in China bei 300 Stk. mit Mustern in 7–10 Tagen. Für Back-to-School-Mengen fertigt Indonesien 3.000+ Stk. ohne den zusätzlichen 25 %-Zuschlag nach US Section 301, Bangladesch 3.000+ Stk. mit 0 % EU/UK-Zoll im Rahmen von EU EBA. Die FOB-Referenz liegt bei 6,80–9,60 USD pro Stück.',
+          'Die MOQ beträgt 200 Stk. pro Modell in Jiangmen, China, 500 Stk. pro Modell in Zentraljava, Indonesien, und 3.000+ Stk. pro Modell in Bangladesch. Muster entstehen in 7–15 Werktagen nach Mustergebühr und Artwork-Freigabe; die Serienfertigung aus Indonesien vermeidet den zusätzlichen 25 %-Zuschlag nach US Section 301, Bangladesch profitiert von 0 % EU/UK-Zoll im Rahmen von EU EBA. Die FOB-Referenz liegt bei 6,80–9,60 USD pro Stück.',
       },
     ],
     quickSpecs: {
-      moq: '300 Stk.',
+      moq: '200 Stk.',
       fabric: 'Oxford-Gewebe + PU-Besatz',
       lining: 'Polyester',
       capacity: 'Passend für 15″-Laptop',
       size: 'Mittelgroß',
       weight: '–',
-      sampleTime: '7–10 Tage',
-      leadTime: '25–30 Tage',
+      sampleTime: '7–15 Werktage',
+      leadTime: '30–55 Werktage',
     },
   },
 
@@ -375,7 +377,7 @@ export const schoolProductOverlays: Record<string, GermanProductOverlay> = {
     cardTitle: 'Minimalistischer Rolltop-Schulrucksack — Hochdichtes Polyester',
     metaTitle: 'BB26002 Minimalistischer Rolltop-Schulrucksack | Royalbudd',
     metaDescription:
-      'BB26002 minimalistischer Rolltop-Schulrucksack aus hochdichtem Polyester mit schwarzem Meshfutter. Keine Außentaschen. Muster in 7–10 Tagen; FOB 5,90–8,20 USD.',
+      'BB26002 minimalistischer Rolltop-Schulrucksack aus hochdichtem Polyester mit schwarzem Meshfutter. Keine Außentaschen. Muster in 7–15 Werktagen; FOB 5,90–8,20 USD.',
     metaKeywords:
       'minimalistischer Rolltop-Rucksack OEM, Schulrucksack Hersteller, Rucksack ohne Außentaschen Private Label, hochdichtes Polyester Schulrucksack, Rolltop-Campus-Rucksack Lieferant',
     b2bDescription:
@@ -390,33 +392,34 @@ export const schoolProductOverlays: Record<string, GermanProductOverlay> = {
       currency: 'USD',
       unit: 'Stk.',
       basis: 'FOB Shenzhen / Jiangmen',
-      note: 'Referenzspanne für die Standardausführung des minimalistischen Rolltop-Rucksacks bei 300–1.000 Stk.; das finale Angebot richtet sich nach Stoffqualität, Futter, Logo-Verfahren und Verpackung.',
+      note: 'Referenzspanne für die Standardausführung des minimalistischen Rolltop-Rucksacks bei 200–1.000 Stk.; das finale Angebot richtet sich nach Stoffqualität, Futter, Logo-Verfahren und Verpackung.',
     },
-    samplingLeadTime: '7–10 Tage',
-    moqChina: '300–500 Stk.',
-    moqIdBd: '3.000+ Stk.',
+    samplingLeadTime: '7–15 Werktage',
+    moqChina: '200 Stk.',
+    moqId: '500 Stk.',
+    moqBd: '3.000+ Stk.',
     originOptions: [
       {
         code: 'CN',
-        label: 'China · F&E-Zentrum Jiangmen',
-        badge: 'Schnelle Musterfertigung',
+        label: 'China · Jiangmen – eigene Entwicklung & schnelle Musterfertigung',
+        badge: 'Eigene Entwicklung & schnelle Musterfertigung',
         bestFor:
-          'Pilotchargen im Zuschnitt und in der Näherei für Rolltop-Schulrucksäcke, bei denen Logoplatzierung, Rolltop-Höhe und Futter schnelle Muster in Startmengen von 300–500 Stk. erfordern.',
-        moq: '300–500 Stk.',
-        sampling: '7–10 Tage (F&E Jiangmen)',
-        production: '25–30 Tage',
+          'Pilotchargen im Zuschnitt und in der Näherei für Rolltop-Schulrucksäcke, bei denen Logoplatzierung, Rolltop-Höhe und Futter schnelle Muster in Startmengen von 200 Stk. erfordern.',
+        moq: '200 Stk.',
+        sampling: '7–15 Werktage (F&E Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Ursprungsgüter aus China unterliegen in den USA und der EU den regulären MFN-Zollsätzen; Jiangmen eignet sich für die Entwicklung von Private-Label-Rolltop-Modellen mit schnellen Anpassungen.',
       },
       {
         code: 'ID',
-        label: 'Indonesien · Standort Zentraljava',
-        badge: 'US Section 301-Strategie',
+        label: 'Indonesien · Zentraljava – skalierbare OEM/ODM-Serienfertigung',
+        badge: 'Skalierbare OEM/ODM-Serienfertigung',
         bestFor:
-          'Back-to-School- und Campus-Handelsprogramme für den US-Markt mit 3.000+ Stk. dieses Rolltop-Schulrucksacks ohne den zusätzlichen 25 %-Zuschlag nach US Section 301.',
-        moq: '3.000+ Stk.',
-        sampling: '7–10 Tage (Muster aus Jiangmen)',
-        production: '25–30 Tage',
+          'Back-to-School- und Campus-Handelsprogramme für den US-Markt mit 500 Stk. dieses Rolltop-Schulrucksacks ohne den zusätzlichen 25 %-Zuschlag nach US Section 301.',
+        moq: '500 Stk.',
+        sampling: '7–15 Werktage (Muster aus Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301; HS-Code und Zollbehandlung bitte mit Ihrem Zollbroker bestätigen.',
       },
@@ -427,8 +430,8 @@ export const schoolProductOverlays: Record<string, GermanProductOverlay> = {
         bestFor:
           'Schulhandel und Back-to-School-Ausschreibungen in der EU/UK mit 3.000+ Stk. dieses minimalistischen Rolltop-Modells und zollfreier Einfuhr im Rahmen von EU EBA.',
         moq: '3.000+ Stk.',
-        sampling: '7–10 Tage (Muster aus Jiangmen)',
-        production: '25–30 Tage',
+        sampling: '7–15 Werktage (Muster aus Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Die zollfreie Behandlung nach EU EBA gilt für Waren mit Ursprung in Bangladesch nach den anwendbaren Ursprungsregeln; Versand- und Compliance-Dokumente werden pro Auftrag erstellt.',
       },
@@ -497,7 +500,7 @@ export const schoolProductOverlays: Record<string, GermanProductOverlay> = {
       {
         label: 'MOQ & Lieferzeit',
         value:
-          'MOQ 300–500 Stk.; Muster in 7–10 Tagen (Jiangmen); Serienfertigung 25–30 Tage nach PPS',
+          'MOQ 200 Stk.; Muster in 7–15 Werktagen (Jiangmen); Serienfertigung 30–55 Werktage nach Musterfreigabe & Anzahlung',
       },
     ],
     cartonInfo: {
@@ -534,18 +537,18 @@ export const schoolProductOverlays: Record<string, GermanProductOverlay> = {
       {
         question: 'Welche Compliance- und MOQ-Bedingungen gelten für diesen Rolltop-Schulrucksack?',
         answer:
-          'Die MOQ für Ihre Bestellung liegt bei 300 Stk. mit Mustern in 7–10 Tagen aus Jiangmen. Prüfungen nach CPSIA, REACH und EN71 veranlassen wir für US-/EU-Schulaufträge; Mengen ab 3.000 Stk. fertigen wir in Indonesien (ohne US-Section-301-Zuschlag) oder in Bangladesch (0 % EU/UK-Zoll im Rahmen von EU EBA). Die FOB-Referenz für den BB26002 liegt bei 5,90–8,20 USD pro Stück.',
+          'Die MOQ für Ihre Bestellung liegt bei 200 Stk. mit Mustern in 7–15 Werktagen aus Jiangmen. Prüfungen nach CPSIA, REACH und EN71 veranlassen wir für US-/EU-Schulaufträge; Mengen ab 3.000 Stk. fertigen wir in Indonesien (ohne US-Section-301-Zuschlag) oder in Bangladesch (0 % EU/UK-Zoll im Rahmen von EU EBA). Die FOB-Referenz für den BB26002 liegt bei 5,90–8,20 USD pro Stück.',
       },
     ],
     quickSpecs: {
-      moq: '300 Stk.',
+      moq: '200 Stk.',
       fabric: 'Hochdichtes Polyester',
       lining: 'Schwarzes Meshfutter',
       capacity: '–',
       size: '–',
       weight: '–',
-      sampleTime: '7–10 Tage',
-      leadTime: '25–30 Tage',
+      sampleTime: '7–15 Werktage',
+      leadTime: '30–55 Werktage',
     },
   },
 
@@ -556,7 +559,7 @@ export const schoolProductOverlays: Record<string, GermanProductOverlay> = {
     cardTitle: 'Minimalistischer Damen-Rolltop-Schulrucksack 45 × 30 × 15 cm — Wasserabweisendes Polyester',
     metaTitle: 'BP26006 Rolltop-Schulrucksack 45 × 30 × 15 cm | Royalbudd',
     metaDescription:
-      'BP26006 Damen-Rolltop-Schulrucksack, ca. 45 × 30 × 15 cm, wasserabweisendes Polyester, seitliche Reißverschlussfächer. Muster in 7–10 Tagen; FOB 6,40–9,20 USD.',
+      'BP26006 Damen-Rolltop-Schulrucksack, ca. 45 × 30 × 15 cm, wasserabweisendes Polyester, seitliche Reißverschlussfächer. Muster in 7–15 Werktagen; FOB 6,40–9,20 USD.',
     metaKeywords:
       'Damen-Rolltop-Schulrucksack OEM, minimalistischer Schulrucksack Hersteller, wasserabweisender Polyester-Rucksack Private Label, Rucksack mit seitlichen Reißverschlussfächern Lieferant, Rolltop-Campus-Rucksack individuell',
     b2bDescription:
@@ -571,33 +574,34 @@ export const schoolProductOverlays: Record<string, GermanProductOverlay> = {
       currency: 'USD',
       unit: 'Stk.',
       basis: 'FOB Shenzhen / Jiangmen',
-      note: 'Referenzspanne für die Standardausführung aus wasserabweisendem Polyester bei 300–1.000 Stk.; das finale Angebot richtet sich nach Stoffqualität, Futter, Polsterung, Logo-Verfahren und Verpackung.',
+      note: 'Referenzspanne für die Standardausführung aus wasserabweisendem Polyester bei 200–1.000 Stk.; das finale Angebot richtet sich nach Stoffqualität, Futter, Polsterung, Logo-Verfahren und Verpackung.',
     },
-    samplingLeadTime: '7–10 Tage',
-    moqChina: '300–500 Stk.',
-    moqIdBd: '3.000+ Stk.',
+    samplingLeadTime: '7–15 Werktage',
+    moqChina: '200 Stk.',
+    moqId: '500 Stk.',
+    moqBd: '3.000+ Stk.',
     originOptions: [
       {
         code: 'CN',
-        label: 'China · F&E-Zentrum Jiangmen',
-        badge: 'Schnelle Musterfertigung',
+        label: 'China · Jiangmen – eigene Entwicklung & schnelle Musterfertigung',
+        badge: 'Eigene Entwicklung & schnelle Musterfertigung',
         bestFor:
-          'Schulprogramme mit Damen-Rolltop-Rucksack, die schnelle Nähmuster, Garnfarbänderungen und Anpassungen der Polsterung in Testchargen von 300–500 Stk. erfordern.',
-        moq: '300–500 Stk.',
-        sampling: '7–10 Tage (F&E Jiangmen)',
-        production: '25–30 Tage',
+          'Schulprogramme mit Damen-Rolltop-Rucksack, die schnelle Nähmuster, Garnfarbänderungen und Anpassungen der Polsterung in Testchargen von 200 Stk. erfordern.',
+        moq: '200 Stk.',
+        sampling: '7–15 Werktage (F&E Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Ursprungsgüter aus China unterliegen in den USA und der EU den regulären MFN-Zollsätzen; Jiangmen eignet sich für schnelle Kleinserien-Einführungen von Rolltop-Modellen und Farbtests.',
       },
       {
         code: 'ID',
-        label: 'Indonesien · Standort Zentraljava',
-        badge: 'US Section 301-Strategie',
+        label: 'Indonesien · Zentraljava – skalierbare OEM/ODM-Serienfertigung',
+        badge: 'Skalierbare OEM/ODM-Serienfertigung',
         bestFor:
-          'Back-to-School- und Campus-Handelsprogramme für den US-Markt, die diesen Damen-Rolltop-Rucksack auf 3.000+ Stk. skalieren und den zusätzlichen 25 %-Zuschlag nach US Section 301 vermeiden.',
-        moq: '3.000+ Stk.',
-        sampling: '7–10 Tage (Muster aus Jiangmen)',
-        production: '25–30 Tage',
+          'Back-to-School- und Campus-Handelsprogramme für den US-Markt, die diesen Damen-Rolltop-Rucksack auf 500 Stk. skalieren und den zusätzlichen 25 %-Zuschlag nach US Section 301 vermeiden.',
+        moq: '500 Stk.',
+        sampling: '7–15 Werktage (Muster aus Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301; HS-Code und Zollbehandlung bitte mit Ihrem Zollbroker bestätigen.',
       },
@@ -608,8 +612,8 @@ export const schoolProductOverlays: Record<string, GermanProductOverlay> = {
         bestFor:
           'Schulhandel und Back-to-School-Einkäufer in der EU/UK mit 3.000+ Stk. dieses Damen-Rolltop-Rucksacks und 0 % Zoll im Rahmen von EU EBA.',
         moq: '3.000+ Stk.',
-        sampling: '7–10 Tage (Muster aus Jiangmen)',
-        production: '25–30 Tage',
+        sampling: '7–15 Werktage (Muster aus Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Die zollfreie Behandlung nach EU EBA gilt für Waren mit Ursprung in Bangladesch nach den anwendbaren Ursprungsregeln; Compliance- und Versanddokumente werden pro Auftrag erstellt.',
       },
@@ -679,7 +683,7 @@ export const schoolProductOverlays: Record<string, GermanProductOverlay> = {
       {
         label: 'MOQ & Lieferzeit',
         value:
-          'MOQ 300–500 Stk.; Muster in 7–10 Tagen (Jiangmen); Serienfertigung 25–30 Tage nach PPS',
+          'MOQ 200 Stk.; Muster in 7–15 Werktagen (Jiangmen); Serienfertigung 30–55 Werktage nach Musterfreigabe & Anzahlung',
       },
     ],
     cartonInfo: {
@@ -716,18 +720,18 @@ export const schoolProductOverlays: Record<string, GermanProductOverlay> = {
       {
         question: 'Welche Mindestbestellmenge (MOQ) und Compliance-Optionen gelten für diesen Rolltop-Rucksack?',
         answer:
-          'Die MOQ liegt bei 300–500 Stk., Muster liefern wir Ihnen in 7–10 Tagen aus Jiangmen. Prüfungen nach CPSIA, REACH und EN71 veranlassen wir für US-/EU-Schulaufträge; Mengen ab 3.000 Stk. fertigen wir in Indonesien (ohne US-Section-301-Zuschlag) oder in Bangladesch (0 % EU/UK-Zoll im Rahmen von EU EBA). Die FOB-Referenz für den BP26006 liegt bei 6,40–9,20 USD pro Stück.',
+          'Die MOQ liegt bei 200 Stk., Muster liefern wir Ihnen in 7–15 Werktagen aus Jiangmen. Prüfungen nach CPSIA, REACH und EN71 veranlassen wir für US-/EU-Schulaufträge; Mengen ab 3.000 Stk. fertigen wir in Indonesien (ohne US-Section-301-Zuschlag) oder in Bangladesch (0 % EU/UK-Zoll im Rahmen von EU EBA). Die FOB-Referenz für den BP26006 liegt bei 6,40–9,20 USD pro Stück.',
       },
     ],
     quickSpecs: {
-      moq: '300 Stk.',
+      moq: '200 Stk.',
       fabric: 'Wasserabweisendes hochdichtes Polyester',
       lining: '210D Polyester',
       capacity: '–',
       size: '45 × 30 × 15 cm (ca.)',
       weight: 'Leichtgewicht',
-      sampleTime: '7–10 Tage',
-      leadTime: '25–30 Tage',
+      sampleTime: '7–15 Werktage',
+      leadTime: '30–55 Werktage',
     },
   },
 
@@ -738,7 +742,7 @@ export const schoolProductOverlays: Record<string, GermanProductOverlay> = {
     cardTitle: 'Damen-Schulrucksack mit mehreren Fächern 18 × 12 × 7″ — Wasserabweisendes Polyester',
     metaTitle: 'BP26001 Damen-Schulrucksack mit mehreren Fächern | Royalbudd',
     metaDescription:
-      'BP26001 Damen-Schulrucksack mit mehreren Fächern, ca. 18 × 12 × 7″, wasserabweisendes Polyester, vorderes Reißverschlussfach und Meshfächer. Muster in 7–10 Tagen; FOB 5,80–8,60 USD.',
+      'BP26001 Damen-Schulrucksack mit mehreren Fächern, ca. 18 × 12 × 7″, wasserabweisendes Polyester, vorderes Reißverschlussfach und Meshfächer. Muster in 7–15 Werktagen; FOB 5,80–8,60 USD.',
     metaKeywords:
       'Damen-Schulrucksack mit mehreren Fächern OEM, wasserabweisender Polyester-Rucksack Hersteller, Back-to-School-Rucksack Private Label, Rucksack mit seitlichen Meshfächern Lieferant, Schulrucksack individuelles Logo',
     b2bDescription:
@@ -753,33 +757,34 @@ export const schoolProductOverlays: Record<string, GermanProductOverlay> = {
       currency: 'USD',
       unit: 'Stk.',
       basis: 'FOB Shenzhen / Jiangmen',
-      note: 'Referenzspanne für die Standardausführung aus wasserabweisendem Polyester bei 300–1.000 Stk.; das finale Angebot richtet sich nach Stoffqualität, Futter, Logo-Verfahren und Verpackung.',
+      note: 'Referenzspanne für die Standardausführung aus wasserabweisendem Polyester bei 200–1.000 Stk.; das finale Angebot richtet sich nach Stoffqualität, Futter, Logo-Verfahren und Verpackung.',
     },
-    samplingLeadTime: '7–10 Tage',
-    moqChina: '300–500 Stk.',
-    moqIdBd: '3.000+ Stk.',
+    samplingLeadTime: '7–15 Werktage',
+    moqChina: '200 Stk.',
+    moqId: '500 Stk.',
+    moqBd: '3.000+ Stk.',
     originOptions: [
       {
         code: 'CN',
-        label: 'China · F&E-Zentrum Jiangmen',
-        badge: 'Schnelle Musterfertigung',
+        label: 'China · Jiangmen – eigene Entwicklung & schnelle Musterfertigung',
+        badge: 'Eigene Entwicklung & schnelle Musterfertigung',
         bestFor:
-          'Back-to-School-Pilotchargen und Farbabstimmung für diesen Damen-Rucksack mit mehreren Fächern, gefertigt in 300–500 Stk. kurzfristig in Jiangmen.',
-        moq: '300–500 Stk.',
-        sampling: '7–10 Tage (F&E Jiangmen)',
-        production: '25–30 Tage',
+          'Back-to-School-Pilotchargen und Farbabstimmung für diesen Damen-Rucksack mit mehreren Fächern, gefertigt in 200 Stk. kurzfristig in Jiangmen.',
+        moq: '200 Stk.',
+        sampling: '7–15 Werktage (F&E Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Ursprungsgüter aus China unterliegen in den USA und der EU den regulären MFN-Zollsätzen; Jiangmen eignet sich für Änderungen der Taschenaufteilung und kleinere Schul-Testbestellungen.',
       },
       {
         code: 'ID',
-        label: 'Indonesien · Standort Zentraljava',
-        badge: 'US Section 301-Strategie',
+        label: 'Indonesien · Zentraljava – skalierbare OEM/ODM-Serienfertigung',
+        badge: 'Skalierbare OEM/ODM-Serienfertigung',
         bestFor:
-          'Back-to-School- und Campus-Handelsprogramme für den US-Markt, die diesen Schulrucksack mit mehreren Fächern auf 3.000+ Stk. skalieren und den zusätzlichen 25 %-Zuschlag nach US Section 301 vermeiden.',
-        moq: '3.000+ Stk.',
-        sampling: '7–10 Tage (Muster aus Jiangmen)',
-        production: '25–30 Tage',
+          'Back-to-School- und Campus-Handelsprogramme für den US-Markt, die diesen Schulrucksack mit mehreren Fächern auf 500 Stk. skalieren und den zusätzlichen 25 %-Zuschlag nach US Section 301 vermeiden.',
+        moq: '500 Stk.',
+        sampling: '7–15 Werktage (Muster aus Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301; HS-Code und Zollbehandlung bitte mit Ihrem Zollbroker bestätigen.',
       },
@@ -790,8 +795,8 @@ export const schoolProductOverlays: Record<string, GermanProductOverlay> = {
         bestFor:
           'Schulhandel- und Ausschreibungsprogramme in der EU/UK mit 3.000+ Stk. dieses Schulrucksacks und 0 % Zoll im Rahmen von EU EBA.',
         moq: '3.000+ Stk.',
-        sampling: '7–10 Tage (Muster aus Jiangmen)',
-        production: '25–30 Tage',
+        sampling: '7–15 Werktage (Muster aus Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Die zollfreie Behandlung nach EU EBA gilt für Waren mit Ursprung in Bangladesch nach den anwendbaren Ursprungsregeln; Compliance- und Versanddokumente werden pro Auftrag erstellt.',
       },
@@ -862,7 +867,7 @@ export const schoolProductOverlays: Record<string, GermanProductOverlay> = {
       {
         label: 'MOQ & Lieferzeit',
         value:
-          'MOQ 300–500 Stk.; Muster in 7–10 Tagen (Jiangmen); Serienfertigung 25–30 Tage nach PPS',
+          'MOQ 200 Stk.; Muster in 7–15 Werktagen (Jiangmen); Serienfertigung 30–55 Werktage nach Musterfreigabe & Anzahlung',
       },
     ],
     cartonInfo: {
@@ -899,18 +904,18 @@ export const schoolProductOverlays: Record<string, GermanProductOverlay> = {
       {
         question: 'Welche Mindestbestellmenge (MOQ) und FOB-Referenz gelten für den BP26001?',
         answer:
-          'Die MOQ für Ihre Bestellung liegt bei 300–500 Stk. pro Farbe/Design, Muster liefern wir Ihnen in 7–10 Tagen aus Jiangmen, die Serienfertigung dauert 25–30 Tage nach PPS. Die FOB-Referenz für den BP26001 liegt bei 5,80–8,60 USD pro Stück; Schulmengen ab 3.000 Stk. fertigen wir in Indonesien (ohne US-Section-301-Zuschlag) oder in Bangladesch (0 % EU/UK-Zoll im Rahmen von EU EBA).',
+          'Die MOQ für Ihre Bestellung liegt bei 200 Stk. pro Farbe/Design, Muster liefern wir Ihnen in 7–15 Werktagen aus Jiangmen, die Serienfertigung dauert 30–55 Werktage nach Musterfreigabe & Anzahlung. Die FOB-Referenz für den BP26001 liegt bei 5,80–8,60 USD pro Stück; Schulmengen ab 3.000 Stk. fertigen wir in Indonesien (ohne US-Section-301-Zuschlag) oder in Bangladesch (0 % EU/UK-Zoll im Rahmen von EU EBA).',
       },
     ],
     quickSpecs: {
-      moq: '300 Stk.',
+      moq: '200 Stk.',
       fabric: 'Wasserabweisendes hochdichtes Polyester',
       lining: '–',
       capacity: '–',
       size: '18 × 12 × 7″ (ca.)',
       weight: '–',
-      sampleTime: '7–10 Tage',
-      leadTime: '25–30 Tage',
+      sampleTime: '7–15 Werktage',
+      leadTime: '30–55 Werktage',
     },
   },
 };

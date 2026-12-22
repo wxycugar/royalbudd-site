@@ -2,6 +2,7 @@
 // 产品详情共享视图（英文与德语共用；德语仅渲染有完整覆盖层的试点产品）
 import Layout from '../layouts/Layout.astro';
 import FinalCTA from '../components/FinalCTA.astro';
+import LogoMoldTimeline from '../components/LogoMoldTimeline.astro';
 import { PortableText } from "astro-portabletext";
 import PortableTextImage from '../components/PortableTextImage.astro';
 import { sanityClient } from "sanity:client";
@@ -222,7 +223,7 @@ const breadcrumbAria = isDe ? 'Brotkrümelnavigation' : 'Breadcrumb';
             <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
               <div class="bg-[#0a0a0a] border border-gray-800 rounded-xl p-4 min-w-0">
                 <span class="block text-[10px] uppercase tracking-widest text-gray-500 font-bold mb-1">{t.chinaSampling}</span>
-                <span class="block text-white font-black text-lg break-words">{product.samplingLeadTime || '7 Days'}</span>
+                <span class="block text-white font-black text-lg break-words">{product.samplingLeadTime || '7–15 working days'}</span>
                 <span class="block text-gray-600 text-[10px] mt-1 break-words">{t.chinaSamplingSub}</span>
               </div>
               <div class="bg-[#0a0a0a] border border-gray-800 rounded-xl p-4 min-w-0">
@@ -230,11 +231,15 @@ const breadcrumbAria = isDe ? 'Brotkrümelnavigation' : 'Breadcrumb';
                 <div class="space-y-1 text-white font-bold text-sm leading-snug">
                   <div class="flex items-baseline justify-between gap-3">
                     <span class="text-gray-400 text-xs font-semibold shrink-0">{t.china}</span>
-                    <span class="whitespace-nowrap text-right">{product.moqChina || '300–500 pcs'}</span>
+                    <span class="whitespace-nowrap text-right">{product.moqChina || '200 pcs'}</span>
                   </div>
                   <div class="flex items-baseline justify-between gap-3">
-                    <span class="text-gray-400 text-xs font-semibold shrink-0">{t.idBdDutyFree}</span>
-                    <span class="whitespace-nowrap text-right">{product.moqIdBd || '3,000+ pcs'}</span>
+                    <span class="text-gray-400 text-xs font-semibold shrink-0">{t.indonesia}</span>
+                    <span class="whitespace-nowrap text-right">{product.moqId || '500 pcs'}</span>
+                  </div>
+                  <div class="flex items-baseline justify-between gap-3">
+                    <span class="text-gray-400 text-xs font-semibold shrink-0">{t.bangladesh}</span>
+                    <span class="whitespace-nowrap text-right">{product.moqBd || '3,000+ pcs'}</span>
                   </div>
                 </div>
                 <span class="block text-gray-600 text-[10px] mt-1 break-words">{t.dualMoqSub}</span>
@@ -437,6 +442,7 @@ const breadcrumbAria = isDe ? 'Brotkrümelnavigation' : 'Breadcrumb';
               </div>
             ))}
           </div>
+          <LogoMoldTimeline locale={locale} class="mt-8" />
         </section>
       )}
 

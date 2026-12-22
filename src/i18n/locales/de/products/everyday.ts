@@ -10,7 +10,7 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
     cardTitle: 'Professioneller wasserabweisender Unisex-Rucksack 25 L — PU-beschichtetes Polyester',
     metaTitle: 'BP26005 Professioneller wasserabweisender Rucksack 25 L | Royalbudd',
     metaDescription:
-      'BP26005 professioneller wasserabweisender Unisex-Pendlerrucksack, ca. 25 L, PU-beschichtetes Polyester, gepolstertes Rückenpanel. Muster in 7–10 Tagen; FOB 6,60–9,40 USD.',
+      'BP26005 professioneller wasserabweisender Unisex-Pendlerrucksack, ca. 25 L, PU-beschichtetes Polyester, gepolstertes Rückenpanel. Muster in 7–15 Werktagen; FOB 6,60–9,40 USD.',
     metaKeywords:
       'wasserabweisender Pendlerrucksack OEM, 25-L-Laptop-Rucksack Hersteller, professioneller Unisex-Rucksack Private Label, PU-beschichteter Polyester-Rucksack Lieferant, leichter Pendlerrucksack individuelles Logo',
     b2bDescription:
@@ -25,33 +25,34 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
       currency: 'USD',
       unit: 'Stk.',
       basis: 'FOB Shenzhen / Jiangmen',
-      note: 'Referenzspanne für die Standardausführung aus PU-beschichtetem Polyester bei 300–1.000 Stk.; das finale Angebot richtet sich nach Beschichtungsgewicht, Futter, Reißverschlussmarke, Logo-Verfahren und Verpackung.',
+      note: 'Referenzspanne für die Standardausführung aus PU-beschichtetem Polyester bei 200–1.000 Stk.; das finale Angebot richtet sich nach Beschichtungsgewicht, Futter, Reißverschlussmarke, Logo-Verfahren und Verpackung.',
     },
-    samplingLeadTime: '7–10 Tage',
-    moqChina: '300–500 Stk.',
-    moqIdBd: '3.000+ Stk.',
+    samplingLeadTime: '7–15 Werktage',
+    moqChina: '200 Stk.',
+    moqId: '500 Stk.',
+    moqBd: '3.000+ Stk.',
     originOptions: [
       {
         code: 'CN',
-        label: 'China · F&E-Zentrum Jiangmen',
-        badge: 'Schnelle Musterfertigung',
+        label: 'China · Jiangmen – eigene Entwicklung & schnelle Musterfertigung',
+        badge: 'Eigene Entwicklung & schnelle Musterfertigung',
         bestFor:
-          'Tests dieses 25-L-Pendlerrucksacks mit individueller Beschichtung, Nietenfarbe oder Laptophüllen-Abmessungen in Pilotmengen von 300–500 Stk. vor einer saisonalen Markteinführung.',
-        moq: '300–500 Stk.',
-        sampling: '7–10 Tage (F&E Jiangmen)',
-        production: '25–30 Tage',
+          'Tests dieses 25-L-Pendlerrucksacks mit individueller Beschichtung, Nietenfarbe oder Laptophüllen-Abmessungen in Pilotmengen von 200 Stk. vor einer saisonalen Markteinführung.',
+        moq: '200 Stk.',
+        sampling: '7–15 Werktage (F&E Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Ursprungsgüter aus China unterliegen in den USA und der EU den regulären MFN-Zollsätzen; Jiangmen eignet sich für Kleinserien im Pendlersegment und Änderungen am Taschenlayout.',
       },
       {
         code: 'ID',
-        label: 'Indonesien · Standort Zentraljava',
-        badge: 'US Section 301-Strategie',
+        label: 'Indonesien · Zentraljava – skalierbare OEM/ODM-Serienfertigung',
+        badge: 'Skalierbare OEM/ODM-Serienfertigung',
         bestFor:
           'US-Programme im Pendler- und Elektronikhandel, die diesen 25-L-Rucksack ab 3.000 Stk. nachbestellen und dabei den zusätzlichen 25 %-Zuschlag nach US Section 301 vermeiden.',
-        moq: '3.000+ Stk.',
-        sampling: '7–10 Tage (Muster aus Jiangmen)',
-        production: '25–30 Tage',
+        moq: '500 Stk.',
+        sampling: '7–15 Werktage (Muster aus Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301; HS-Code und Zollbehandlung bitte mit Ihrem Zollbroker bestätigen.',
       },
@@ -62,8 +63,8 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
         bestFor:
           'EU/UK-Programme für Firmenkunden und Handel, die 3.000+ Stk. dieses wasserabweisenden Rucksacks mit 0 % Zoll im Rahmen von EU EBA beziehen.',
         moq: '3.000+ Stk.',
-        sampling: '7–10 Tage (Muster aus Jiangmen)',
-        production: '25–30 Tage',
+        sampling: '7–15 Werktage (Muster aus Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Die zollfreie Behandlung nach EU EBA gilt für Waren mit Ursprung in Bangladesch nach den anwendbaren Ursprungsregeln; die Dokumentation wird pro Lieferung erstellt.',
       },
@@ -96,7 +97,7 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
       {
         title: 'Bestätigung im virtuellen Sampling',
         description:
-          'Schnitt, Taschenlayout und Beschläge werden an einem 3D-Mock-up geprüft, bevor das physische Muster in 7–10 Tagen in Jiangmen gefertigt wird.',
+          'Schnitt, Taschenlayout und Beschläge werden an einem 3D-Mock-up geprüft, bevor das physische Muster in 7–15 Werktagen in Jiangmen gefertigt wird.',
         options: ['3D-Mock-up', 'Artwork-Proof', 'PPS-Freigabe'],
       },
     ],
@@ -138,7 +139,7 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
       {
         label: 'MOQ & Lieferzeit',
         value:
-          'MOQ 300–500 Stk.; Muster in 7–10 Tagen (Jiangmen); Serienfertigung 25–30 Tage nach PPS',
+          'MOQ 200 Stk.; Muster in 7–15 Werktagen (Jiangmen); Serienfertigung 30–55 Werktage nach Musterfreigabe & Anzahlung',
       },
     ],
     cartonInfo: {
@@ -174,18 +175,18 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
       {
         question: 'Was macht den BP26005 für den leichten Arbeitsweg geeignet?',
         answer:
-          'Sein Fassungsvermögen von rund 25 L, das gepolsterte Rückenpanel, die seitlichen Staufächer und die vordere Reißverschlusstasche decken den täglichen Bedarf ohne zusätzliches Volumen ab. Silberfarbene Metallnieten und Reißverschlüsse sind mit haltbarer Nahtverarbeitung kombiniert; die MOQ liegt bei 300–500 Stk. mit einer FOB-Referenz von 6,60–9,40 USD pro Stk.',
+          'Sein Fassungsvermögen von rund 25 L, das gepolsterte Rückenpanel, die seitlichen Staufächer und die vordere Reißverschlusstasche decken den täglichen Bedarf ohne zusätzliches Volumen ab. Silberfarbene Metallnieten und Reißverschlüsse sind mit haltbarer Nahtverarbeitung kombiniert; die MOQ liegt bei 200 Stk. mit einer FOB-Referenz von 6,60–9,40 USD pro Stk.',
       },
     ],
     quickSpecs: {
-      moq: '300 Stk.',
+      moq: '200 Stk.',
       fabric: 'PU-beschichtetes wasserabweisendes Polyester',
       lining: 'Polyester',
       capacity: '25 L (ca.)',
       size: '–',
       weight: '–',
-      sampleTime: '7–10 Tage',
-      leadTime: '25–30 Tage',
+      sampleTime: '7–15 Werktage',
+      leadTime: '30–55 Werktage',
     },
   },
 
@@ -196,7 +197,7 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
     cardTitle: 'Handgepäck-Rollrucksack — Polyester',
     metaTitle: 'RB26008 Handgepäck-Rollrucksack OEM | Royalbudd',
     metaDescription:
-      'RB26008 Handgepäck-Rollrucksack aus Polyester mit 210D-Futter, drei Farbvarianten. OEM-Muster in 7–10 Tagen; FOB 13,50–19,80 USD.',
+      'RB26008 Handgepäck-Rollrucksack aus Polyester mit 210D-Futter, drei Farbvarianten. OEM-Muster in 7–15 Werktagen; FOB 13,50–19,80 USD.',
     metaKeywords:
       'Handgepäck-Rollrucksack OEM, Rollrucksack Hersteller, Handgepäck-Rucksack für Flugreisen Private Label, Polyester-Rollrucksack Lieferant, Reise-Rolltasche individuelles Logo',
     b2bDescription:
@@ -211,33 +212,34 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
       currency: 'USD',
       unit: 'Stk.',
       basis: 'FOB Shenzhen / Jiangmen',
-      note: 'Referenzspanne für einen Rollrucksack mit Rad- und Trolley-Komponenten bei 300–1.000 Stk.; das finale Angebot richtet sich nach bestätigten Abmessungen, Rollensatz, Griffsystem und Stoff.',
+      note: 'Referenzspanne für einen Rollrucksack mit Rad- und Trolley-Komponenten bei 200–1.000 Stk.; das finale Angebot richtet sich nach bestätigten Abmessungen, Rollensatz, Griffsystem und Stoff.',
     },
-    samplingLeadTime: '7–10 Tage',
-    moqChina: '300–500 Stk.',
-    moqIdBd: '3.000+ Stk.',
+    samplingLeadTime: '7–15 Werktage',
+    moqChina: '200 Stk.',
+    moqId: '500 Stk.',
+    moqBd: '3.000+ Stk.',
     originOptions: [
       {
         code: 'CN',
-        label: 'China · F&E-Zentrum Jiangmen',
-        badge: 'Schnelle Musterfertigung',
+        label: 'China · Jiangmen – eigene Entwicklung & schnelle Musterfertigung',
+        badge: 'Eigene Entwicklung & schnelle Musterfertigung',
         bestFor:
-          'Pilotchargen für Handgepäck-Rucksäcke, bei denen Abmessungen, Rollengehäuse und Teleskopgriff eng aufeinander abgestimmt werden müssen, mit Startmengen von 300–500 Stk. aus Jiangmen.',
-        moq: '300–500 Stk.',
-        sampling: '7–10 Tage (F&E Jiangmen)',
-        production: '25–30 Tage',
+          'Pilotchargen für Handgepäck-Rucksäcke, bei denen Abmessungen, Rollengehäuse und Teleskopgriff eng aufeinander abgestimmt werden müssen, mit Startmengen von 200 Stk. aus Jiangmen.',
+        moq: '200 Stk.',
+        sampling: '7–15 Werktage (F&E Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Ursprungsgüter aus China unterliegen in den USA und der EU den regulären MFN-Zollsätzen; Jiangmen eignet sich für technisch aufwendige Musterfertigung von Rollrucksäcken.',
       },
       {
         code: 'ID',
-        label: 'Indonesien · Standort Zentraljava',
-        badge: 'US Section 301-Strategie',
+        label: 'Indonesien · Zentraljava – skalierbare OEM/ODM-Serienfertigung',
+        badge: 'Skalierbare OEM/ODM-Serienfertigung',
         bestFor:
-          'US-Programme im Reisehandel und E-Commerce, die 3.000+ Stk. dieses Handgepäck-Rollrucksacks bestellen und dabei den zusätzlichen 25 %-Zuschlag nach US Section 301 vermeiden.',
-        moq: '3.000+ Stk.',
-        sampling: '7–10 Tage (Muster aus Jiangmen)',
-        production: '25–30 Tage',
+          'US-Programme im Reisehandel und E-Commerce, die 500 Stk. dieses Handgepäck-Rollrucksacks bestellen und dabei den zusätzlichen 25 %-Zuschlag nach US Section 301 vermeiden.',
+        moq: '500 Stk.',
+        sampling: '7–15 Werktage (Muster aus Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301; HS-Code und Zollbehandlung bitte mit Ihrem Zollbroker bestätigen.',
       },
@@ -248,8 +250,8 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
         bestFor:
           'EU/UK-Einkäufer von Reiseartikeln, die Rollrucksack-Programme ab 3.000 Stk. mit zollfreier Einfuhr im Rahmen von EU EBA planen.',
         moq: '3.000+ Stk.',
-        sampling: '7–10 Tage (Muster aus Jiangmen)',
-        production: '25–30 Tage',
+        sampling: '7–15 Werktage (Muster aus Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Die zollfreie Behandlung nach EU EBA gilt für Waren mit Ursprung in Bangladesch nach den anwendbaren Ursprungsregeln; die Dokumentation wird pro Lieferung erstellt.',
       },
@@ -282,7 +284,7 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
       {
         title: 'Bestätigung im virtuellen Sampling',
         description:
-          'Maße, Rollen- und Trolley-Komponenten sowie Logoposition werden an einem 3D-Proof freigegeben, bevor das Muster in 7–10 Tagen in Jiangmen gefertigt wird.',
+          'Maße, Rollen- und Trolley-Komponenten sowie Logoposition werden an einem 3D-Proof freigegeben, bevor das Muster in 7–15 Werktagen in Jiangmen gefertigt wird.',
         options: ['3D-Mock-up', 'Artwork-Proof', 'PPS-Freigabe'],
       },
     ],
@@ -313,7 +315,7 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
       {
         label: 'MOQ & Lieferzeit',
         value:
-          'MOQ 300–500 Stk.; Muster in 7–10 Tagen (Jiangmen); Serienfertigung 25–30 Tage nach PPS',
+          'MOQ 200 Stk.; Muster in 7–15 Werktagen (Jiangmen); Serienfertigung 30–55 Werktage nach Musterfreigabe & Anzahlung',
       },
     ],
     cartonInfo: {
@@ -349,18 +351,18 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
       {
         question: 'Wie lauten MOQ, Musterzeit und FOB-Referenz für den RB26008?',
         answer:
-          'Die MOQ liegt bei 300–500 Stk., die Musterfertigung in Jiangmen dauert 7–10 Tage, und die Serienfertigung läuft 25–30 Tage nach PPS. Die FOB-Referenz beträgt 13,50–19,80 USD pro Stk.; Mengen ab 3.000 Stk. können in Indonesien (US Section 301-befreit) oder Bangladesch (0 % EU/UK-Zoll im Rahmen von EU EBA) gefertigt werden.',
+          'Die MOQ liegt bei 200 Stk., die Musterfertigung in Jiangmen dauert 7–15 Werktage, und die Serienfertigung läuft 30–55 Werktage nach Musterfreigabe & Anzahlung. Die FOB-Referenz beträgt 13,50–19,80 USD pro Stk.; Mengen ab 3.000 Stk. können in Indonesien (US Section 301-befreit) oder Bangladesch (0 % EU/UK-Zoll im Rahmen von EU EBA) gefertigt werden.',
       },
     ],
     quickSpecs: {
-      moq: '300 Stk.',
+      moq: '200 Stk.',
       fabric: 'Polyester',
       lining: '210D Polyester',
       capacity: '–',
       size: '–',
       weight: '–',
-      sampleTime: '7–10 Tage',
-      leadTime: '25–30 Tage',
+      sampleTime: '7–15 Werktage',
+      leadTime: '30–55 Werktage',
     },
   },
 
@@ -371,7 +373,7 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
     cardTitle: 'Reise-Duffelbag mit Rollen — Polyester',
     metaTitle: 'RB26004 Reise-Duffelbag mit Rollen OEM | Royalbudd',
     metaDescription:
-      'RB26004 Reise-Duffelbag mit Rollen aus Polyester mit 210D-Futter, sechs Farbvarianten. OEM-Muster in 7–10 Tagen; FOB 16,50–24,00 USD.',
+      'RB26004 Reise-Duffelbag mit Rollen aus Polyester mit 210D-Futter, sechs Farbvarianten. OEM-Muster in 7–15 Werktagen; FOB 16,50–24,00 USD.',
     metaKeywords:
       'Reise-Duffelbag mit Rollen OEM, Roll-Duffelbag Hersteller, Nylon-Roll-Duffelbag Private Label, Polyester-Reisetasche Lieferant, individueller Reise-Duffelbag China',
     b2bDescription:
@@ -386,33 +388,34 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
       currency: 'USD',
       unit: 'Stk.',
       basis: 'FOB Shenzhen / Jiangmen',
-      note: 'Referenzspanne für einen Reise-Duffelbag mit Rollen bei 300–1.000 Stk.; das finale Angebot richtet sich nach bestätigtem Fassungsvermögen, Rollensatz, Teleskopgriff, Stoff und Verpackung.',
+      note: 'Referenzspanne für einen Reise-Duffelbag mit Rollen bei 200–1.000 Stk.; das finale Angebot richtet sich nach bestätigtem Fassungsvermögen, Rollensatz, Teleskopgriff, Stoff und Verpackung.',
     },
-    samplingLeadTime: '7–10 Tage',
-    moqChina: '300–500 Stk.',
-    moqIdBd: '3.000+ Stk.',
+    samplingLeadTime: '7–15 Werktage',
+    moqChina: '200 Stk.',
+    moqId: '500 Stk.',
+    moqBd: '3.000+ Stk.',
     originOptions: [
       {
         code: 'CN',
-        label: 'China · F&E-Zentrum Jiangmen',
-        badge: 'Schnelle Musterfertigung',
+        label: 'China · Jiangmen – eigene Entwicklung & schnelle Musterfertigung',
+        badge: 'Eigene Entwicklung & schnelle Musterfertigung',
         bestFor:
-          'Entwicklung von Roll-Duffelbags, bei denen Fassungsvermögen, Rollenbasis und Trolley-Ausrichtung schnell geprüft werden müssen, mit Startmengen von 300–500 Stk. in Jiangmen.',
-        moq: '300–500 Stk.',
-        sampling: '7–10 Tage (F&E Jiangmen)',
-        production: '25–30 Tage',
+          'Entwicklung von Roll-Duffelbags, bei denen Fassungsvermögen, Rollenbasis und Trolley-Ausrichtung schnell geprüft werden müssen, mit Startmengen von 200 Stk. in Jiangmen.',
+        moq: '200 Stk.',
+        sampling: '7–15 Werktage (F&E Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Ursprungsgüter aus China unterliegen in den USA und der EU den regulären MFN-Zollsätzen; Jiangmen eignet sich für technisch geprägte Musterfertigung von Gepäck mit Rollen.',
       },
       {
         code: 'ID',
-        label: 'Indonesien · Standort Zentraljava',
-        badge: 'US Section 301-Strategie',
+        label: 'Indonesien · Zentraljava – skalierbare OEM/ODM-Serienfertigung',
+        badge: 'Skalierbare OEM/ODM-Serienfertigung',
         bestFor:
-          'US-Programme im Reisehandel und E-Commerce, die 3.000+ Stk. dieses Reise-Duffelbags mit Rollen ohne den zusätzlichen 25 %-Zuschlag nach US Section 301 bestellen.',
-        moq: '3.000+ Stk.',
-        sampling: '7–10 Tage (Muster aus Jiangmen)',
-        production: '25–30 Tage',
+          'US-Programme im Reisehandel und E-Commerce, die 500 Stk. dieses Reise-Duffelbags mit Rollen ohne den zusätzlichen 25 %-Zuschlag nach US Section 301 bestellen.',
+        moq: '500 Stk.',
+        sampling: '7–15 Werktage (Muster aus Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301; HS-Code und Zollbehandlung bitte mit Ihrem Zollbroker bestätigen.',
       },
@@ -423,8 +426,8 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
         bestFor:
           'EU/UK-Importeure von Gepäck und Reiseartikeln, die Duffelbag-Programme ab 3.000 Stk. planen und für zollfreie Einfuhr im Rahmen von EU EBA in Frage kommen.',
         moq: '3.000+ Stk.',
-        sampling: '7–10 Tage (Muster aus Jiangmen)',
-        production: '25–30 Tage',
+        sampling: '7–15 Werktage (Muster aus Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Die zollfreie Behandlung nach EU EBA gilt für Waren mit Ursprung in Bangladesch nach den anwendbaren Ursprungsregeln; die Dokumentation wird pro Lieferung erstellt.',
       },
@@ -487,7 +490,7 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
       {
         label: 'MOQ & Lieferzeit',
         value:
-          'MOQ 300–500 Stk.; Muster in 7–10 Tagen (Jiangmen); Serienfertigung 25–30 Tage nach PPS',
+          'MOQ 200 Stk.; Muster in 7–15 Werktagen (Jiangmen); Serienfertigung 30–55 Werktage nach Musterfreigabe & Anzahlung',
       },
     ],
     cartonInfo: {
@@ -523,18 +526,18 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
       {
         question: 'Wie lauten MOQ und FOB-Referenz für diesen Roll-Duffelbag?',
         answer:
-          'Die MOQ liegt bei 300–500 Stk., Muster sind in 7–10 Tagen aus Jiangmen verfügbar, und die Serienfertigung läuft 25–30 Tage nach PPS. Die FOB-Referenz beträgt 16,50–24,00 USD pro Stk.; Mengen ab 3.000 Stk. können in Indonesien (US Section 301-befreit) oder Bangladesch (0 % EU/UK-Zoll im Rahmen von EU EBA) gefertigt werden.',
+          'Die MOQ liegt bei 200 Stk., Muster sind in 7–15 Werktagen aus Jiangmen verfügbar, und die Serienfertigung läuft 30–55 Werktage nach Musterfreigabe & Anzahlung. Die FOB-Referenz beträgt 16,50–24,00 USD pro Stk.; Mengen ab 3.000 Stk. können in Indonesien (US Section 301-befreit) oder Bangladesch (0 % EU/UK-Zoll im Rahmen von EU EBA) gefertigt werden.',
       },
     ],
     quickSpecs: {
-      moq: '300 Stk.',
+      moq: '200 Stk.',
       fabric: 'Polyester',
       lining: '210D Polyester',
       capacity: '–',
       size: '–',
       weight: '–',
-      sampleTime: '7–10 Tage',
-      leadTime: '25–30 Tage',
+      sampleTime: '7–15 Werktage',
+      leadTime: '30–55 Werktage',
     },
   },
 
@@ -545,7 +548,7 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
     cardTitle: 'Reise-Duffelbag 40 L — Polyester',
     metaTitle: 'RB26003 40-L-Reise-Duffelbag OEM-Hersteller | Royalbudd',
     metaDescription:
-      'RB26003 40-L-Reise-Duffelbag aus Polyester mit 210D-Futter, Farbmuster Schwarz und Rot. OEM-Muster in 7–10 Tagen; FOB 5,80–8,90 USD.',
+      'RB26003 40-L-Reise-Duffelbag aus Polyester mit 210D-Futter, Farbmuster Schwarz und Rot. OEM-Muster in 7–15 Werktagen; FOB 5,80–8,90 USD.',
     metaKeywords:
       '40-L-Reise-Duffelbag OEM, leichter Reise-Duffelbag Hersteller, Nylon-Duffelbag Private Label, Polyester-Reisetasche Lieferant, individueller Reise-Duffelbag China',
     b2bDescription:
@@ -560,33 +563,34 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
       currency: 'USD',
       unit: 'Stk.',
       basis: 'FOB Shenzhen / Jiangmen',
-      note: 'Referenzspanne für die Standardausführung des 40-L-Duffelbags aus Polyester bei 300–1.000 Stk.; das finale Angebot richtet sich nach bestätigtem Stoff, Futter, Griff- und Gurtausstattung, Logo-Verfahren und Verpackung.',
+      note: 'Referenzspanne für die Standardausführung des 40-L-Duffelbags aus Polyester bei 200–1.000 Stk.; das finale Angebot richtet sich nach bestätigtem Stoff, Futter, Griff- und Gurtausstattung, Logo-Verfahren und Verpackung.',
     },
-    samplingLeadTime: '7–10 Tage',
-    moqChina: '300–500 Stk.',
-    moqIdBd: '3.000+ Stk.',
+    samplingLeadTime: '7–15 Werktage',
+    moqChina: '200 Stk.',
+    moqId: '500 Stk.',
+    moqBd: '3.000+ Stk.',
     originOptions: [
       {
         code: 'CN',
-        label: 'China · F&E-Zentrum Jiangmen',
-        badge: 'Schnelle Musterfertigung',
+        label: 'China · Jiangmen – eigene Entwicklung & schnelle Musterfertigung',
+        badge: 'Eigene Entwicklung & schnelle Musterfertigung',
         bestFor:
-          'Tests leichter 40-L-Duffelbags, bei denen Farbe, Griffausstattung und Verpackung vor einer Startmenge von 300–500 Stk. schnell geprüft werden müssen.',
-        moq: '300–500 Stk.',
-        sampling: '7–10 Tage (F&E Jiangmen)',
-        production: '25–30 Tage',
+          'Tests leichter 40-L-Duffelbags, bei denen Farbe, Griffausstattung und Verpackung vor einer Startmenge von 200 Stk. schnell geprüft werden müssen.',
+        moq: '200 Stk.',
+        sampling: '7–15 Werktage (F&E Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Ursprungsgüter aus China unterliegen in den USA und der EU den regulären MFN-Zollsätzen; Jiangmen eignet sich für Duffelbag-Kleinserien und schnelle Farbwechsel.',
       },
       {
         code: 'ID',
-        label: 'Indonesien · Standort Zentraljava',
-        badge: 'US Section 301-Strategie',
+        label: 'Indonesien · Zentraljava – skalierbare OEM/ODM-Serienfertigung',
+        badge: 'Skalierbare OEM/ODM-Serienfertigung',
         bestFor:
-          'US-Reise- und Werbeprogramme, die diesen 40-L-Duffelbag auf 3.000+ Stk. skalieren und dabei den zusätzlichen 25 %-Zuschlag nach US Section 301 vermeiden.',
-        moq: '3.000+ Stk.',
-        sampling: '7–10 Tage (Muster aus Jiangmen)',
-        production: '25–30 Tage',
+          'US-Reise- und Werbeprogramme, die diesen 40-L-Duffelbag auf 500 Stk. skalieren und dabei den zusätzlichen 25 %-Zuschlag nach US Section 301 vermeiden.',
+        moq: '500 Stk.',
+        sampling: '7–15 Werktage (Muster aus Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301; HS-Code und Zollbehandlung bitte mit Ihrem Zollbroker bestätigen.',
       },
@@ -597,8 +601,8 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
         bestFor:
           'EU/UK-Einkäufer im Reise- und Einzelhandel, die Bestellungen über 3.000 Stk. dieses 40-L-Duffelbags mit zollfreier Einfuhr im Rahmen von EU EBA aufgeben.',
         moq: '3.000+ Stk.',
-        sampling: '7–10 Tage (Muster aus Jiangmen)',
-        production: '25–30 Tage',
+        sampling: '7–15 Werktage (Muster aus Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Die zollfreie Behandlung nach EU EBA gilt für Waren mit Ursprung in Bangladesch nach den anwendbaren Ursprungsregeln; Versanddokumente werden pro Bestellung erstellt.',
       },
@@ -661,7 +665,7 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
       {
         label: 'MOQ & Lieferzeit',
         value:
-          'MOQ 300–500 Stk.; Muster in 7–10 Tagen (Jiangmen); Serienfertigung 25–30 Tage nach PPS',
+          'MOQ 200 Stk.; Muster in 7–15 Werktagen (Jiangmen); Serienfertigung 30–55 Werktage nach Musterfreigabe & Anzahlung',
       },
     ],
     cartonInfo: {
@@ -697,18 +701,18 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
       {
         question: 'Wie lauten MOQ und FOB-Referenz für diesen 40-L-Duffelbag?',
         answer:
-          'Die MOQ liegt bei 300–500 Stk., die Musterfertigung in Jiangmen dauert 7–10 Tage, und die Serienfertigung läuft 25–30 Tage nach PPS. Die FOB-Referenz beträgt 5,80–8,90 USD pro Stk.; Mengen ab 3.000 Stk. können in Indonesien (US Section 301-befreit) oder Bangladesch (0 % EU/UK-Zoll im Rahmen von EU EBA) gefertigt werden.',
+          'Die MOQ liegt bei 200 Stk., die Musterfertigung in Jiangmen dauert 7–15 Werktage, und die Serienfertigung läuft 30–55 Werktage nach Musterfreigabe & Anzahlung. Die FOB-Referenz beträgt 5,80–8,90 USD pro Stk.; Mengen ab 3.000 Stk. können in Indonesien (US Section 301-befreit) oder Bangladesch (0 % EU/UK-Zoll im Rahmen von EU EBA) gefertigt werden.',
       },
     ],
     quickSpecs: {
-      moq: '300 Stk.',
+      moq: '200 Stk.',
       fabric: 'Polyester',
       lining: '210D Polyester',
       capacity: '40 L',
       size: '–',
       weight: '–',
-      sampleTime: '7–10 Tage',
-      leadTime: '25–30 Tage',
+      sampleTime: '7–15 Werktage',
+      leadTime: '30–55 Werktage',
     },
   },
 
@@ -719,14 +723,14 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
     cardTitle: 'Fitness-Duffelbag 28 L — Polyester',
     metaTitle: 'D26001 28-L-Fitness-Duffelbag OEM-Hersteller | Royalbudd',
     metaDescription:
-      'D26001 28-L-Fitness-Duffelbag aus Polyester mit 210D-Futter, Orange/Himmelblau/Hellrosa. MOQ 500 Stk.; Muster in 7–10 Tagen; FOB 3,00–5,00 USD.',
+      'D26001 28-L-Fitness-Duffelbag aus Polyester mit 210D-Futter, Orange/Himmelblau/Hellrosa. MOQ 200 Stk.; Muster in 7–15 Werktagen; FOB 3,00–5,00 USD.',
     metaKeywords:
       'Fitness-Duffelbag OEM, 28-L-Sporttasche Hersteller, Polyester-Fitnessbag Private Label, Werbe-Duffelbag Lieferant, Fitnesstasche individuelles Logo China',
     b2bDescription:
-      'D26001 ist ein Fitness-Duffelbag mit 28 L Fassungsvermögen aus Polyester mit 210D-Polyesterfutter, erhältlich in den Farben Orange, Himmelblau und Hellrosa. Mit einer MOQ von 500 Stk. und einer Referenzpreisspanne von 3,00–5,00 USD ist er für Fitnessketten, Werbeprogramme und mittlere Stückzahlen im Sporteinzelhandel positioniert; Logo, Farbe und Verpackung werden über unser F&E-Zentrum in Jiangmen individualisiert, eine GRS-RPET-Futteroption ist verfügbar.',
+      'D26001 ist ein Fitness-Duffelbag mit 28 L Fassungsvermögen aus Polyester mit 210D-Polyesterfutter, erhältlich in den Farben Orange, Himmelblau und Hellrosa. Mit einer MOQ von 200 Stk. pro Modell in Jiangmen und einer Referenzpreisspanne von 3,00–5,00 USD ist er für Fitnessketten, Werbeprogramme und mittlere Stückzahlen im Sporteinzelhandel positioniert; Logo, Farbe und Verpackung werden über unser F&E-Zentrum in Jiangmen individualisiert, eine GRS-RPET-Futteroption ist verfügbar.',
     bodyParagraphs: [
       'D26001 ist ein Fitness-Duffelbag mit 28 L Fassungsvermögen für den Sportbereich, Werbeaktionen und den mittleren Sporteinzelhandel. Der Polyester-Oberstoff und das 210D-Polyesterfutter sind in Orange, Himmelblau und Hellrosa erhältlich und lassen sich mit Logo, Farbvarianten und Verpackung an Ihr Programm anpassen.',
-      'Die MOQ von 500 Stk. und die Referenzpreisspanne von 3,00–5,00 USD pro Stk. erlauben Pilotchargen im F&E-Zentrum Jiangmen sowie Skalierung auf 3.000+ Stk. in Indonesien oder Bangladesch. Oberstoff und Futter können optional auf GRS-zertifiziertes Recycling-RPET umgestellt werden; alle Details werden am Vorserienmuster (PPS) bestätigt.',
+      'Die MOQ beträgt 200 Stk. pro Modell in Jiangmen, China, 500 Stk. pro Modell in Zentraljava, Indonesien, und 3.000+ Stk. pro Modell in Bangladesch; die Referenzpreisspanne von 3,00–5,00 USD pro Stk. gilt für Pilotchargen im F&E-Zentrum Jiangmen. Oberstoff und Futter können optional auf GRS-zertifiziertes Recycling-RPET umgestellt werden; alle Details werden am Vorserienmuster (PPS) bestätigt.',
     ],
     fobRange: {
       min: 3.0,
@@ -736,31 +740,32 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
       basis: 'FOB Shenzhen / Jiangmen',
       note: 'Referenzspanne für die Standardausführung (3,00–5,00 USD / Stk.); das finale Angebot richtet sich nach BOM, Futter, Logo-Verfahren, Verpackung und Bestellmenge.',
     },
-    samplingLeadTime: '7–10 Tage',
-    moqChina: '500 Stk.',
-    moqIdBd: '3.000+ Stk.',
+    samplingLeadTime: '7–15 Werktage',
+    moqChina: '200 Stk.',
+    moqId: '500 Stk.',
+    moqBd: '3.000+ Stk.',
     originOptions: [
       {
         code: 'CN',
-        label: 'China · F&E-Zentrum Jiangmen',
-        badge: 'Schnelle Musterfertigung',
+        label: 'China · Jiangmen – eigene Entwicklung & schnelle Musterfertigung',
+        badge: 'Eigene Entwicklung & schnelle Musterfertigung',
         bestFor:
-          'Fitness- und Werbepilotchargen ab einer MOQ von 500 Stk. mit schneller Farb- und Logoentwicklung für 28-L-Fitness-Duffelbags in Jiangmen.',
-        moq: '500 Stk.',
-        sampling: '7–10 Tage (F&E Jiangmen)',
-        production: '25–30 Tage',
+          'Fitness- und Werbepilotchargen ab einer MOQ von 200 Stk. mit schneller Farb- und Logoentwicklung für 28-L-Fitness-Duffelbags in Jiangmen.',
+        moq: '200 Stk.',
+        sampling: '7–15 Werktage (F&E Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
-          'Ursprungsgüter aus China unterliegen in den USA und der EU den regulären MFN-Zollsätzen; Jiangmen eignet sich für Werbetests ab 500 Stk. und mehrfarbige Sortimente.',
+          'Ursprungsgüter aus China unterliegen in den USA und der EU den regulären MFN-Zollsätzen; Jiangmen eignet sich für Werbetests ab 200 Stk. und mehrfarbige Sortimente.',
       },
       {
         code: 'ID',
-        label: 'Indonesien · Standort Zentraljava',
-        badge: 'US Section 301-Strategie',
+        label: 'Indonesien · Zentraljava – skalierbare OEM/ODM-Serienfertigung',
+        badge: 'Skalierbare OEM/ODM-Serienfertigung',
         bestFor:
-          'US-Fitnessketten und Werbeeinkäufer, die diesen 28-L-Fitness-Duffelbag auf 3.000+ Stk. skalieren und dabei den zusätzlichen 25 %-Zuschlag nach US Section 301 vermeiden.',
-        moq: '3.000+ Stk.',
-        sampling: '7–10 Tage (Muster aus Jiangmen)',
-        production: '25–30 Tage',
+          'US-Fitnessketten und Werbeeinkäufer, die diesen 28-L-Fitness-Duffelbag auf 500 Stk. skalieren und dabei den zusätzlichen 25 %-Zuschlag nach US Section 301 vermeiden.',
+        moq: '500 Stk.',
+        sampling: '7–15 Werktage (Muster aus Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301; HS-Code und Zollbehandlung bitte mit Ihrem Zollbroker bestätigen.',
       },
@@ -771,8 +776,8 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
         bestFor:
           'EU/UK-Fitnessketten und Werbeprogramme, die 3.000+ Stk. dieses Fitness-Duffelbags mit 0 % Zoll im Rahmen von EU EBA bestellen.',
         moq: '3.000+ Stk.',
-        sampling: '7–10 Tage (Muster aus Jiangmen)',
-        production: '25–30 Tage',
+        sampling: '7–15 Werktage (Muster aus Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Die zollfreie Behandlung nach EU EBA gilt für Waren mit Ursprung in Bangladesch nach den anwendbaren Ursprungsregeln; die Dokumentation wird pro Lieferung erstellt.',
       },
@@ -814,7 +819,7 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
       { label: 'Oberstoff', value: 'Polyester' },
       { label: 'Futter', value: '210D Polyester' },
       { label: 'Fassungsvermögen', value: '28 L' },
-      { label: 'MOQ', value: '500 Stk.' },
+      { label: 'MOQ', value: '200 Stk. (China) / 500 Stk. (Indonesien) / 3.000+ Stk. (Bangladesch)' },
       {
         label: 'Abmessungen & Gewicht',
         value: 'Messung und Bestätigung am PPS-Muster',
@@ -837,7 +842,7 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
       {
         label: 'MOQ & Lieferzeit',
         value:
-          'MOQ 500 Stk.; Muster in 7–10 Tagen (Jiangmen); Serienfertigung 25–30 Tage nach PPS',
+          'China: 200 Stk. MOQ; Indonesien: 500 Stk. MOQ; Bangladesch: 3.000+ Stk. MOQ; Muster in 7–15 Werktagen (Jiangmen); Serienfertigung 30–55 Werktage nach Musterfreigabe & Anzahlung',
       },
     ],
     cartonInfo: {
@@ -858,7 +863,7 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
       {
         question: 'Über welches Fassungsvermögen und welche MOQ verfügt der Fitness-Duffelbag D26001?',
         answer:
-          'Der Duffelbag hat ein Fassungsvermögen von 28 L und eine MOQ von 500 Stück. Muster sind in 7–10 Tagen aus unserem Standort Jiangmen verfügbar, die Serienfertigung läuft 25–30 Tage nach PPS-Freigabe.',
+          'Der Duffelbag hat ein Fassungsvermögen von 28 L und eine China-MOQ von 200 Stück pro Modell (Indonesien 500 Stück; Bangladesch 3.000+ Stück). Muster sind in 7–15 Werktagen aus unserem Standort Jiangmen verfügbar, die Serienfertigung läuft 30–55 Werktage nach Musterfreigabe & Anzahlung.',
       },
       {
         question: 'Welche Preisspanne und Farben sind für den D26001 verfügbar?',
@@ -877,14 +882,14 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
       },
     ],
     quickSpecs: {
-      moq: '500 Stk.',
+      moq: '200 Stk.',
       fabric: 'Polyester',
       lining: '210D Polyester',
       capacity: '28 L',
       size: '–',
       weight: '–',
-      sampleTime: '7–10 Tage',
-      leadTime: '25–30 Tage',
+      sampleTime: '7–15 Werktage',
+      leadTime: '30–55 Werktage',
     },
   },
 
@@ -905,31 +910,32 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
       'Das elastische Kordelzugsystem an der Front bietet schnellen externen Stauraum für eine Jacke oder eine Flasche; die Rolltop-Öffnung lässt sich für größere Volumen erweitern. Vier Farbvarianten stehen zur Auswahl – Anthrazitgrau, Petrol, Olivgrün und Blau –, ergänzt um eine umweltfreundliche wasserabweisende Beschichtung und hochdichtes, wasserabweisendes Nylon (Optionales Nylon-Upgrade). Die Größe wird nach Kundenspezifikation angepasst.',
     ],
     fobRange: null,
-    samplingLeadTime: '7–10 Tage',
-    moqChina: '300–500 Stk.',
-    moqIdBd: '3.000+ Stk.',
+    samplingLeadTime: '7–15 Werktage',
+    moqChina: '200 Stk.',
+    moqId: '500 Stk.',
+    moqBd: '3.000+ Stk.',
     originOptions: [
       {
         code: 'CN',
-        label: 'China · F&E-Zentrum Jiangmen',
-        badge: 'Schnelle Musterfertigung',
+        label: 'China · Jiangmen – eigene Entwicklung & schnelle Musterfertigung',
+        badge: 'Eigene Entwicklung & schnelle Musterfertigung',
         bestFor:
-          'Musterfertigung und Kleinserien für RB-RP-001 (Großvolumiger Rolltop-Rucksack aus RPET) aus Jiangmen mit 300–500 Stk. Pilotmengen und kurzen Iterationen bei Logo, Farbe oder Material.',
-        moq: '300–500 Stk.',
-        sampling: '7–10 Tage (F&E Jiangmen)',
-        production: '25–30 Tage',
+          'Musterfertigung und Kleinserien für RB-RP-001 (Großvolumiger Rolltop-Rucksack aus RPET) aus Jiangmen mit 200 Stk. Pilotmengen und kurzen Iterationen bei Logo, Farbe oder Material.',
+        moq: '200 Stk.',
+        sampling: '7–15 Werktage (F&E Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Ursprungsgüter aus China unterliegen in den USA und der EU den regulären MFN-Zollsätzen; Jiangmen eignet sich für schnelle Kleinserien und Musteriterationen.',
       },
       {
         code: 'ID',
-        label: 'Indonesien · Standort Zentraljava',
-        badge: 'US Section 301-Strategie',
+        label: 'Indonesien · Zentraljava – skalierbare OEM/ODM-Serienfertigung',
+        badge: 'Skalierbare OEM/ODM-Serienfertigung',
         bestFor:
           'Volumenprogramme für den US-Markt mit RB-RP-001, bei denen Bestellungen ab 3.000 Stk. nicht dem zusätzlichen 25 %-Zuschlag nach US Section 301 unterliegen.',
-        moq: '3.000+ Stk.',
-        sampling: '7–10 Tage (Muster aus Jiangmen)',
-        production: '25–30 Tage',
+        moq: '500 Stk.',
+        sampling: '7–15 Werktage (Muster aus Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301; HS-Code und Zollbehandlung bitte mit Ihrem Zollbroker bestätigen.',
       },
@@ -940,8 +946,8 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
         bestFor:
           'Volumenprogramme für EU/UK mit RB-RP-001 und zollfreier Einfuhr im Rahmen von EU EBA bei Bestellungen ab 3.000 Stk.',
         moq: '3.000+ Stk.',
-        sampling: '7–10 Tage (Muster aus Jiangmen)',
-        production: '25–30 Tage',
+        sampling: '7–15 Werktage (Muster aus Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Die zollfreie Behandlung nach EU EBA gilt für Waren mit Ursprung in Bangladesch nach den anwendbaren Ursprungsregeln; Versanddokumente werden pro Lieferung erstellt.',
       },
@@ -1023,7 +1029,7 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
       {
         label: 'MOQ & Lieferzeit',
         value:
-          'China: 300–500 Stk., Muster in 7–10 Tagen; Indonesien / Bangladesch: 3.000+ Stk., 25–30 Tage nach PPS',
+          'China: 200 Stk., Muster in 7–15 Werktagen; Indonesien: 500 Stk., Serienfertigung in 30–55 Werktagen nach Musterfreigabe & Anzahlung; Bangladesch: 3.000+ Stk., Serienfertigung in 30–55 Werktagen nach Musterfreigabe & Anzahlung',
       },
     ],
     cartonInfo: {
@@ -1063,14 +1069,14 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
       },
     ],
     quickSpecs: {
-      moq: '300 Stk.',
+      moq: '200 Stk.',
       fabric: 'GRS-zertifiziertes Recycling-RPET',
       lining: '–',
       capacity: '–',
       size: 'Größe nach Kundenspezifikation',
       weight: '–',
-      sampleTime: '7–10 Tage',
-      leadTime: '25–30 Tage',
+      sampleTime: '7–15 Werktage',
+      leadTime: '30–55 Werktage',
     },
   },
 };

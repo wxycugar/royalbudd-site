@@ -8,13 +8,13 @@ import { sanityClient } from "sanity:client";
 import imageUrlBuilder from "@sanity/image-url";
 
 const builder = imageUrlBuilder(sanityClient);
-function urlFor(source) {
+function urlFor(source: any) {
   return builder.image(source).auto('format');
 }
 
 // 抓取后台数据
 const query = `*[_type == "bangladeshPage"][0]`;
-let pageData = null;
+let pageData: any = null;
 
 try {
   pageData = await sanityClient.fetch(query);
@@ -27,6 +27,34 @@ const seo = pageData?.seo || {};
 const pageTitle = seo.metaTitle || "Bangladesh Base - Ultimate Cost Efficiency & EBA | Royalbudd";
 const pageDesc = seo.metaDescription || "Royalbudd's Bangladesh bag manufacturing facilities offer massive volume production, extreme cost optimization, and duty-free access to EU/UK markets via EBA.";
 const pageKeywords = seo.keywords || "Bangladesh bag manufacturer, EU duty free backpacks, EBA advantage, large volume bag factory, OEM bag supplier";
+
+interface GalleryItem {
+  src: string;
+  alt: string;
+  label: string;
+}
+const galleryItems: GalleryItem[] = [];
+if (pageData?.galleryMain) {
+  galleryItems.push({
+    src: urlFor(pageData.galleryMain).width(1200).url(),
+    alt: 'Main Production Line',
+    label: 'Main Production Line',
+  });
+}
+if (pageData?.galleryTopRight) {
+  galleryItems.push({
+    src: urlFor(pageData.galleryTopRight).width(600).url(),
+    alt: 'QC Inspection',
+    label: 'In-line QC',
+  });
+}
+if (pageData?.galleryBottomRight) {
+  galleryItems.push({
+    src: urlFor(pageData.galleryBottomRight).width(600).url(),
+    alt: 'Warehouse Loading',
+    label: 'Warehouse Loading',
+  });
+}
 ---
 
 <Layout 
@@ -199,39 +227,34 @@ const pageKeywords = seo.keywords || "Bangladesh bag manufacturer, EU duty free 
           </p>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 h-[600px]">
-          <div class="md:col-span-2 relative rounded-xl overflow-hidden group">
-            {pageData?.galleryMain ? (
-              <img src={urlFor(pageData.galleryMain).width(1200).url()} alt="Main Production Line" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
-            ) : (
-              <div class="w-full h-full bg-[#111111] flex items-center justify-center text-gray-600 border border-gray-800">等待上传: 左侧大图</div>
-            )}
-            <div class="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-all"></div>
-            <span class="absolute bottom-6 left-6 text-white font-bold tracking-wider text-sm uppercase bg-black/60 px-3 py-1 backdrop-blur">Main Production Line</span>
-          </div>
-
-          <div class="grid grid-rows-2 gap-4">
-            <div class="relative rounded-xl overflow-hidden group">
-              {pageData?.galleryTopRight ? (
-                <img src={urlFor(pageData.galleryTopRight).width(600).url()} alt="QC Inspection" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
-              ) : (
-                <div class="w-full h-full bg-[#111111] flex items-center justify-center text-gray-600 border border-gray-800">等待上传: 右上小图</div>
-              )}
+        {galleryItems.length === 3 ? (
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4 h-[520px] md:h-[600px]">
+            <div class="md:col-span-2 relative rounded-xl overflow-hidden group">
+              <img src={galleryItems[0].src} alt={galleryItems[0].alt} class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
               <div class="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-all"></div>
-              <span class="absolute bottom-4 left-4 text-white font-bold tracking-wider text-xs uppercase bg-black/60 px-2 py-1 backdrop-blur">In-line QC</span>
+              <span class="absolute bottom-6 left-6 text-white font-bold tracking-wider text-sm uppercase bg-black/60 px-3 py-1 backdrop-blur">{galleryItems[0].label}</span>
             </div>
-            
-            <div class="relative rounded-xl overflow-hidden group">
-              {pageData?.galleryBottomRight ? (
-                <img src={urlFor(pageData.galleryBottomRight).width(600).url()} alt="Warehouse Loading" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
-              ) : (
-                <div class="w-full h-full bg-[#111111] flex items-center justify-center text-gray-600 border border-gray-800">等待上传: 右下小图</div>
-              )}
-              <div class="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-all"></div>
-              <span class="absolute bottom-4 left-4 text-white font-bold tracking-wider text-xs uppercase bg-black/60 px-2 py-1 backdrop-blur">Warehouse Loading</span>
+            <div class="grid grid-rows-2 gap-4">
+              {galleryItems.slice(1).map((item) => (
+                <div class="relative rounded-xl overflow-hidden group">
+                  <img src={item.src} alt={item.alt} class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
+                  <div class="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-all"></div>
+                  <span class="absolute bottom-4 left-4 text-white font-bold tracking-wider text-xs uppercase bg-black/60 px-2 py-1 backdrop-blur">{item.label}</span>
+                </div>
+              ))}
             </div>
           </div>
-        </div>
+        ) : galleryItems.length > 0 ? (
+          <div class={`grid grid-cols-1 ${galleryItems.length === 2 ? 'md:grid-cols-2' : ''} gap-4`}>
+            {galleryItems.map((item) => (
+              <div class="relative rounded-xl overflow-hidden group h-[320px] md:h-[420px]">
+                <img src={item.src} alt={item.alt} class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
+                <div class="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-all"></div>
+                <span class="absolute bottom-6 left-6 text-white font-bold tracking-wider text-sm uppercase bg-black/60 px-3 py-1 backdrop-blur">{item.label}</span>
+              </div>
+            ))}
+          </div>
+        ) : null}
 
       </div>
     </section>

@@ -13,7 +13,7 @@ export const businessProductContent: PilotProductContent[] = [
     title: 'ATSB26001 Anti-Theft Business Laptop Backpack 15" — Water-Resistant Polyester',
     metaTitle: 'ATSB26001 Anti-Theft Business Laptop Backpack 15" | Royalbudd',
     metaDescription:
-      'ATSB26001 anti-theft business laptop backpack: 15" padded sleeve, water-resistant polyester, USB port and reflective strips. 7-day OEM sample; FOB $7.80–$11.50.',
+      'ATSB26001 anti-theft business laptop backpack: 15" padded sleeve, water-resistant polyester, USB port and reflective strips. OEM sample in 7–15 working days; FOB $7.80–$11.50.',
     metaKeywords:
       'anti-theft business backpack OEM, 15 inch laptop backpack manufacturer, custom business backpack, USB charging backpack factory, reflective laptop backpack',
     b2bDescription:
@@ -24,33 +24,34 @@ export const businessProductContent: PilotProductContent[] = [
       currency: 'USD',
       unit: 'pc',
       basis: 'FOB Shenzhen / Jiangmen',
-      note: 'Reference range for the standard build at 300–1,000 pcs. Final quotation follows the approved BOM, logo method, packaging and order quantity.',
+      note: 'Reference range for the standard build at 200–1,000 pcs. Final quotation follows the approved BOM, logo method, packaging and order quantity.',
     },
-    samplingLeadTime: '7 Days',
-    moqChina: '300–500 pcs',
-    moqIdBd: '3,000+ pcs',
+    samplingLeadTime: '7–15 working days',
+    moqChina: '200 pcs',
+    moqId: '500 pcs',
+    moqBd: '3,000+ pcs',
     originOptions: [
       {
         code: 'CN',
-        label: 'China · Jiangmen R&D Hub',
-        badge: 'Fast-Track Prototyping',
+        label: 'China · Jiangmen Original R&D & Agile Sampling Hub',
+        badge: 'Original R&D & Agile Sampling',
         bestFor:
-          'Pilot runs, multi-color launches and rapid sample iterations with logo or hardware changes. Ideal when you need 300–500 pcs quickly before committing to a volume base.',
-        moq: '300–500 pcs',
-        sampling: '7 days (Jiangmen R&D)',
-        production: '25–30 days',
+          'Pilot runs, multi-color launches and rapid sample iterations with logo or hardware changes. Ideal when you need 200 pcs quickly before committing to a volume base.',
+        moq: '200 pcs',
+        sampling: '7–15 working days (Jiangmen R&D)',
+        production: '30–55 working days',
         tariffNote:
           'China-origin goods enter the US and EU at standard MFN rates. Choose Jiangmen when speed, small-lot flexibility and engineering iteration outweigh tariff engineering.',
       },
       {
         code: 'ID',
-        label: 'Indonesia · Central Java Base',
-        badge: 'US 301 Tariff Strategy',
+        label: 'Indonesia · Central Java Scalable OEM/ODM Mass Production',
+        badge: 'Scalable OEM/ODM Mass Production',
         bestFor:
           'US-bound volume programs. Producing this style in Indonesia keeps it outside the additional 25% US Section 301 surcharge, protecting landed margin on large retail and corporate orders.',
-        moq: '3,000+ pcs',
-        sampling: '7 days (Jiangmen sample)',
-        production: '25–30 days',
+        moq: '500 pcs',
+        sampling: '7–15 working days (Jiangmen sample)',
+        production: '30–55 working days',
         tariffNote:
           'Indonesian exports remain subject to standard MFN base duty but avoid the 25% Section 301 surcharge. Confirm HS code and current duty treatment with your customs broker.',
       },
@@ -61,8 +62,8 @@ export const businessProductContent: PilotProductContent[] = [
         bestFor:
           'EU and UK-bound volume programs. Bangladesh production enters the EU and UK duty-free under EBA, removing roughly 9% standard duty from the landed cost of large business lines.',
         moq: '3,000+ pcs',
-        sampling: '7 days (Jiangmen sample)',
-        production: '25–30 days',
+        sampling: '7–15 working days (Jiangmen sample)',
+        production: '30–55 working days',
         tariffNote:
           'EU/UK EBA duty-free treatment applies to Bangladesh-origin goods under the applicable rules of origin. Documentation is prepared per shipment.',
       },
@@ -95,7 +96,7 @@ export const businessProductContent: PilotProductContent[] = [
       {
         title: 'Virtual Sampling Confirmation',
         description:
-          'Tech pack review, 3D virtual mock-up and artwork placement sign-off, followed by a 7-day physical sample from Jiangmen before bulk cutting.',
+          'Tech pack review, 3D virtual mock-up and artwork placement sign-off, followed by a physical sample in 7–15 working days from Jiangmen before bulk cutting.',
         options: ['3D mock-up', 'Artwork proof', 'PPS approval'],
       },
     ],
@@ -130,7 +131,7 @@ export const businessProductContent: PilotProductContent[] = [
       },
       {
         label: 'MOQ & Lead Time',
-        value: 'China: 300–500 pcs, 7-day sample; Indonesia / Bangladesh: 3,000+ pcs, 25–30 days after PPS',
+        value: 'China: 200 pcs, sample in 7–15 working days; Indonesia: 500 pcs, production in 30–55 working days after sample approval and deposit; Bangladesh: 3,000+ pcs, production in 30–55 working days after sample approval and deposit',
       },
     ],
     cartonInfo: {
@@ -151,12 +152,12 @@ export const businessProductContent: PilotProductContent[] = [
       {
         question: 'Can you apply our logo to this anti-theft business backpack?',
         answer:
-          'Yes. We support metal plate, silkscreen, embroidery and rubber patch applications. Artwork placement is confirmed on a virtual mock-up before a physical sample is made in Jiangmen in 7 days.',
+          'Yes. We support metal plate, silkscreen, embroidery and rubber patch applications. Artwork placement is confirmed on a virtual mock-up before a physical sample is made in Jiangmen in 7–15 working days.',
       },
       {
         question: 'How does the dual-base MOQ work for this style?',
         answer:
-          'China small-lot production starts at 300–500 pcs for pilot or multi-color orders. For US-bound volume we produce 3,000+ pcs in Indonesia to avoid the 25% Section 301 surcharge; for EU/UK volume we produce 3,000+ pcs in Bangladesh with 0% duty under EBA.',
+          'China small-lot production starts at 200 pcs per style for pilot or multi-color orders. For US-bound volume we produce from 500 pcs per style in Indonesia to avoid the 25% Section 301 surcharge; for EU/UK volume we produce 3,000+ pcs per style in Bangladesh with 0% duty under EBA.',
       },
       {
         question: 'What is included in the FOB reference price?',
@@ -170,14 +171,14 @@ export const businessProductContent: PilotProductContent[] = [
       },
     ],
     quickSpecs: {
-      moq: '300–500 pcs (China)',
+      moq: '200 pcs',
       fabric: '600D water-resistant polyester',
       lining: '210D Polyester',
       capacity: '22 L',
       size: '30 × 13 × 45 cm',
       weight: '0.88 kg',
-      sampleTime: '7 days',
-      leadTime: '25–30 days',
+      sampleTime: '7–15 working days',
+      leadTime: '30–55 working days',
     },
   },
 
@@ -190,7 +191,7 @@ export const businessProductContent: PilotProductContent[] = [
     title: 'ATSB26002 Fashion Women\'s Anti-Theft Flap Backpack — PU-Trimmed Polyester',
     metaTitle: 'ATSB26002 Women\'s Anti-Theft Flap Backpack | Royalbudd',
     metaDescription:
-      'ATSB26002 women\'s anti-theft backpack, PU-trimmed polyester, magnetic flap, gold-tone hardware and detachable strap. 7–10 day sample; FOB $9.80–$14.20.',
+      'ATSB26002 women\'s anti-theft backpack, PU-trimmed polyester, magnetic flap, gold-tone hardware and detachable strap. OEM sample in 7–15 working days; FOB $9.80–$14.20.',
     metaKeywords:
       'anti-theft women backpack OEM, PU trimmed polyester backpack, magnetic flap backpack private label, detachable crossbody strap backpack, gold hardware backpack supplier',
     b2bDescription:
@@ -201,32 +202,33 @@ export const businessProductContent: PilotProductContent[] = [
       currency: 'USD',
       unit: 'pc',
       basis: 'FOB Shenzhen / Jiangmen',
-      note: 'Reference range for the standard build at 300–1,000 pcs; final quote depends on PU accent ratio, charm detail, hardware finish and packaging.',
+      note: 'Reference range for the standard build at 200–1,000 pcs; final quote depends on PU accent ratio, charm detail, hardware finish and packaging.',
     },
-    samplingLeadTime: '7–10 Days',
-    moqChina: '300–500 pcs',
-    moqIdBd: '3,000+ pcs',
+    samplingLeadTime: '7–15 working days',
+    moqChina: '200 pcs',
+    moqId: '500 pcs',
+    moqBd: '3,000+ pcs',
     originOptions: [
       {
         code: 'CN',
-        label: 'China · Jiangmen R&D Hub',
-        badge: 'Fast-Track Prototyping',
+        label: 'China · Jiangmen Original R&D & Agile Sampling Hub',
+        badge: 'Original R&D & Agile Sampling',
         bestFor:
-          'Seasonal fashion drops where the pom-pom charm, gold-tone hardware and flap alignment need quick iteration in 300–500 pc trial runs.',
-        moq: '300–500 pcs',
-        sampling: '7–10 days (Jiangmen R&D)',
-        production: '25–30 days',
+          'Seasonal fashion drops where the pom-pom charm, gold-tone hardware and flap alignment need quick iteration in 200 pc trial runs.',
+        moq: '200 pcs',
+        sampling: '7–15 working days (Jiangmen R&D)',
+        production: '30–55 working days',
         tariffNote: 'China-origin goods enter the US and EU at standard MFN rates; Jiangmen suits smaller, fast-turn fashion programs.',
       },
       {
         code: 'ID',
-        label: 'Indonesia · Central Java Base',
-        badge: 'US 301 Tariff Strategy',
+        label: 'Indonesia · Central Java Scalable OEM/ODM Mass Production',
+        badge: 'Scalable OEM/ODM Mass Production',
         bestFor:
-          'US boutique and department-store replenishment of this fashion style in 3,000+ pc volumes, keeping the order outside the 25% US Section 301 surcharge.',
-        moq: '3,000+ pcs',
-        sampling: '7–10 days (Jiangmen sample)',
-        production: '25–30 days',
+          'US boutique and department-store replenishment of this fashion style in 500 pc volumes, keeping the order outside the 25% US Section 301 surcharge.',
+        moq: '500 pcs',
+        sampling: '7–15 working days (Jiangmen sample)',
+        production: '30–55 working days',
         tariffNote: 'Indonesian exports avoid the 25% Section 301 surcharge but remain subject to standard MFN base duty; verify HS code with your broker.',
       },
       {
@@ -236,8 +238,8 @@ export const businessProductContent: PilotProductContent[] = [
         bestFor:
           'EU/UK fashion accessory buyers planning 3,000+ pc seasonal programs who want duty-free entry under EBA.',
         moq: '3,000+ pcs',
-        sampling: '7–10 days (Jiangmen sample)',
-        production: '25–30 days',
+        sampling: '7–15 working days (Jiangmen sample)',
+        production: '30–55 working days',
         tariffNote: 'EU/UK EBA duty-free treatment applies to Bangladesh-origin goods under the applicable rules of origin; paperwork is prepared per shipment.',
       },
     ],
@@ -305,7 +307,7 @@ export const businessProductContent: PilotProductContent[] = [
       },
       {
         label: 'MOQ & Lead Time',
-        value: '300–500 pcs MOQ; 7–10 day sample (Jiangmen); 25–30 day production after PPS',
+        value: '200 pcs MOQ; sample in 7–15 working days (Jiangmen); production in 30–55 working days after sample approval and deposit',
       },
     ],
     cartonInfo: {
@@ -341,18 +343,18 @@ export const businessProductContent: PilotProductContent[] = [
       {
         question: 'How do I order ATSB26002 as a private-label style?',
         answer:
-          'MOQ is 300–500 pcs depending on customization. Samples take 7–10 days from our Jiangmen hub, bulk production is 25–30 days after PPS, and the reference FOB range is $9.80–$14.20 per pc.',
+          'MOQ is 200 pcs per style. Samples take 7–15 working days from our Jiangmen hub, bulk production is 30–55 working days after sample approval and deposit, and the reference FOB range is $9.80–$14.20 per pc.',
       },
     ],
     quickSpecs: {
-      moq: '300 Pcs',
+      moq: '200 pcs',
       fabric: 'Polyester + PU accents',
       lining: 'Polyester',
       capacity: 'TBC upon PPS',
       size: 'TBC upon PPS',
       weight: 'TBC upon PPS',
-      sampleTime: '7–10 days',
-      leadTime: '25–30 days',
+      sampleTime: '7–15 working days',
+      leadTime: '30–55 working days',
     },
   },
 
@@ -365,7 +367,7 @@ export const businessProductContent: PilotProductContent[] = [
     title: 'ATSB26003 Casual Unisex 16" Laptop Backpack — Water-Resistant Polyester',
     metaTitle: 'ATSB26003 16" Laptop Backpack OEM Manufacturer | Royalbudd',
     metaDescription:
-      'ATSB26003 16-inch laptop backpack: high-density water-resistant polyester, reflective strip, mesh side pockets. 7–10 day sample; FOB $6.90–$9.80.',
+      'ATSB26003 16-inch laptop backpack: high-density water-resistant polyester, reflective strip, mesh side pockets. OEM sample in 7–15 working days; FOB $6.90–$9.80.',
     metaKeywords:
       '16 inch laptop backpack OEM, casual unisex backpack manufacturer, reflective strip backpack supplier, high-density polyester backpack custom logo, water resistant laptop backpack China',
     b2bDescription:
@@ -376,32 +378,33 @@ export const businessProductContent: PilotProductContent[] = [
       currency: 'USD',
       unit: 'pc',
       basis: 'FOB Shenzhen / Jiangmen',
-      note: 'Reference range for the standard build at 300–1,000 pcs; final quote follows the confirmed polyester denier, lining, reflective trim and logo method.',
+      note: 'Reference range for the standard build at 200–1,000 pcs; final quote follows the confirmed polyester denier, lining, reflective trim and logo method.',
     },
-    samplingLeadTime: '7–10 Days',
-    moqChina: '300–500 pcs',
-    moqIdBd: '3,000+ pcs',
+    samplingLeadTime: '7–15 working days',
+    moqChina: '200 pcs',
+    moqId: '500 pcs',
+    moqBd: '3,000+ pcs',
     originOptions: [
       {
         code: 'CN',
-        label: 'China · Jiangmen R&D Hub',
-        badge: 'Fast-Track Prototyping',
+        label: 'China · Jiangmen Original R&D & Agile Sampling Hub',
+        badge: 'Original R&D & Agile Sampling',
         bestFor:
-          'Launching a 16-inch laptop backpack with a custom lining or reflective-trim change; 300–500 pc pilot production keeps sampling and revisions fast.',
-        moq: '300–500 pcs',
-        sampling: '7–10 days (Jiangmen R&D)',
-        production: '25–30 days',
+          'Launching a 16-inch laptop backpack with a custom lining or reflective-trim change; 200 pc pilot production keeps sampling and revisions fast.',
+        moq: '200 pcs',
+        sampling: '7–15 working days (Jiangmen R&D)',
+        production: '30–55 working days',
         tariffNote: 'China-origin goods enter the US and EU at standard MFN rates; ideal when quick iteration matters more than duty engineering.',
       },
       {
         code: 'ID',
-        label: 'Indonesia · Central Java Base',
-        badge: 'US 301 Tariff Strategy',
+        label: 'Indonesia · Central Java Scalable OEM/ODM Mass Production',
+        badge: 'Scalable OEM/ODM Mass Production',
         bestFor:
-          'US campus and electronics-retail programs that need 3,000+ pc volumes of this 16-inch laptop pack without the added 25% Section 301 surcharge.',
-        moq: '3,000+ pcs',
-        sampling: '7–10 days (Jiangmen sample)',
-        production: '25–30 days',
+          'US campus and electronics-retail programs that need 500 pc volumes of this 16-inch laptop pack without the added 25% Section 301 surcharge.',
+        moq: '500 pcs',
+        sampling: '7–15 working days (Jiangmen sample)',
+        production: '30–55 working days',
         tariffNote: 'Indonesian exports remain subject to standard MFN base duty but avoid the 25% Section 301 surcharge; confirm HS code with your broker.',
       },
       {
@@ -411,8 +414,8 @@ export const businessProductContent: PilotProductContent[] = [
         bestFor:
           'EU/UK retail and corporate programs planning 3,000+ pc laptop-backpack runs with duty-free access under EBA.',
         moq: '3,000+ pcs',
-        sampling: '7–10 days (Jiangmen sample)',
-        production: '25–30 days',
+        sampling: '7–15 working days (Jiangmen sample)',
+        production: '30–55 working days',
         tariffNote: 'EU/UK EBA duty-free treatment applies to Bangladesh-origin goods under the applicable rules of origin; shipment documents are prepared per order.',
       },
     ],
@@ -444,7 +447,7 @@ export const businessProductContent: PilotProductContent[] = [
       {
         title: 'Virtual Sampling Confirmation',
         description:
-          'Compartment layout, 16-inch sleeve fit and logo position are approved on a 3D mock-up before the 7–10 day Jiangmen sample is made.',
+          'Compartment layout, 16-inch sleeve fit and logo position are approved on a 3D mock-up before the Jiangmen sample in 7–15 working days is made.',
         options: ['3D mock-up', 'Artwork proof', 'PPS approval'],
       },
     ],
@@ -480,7 +483,7 @@ export const businessProductContent: PilotProductContent[] = [
       },
       {
         label: 'MOQ & Lead Time',
-        value: '300–500 pcs MOQ; 7–10 day sample (Jiangmen); 25–30 day production after PPS',
+        value: '200 pcs MOQ; sample in 7–15 working days (Jiangmen); production in 30–55 working days after sample approval and deposit',
       },
     ],
     cartonInfo: {
@@ -516,18 +519,18 @@ export const businessProductContent: PilotProductContent[] = [
       {
         question: 'What are the color and MOQ options for ATSB26003?',
         answer:
-          'Current swatches are black, green, gray and blue; legacy copy lists navy blue and black, so we confirm your colorway from physical swatches. MOQ is 300 pcs, sampling 7–10 days, production 25–30 days after PPS, with a reference FOB of $6.90–$9.80 per pc.',
+          'Current swatches are black, green, gray and blue; legacy copy lists navy blue and black, so we confirm your colorway from physical swatches. MOQ is 200 pcs, sampling 7–15 working days, production 30–55 working days after sample approval and deposit, with a reference FOB of $6.90–$9.80 per pc.',
       },
     ],
     quickSpecs: {
-      moq: '300 Pcs',
+      moq: '200 pcs',
       fabric: 'High-density water-resistant polyester',
       lining: 'TBC upon PPS',
       capacity: 'TBC upon PPS',
       size: 'Fits 16" laptop',
       weight: 'TBC upon PPS',
-      sampleTime: '7–10 days',
-      leadTime: '25–30 days',
+      sampleTime: '7–15 working days',
+      leadTime: '30–55 working days',
     },
   },
 
@@ -540,7 +543,7 @@ export const businessProductContent: PilotProductContent[] = [
     title: 'ATSB26004 Quilted Anti-Theft Multi-Pocket Backpack Medium — PU Leather',
     metaTitle: 'ATSB26004 Quilted PU Leather Anti-Theft Backpack | Royalbudd',
     metaDescription:
-      'ATSB26004 quilted PU leather anti-theft backpack with front flap, side pockets and detachable crossbody strap. 7–10 day sample; FOB $10.20–$14.80.',
+      'ATSB26004 quilted PU leather anti-theft backpack with front flap, side pockets and detachable crossbody strap. OEM sample in 7–15 working days; FOB $10.20–$14.80.',
     metaKeywords:
       'quilted PU leather backpack OEM, anti-theft multi pocket backpack manufacturer, quilted backpack private label, silver hardware backpack supplier, PU leather crossbody backpack OEM',
     b2bDescription:
@@ -551,32 +554,33 @@ export const businessProductContent: PilotProductContent[] = [
       currency: 'USD',
       unit: 'pc',
       basis: 'FOB Shenzhen / Jiangmen',
-      note: 'Reference range for the standard quilted PU build at 300–1,000 pcs; final quote follows quilting density, hardware finish, lining and packaging.',
+      note: 'Reference range for the standard quilted PU build at 200–1,000 pcs; final quote follows quilting density, hardware finish, lining and packaging.',
     },
-    samplingLeadTime: '7–10 Days',
-    moqChina: '300–500 pcs',
-    moqIdBd: '3,000+ pcs',
+    samplingLeadTime: '7–15 working days',
+    moqChina: '200 pcs',
+    moqId: '500 pcs',
+    moqBd: '3,000+ pcs',
     originOptions: [
       {
         code: 'CN',
-        label: 'China · Jiangmen R&D Hub',
-        badge: 'Fast-Track Prototyping',
+        label: 'China · Jiangmen Original R&D & Agile Sampling Hub',
+        badge: 'Original R&D & Agile Sampling',
         bestFor:
-          'Quilted PU styles where stitching density, flap symmetry and silver-tone hardware need hands-on approval in 300–500 pc launch quantities.',
-        moq: '300–500 pcs',
-        sampling: '7–10 days (Jiangmen R&D)',
-        production: '25–30 days',
+          'Quilted PU styles where stitching density, flap symmetry and silver-tone hardware need hands-on approval in 200 pc launch quantities.',
+        moq: '200 pcs',
+        sampling: '7–15 working days (Jiangmen R&D)',
+        production: '30–55 working days',
         tariffNote: 'China-origin goods enter the US and EU at standard MFN rates. Jiangmen is suited to smaller quilted-PU runs with close QC.',
       },
       {
         code: 'ID',
-        label: 'Indonesia · Central Java Base',
-        badge: 'US 301 Tariff Strategy',
+        label: 'Indonesia · Central Java Scalable OEM/ODM Mass Production',
+        badge: 'Scalable OEM/ODM Mass Production',
         bestFor:
-          'US travel-retail and unisex accessory programs scaling this quilted backpack to 3,000+ pcs while steering clear of the 25% Section 301 surcharge.',
-        moq: '3,000+ pcs',
-        sampling: '7–10 days (Jiangmen sample)',
-        production: '25–30 days',
+          'US travel-retail and unisex accessory programs scaling this quilted backpack to 500 pcs while steering clear of the 25% Section 301 surcharge.',
+        moq: '500 pcs',
+        sampling: '7–15 working days (Jiangmen sample)',
+        production: '30–55 working days',
         tariffNote: 'Indonesian exports remain subject to standard MFN base duty but avoid the 25% Section 301 surcharge; confirm HS code and duty with your broker.',
       },
       {
@@ -586,8 +590,8 @@ export const businessProductContent: PilotProductContent[] = [
         bestFor:
           'EU/UK travel and lifestyle retailers ordering 3,000+ pc quilted backpack programs that benefit from 0% duty under EBA.',
         moq: '3,000+ pcs',
-        sampling: '7–10 days (Jiangmen sample)',
-        production: '25–30 days',
+        sampling: '7–15 working days (Jiangmen sample)',
+        production: '30–55 working days',
         tariffNote: 'EU/UK EBA duty-free treatment applies to Bangladesh-origin goods under the applicable rules of origin; documentation is prepared per shipment.',
       },
     ],
@@ -651,7 +655,7 @@ export const businessProductContent: PilotProductContent[] = [
       },
       {
         label: 'MOQ & Lead Time',
-        value: '300–500 pcs MOQ; 7–10 day sample (Jiangmen); 25–30 day production after PPS',
+        value: '200 pcs MOQ; sample in 7–15 working days (Jiangmen); production in 30–55 working days after sample approval and deposit',
       },
     ],
     cartonInfo: {
@@ -687,18 +691,18 @@ export const businessProductContent: PilotProductContent[] = [
       {
         question: 'What is the sample timeline and MOQ for ATSB26004?',
         answer:
-          'MOQ is 300 pcs per style/color, sampling takes 7–10 days at our Jiangmen hub, and production is 25–30 days after PPS. The reference FOB is $10.20–$14.80 per pc for the quilted PU build.',
+          'MOQ is 200 pcs per style/color, sampling takes 7–15 working days at our Jiangmen hub, and production is 30–55 working days after sample approval and deposit. The reference FOB is $10.20–$14.80 per pc for the quilted PU build.',
       },
     ],
     quickSpecs: {
-      moq: '300 Pcs',
+      moq: '200 pcs',
       fabric: 'Quilted PU leather',
       lining: 'Polyester',
       capacity: 'Medium daily capacity',
       size: 'TBC upon PPS',
       weight: 'TBC upon PPS',
-      sampleTime: '7–10 days',
-      leadTime: '25–30 days',
+      sampleTime: '7–15 working days',
+      leadTime: '30–55 working days',
     },
   },
 
@@ -711,7 +715,7 @@ export const businessProductContent: PilotProductContent[] = [
     title: 'ATSB26005 Minimalist Women\'s Anti-Theft Backpack 28×16×10 cm — PU Leather',
     metaTitle: 'ATSB26005 Minimalist PU Leather Anti-Theft Backpack | Royalbudd',
     metaDescription:
-      'ATSB26005 women\'s PU leather anti-theft backpack, approx. 28×16×10 cm, matte black hardware, detachable pom-pom charm. 7–10 day sample; FOB $9.50–$13.80.',
+      'ATSB26005 women\'s PU leather anti-theft backpack, approx. 28×16×10 cm, matte black hardware, detachable pom-pom charm. OEM sample in 7–15 working days; FOB $9.50–$13.80.',
     metaKeywords:
       'minimalist PU leather backpack OEM, women anti-theft backpack manufacturer, pom-pom charm backpack private label, matte black hardware backpack supplier, small PU backpack custom logo',
     b2bDescription:
@@ -722,32 +726,33 @@ export const businessProductContent: PilotProductContent[] = [
       currency: 'USD',
       unit: 'pc',
       basis: 'FOB Shenzhen / Jiangmen',
-      note: 'Reference range for the standard smooth-PU build at 300–1,000 pcs; final quote follows hardware finish, charm detail, lining and packaging.',
+      note: 'Reference range for the standard smooth-PU build at 200–1,000 pcs; final quote follows hardware finish, charm detail, lining and packaging.',
     },
-    samplingLeadTime: '7–10 Days',
-    moqChina: '300–500 pcs',
-    moqIdBd: '3,000+ pcs',
+    samplingLeadTime: '7–15 working days',
+    moqChina: '200 pcs',
+    moqId: '500 pcs',
+    moqBd: '3,000+ pcs',
     originOptions: [
       {
         code: 'CN',
-        label: 'China · Jiangmen R&D Hub',
-        badge: 'Fast-Track Prototyping',
+        label: 'China · Jiangmen Original R&D & Agile Sampling Hub',
+        badge: 'Original R&D & Agile Sampling',
         bestFor:
-          'Compact PU backpacks with a specific charm or matte-black hardware finish; Jiangmen handles 300–500 pc trial runs and detail revisions quickly.',
-        moq: '300–500 pcs',
-        sampling: '7–10 days (Jiangmen R&D)',
-        production: '25–30 days',
+          'Compact PU backpacks with a specific charm or matte-black hardware finish; Jiangmen handles 200 pc trial runs and detail revisions quickly.',
+        moq: '200 pcs',
+        sampling: '7–15 working days (Jiangmen R&D)',
+        production: '30–55 working days',
         tariffNote: 'China-origin goods enter the US and EU at standard MFN rates; Jiangmen suits smaller, detail-driven accessories runs.',
       },
       {
         code: 'ID',
-        label: 'Indonesia · Central Java Base',
-        badge: 'US 301 Tariff Strategy',
+        label: 'Indonesia · Central Java Scalable OEM/ODM Mass Production',
+        badge: 'Scalable OEM/ODM Mass Production',
         bestFor:
-          'US boutique chains scaling this minimalist women\'s backpack to 3,000+ pcs for seasonal replenishment without the 25% Section 301 surcharge.',
-        moq: '3,000+ pcs',
-        sampling: '7–10 days (Jiangmen sample)',
-        production: '25–30 days',
+          'US boutique chains scaling this minimalist women\\\'s backpack to 500 pcs for seasonal replenishment without the 25% Section 301 surcharge.',
+        moq: '500 pcs',
+        sampling: '7–15 working days (Jiangmen sample)',
+        production: '30–55 working days',
         tariffNote: 'Indonesian exports remain subject to standard MFN base duty but avoid the 25% Section 301 surcharge; confirm HS code with your customs broker.',
       },
       {
@@ -757,8 +762,8 @@ export const businessProductContent: PilotProductContent[] = [
         bestFor:
           'EU/UK accessories collections placing 3,000+ pc orders of this small PU backpack with duty-free entry under EBA.',
         moq: '3,000+ pcs',
-        sampling: '7–10 days (Jiangmen sample)',
-        production: '25–30 days',
+        sampling: '7–15 working days (Jiangmen sample)',
+        production: '30–55 working days',
         tariffNote: 'EU/UK EBA duty-free treatment applies to Bangladesh-origin goods under the applicable rules of origin; shipping documents are prepared per order.',
       },
     ],
@@ -790,7 +795,7 @@ export const businessProductContent: PilotProductContent[] = [
       {
         title: 'Virtual Sampling Confirmation',
         description:
-          'Smooth PU finish, charm attachment and hardware color are approved on a virtual mock-up before the 7–10 day Jiangmen sample.',
+          'Smooth PU finish, charm attachment and hardware color are approved on a virtual mock-up before the Jiangmen sample in 7–15 working days.',
         options: ['3D mock-up', 'Artwork proof', 'PPS approval'],
       },
     ],
@@ -821,7 +826,7 @@ export const businessProductContent: PilotProductContent[] = [
       },
       {
         label: 'MOQ & Lead Time',
-        value: '300 pcs MOQ; 7–10 day sample (Jiangmen); 25–30 day production after PPS',
+        value: '200 pcs MOQ; sample in 7–15 working days (Jiangmen); production in 30–55 working days after sample approval and deposit',
       },
     ],
     cartonInfo: {
@@ -857,18 +862,18 @@ export const businessProductContent: PilotProductContent[] = [
       {
         question: 'How do I order the ATSB26005 with a private label?',
         answer:
-          'MOQ is 300 pcs per style/color. Samples are made in 7–10 days from Jiangmen, mass production takes 25–30 days after PPS, and the FOB reference range for this smooth PU build is $9.50–$13.80 per pc.',
+          'MOQ is 200 pcs per style/color. Samples are made in 7–15 working days from Jiangmen, mass production takes 30–55 working days after sample approval and deposit, and the FOB reference range for this smooth PU build is $9.50–$13.80 per pc.',
       },
     ],
     quickSpecs: {
-      moq: '300 Pcs',
+      moq: '200 pcs',
       fabric: 'Smooth PU leather',
       lining: 'Polyester',
       capacity: 'TBC upon PPS',
       size: '28 × 16 × 10 cm (est.)',
       weight: 'TBC upon PPS',
-      sampleTime: '7–10 days',
-      leadTime: '25–30 days',
+      sampleTime: '7–15 working days',
+      leadTime: '30–55 working days',
     },
   },
 
@@ -881,7 +886,7 @@ export const businessProductContent: PilotProductContent[] = [
     title: 'ATSB26006 Color-Block Anti-Theft Tote Bag 30×25×12 cm — PU Leather',
     metaTitle: 'ATSB26006 PU Leather Color-Block Anti-Theft Tote | Royalbudd',
     metaDescription:
-      'ATSB26006 color-block PU leather anti-theft tote, approx. 30×25×12 cm, top handle and detachable shoulder strap. 7–10 day sample; FOB $10.80–$15.50.',
+      'ATSB26006 color-block PU leather anti-theft tote, approx. 30×25×12 cm, top handle and detachable shoulder strap. OEM sample in 7–15 working days; FOB $10.80–$15.50.',
     metaKeywords:
       'color block tote bag OEM, PU leather anti-theft tote manufacturer, women tote bag private label, patchwork PU tote supplier, detachable shoulder strap tote custom',
     b2bDescription:
@@ -892,32 +897,33 @@ export const businessProductContent: PilotProductContent[] = [
       currency: 'USD',
       unit: 'pc',
       basis: 'FOB Shenzhen / Jiangmen',
-      note: 'Reference range for the standard PU patchwork tote at 300–1,000 pcs; final quote depends on panel count, PU grade, strap hardware and packaging.',
+      note: 'Reference range for the standard PU patchwork tote at 200–1,000 pcs; final quote depends on panel count, PU grade, strap hardware and packaging.',
     },
-    samplingLeadTime: '7–10 Days',
-    moqChina: '300–500 pcs',
-    moqIdBd: '3,000+ pcs',
+    samplingLeadTime: '7–15 working days',
+    moqChina: '200 pcs',
+    moqId: '500 pcs',
+    moqBd: '3,000+ pcs',
     originOptions: [
       {
         code: 'CN',
-        label: 'China · Jiangmen R&D Hub',
-        badge: 'Fast-Track Prototyping',
+        label: 'China · Jiangmen Original R&D & Agile Sampling Hub',
+        badge: 'Original R&D & Agile Sampling',
         bestFor:
-          'Color-block tote development where panel color splits and top-handle stitching need fast sampling, starting from 300–500 pcs.',
-        moq: '300–500 pcs',
-        sampling: '7–10 days (Jiangmen R&D)',
-        production: '25–30 days',
+          'Color-block tote development where panel color splits and top-handle stitching need fast sampling, starting from 200 pcs.',
+        moq: '200 pcs',
+        sampling: '7–15 working days (Jiangmen R&D)',
+        production: '30–55 working days',
         tariffNote: 'China-origin goods enter the US and EU at standard MFN rates; Jiangmen suits small-lot color-block tote trials.',
       },
       {
         code: 'ID',
-        label: 'Indonesia · Central Java Base',
-        badge: 'US 301 Tariff Strategy',
+        label: 'Indonesia · Central Java Scalable OEM/ODM Mass Production',
+        badge: 'Scalable OEM/ODM Mass Production',
         bestFor:
-          'US department-store and boutique tote programs ordering 3,000+ pcs while avoiding the extra 25% Section 301 surcharge.',
-        moq: '3,000+ pcs',
-        sampling: '7–10 days (Jiangmen sample)',
-        production: '25–30 days',
+          'US department-store and boutique tote programs ordering 500 pcs while avoiding the extra 25% Section 301 surcharge.',
+        moq: '500 pcs',
+        sampling: '7–15 working days (Jiangmen sample)',
+        production: '30–55 working days',
         tariffNote: 'Indonesian exports remain subject to standard MFN base duty but avoid the 25% Section 301 surcharge; confirm HS code with your broker.',
       },
       {
@@ -927,8 +933,8 @@ export const businessProductContent: PilotProductContent[] = [
         bestFor:
           'EU/UK lifestyle retailers planning 3,000+ pc color-block tote orders that qualify for duty-free entry under EBA.',
         moq: '3,000+ pcs',
-        sampling: '7–10 days (Jiangmen sample)',
-        production: '25–30 days',
+        sampling: '7–15 working days (Jiangmen sample)',
+        production: '30–55 working days',
         tariffNote: 'EU/UK EBA duty-free treatment applies to Bangladesh-origin goods under the applicable rules of origin; documentation is prepared per shipment.',
       },
     ],
@@ -960,7 +966,7 @@ export const businessProductContent: PilotProductContent[] = [
       {
         title: 'Virtual Sampling Confirmation',
         description:
-          'Patchwork seam placement, color split and logo position are signed off digitally before the 7–10 day Jiangmen sample is stitched.',
+          'Patchwork seam placement, color split and logo position are signed off digitally before the Jiangmen sample in 7–15 working days is stitched.',
         options: ['3D mock-up', 'Artwork proof', 'PPS approval'],
       },
     ],
@@ -991,7 +997,7 @@ export const businessProductContent: PilotProductContent[] = [
       },
       {
         label: 'MOQ & Lead Time',
-        value: '300 pcs MOQ; 7–10 day sample (Jiangmen); 25–30 day production after PPS',
+        value: '200 pcs MOQ; sample in 7–15 working days (Jiangmen); production in 30–55 working days after sample approval and deposit',
       },
     ],
     cartonInfo: {
@@ -1027,18 +1033,18 @@ export const businessProductContent: PilotProductContent[] = [
       {
         question: 'What is the MOQ and reference FOB for this tote?',
         answer:
-          'MOQ starts at 300 pcs per style/color, samples take 7–10 days from Jiangmen, and mass production runs 25–30 days after PPS. Reference FOB is $10.80–$15.50 per pc for the standard PU patchwork build.',
+          'MOQ starts at 200 pcs per style/color, samples take 7–15 working days from Jiangmen, and mass production runs 30–55 working days after sample approval and deposit. Reference FOB is $10.80–$15.50 per pc for the standard PU patchwork build.',
       },
     ],
     quickSpecs: {
-      moq: '300 Pcs',
+      moq: '200 pcs',
       fabric: 'Color-block PU leather',
       lining: 'Polyester',
       capacity: 'TBC upon PPS',
       size: '30 × 25 × 12 cm (approx.)',
       weight: 'TBC upon PPS',
-      sampleTime: '7–10 days',
-      leadTime: '25–30 days',
+      sampleTime: '7–15 working days',
+      leadTime: '30–55 working days',
     },
   },
 
@@ -1051,7 +1057,7 @@ export const businessProductContent: PilotProductContent[] = [
     title: 'ATSB26007 Classic Crackled PU Anti-Theft Flap Backpack 25×30×10 cm — PU Leather',
     metaTitle: 'ATSB26007 PU Leather Anti-Theft Flap Backpack | Royalbudd',
     metaDescription:
-      'ATSB26007 crackled PU leather anti-theft flap backpack, 25×30×10 cm, snap top flap, detachable crossbody strap. 7–10 day sample; FOB $11.50–$16.80.',
+      'ATSB26007 crackled PU leather anti-theft flap backpack, 25×30×10 cm, snap top flap, detachable crossbody strap. OEM sample in 7–15 working days; FOB $11.50–$16.80.',
     metaKeywords:
       'crackled PU leather anti-theft backpack OEM, classic flap backpack manufacturer, detachable crossbody backpack private label, PU backpack custom logo, anti-theft flap bag supplier',
     b2bDescription:
@@ -1062,32 +1068,33 @@ export const businessProductContent: PilotProductContent[] = [
       currency: 'USD',
       unit: 'pc',
       basis: 'FOB Shenzhen / Jiangmen',
-      note: 'Reference range for the standard crackled PU build at 300–1,000 pcs; final quote follows PU grade, crackle finish, hardware finish and packaging.',
+      note: 'Reference range for the standard crackled PU build at 200–1,000 pcs; final quote follows PU grade, crackle finish, hardware finish and packaging.',
     },
-    samplingLeadTime: '7–10 Days',
-    moqChina: '300–500 pcs',
-    moqIdBd: '3,000+ pcs',
+    samplingLeadTime: '7–15 working days',
+    moqChina: '200 pcs',
+    moqId: '500 pcs',
+    moqBd: '3,000+ pcs',
     originOptions: [
       {
         code: 'CN',
-        label: 'China · Jiangmen R&D Hub',
-        badge: 'Fast-Track Prototyping',
+        label: 'China · Jiangmen Original R&D & Agile Sampling Hub',
+        badge: 'Original R&D & Agile Sampling',
         bestFor:
-          'High-finish crackled PU runs where flap alignment, embossing depth and D-ring color are checked closely in Jiangmen before scaling from 300–500 pcs.',
-        moq: '300–500 pcs',
-        sampling: '7–10 days (Jiangmen R&D)',
-        production: '25–30 days',
+          'High-finish crackled PU runs where flap alignment, embossing depth and D-ring color are checked closely in Jiangmen before scaling from 200 pcs.',
+        moq: '200 pcs',
+        sampling: '7–15 working days (Jiangmen R&D)',
+        production: '30–55 working days',
         tariffNote: 'China-origin goods enter the US and EU at standard MFN rates; Jiangmen supports smaller runs with detailed hand-finishing checks.',
       },
       {
         code: 'ID',
-        label: 'Indonesia · Central Java Base',
-        badge: 'US 301 Tariff Strategy',
+        label: 'Indonesia · Central Java Scalable OEM/ODM Mass Production',
+        badge: 'Scalable OEM/ODM Mass Production',
         bestFor:
-          'US retail replenishment of this unisex PU flap backpack at 3,000+ pcs; Indonesia assembly keeps the order outside the additional 25% US Section 301 surcharge.',
-        moq: '3,000+ pcs',
-        sampling: '7–10 days (Jiangmen sample)',
-        production: '25–30 days',
+          'US retail replenishment of this unisex PU flap backpack at 500 pcs; Indonesia assembly keeps the order outside the additional 25% US Section 301 surcharge.',
+        moq: '500 pcs',
+        sampling: '7–15 working days (Jiangmen sample)',
+        production: '30–55 working days',
         tariffNote: 'Indonesian exports remain subject to standard MFN base duty but avoid the 25% Section 301 surcharge; confirm HS code and duty with your broker.',
       },
       {
@@ -1097,8 +1104,8 @@ export const businessProductContent: PilotProductContent[] = [
         bestFor:
           'EU/UK fashion-accessory programs needing 3,000+ pc runs of this PU flap backpack, with 0% duty entry under EBA.',
         moq: '3,000+ pcs',
-        sampling: '7–10 days (Jiangmen sample)',
-        production: '25–30 days',
+        sampling: '7–15 working days (Jiangmen sample)',
+        production: '30–55 working days',
         tariffNote: 'EU/UK EBA duty-free treatment applies to Bangladesh-origin goods under the applicable rules of origin; documents are prepared per shipment.',
       },
     ],
@@ -1162,7 +1169,7 @@ export const businessProductContent: PilotProductContent[] = [
       },
       {
         label: 'MOQ & Lead Time',
-        value: '300 pcs MOQ; 7–10 day sample (Jiangmen); 25–30 day production after PPS',
+        value: '200 pcs MOQ; sample in 7–15 working days (Jiangmen); production in 30–55 working days after sample approval and deposit',
       },
     ],
     cartonInfo: {
@@ -1198,18 +1205,18 @@ export const businessProductContent: PilotProductContent[] = [
       {
         question: 'What is the MOQ and sample lead time for ATSB26007?',
         answer:
-          'MOQ is 300 pcs per style/color, with custom samples in 7–10 days from Jiangmen and bulk production in 25–30 days after PPS. The FOB reference range is $11.50–$16.80 per pc for the standard crackled PU build.',
+          'MOQ is 200 pcs per style/color, with custom samples in 7–15 working days from Jiangmen and bulk production in 30–55 working days after sample approval and deposit. The FOB reference range is $11.50–$16.80 per pc for the standard crackled PU build.',
       },
     ],
     quickSpecs: {
-      moq: '300 Pcs',
+      moq: '200 pcs',
       fabric: 'Crackled PU leather',
       lining: 'Polyester',
       capacity: 'TBC upon PPS',
       size: '25 × 30 × 10 cm (approx.)',
       weight: 'TBC upon PPS',
-      sampleTime: '7–10 days',
-      leadTime: '25–30 days',
+      sampleTime: '7–15 working days',
+      leadTime: '30–55 working days',
     },
   },
 
@@ -1222,7 +1229,7 @@ export const businessProductContent: PilotProductContent[] = [
     title: 'BB26001 3-Piece Business Backpack Set (Large + Crossbody + Clutch) — High-Density Polyester',
     metaTitle: 'BB26001 3-Piece Business Backpack Set OEM | Royalbudd',
     metaDescription:
-      'BB26001 3-piece business set: large backpack, crossbody bag and small clutch in high-density polyester, padded back panel. 7–10 day sample; FOB $11.50–$16.20.',
+      'BB26001 3-piece business set: large backpack, crossbody bag and small clutch in high-density polyester, padded back panel. OEM sample in 7–15 working days; FOB $11.50–$16.20.',
     metaKeywords:
       '3 piece business backpack set OEM, matching crossbody bag and clutch set manufacturer, corporate gift backpack set private label, high density polyester backpack supplier, multi pocket business backpack set',
     b2bDescription:
@@ -1233,32 +1240,33 @@ export const businessProductContent: PilotProductContent[] = [
       currency: 'USD',
       unit: 'set',
       basis: 'FOB Shenzhen / Jiangmen',
-      note: 'Reference range per 3-piece set at 300–1,000 sets; final quote follows piece sizing, material grade, logo method and gift packaging.',
+      note: 'Reference range per 3-piece set at 200–1,000 sets; final quote follows piece sizing, material grade, logo method and gift packaging.',
     },
-    samplingLeadTime: '7–10 Days',
-    moqChina: '300–500 pcs',
-    moqIdBd: '3,000+ pcs',
+    samplingLeadTime: '7–15 working days',
+    moqChina: '200 pcs',
+    moqId: '500 pcs',
+    moqBd: '3,000+ pcs',
     originOptions: [
       {
         code: 'CN',
-        label: 'China · Jiangmen R&D Hub',
-        badge: 'Fast-Track Prototyping',
+        label: 'China · Jiangmen Original R&D & Agile Sampling Hub',
+        badge: 'Original R&D & Agile Sampling',
         bestFor:
-          'Coordinating three matching pieces in one color story for corporate-gift pilots, with 300–500 set trial runs around 300–500 pcs MOQ.',
-        moq: '300–500 pcs',
-        sampling: '7–10 days (Jiangmen R&D)',
-        production: '25–30 days',
+          'Coordinating three matching pieces in one color story for corporate-gift pilots, with 200 set trial runs around 200 pcs MOQ.',
+        moq: '200 pcs',
+        sampling: '7–15 working days (Jiangmen R&D)',
+        production: '30–55 working days',
         tariffNote: 'China-origin goods enter the US and EU at standard MFN rates; Jiangmen suits fast-turn gift sets and smaller color assortments.',
       },
       {
         code: 'ID',
-        label: 'Indonesia · Central Java Base',
-        badge: 'US 301 Tariff Strategy',
+        label: 'Indonesia · Central Java Scalable OEM/ODM Mass Production',
+        badge: 'Scalable OEM/ODM Mass Production',
         bestFor:
-          'US corporate-gifting and retail programs ordering 3,000+ sets; Indonesia production avoids the extra 25% US Section 301 surcharge.',
-        moq: '3,000+ pcs',
-        sampling: '7–10 days (Jiangmen sample)',
-        production: '25–30 days',
+          'US corporate-gifting and retail programs ordering 500 sets; Indonesia production avoids the extra 25% US Section 301 surcharge.',
+        moq: '500 pcs',
+        sampling: '7–15 working days (Jiangmen sample)',
+        production: '30–55 working days',
         tariffNote: 'Indonesian exports remain subject to standard MFN base duty but avoid the 25% Section 301 surcharge; confirm HS code with your broker.',
       },
       {
@@ -1268,8 +1276,8 @@ export const businessProductContent: PilotProductContent[] = [
         bestFor:
           'EU/UK corporate gift and travel-retail buyers planning 3,000+ set programs that qualify for duty-free entry under EBA.',
         moq: '3,000+ pcs',
-        sampling: '7–10 days (Jiangmen sample)',
-        production: '25–30 days',
+        sampling: '7–15 working days (Jiangmen sample)',
+        production: '30–55 working days',
         tariffNote: 'EU/UK EBA duty-free treatment applies to Bangladesh-origin goods under the applicable rules of origin; documents are prepared per shipment.',
       },
     ],
@@ -1327,7 +1335,7 @@ export const businessProductContent: PilotProductContent[] = [
       },
       {
         label: 'MOQ & Lead Time',
-        value: '300–500 sets MOQ; 7–10 day sample (Jiangmen); 25–30 day production after PPS',
+        value: '200 sets MOQ; sample in 7–15 working days (Jiangmen); production in 30–55 working days after sample approval and deposit',
       },
     ],
     cartonInfo: {
@@ -1363,18 +1371,18 @@ export const businessProductContent: PilotProductContent[] = [
       {
         question: 'What is the MOQ and FOB reference for the set?',
         answer:
-          'MOQ is 300–500 sets depending on customization. Samples take 7–10 days in Jiangmen, production is 25–30 days after PPS, and the reference FOB range is $11.50–$16.20 per set.',
+          'MOQ is 200 sets per style. Samples take 7–15 working days in Jiangmen, production is 30–55 working days after sample approval and deposit, and the reference FOB range is $11.50–$16.20 per set.',
       },
     ],
     quickSpecs: {
-      moq: '300 Pcs',
+      moq: '200 pcs',
       fabric: 'High-density polyester',
       lining: 'Polyester',
       capacity: '3-piece set',
       size: 'TBC upon PPS',
       weight: 'TBC upon PPS',
-      sampleTime: '7–10 days',
-      leadTime: '25–30 days',
+      sampleTime: '7–15 working days',
+      leadTime: '30–55 working days',
     },
   },
 
@@ -1387,7 +1395,7 @@ export const businessProductContent: PilotProductContent[] = [
     title: 'BB26004 Geometric 3-Piece Business Backpack Set 30×15×45 cm — Water-Resistant Polyester',
     metaTitle: 'BB26004 Geometric 3-Piece Business Backpack Set | Royalbudd',
     metaDescription:
-      'BB26004 geometric 3-piece set: 30×15×45 cm water-resistant polyester backpack plus crossbody and pouch. 7–10 day sample; FOB $11.80–$16.50 / set.',
+      'BB26004 geometric 3-piece set: 30×15×45 cm water-resistant polyester backpack plus crossbody and pouch. OEM sample in 7–15 working days; FOB $11.80–$16.50 / set.',
     metaKeywords:
       'geometric business backpack set OEM, 3 piece backpack crossbody pouch manufacturer, water resistant polyester backpack private label, spliced panel backpack supplier, modular business bag set',
     b2bDescription:
@@ -1398,32 +1406,33 @@ export const businessProductContent: PilotProductContent[] = [
       currency: 'USD',
       unit: 'set',
       basis: 'FOB Shenzhen / Jiangmen',
-      note: 'Reference range per 3-piece set at 300–1,000 sets; final quote follows panel splicing complexity, fabric grade, logo method and packaging.',
+      note: 'Reference range per 3-piece set at 200–1,000 sets; final quote follows panel splicing complexity, fabric grade, logo method and packaging.',
     },
-    samplingLeadTime: '7–10 Days',
-    moqChina: '300–500 pcs',
-    moqIdBd: '3,000+ pcs',
+    samplingLeadTime: '7–15 working days',
+    moqChina: '200 pcs',
+    moqId: '500 pcs',
+    moqBd: '3,000+ pcs',
     originOptions: [
       {
         code: 'CN',
-        label: 'China · Jiangmen R&D Hub',
-        badge: 'Fast-Track Prototyping',
+        label: 'China · Jiangmen Original R&D & Agile Sampling Hub',
+        badge: 'Original R&D & Agile Sampling',
         bestFor:
-          'Testing spliced geometric panels and coordinated trim across a three-piece set; 300–500 set launch runs are handled from Jiangmen.',
-        moq: '300–500 pcs',
-        sampling: '7–10 days (Jiangmen R&D)',
-        production: '25–30 days',
+          'Testing spliced geometric panels and coordinated trim across a three-piece set; 200 set launch runs are handled from Jiangmen.',
+        moq: '200 pcs',
+        sampling: '7–15 working days (Jiangmen R&D)',
+        production: '30–55 working days',
         tariffNote: 'China-origin goods enter the US and EU at standard MFN rates; Jiangmen suits design-heavy spliced-panel sampling.',
       },
       {
         code: 'ID',
-        label: 'Indonesia · Central Java Base',
-        badge: 'US 301 Tariff Strategy',
+        label: 'Indonesia · Central Java Scalable OEM/ODM Mass Production',
+        badge: 'Scalable OEM/ODM Mass Production',
         bestFor:
-          'US business-gift and travel-retail programs ordering 3,000+ sets of this water-resistant three-piece collection; Indonesia avoids the 25% Section 301 surcharge.',
-        moq: '3,000+ pcs',
-        sampling: '7–10 days (Jiangmen sample)',
-        production: '25–30 days',
+          'US business-gift and travel-retail programs ordering 500 sets of this water-resistant three-piece collection; Indonesia avoids the 25% Section 301 surcharge.',
+        moq: '500 pcs',
+        sampling: '7–15 working days (Jiangmen sample)',
+        production: '30–55 working days',
         tariffNote: 'Indonesian exports remain subject to standard MFN base duty but avoid the 25% Section 301 surcharge; confirm HS code and duty with your broker.',
       },
       {
@@ -1433,8 +1442,8 @@ export const businessProductContent: PilotProductContent[] = [
         bestFor:
           'EU/UK corporate and travel-retail buyers placing 3,000+ set orders that qualify for 0% duty under EBA.',
         moq: '3,000+ pcs',
-        sampling: '7–10 days (Jiangmen sample)',
-        production: '25–30 days',
+        sampling: '7–15 working days (Jiangmen sample)',
+        production: '30–55 working days',
         tariffNote: 'EU/UK EBA duty-free treatment applies to Bangladesh-origin goods under the applicable rules of origin; shipping documents are prepared per order.',
       },
     ],
@@ -1493,7 +1502,7 @@ export const businessProductContent: PilotProductContent[] = [
       },
       {
         label: 'MOQ & Lead Time',
-        value: '300–500 sets MOQ; 7–10 day sample (Jiangmen); 25–30 day production after PPS',
+        value: '200 sets MOQ; sample in 7–15 working days (Jiangmen); production in 30–55 working days after sample approval and deposit',
       },
     ],
     cartonInfo: {
@@ -1529,18 +1538,18 @@ export const businessProductContent: PilotProductContent[] = [
       {
         question: 'What is the MOQ and FOB reference for this three-piece set?',
         answer:
-          'MOQ is 300 sets (300–500 sets program MOQ), samples take 7–10 days at Jiangmen, and bulk production is 25–30 days after PPS approval. The reference FOB is $11.80–$16.50 per set for the standard water-resistant polyester build.',
+          'MOQ is 200 sets per style in Jiangmen, China; Indonesia starts at 500 sets and Bangladesh at 3,000+ sets. Samples take 7–15 working days at Jiangmen, and bulk production is 30–55 working days after sample approval and deposit. The reference FOB is $11.80–$16.50 per set for the standard water-resistant polyester build.',
       },
     ],
     quickSpecs: {
-      moq: '300 Pcs',
+      moq: '200 pcs',
       fabric: 'High-density water-resistant polyester',
       lining: 'Polyester',
       capacity: '3-piece set',
       size: '30 × 15 × 45 cm (main bag)',
       weight: 'TBC upon PPS',
-      sampleTime: '7–10 days',
-      leadTime: '25–30 days',
+      sampleTime: '7–15 working days',
+      leadTime: '30–55 working days',
     },
   },
 
@@ -1553,7 +1562,7 @@ export const businessProductContent: PilotProductContent[] = [
     title: 'BP26002 Minimalist Multi-Compartment Laptop Backpack 18×12×7" — Water-Resistant Nylon',
     metaTitle: 'BP26002 Multi-Compartment Laptop Backpack OEM | Royalbudd',
     metaDescription:
-      'BP26002 multi-compartment laptop backpack, approx. 18×12×7", water-resistant nylon, padded laptop sleeve, front zip pocket. 7–10 day sample; FOB $7.20–$10.40.',
+      'BP26002 multi-compartment laptop backpack, approx. 18×12×7", water-resistant nylon, padded laptop sleeve, front zip pocket. OEM sample in 7–15 working days; FOB $7.20–$10.40.',
     metaKeywords:
       'multi compartment laptop backpack OEM, minimalist nylon backpack manufacturer, water resistant backpack private label, padded laptop sleeve backpack supplier, unisex daypack custom logo',
     b2bDescription:
@@ -1564,32 +1573,33 @@ export const businessProductContent: PilotProductContent[] = [
       currency: 'USD',
       unit: 'pc',
       basis: 'FOB Shenzhen / Jiangmen',
-      note: 'Reference range for the standard build at 300–1,000 pcs; final quote follows confirmed shell fiber (nylon vs polyester), lining, sleeve padding and logo method.',
+      note: 'Reference range for the standard build at 200–1,000 pcs; final quote follows confirmed shell fiber (nylon vs polyester), lining, sleeve padding and logo method.',
     },
-    samplingLeadTime: '7–10 Days',
-    moqChina: '300–500 pcs',
-    moqIdBd: '3,000+ pcs',
+    samplingLeadTime: '7–15 working days',
+    moqChina: '200 pcs',
+    moqId: '500 pcs',
+    moqBd: '3,000+ pcs',
     originOptions: [
       {
         code: 'CN',
-        label: 'China · Jiangmen R&D Hub',
-        badge: 'Fast-Track Prototyping',
+        label: 'China · Jiangmen Original R&D & Agile Sampling Hub',
+        badge: 'Original R&D & Agile Sampling',
         bestFor:
-          'Pilot orders where the padded laptop sleeve depth and internal organizer layout need quick adjustment before a 300–500 pc rollout.',
-        moq: '300–500 pcs',
-        sampling: '7–10 days (Jiangmen R&D)',
-        production: '25–30 days',
+          'Pilot orders where the padded laptop sleeve depth and internal organizer layout need quick adjustment before a 200 pc rollout.',
+        moq: '200 pcs',
+        sampling: '7–15 working days (Jiangmen R&D)',
+        production: '30–55 working days',
         tariffNote: 'China-origin goods enter the US and EU at standard MFN rates; Jiangmen is suited to fast, small-lot daypack iterations.',
       },
       {
         code: 'ID',
-        label: 'Indonesia · Central Java Base',
-        badge: 'US 301 Tariff Strategy',
+        label: 'Indonesia · Central Java Scalable OEM/ODM Mass Production',
+        badge: 'Scalable OEM/ODM Mass Production',
         bestFor:
-          'US distributor and retail replenishment of this minimalist daypack at 3,000+ pcs, steering clear of the 25% US Section 301 surcharge.',
-        moq: '3,000+ pcs',
-        sampling: '7–10 days (Jiangmen sample)',
-        production: '25–30 days',
+          'US distributor and retail replenishment of this minimalist daypack at 500 pcs, steering clear of the 25% US Section 301 surcharge.',
+        moq: '500 pcs',
+        sampling: '7–15 working days (Jiangmen sample)',
+        production: '30–55 working days',
         tariffNote: 'Indonesian exports remain subject to standard MFN base duty but avoid the 25% Section 301 surcharge; confirm HS code with your broker.',
       },
       {
@@ -1599,8 +1609,8 @@ export const businessProductContent: PilotProductContent[] = [
         bestFor:
           'EU/UK wholesale and travel-retail programs ordering 3,000+ pc daypack runs that qualify for duty-free entry under EBA.',
         moq: '3,000+ pcs',
-        sampling: '7–10 days (Jiangmen sample)',
-        production: '25–30 days',
+        sampling: '7–15 working days (Jiangmen sample)',
+        production: '30–55 working days',
         tariffNote: 'EU/UK EBA duty-free treatment applies to Bangladesh-origin goods under the applicable rules of origin; documents are prepared per shipment.',
       },
     ],
@@ -1670,7 +1680,7 @@ export const businessProductContent: PilotProductContent[] = [
       },
       {
         label: 'MOQ & Lead Time',
-        value: '300–500 pcs MOQ; 7–10 day sample (Jiangmen); 25–30 day production after PPS',
+        value: '200 pcs MOQ; sample in 7–15 working days (Jiangmen); production in 30–55 working days after sample approval and deposit',
       },
     ],
     cartonInfo: {
@@ -1706,18 +1716,18 @@ export const businessProductContent: PilotProductContent[] = [
       {
         question: 'What is the MOQ and FOB reference for BP26002?',
         answer:
-          'MOQ is 300 pcs (up to 500 pcs depending on customization), with a 7–10 day sample and 25–30 day production after PPS. The reference FOB range is $7.20–$10.40 per pc for the standard lightweight build.',
+          'MOQ is 200 pcs per style, with a sample in 7–15 working days after sample fee and artwork confirmation and production in 30–55 working days after sample approval and deposit. The reference FOB range is $7.20–$10.40 per pc for the standard lightweight build.',
       },
     ],
     quickSpecs: {
-      moq: '300 Pcs',
+      moq: '200 pcs',
       fabric: 'Water-resistant nylon (confirm at PPS)',
       lining: 'TBC upon PPS',
       capacity: 'TBC upon PPS',
       size: '18 × 12 × 7" (approx.)',
       weight: 'Lightweight (TBC upon PPS)',
-      sampleTime: '7–10 days',
-      leadTime: '25–30 days',
+      sampleTime: '7–15 working days',
+      leadTime: '30–55 working days',
     },
   },
 
@@ -1730,7 +1740,7 @@ export const businessProductContent: PilotProductContent[] = [
     title: 'BP26003 Three-Compartment Laptop Backpack 15.6" — Water-Resistant Nylon',
     metaTitle: 'BP26003 15.6" Three-Compartment Laptop Backpack OEM | Royalbudd',
     metaDescription:
-      'BP26003 three-compartment 15.6" laptop backpack in water-resistant nylon with top/side grab handles and padded straps. 7–10 day sample; FOB $7.60–$10.80.',
+      'BP26003 three-compartment 15.6" laptop backpack in water-resistant nylon with top/side grab handles and padded straps. OEM sample in 7–15 working days; FOB $7.60–$10.80.',
     metaKeywords:
       'three compartment laptop backpack OEM, 15.6 inch laptop backpack manufacturer, water resistant nylon backpack private label, grab handle backpack supplier, minimalist laptop backpack custom',
     b2bDescription:
@@ -1741,32 +1751,33 @@ export const businessProductContent: PilotProductContent[] = [
       currency: 'USD',
       unit: 'pc',
       basis: 'FOB Shenzhen / Jiangmen',
-      note: 'Reference range for the standard build at 300–1,000 pcs; final quote follows confirmed shell fiber, compartment construction, lining and logo method.',
+      note: 'Reference range for the standard build at 200–1,000 pcs; final quote follows confirmed shell fiber, compartment construction, lining and logo method.',
     },
-    samplingLeadTime: '7–10 Days',
-    moqChina: '300–500 pcs',
-    moqIdBd: '3,000+ pcs',
+    samplingLeadTime: '7–15 working days',
+    moqChina: '200 pcs',
+    moqId: '500 pcs',
+    moqBd: '3,000+ pcs',
     originOptions: [
       {
         code: 'CN',
-        label: 'China · Jiangmen R&D Hub',
-        badge: 'Fast-Track Prototyping',
+        label: 'China · Jiangmen Original R&D & Agile Sampling Hub',
+        badge: 'Original R&D & Agile Sampling',
         bestFor:
-          'Refining a three-compartment layout and grab-handle placement from tech pack; 300–500 pc pilots are produced quickly in Jiangmen.',
-        moq: '300–500 pcs',
-        sampling: '7–10 days (Jiangmen R&D)',
-        production: '25–30 days',
+          'Refining a three-compartment layout and grab-handle placement from tech pack; 200 pc pilots are produced quickly in Jiangmen.',
+        moq: '200 pcs',
+        sampling: '7–15 working days (Jiangmen R&D)',
+        production: '30–55 working days',
         tariffNote: 'China-origin goods enter the US and EU at standard MFN rates; Jiangmen fits design-led pilots before a volume split.',
       },
       {
         code: 'ID',
-        label: 'Indonesia · Central Java Base',
-        badge: 'US 301 Tariff Strategy',
+        label: 'Indonesia · Central Java Scalable OEM/ODM Mass Production',
+        badge: 'Scalable OEM/ODM Mass Production',
         bestFor:
-          'US travel and electronics-retail programs ordering 3,000+ pcs of this 15.6-inch laptop backpack without the added 25% US Section 301 surcharge.',
-        moq: '3,000+ pcs',
-        sampling: '7–10 days (Jiangmen sample)',
-        production: '25–30 days',
+          'US travel and electronics-retail programs ordering 500 pcs of this 15.6-inch laptop backpack without the added 25% US Section 301 surcharge.',
+        moq: '500 pcs',
+        sampling: '7–15 working days (Jiangmen sample)',
+        production: '30–55 working days',
         tariffNote: 'Indonesian exports remain subject to standard MFN base duty but avoid the 25% Section 301 surcharge; confirm HS code and duty with your broker.',
       },
       {
@@ -1776,8 +1787,8 @@ export const businessProductContent: PilotProductContent[] = [
         bestFor:
           'EU/UK retail and corporate programs placing 3,000+ pc orders for this three-compartment pack with 0% duty under EBA.',
         moq: '3,000+ pcs',
-        sampling: '7–10 days (Jiangmen sample)',
-        production: '25–30 days',
+        sampling: '7–15 working days (Jiangmen sample)',
+        production: '30–55 working days',
         tariffNote: 'EU/UK EBA duty-free treatment applies to Bangladesh-origin goods under the applicable rules of origin; paperwork is prepared per shipment.',
       },
     ],
@@ -1809,7 +1820,7 @@ export const businessProductContent: PilotProductContent[] = [
       {
         title: 'Virtual Sampling Confirmation',
         description:
-          'Compartment volumes, handle placement and logo position are checked on a 3D mock-up before the 7–10 day sample is cut.',
+          'Compartment volumes, handle placement and logo position are checked on a 3D mock-up before the sample in 7–15 working days is cut.',
         options: ['3D mock-up', 'Artwork proof', 'PPS approval'],
       },
     ],
@@ -1841,7 +1852,7 @@ export const businessProductContent: PilotProductContent[] = [
       },
       {
         label: 'MOQ & Lead Time',
-        value: '300–500 pcs MOQ; 7–10 day sample (Jiangmen); 25–30 day production after PPS',
+        value: '200 pcs MOQ; sample in 7–15 working days (Jiangmen); production in 30–55 working days after sample approval and deposit',
       },
     ],
     cartonInfo: {
@@ -1877,18 +1888,18 @@ export const businessProductContent: PilotProductContent[] = [
       {
         question: 'What is the MOQ and FOB reference for BP26003?',
         answer:
-          'MOQ is 300–500 pcs per color/design, samples are ready in 7–10 days from Jiangmen, and bulk production is 25–30 days after PPS. Reference FOB is $7.60–$10.80 per pc for the standard three-compartment build.',
+          'MOQ is 200 pcs per color/design, samples are ready in 7–15 working days from Jiangmen, and bulk production is 30–55 working days after sample approval and deposit. Reference FOB is $7.60–$10.80 per pc for the standard three-compartment build.',
       },
     ],
     quickSpecs: {
-      moq: '300 Pcs',
+      moq: '200 pcs',
       fabric: 'Water-resistant nylon (confirm at PPS)',
       lining: 'Polyester',
       capacity: 'Fits 15.6" laptop',
       size: 'TBC upon PPS',
       weight: 'TBC upon PPS',
-      sampleTime: '7–10 days',
-      leadTime: '25–30 days',
+      sampleTime: '7–15 working days',
+      leadTime: '30–55 working days',
     },
   },
 
@@ -1904,28 +1915,29 @@ export const businessProductContent: PilotProductContent[] = [
     "metaKeywords": "waterproof business laptop backpack OEM, minimalist business backpack manufacturer, custom size laptop backpack, side carry handle backpack, luggage strap backpack",
     "b2bDescription": "RB-BP-001 is a minimalist black waterproof business laptop backpack built for daily commutes and business travel. It combines a side carry handle for horizontal carry or backpack dual use, a rear luggage strap for sliding over rolling luggage, and a large-opening main compartment with laptop and multi-compartment organization. Waterproof Polyester is the standard shell, with an Optional Nylon Upgrade and GRS-certified RPET fabric available for customization; size and laptop fit are customizable per buyer specifications and target laptop dimensions.",
     "fobRange": null,
-    "samplingLeadTime": "7–10 Days",
-    "moqChina": "300–500 pcs",
-    "moqIdBd": "3,000+ pcs",
+    "samplingLeadTime": "7–15 working days",
+    "moqChina": "200 pcs",
+    "moqId": "500 pcs",
+    "moqBd": "3,000+ pcs",
     "originOptions": [
       {
         "code": "CN",
-        "label": "China · Jiangmen R&D Hub",
-        "badge": "Fast-Track Prototyping",
-        "bestFor": "Sampling and small-lot launches of RB-BP-001 (Waterproof Business Laptop Backpack) from Jiangmen, with 300–500 pcs pilot quantities and fast logo, color or material iterations.",
-        "moq": "300–500 pcs",
-        "sampling": "7–10 Days (Jiangmen R&D)",
-        "production": "25–30 days",
+        "label": "China · Jiangmen Original R&D & Agile Sampling Hub",
+        "badge": "Original R&D & Agile Sampling",
+        "bestFor": "Sampling and small-lot launches of RB-BP-001 (Waterproof Business Laptop Backpack) from Jiangmen, with 200 pcs pilot quantities and fast logo, color or material iterations.",
+        "moq": "200 pcs",
+        "sampling": "7–15 working days (Jiangmen R&D)",
+        "production": "30–55 working days",
         "tariffNote": "China-origin goods enter the US and EU at standard MFN rates; Jiangmen suits fast small-lot launches and sampling iterations."
       },
       {
         "code": "ID",
-        "label": "Indonesia · Central Java Base",
-        "badge": "US 301 Tariff Strategy",
-        "bestFor": "US-bound volume programs for RB-BP-001, keeping 3,000+ pcs orders outside the additional 25% US Section 301 surcharge.",
-        "moq": "3,000+ pcs",
-        "sampling": "7–10 Days (Jiangmen sample)",
-        "production": "25–30 days",
+        "label": "Indonesia · Central Java Scalable OEM/ODM Mass Production",
+        "badge": "Scalable OEM/ODM Mass Production",
+        "bestFor": "US-bound volume programs for RB-BP-001, keeping 500 pcs orders outside the additional 25% US Section 301 surcharge.",
+        "moq": "500 pcs",
+        "sampling": "7–15 working days (Jiangmen sample)",
+        "production": "30–55 working days",
         "tariffNote": "Indonesian exports remain subject to standard MFN base duty but avoid the 25% Section 301 surcharge; confirm HS code and duty with your broker."
       },
       {
@@ -1934,8 +1946,8 @@ export const businessProductContent: PilotProductContent[] = [
         "badge": "EU / UK 0% Duty (EBA)",
         "bestFor": "EU/UK volume programs for RB-BP-001, with 0% duty entry under EBA on 3,000+ pcs orders.",
         "moq": "3,000+ pcs",
-        "sampling": "7–10 Days (Jiangmen sample)",
-        "production": "25–30 days",
+        "sampling": "7–15 working days (Jiangmen sample)",
+        "production": "30–55 working days",
         "tariffNote": "EU/UK EBA duty-free treatment applies to Bangladesh-origin goods under applicable rules of origin; shipping documents are prepared per shipment."
       }
     ],
@@ -2037,7 +2049,7 @@ export const businessProductContent: PilotProductContent[] = [
       },
       {
         "label": "MOQ & Lead Time",
-        "value": "China: 300–500 pcs, 7–10 Days sample; Indonesia / Bangladesh: 3,000+ pcs, 25–30 days after PPS"
+        "value": "China: 200 pcs, sample in 7–15 working days; Indonesia: 500 pcs, production in 30–55 working days after sample approval and deposit; Bangladesh: 3,000+ pcs, production in 30–55 working days after sample approval and deposit"
       }
     ],
     "cartonInfo": {
@@ -2075,8 +2087,8 @@ export const businessProductContent: PilotProductContent[] = [
     "quickSpecs": {
       "fabric": "Waterproof Polyester",
       "size": "Custom Size",
-      "sampleTime": "7–10 days",
-      "leadTime": "25–30 days"
+      "sampleTime": "7–15 working days",
+      "leadTime": "30–55 working days"
     }
   },
 
@@ -2092,28 +2104,29 @@ export const businessProductContent: PilotProductContent[] = [
     "metaKeywords": "minimalist waterproof laptop backpack OEM, business backpack manufacturer custom size, 3 color business backpack private label, front zip pocket laptop backpack supplier",
     "b2bDescription": "RB-BP-002 is a clean-lined waterproof business laptop backpack offered in Black, Grey and Navy Blue. The front zippered pocket, dual side slip pockets and padded shoulder straps handle daily commuter essentials, while the minimalist shell keeps branding areas open for private-label logo application. Built as an OEM/ODM base with customizable size, an Optional Nylon Upgrade and GRS-certified RPET shell options.",
     "fobRange": null,
-    "samplingLeadTime": "7–10 Days",
-    "moqChina": "300–500 pcs",
-    "moqIdBd": "3,000+ pcs",
+    "samplingLeadTime": "7–15 working days",
+    "moqChina": "200 pcs",
+    "moqId": "500 pcs",
+    "moqBd": "3,000+ pcs",
     "originOptions": [
       {
         "code": "CN",
-        "label": "China · Jiangmen R&D Hub",
-        "badge": "Fast-Track Prototyping",
-        "bestFor": "Sampling and small-lot launches of RB-BP-002 (Minimalist Waterproof Business Laptop Backpack) from Jiangmen, with 300–500 pcs pilot quantities and fast logo, color or material iterations.",
-        "moq": "300–500 pcs",
-        "sampling": "7–10 Days (Jiangmen R&D)",
-        "production": "25–30 days",
+        "label": "China · Jiangmen Original R&D & Agile Sampling Hub",
+        "badge": "Original R&D & Agile Sampling",
+        "bestFor": "Sampling and small-lot launches of RB-BP-002 (Minimalist Waterproof Business Laptop Backpack) from Jiangmen, with 200 pcs pilot quantities and fast logo, color or material iterations.",
+        "moq": "200 pcs",
+        "sampling": "7–15 working days (Jiangmen R&D)",
+        "production": "30–55 working days",
         "tariffNote": "China-origin goods enter the US and EU at standard MFN rates; Jiangmen suits fast small-lot launches and sampling iterations."
       },
       {
         "code": "ID",
-        "label": "Indonesia · Central Java Base",
-        "badge": "US 301 Tariff Strategy",
-        "bestFor": "US-bound volume programs for RB-BP-002, keeping 3,000+ pcs orders outside the additional 25% US Section 301 surcharge.",
-        "moq": "3,000+ pcs",
-        "sampling": "7–10 Days (Jiangmen sample)",
-        "production": "25–30 days",
+        "label": "Indonesia · Central Java Scalable OEM/ODM Mass Production",
+        "badge": "Scalable OEM/ODM Mass Production",
+        "bestFor": "US-bound volume programs for RB-BP-002, keeping 500 pcs orders outside the additional 25% US Section 301 surcharge.",
+        "moq": "500 pcs",
+        "sampling": "7–15 working days (Jiangmen sample)",
+        "production": "30–55 working days",
         "tariffNote": "Indonesian exports remain subject to standard MFN base duty but avoid the 25% Section 301 surcharge; confirm HS code and duty with your broker."
       },
       {
@@ -2122,8 +2135,8 @@ export const businessProductContent: PilotProductContent[] = [
         "badge": "EU / UK 0% Duty (EBA)",
         "bestFor": "EU/UK volume programs for RB-BP-002, with 0% duty entry under EBA on 3,000+ pcs orders.",
         "moq": "3,000+ pcs",
-        "sampling": "7–10 Days (Jiangmen sample)",
-        "production": "25–30 days",
+        "sampling": "7–15 working days (Jiangmen sample)",
+        "production": "30–55 working days",
         "tariffNote": "EU/UK EBA duty-free treatment applies to Bangladesh-origin goods under applicable rules of origin; shipping documents are prepared per shipment."
       }
     ],
@@ -2217,7 +2230,7 @@ export const businessProductContent: PilotProductContent[] = [
       },
       {
         "label": "MOQ & Lead Time",
-        "value": "China: 300–500 pcs, 7–10 Days sample; Indonesia / Bangladesh: 3,000+ pcs, 25–30 days after PPS"
+        "value": "China: 200 pcs, sample in 7–15 working days; Indonesia: 500 pcs, production in 30–55 working days after sample approval and deposit; Bangladesh: 3,000+ pcs, production in 30–55 working days after sample approval and deposit"
       }
     ],
     "cartonInfo": {
@@ -2255,8 +2268,8 @@ export const businessProductContent: PilotProductContent[] = [
     "quickSpecs": {
       "fabric": "Waterproof Polyester",
       "size": "Customizable per buyer specifications",
-      "sampleTime": "7–10 days",
-      "leadTime": "25–30 days"
+      "sampleTime": "7–15 working days",
+      "leadTime": "30–55 working days"
     }
   },
 
@@ -2272,28 +2285,29 @@ export const businessProductContent: PilotProductContent[] = [
     "metaKeywords": "flap top business laptop backpack OEM, waterproof backpack manufacturer, rear luggage strap backpack private label, snap flap laptop backpack supplier, minimalist business backpack custom",
     "b2bDescription": "RB-BP-003 is a minimalist flap-top business laptop backpack with a structured front flap, vertical front zipper and dual side pockets. A rear luggage strap lets it slide over a rolling suitcase, while the large-opening main bay with multi-compartment organization handles laptop and office gear. Default shell is Waterproof Polyester, with Optional Nylon Upgrade and GRS-certified RPET available; size is customizable per buyer specifications.",
     "fobRange": null,
-    "samplingLeadTime": "7–10 Days",
-    "moqChina": "300–500 pcs",
-    "moqIdBd": "3,000+ pcs",
+    "samplingLeadTime": "7–15 working days",
+    "moqChina": "200 pcs",
+    "moqId": "500 pcs",
+    "moqBd": "3,000+ pcs",
     "originOptions": [
       {
         "code": "CN",
-        "label": "China · Jiangmen R&D Hub",
-        "badge": "Fast-Track Prototyping",
-        "bestFor": "Sampling and small-lot launches of RB-BP-003 (Flap-Top Waterproof Business Laptop Backpack) from Jiangmen, with 300–500 pcs pilot quantities and fast logo, color or material iterations.",
-        "moq": "300–500 pcs",
-        "sampling": "7–10 Days (Jiangmen R&D)",
-        "production": "25–30 days",
+        "label": "China · Jiangmen Original R&D & Agile Sampling Hub",
+        "badge": "Original R&D & Agile Sampling",
+        "bestFor": "Sampling and small-lot launches of RB-BP-003 (Flap-Top Waterproof Business Laptop Backpack) from Jiangmen, with 200 pcs pilot quantities and fast logo, color or material iterations.",
+        "moq": "200 pcs",
+        "sampling": "7–15 working days (Jiangmen R&D)",
+        "production": "30–55 working days",
         "tariffNote": "China-origin goods enter the US and EU at standard MFN rates; Jiangmen suits fast small-lot launches and sampling iterations."
       },
       {
         "code": "ID",
-        "label": "Indonesia · Central Java Base",
-        "badge": "US 301 Tariff Strategy",
-        "bestFor": "US-bound volume programs for RB-BP-003, keeping 3,000+ pcs orders outside the additional 25% US Section 301 surcharge.",
-        "moq": "3,000+ pcs",
-        "sampling": "7–10 Days (Jiangmen sample)",
-        "production": "25–30 days",
+        "label": "Indonesia · Central Java Scalable OEM/ODM Mass Production",
+        "badge": "Scalable OEM/ODM Mass Production",
+        "bestFor": "US-bound volume programs for RB-BP-003, keeping 500 pcs orders outside the additional 25% US Section 301 surcharge.",
+        "moq": "500 pcs",
+        "sampling": "7–15 working days (Jiangmen sample)",
+        "production": "30–55 working days",
         "tariffNote": "Indonesian exports remain subject to standard MFN base duty but avoid the 25% Section 301 surcharge; confirm HS code and duty with your broker."
       },
       {
@@ -2302,8 +2316,8 @@ export const businessProductContent: PilotProductContent[] = [
         "badge": "EU / UK 0% Duty (EBA)",
         "bestFor": "EU/UK volume programs for RB-BP-003, with 0% duty entry under EBA on 3,000+ pcs orders.",
         "moq": "3,000+ pcs",
-        "sampling": "7–10 Days (Jiangmen sample)",
-        "production": "25–30 days",
+        "sampling": "7–15 working days (Jiangmen sample)",
+        "production": "30–55 working days",
         "tariffNote": "EU/UK EBA duty-free treatment applies to Bangladesh-origin goods under applicable rules of origin; shipping documents are prepared per shipment."
       }
     ],
@@ -2408,7 +2422,7 @@ export const businessProductContent: PilotProductContent[] = [
       },
       {
         "label": "MOQ & Lead Time",
-        "value": "China: 300–500 pcs, 7–10 Days sample; Indonesia / Bangladesh: 3,000+ pcs, 25–30 days after PPS"
+        "value": "China: 200 pcs, sample in 7–15 working days; Indonesia: 500 pcs, production in 30–55 working days after sample approval and deposit; Bangladesh: 3,000+ pcs, production in 30–55 working days after sample approval and deposit"
       }
     ],
     "cartonInfo": {
@@ -2446,8 +2460,8 @@ export const businessProductContent: PilotProductContent[] = [
     "quickSpecs": {
       "fabric": "Waterproof Polyester",
       "size": "Customizable per buyer specifications",
-      "sampleTime": "7–10 days",
-      "leadTime": "25–30 days"
+      "sampleTime": "7–15 working days",
+      "leadTime": "30–55 working days"
     }
   },
 
@@ -2463,28 +2477,29 @@ export const businessProductContent: PilotProductContent[] = [
     "metaKeywords": "multi compartment commuter backpack OEM, business laptop backpack manufacturer, 5 color commuter backpack private label, front 3d zip pocket backpack supplier, waterproof commuter bag custom",
     "b2bDescription": "RB-BP-004 is a multi-compartment commuter laptop backpack built for organized everyday carry, featuring a raised 3D front zippered pocket, secondary front organizer pockets, dual side pockets and a wide-opening main compartment. The five-color palette (Black, Pink, Grey, Off-White and Khaki) covers corporate, campus and lifestyle programs; default Waterproof Polyester can be upgraded to nylon or GRS-certified RPET, with size customizable per buyer specs.",
     "fobRange": null,
-    "samplingLeadTime": "7–10 Days",
-    "moqChina": "300–500 pcs",
-    "moqIdBd": "3,000+ pcs",
+    "samplingLeadTime": "7–15 working days",
+    "moqChina": "200 pcs",
+    "moqId": "500 pcs",
+    "moqBd": "3,000+ pcs",
     "originOptions": [
       {
         "code": "CN",
-        "label": "China · Jiangmen R&D Hub",
-        "badge": "Fast-Track Prototyping",
-        "bestFor": "Sampling and small-lot launches of RB-BP-004 (Multi-Compartment Commuter Laptop Backpack) from Jiangmen, with 300–500 pcs pilot quantities and fast logo, color or material iterations.",
-        "moq": "300–500 pcs",
-        "sampling": "7–10 Days (Jiangmen R&D)",
-        "production": "25–30 days",
+        "label": "China · Jiangmen Original R&D & Agile Sampling Hub",
+        "badge": "Original R&D & Agile Sampling",
+        "bestFor": "Sampling and small-lot launches of RB-BP-004 (Multi-Compartment Commuter Laptop Backpack) from Jiangmen, with 200 pcs pilot quantities and fast logo, color or material iterations.",
+        "moq": "200 pcs",
+        "sampling": "7–15 working days (Jiangmen R&D)",
+        "production": "30–55 working days",
         "tariffNote": "China-origin goods enter the US and EU at standard MFN rates; Jiangmen suits fast small-lot launches and sampling iterations."
       },
       {
         "code": "ID",
-        "label": "Indonesia · Central Java Base",
-        "badge": "US 301 Tariff Strategy",
-        "bestFor": "US-bound volume programs for RB-BP-004, keeping 3,000+ pcs orders outside the additional 25% US Section 301 surcharge.",
-        "moq": "3,000+ pcs",
-        "sampling": "7–10 Days (Jiangmen sample)",
-        "production": "25–30 days",
+        "label": "Indonesia · Central Java Scalable OEM/ODM Mass Production",
+        "badge": "Scalable OEM/ODM Mass Production",
+        "bestFor": "US-bound volume programs for RB-BP-004, keeping 500 pcs orders outside the additional 25% US Section 301 surcharge.",
+        "moq": "500 pcs",
+        "sampling": "7–15 working days (Jiangmen sample)",
+        "production": "30–55 working days",
         "tariffNote": "Indonesian exports remain subject to standard MFN base duty but avoid the 25% Section 301 surcharge; confirm HS code and duty with your broker."
       },
       {
@@ -2493,8 +2508,8 @@ export const businessProductContent: PilotProductContent[] = [
         "badge": "EU / UK 0% Duty (EBA)",
         "bestFor": "EU/UK volume programs for RB-BP-004, with 0% duty entry under EBA on 3,000+ pcs orders.",
         "moq": "3,000+ pcs",
-        "sampling": "7–10 Days (Jiangmen sample)",
-        "production": "25–30 days",
+        "sampling": "7–15 working days (Jiangmen sample)",
+        "production": "30–55 working days",
         "tariffNote": "EU/UK EBA duty-free treatment applies to Bangladesh-origin goods under applicable rules of origin; shipping documents are prepared per shipment."
       }
     ],
@@ -2599,7 +2614,7 @@ export const businessProductContent: PilotProductContent[] = [
       },
       {
         "label": "MOQ & Lead Time",
-        "value": "China: 300–500 pcs, 7–10 Days sample; Indonesia / Bangladesh: 3,000+ pcs, 25–30 days after PPS"
+        "value": "China: 200 pcs, sample in 7–15 working days; Indonesia: 500 pcs, production in 30–55 working days after sample approval and deposit; Bangladesh: 3,000+ pcs, production in 30–55 working days after sample approval and deposit"
       }
     ],
     "cartonInfo": {
@@ -2637,8 +2652,8 @@ export const businessProductContent: PilotProductContent[] = [
     "quickSpecs": {
       "fabric": "Waterproof Polyester",
       "size": "Customizable per buyer specifications",
-      "sampleTime": "7–10 days",
-      "leadTime": "25–30 days"
+      "sampleTime": "7–15 working days",
+      "leadTime": "30–55 working days"
     }
   },
 
@@ -2654,28 +2669,29 @@ export const businessProductContent: PilotProductContent[] = [
     "metaKeywords": "roll top business backpack OEM, waterproof laptop backpack manufacturer, buckle roll top backpack private label, vertical zipper pocket backpack supplier, minimalist commuter backpack custom",
     "b2bDescription": "RB-BP-005 is a clean roll-top business laptop backpack with an adjustable webbing buckle closure for rain protection, vertical zippered quick-access pockets on the front and a streamlined commuter profile. Available in Navy Blue, Olive Green, Grey, Beige and Dusty Pink; default Waterproof Polyester can be upgraded to nylon or GRS-certified RPET, and size is customizable per buyer specifications.",
     "fobRange": null,
-    "samplingLeadTime": "7–10 Days",
-    "moqChina": "300–500 pcs",
-    "moqIdBd": "3,000+ pcs",
+    "samplingLeadTime": "7–15 working days",
+    "moqChina": "200 pcs",
+    "moqId": "500 pcs",
+    "moqBd": "3,000+ pcs",
     "originOptions": [
       {
         "code": "CN",
-        "label": "China · Jiangmen R&D Hub",
-        "badge": "Fast-Track Prototyping",
-        "bestFor": "Sampling and small-lot launches of RB-BP-005 (Roll-Top Waterproof Business Laptop Backpack) from Jiangmen, with 300–500 pcs pilot quantities and fast logo, color or material iterations.",
-        "moq": "300–500 pcs",
-        "sampling": "7–10 Days (Jiangmen R&D)",
-        "production": "25–30 days",
+        "label": "China · Jiangmen Original R&D & Agile Sampling Hub",
+        "badge": "Original R&D & Agile Sampling",
+        "bestFor": "Sampling and small-lot launches of RB-BP-005 (Roll-Top Waterproof Business Laptop Backpack) from Jiangmen, with 200 pcs pilot quantities and fast logo, color or material iterations.",
+        "moq": "200 pcs",
+        "sampling": "7–15 working days (Jiangmen R&D)",
+        "production": "30–55 working days",
         "tariffNote": "China-origin goods enter the US and EU at standard MFN rates; Jiangmen suits fast small-lot launches and sampling iterations."
       },
       {
         "code": "ID",
-        "label": "Indonesia · Central Java Base",
-        "badge": "US 301 Tariff Strategy",
-        "bestFor": "US-bound volume programs for RB-BP-005, keeping 3,000+ pcs orders outside the additional 25% US Section 301 surcharge.",
-        "moq": "3,000+ pcs",
-        "sampling": "7–10 Days (Jiangmen sample)",
-        "production": "25–30 days",
+        "label": "Indonesia · Central Java Scalable OEM/ODM Mass Production",
+        "badge": "Scalable OEM/ODM Mass Production",
+        "bestFor": "US-bound volume programs for RB-BP-005, keeping 500 pcs orders outside the additional 25% US Section 301 surcharge.",
+        "moq": "500 pcs",
+        "sampling": "7–15 working days (Jiangmen sample)",
+        "production": "30–55 working days",
         "tariffNote": "Indonesian exports remain subject to standard MFN base duty but avoid the 25% Section 301 surcharge; confirm HS code and duty with your broker."
       },
       {
@@ -2684,8 +2700,8 @@ export const businessProductContent: PilotProductContent[] = [
         "badge": "EU / UK 0% Duty (EBA)",
         "bestFor": "EU/UK volume programs for RB-BP-005, with 0% duty entry under EBA on 3,000+ pcs orders.",
         "moq": "3,000+ pcs",
-        "sampling": "7–10 Days (Jiangmen sample)",
-        "production": "25–30 days",
+        "sampling": "7–15 working days (Jiangmen sample)",
+        "production": "30–55 working days",
         "tariffNote": "EU/UK EBA duty-free treatment applies to Bangladesh-origin goods under applicable rules of origin; shipping documents are prepared per shipment."
       }
     ],
@@ -2789,7 +2805,7 @@ export const businessProductContent: PilotProductContent[] = [
       },
       {
         "label": "MOQ & Lead Time",
-        "value": "China: 300–500 pcs, 7–10 Days sample; Indonesia / Bangladesh: 3,000+ pcs, 25–30 days after PPS"
+        "value": "China: 200 pcs, sample in 7–15 working days; Indonesia: 500 pcs, production in 30–55 working days after sample approval and deposit; Bangladesh: 3,000+ pcs, production in 30–55 working days after sample approval and deposit"
       }
     ],
     "cartonInfo": {
@@ -2827,8 +2843,8 @@ export const businessProductContent: PilotProductContent[] = [
     "quickSpecs": {
       "fabric": "Waterproof Polyester",
       "size": "Customizable per buyer specifications",
-      "sampleTime": "7–10 days",
-      "leadTime": "25–30 days"
+      "sampleTime": "7–15 working days",
+      "leadTime": "30–55 working days"
     }
   },
 
@@ -2844,28 +2860,29 @@ export const businessProductContent: PilotProductContent[] = [
     "metaKeywords": "vintage business backpack OEM, vegan leather laptop backpack manufacturer, square silhouette leather backpack private label, genuine leather option backpack supplier, minimal front pocket leather backpack",
     "b2bDescription": "RB-BP-006 is a vintage-textured business laptop backpack with a clean square silhouette, minimal front pocket and four classic colorways: Black, Vintage Tan, Dark Brown and Espresso. The default water-resistant vegan PU leather delivers a timeless grain look, and buyers can specify a Genuine Leather Option, Microfiber PU or an Optional Nylon Upgrade; size is customizable per buyer specifications.",
     "fobRange": null,
-    "samplingLeadTime": "7–10 Days",
-    "moqChina": "300–500 pcs",
-    "moqIdBd": "3,000+ pcs",
+    "samplingLeadTime": "7–15 working days",
+    "moqChina": "200 pcs",
+    "moqId": "500 pcs",
+    "moqBd": "3,000+ pcs",
     "originOptions": [
       {
         "code": "CN",
-        "label": "China · Jiangmen R&D Hub",
-        "badge": "Fast-Track Prototyping",
-        "bestFor": "Sampling and small-lot launches of RB-BP-006 (Vintage Square Business Laptop Backpack) from Jiangmen, with 300–500 pcs pilot quantities and fast logo, color or material iterations.",
-        "moq": "300–500 pcs",
-        "sampling": "7–10 Days (Jiangmen R&D)",
-        "production": "25–30 days",
+        "label": "China · Jiangmen Original R&D & Agile Sampling Hub",
+        "badge": "Original R&D & Agile Sampling",
+        "bestFor": "Sampling and small-lot launches of RB-BP-006 (Vintage Square Business Laptop Backpack) from Jiangmen, with 200 pcs pilot quantities and fast logo, color or material iterations.",
+        "moq": "200 pcs",
+        "sampling": "7–15 working days (Jiangmen R&D)",
+        "production": "30–55 working days",
         "tariffNote": "China-origin goods enter the US and EU at standard MFN rates; Jiangmen suits fast small-lot launches and sampling iterations."
       },
       {
         "code": "ID",
-        "label": "Indonesia · Central Java Base",
-        "badge": "US 301 Tariff Strategy",
-        "bestFor": "US-bound volume programs for RB-BP-006, keeping 3,000+ pcs orders outside the additional 25% US Section 301 surcharge.",
-        "moq": "3,000+ pcs",
-        "sampling": "7–10 Days (Jiangmen sample)",
-        "production": "25–30 days",
+        "label": "Indonesia · Central Java Scalable OEM/ODM Mass Production",
+        "badge": "Scalable OEM/ODM Mass Production",
+        "bestFor": "US-bound volume programs for RB-BP-006, keeping 500 pcs orders outside the additional 25% US Section 301 surcharge.",
+        "moq": "500 pcs",
+        "sampling": "7–15 working days (Jiangmen sample)",
+        "production": "30–55 working days",
         "tariffNote": "Indonesian exports remain subject to standard MFN base duty but avoid the 25% Section 301 surcharge; confirm HS code and duty with your broker."
       },
       {
@@ -2874,8 +2891,8 @@ export const businessProductContent: PilotProductContent[] = [
         "badge": "EU / UK 0% Duty (EBA)",
         "bestFor": "EU/UK volume programs for RB-BP-006, with 0% duty entry under EBA on 3,000+ pcs orders.",
         "moq": "3,000+ pcs",
-        "sampling": "7–10 Days (Jiangmen sample)",
-        "production": "25–30 days",
+        "sampling": "7–15 working days (Jiangmen sample)",
+        "production": "30–55 working days",
         "tariffNote": "EU/UK EBA duty-free treatment applies to Bangladesh-origin goods under applicable rules of origin; shipping documents are prepared per shipment."
       }
     ],
@@ -2978,7 +2995,7 @@ export const businessProductContent: PilotProductContent[] = [
       },
       {
         "label": "MOQ & Lead Time",
-        "value": "China: 300–500 pcs, 7–10 Days sample; Indonesia / Bangladesh: 3,000+ pcs, 25–30 days after PPS"
+        "value": "China: 200 pcs, sample in 7–15 working days; Indonesia: 500 pcs, production in 30–55 working days after sample approval and deposit; Bangladesh: 3,000+ pcs, production in 30–55 working days after sample approval and deposit"
       }
     ],
     "cartonInfo": {
@@ -3015,8 +3032,8 @@ export const businessProductContent: PilotProductContent[] = [
     "quickSpecs": {
       "fabric": "Water-Resistant Vintage Vegan PU Leather",
       "size": "Customizable per buyer specifications",
-      "sampleTime": "7–10 days",
-      "leadTime": "25–30 days"
+      "sampleTime": "7–15 working days",
+      "leadTime": "30–55 working days"
     }
   },
 
@@ -3032,28 +3049,29 @@ export const businessProductContent: PilotProductContent[] = [
     "metaKeywords": "womens business laptop backpack OEM, vegan PU leather backpack manufacturer, metal clasp flap backpack private label, minimalist commuter backpack for women supplier, light luxury laptop backpack custom",
     "b2bDescription": "RB-WM-001 is a light-luxury women's flap business laptop backpack with a metal clasp flap closure, refined commuter proportions and smooth vegan PU leather as standard. The four-color range (Dark Brown, Grey, Black and Caramel) suits fashion-forward corporate and retail collections; buyers can specify Microfiber Leather, an Optional Nylon Upgrade or a GRS RPET lining/fabric switch, with size customizable per buyer specs.",
     "fobRange": null,
-    "samplingLeadTime": "7–10 Days",
-    "moqChina": "300–500 pcs",
-    "moqIdBd": "3,000+ pcs",
+    "samplingLeadTime": "7–15 working days",
+    "moqChina": "200 pcs",
+    "moqId": "500 pcs",
+    "moqBd": "3,000+ pcs",
     "originOptions": [
       {
         "code": "CN",
-        "label": "China · Jiangmen R&D Hub",
-        "badge": "Fast-Track Prototyping",
-        "bestFor": "Sampling and small-lot launches of RB-WM-001 (Women's Flap Business Laptop Backpack) from Jiangmen, with 300–500 pcs pilot quantities and fast logo, color or material iterations.",
-        "moq": "300–500 pcs",
-        "sampling": "7–10 Days (Jiangmen R&D)",
-        "production": "25–30 days",
+        "label": "China · Jiangmen Original R&D & Agile Sampling Hub",
+        "badge": "Original R&D & Agile Sampling",
+        "bestFor": "Sampling and small-lot launches of RB-WM-001 (Women's Flap Business Laptop Backpack) from Jiangmen, with 200 pcs pilot quantities and fast logo, color or material iterations.",
+        "moq": "200 pcs",
+        "sampling": "7–15 working days (Jiangmen R&D)",
+        "production": "30–55 working days",
         "tariffNote": "China-origin goods enter the US and EU at standard MFN rates; Jiangmen suits fast small-lot launches and sampling iterations."
       },
       {
         "code": "ID",
-        "label": "Indonesia · Central Java Base",
-        "badge": "US 301 Tariff Strategy",
-        "bestFor": "US-bound volume programs for RB-WM-001, keeping 3,000+ pcs orders outside the additional 25% US Section 301 surcharge.",
-        "moq": "3,000+ pcs",
-        "sampling": "7–10 Days (Jiangmen sample)",
-        "production": "25–30 days",
+        "label": "Indonesia · Central Java Scalable OEM/ODM Mass Production",
+        "badge": "Scalable OEM/ODM Mass Production",
+        "bestFor": "US-bound volume programs for RB-WM-001, keeping 500 pcs orders outside the additional 25% US Section 301 surcharge.",
+        "moq": "500 pcs",
+        "sampling": "7–15 working days (Jiangmen sample)",
+        "production": "30–55 working days",
         "tariffNote": "Indonesian exports remain subject to standard MFN base duty but avoid the 25% Section 301 surcharge; confirm HS code and duty with your broker."
       },
       {
@@ -3062,8 +3080,8 @@ export const businessProductContent: PilotProductContent[] = [
         "badge": "EU / UK 0% Duty (EBA)",
         "bestFor": "EU/UK volume programs for RB-WM-001, with 0% duty entry under EBA on 3,000+ pcs orders.",
         "moq": "3,000+ pcs",
-        "sampling": "7–10 Days (Jiangmen sample)",
-        "production": "25–30 days",
+        "sampling": "7–15 working days (Jiangmen sample)",
+        "production": "30–55 working days",
         "tariffNote": "EU/UK EBA duty-free treatment applies to Bangladesh-origin goods under applicable rules of origin; shipping documents are prepared per shipment."
       }
     ],
@@ -3168,7 +3186,7 @@ export const businessProductContent: PilotProductContent[] = [
       },
       {
         "label": "MOQ & Lead Time",
-        "value": "China: 300–500 pcs, 7–10 Days sample; Indonesia / Bangladesh: 3,000+ pcs, 25–30 days after PPS"
+        "value": "China: 200 pcs, sample in 7–15 working days; Indonesia: 500 pcs, production in 30–55 working days after sample approval and deposit; Bangladesh: 3,000+ pcs, production in 30–55 working days after sample approval and deposit"
       }
     ],
     "cartonInfo": {
@@ -3206,8 +3224,8 @@ export const businessProductContent: PilotProductContent[] = [
     "quickSpecs": {
       "fabric": "Smooth Vegan PU Leather",
       "size": "Customizable per buyer specifications",
-      "sampleTime": "7–10 days",
-      "leadTime": "25–30 days"
+      "sampleTime": "7–15 working days",
+      "leadTime": "30–55 working days"
     }
   },
 ];

@@ -68,7 +68,8 @@ export interface PilotProductContent {
   fobRange: ProductFobRange | null;
   samplingLeadTime: string;
   moqChina: string;
-  moqIdBd: string;
+  moqId: string;
+  moqBd: string;
   originOptions: OriginOption[];
   customizationOptions: CustomizationOption[];
   b2bSpecs: ProductSpecRow[];

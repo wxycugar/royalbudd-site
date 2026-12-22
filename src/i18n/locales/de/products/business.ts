@@ -10,7 +10,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
     cardTitle: 'Anti-Diebstahl-Business-Laptop-Rucksack 15 Zoll — Wasserabweisendes Polyester',
     metaTitle: 'ATSB26001 Anti-Diebstahl-Business-Laptop-Rucksack 15 Zoll | Royalbudd',
     metaDescription:
-      'ATSB26001 Anti-Diebstahl-Business-Laptop-Rucksack: gepolstertes 15-Zoll-Laptopfach, wasserabweisendes Polyester, USB-Anschluss und Reflektorstreifen. OEM-Muster in 7 Tagen; FOB 7,80–11,50 USD.',
+      'ATSB26001 Anti-Diebstahl-Business-Laptop-Rucksack: gepolstertes 15-Zoll-Laptopfach, wasserabweisendes Polyester, USB-Anschluss und Reflektorstreifen. OEM-Muster in 7–15 Werktagen; FOB 7,80–11,50 USD.',
     metaKeywords:
       'Anti-Diebstahl-Business-Rucksack OEM, 15-Zoll-Laptop-Rucksack Hersteller, individueller Business-Rucksack, USB-Lade-Rucksack Fabrik, Laptop-Rucksack mit Reflektorstreifen',
     b2bDescription:
@@ -25,33 +25,34 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       currency: 'USD',
       unit: 'Stk.',
       basis: 'FOB Shenzhen / Jiangmen',
-      note: 'Referenzspanne für die Standardausführung bei 300–1.000 Stk. Das finale Angebot richtet sich nach der freigegebenen BOM, dem Logo-Verfahren, der Verpackung und der Bestellmenge.',
+      note: 'Referenzspanne für die Standardausführung bei 200–1.000 Stk. Das finale Angebot richtet sich nach der freigegebenen BOM, dem Logo-Verfahren, der Verpackung und der Bestellmenge.',
     },
-    samplingLeadTime: '7 Tage',
-    moqChina: '300–500 Stk.',
-    moqIdBd: '3.000+ Stk.',
+    samplingLeadTime: '7–15 Werktage',
+    moqChina: '200 Stk.',
+    moqId: '500 Stk.',
+    moqBd: '3.000+ Stk.',
     originOptions: [
       {
         code: 'CN',
-        label: 'China · F&E-Zentrum Jiangmen',
-        badge: 'Schnelle Musterfertigung',
+        label: 'China · Jiangmen – eigene Entwicklung & schnelle Musterfertigung',
+        badge: 'Eigene Entwicklung & schnelle Musterfertigung',
         bestFor:
-          'Pilotchargen, Mehrfarben-Launches und schnelle Musteriterationen bei Änderungen an Logo oder Beschlägen. Geeignet, wenn Sie 300–500 Stk. kurzfristig benötigen, bevor Sie sich auf ein Volumenprogramm festlegen.',
-        moq: '300–500 Stk.',
-        sampling: '7 Tage (F&E Jiangmen)',
-        production: '25–30 Tage',
+          'Pilotchargen, Mehrfarben-Launches und schnelle Musteriterationen bei Änderungen an Logo oder Beschlägen. Geeignet, wenn Sie 200 Stk. kurzfristig benötigen, bevor Sie sich auf ein Volumenprogramm festlegen.',
+        moq: '200 Stk.',
+        sampling: '7–15 Werktage (F&E Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Ursprungsgüter aus China unterliegen in den USA und der EU den regulären MFN-Zollsätzen. Jiangmen eignet sich, wenn Geschwindigkeit, Kleinserienflexibilität und technische Iterationen wichtiger sind als Zolloptimierung.',
       },
       {
         code: 'ID',
-        label: 'Indonesien · Standort Zentraljava',
-        badge: 'US Section 301-Strategie',
+        label: 'Indonesien · Zentraljava – skalierbare OEM/ODM-Serienfertigung',
+        badge: 'Skalierbare OEM/ODM-Serienfertigung',
         bestFor:
           'Volumenprogramme für den US-Markt. Die Fertigung dieses Modells in Indonesien vermeidet den zusätzlichen 25 %-Zuschlag nach US Section 301 und sichert die Marge bei großen Handels- und Firmenaufträgen.',
-        moq: '3.000+ Stk.',
-        sampling: '7 Tage (Muster aus Jiangmen)',
-        production: '25–30 Tage',
+        moq: '500 Stk.',
+        sampling: '7–15 Werktage (Muster aus Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301; HS-Code und Zollbehandlung bitte mit Ihrem Zollbroker bestätigen.',
       },
@@ -62,8 +63,8 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
         bestFor:
           'Volumenprogramme für die EU und das Vereinigte Königreich. Die Fertigung in Bangladesch ist im Rahmen von EU EBA zollfrei in die EU und das Vereinigte Königreich und nimmt rund 9 % Regelzoll aus den Einstandskosten großer Business-Linien.',
         moq: '3.000+ Stk.',
-        sampling: '7 Tage (Muster aus Jiangmen)',
-        production: '25–30 Tage',
+        sampling: '7–15 Werktage (Muster aus Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Die zollfreie Behandlung nach EU EBA gilt für Waren mit Ursprung in Bangladesch nach den anwendbaren Ursprungsregeln; Versanddokumente werden pro Lieferung erstellt.',
       },
@@ -96,7 +97,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       {
         title: 'Bestätigung im virtuellen Sampling',
         description:
-          'Prüfung des Tech Packs für ATSB26001, 3D-Mock-up und Freigabe der Artwork-Platzierung am Anti-Diebstahl-Rucksack; anschließend physisches Muster in 7 Tagen aus Jiangmen vor dem Zuschnitt der Serie.',
+          'Prüfung des Tech Packs für ATSB26001, 3D-Mock-up und Freigabe der Artwork-Platzierung am Anti-Diebstahl-Rucksack; anschließend physisches Muster in 7–15 Werktagen aus Jiangmen vor dem Zuschnitt der Serie.',
         options: ['3D-Mock-up', 'Artwork-Proof', 'PPS-Freigabe'],
       },
     ],
@@ -134,7 +135,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       {
         label: 'MOQ & Lieferzeit',
         value:
-          'China: 300–500 Stk., Muster in 7 Tagen; Indonesien / Bangladesch: 3.000+ Stk., 25–30 Tage nach PPS',
+          'China: 200 Stk., Muster in 7–15 Werktagen; Indonesien: 500 Stk., Serienfertigung in 30–55 Werktagen nach Musterfreigabe & Anzahlung; Bangladesch: 3.000+ Stk., Serienfertigung in 30–55 Werktagen nach Musterfreigabe & Anzahlung',
       },
     ],
     cartonInfo: {
@@ -155,12 +156,12 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       {
         question: 'Können Sie unser Logo auf diesem Anti-Diebstahl-Business-Rucksack anbringen?',
         answer:
-          'Ja. Wir bieten Metallplakette, Siebdruck, Stickerei und Gummipatch an. Die Artwork-Platzierung wird auf einem virtuellen Mock-up bestätigt, bevor ein physisches Muster in 7 Tagen in Jiangmen entsteht.',
+          'Ja. Wir bieten Metallplakette, Siebdruck, Stickerei und Gummipatch an. Die Artwork-Platzierung wird auf einem virtuellen Mock-up bestätigt, bevor ein physisches Muster in 7–15 Werktagen in Jiangmen entsteht.',
       },
       {
         question: 'Wie funktioniert die MOQ im Zwei-Standorte-Modell für dieses Modell?',
         answer:
-          'Die Kleinserienfertigung in China beginnt bei 300–500 Stk. für Pilot- oder Mehrfarbenaufträge. Für US-Volumen fertigen wir 3.000+ Stk. in Indonesien, um den zusätzlichen 25 %-Zuschlag nach US Section 301 zu vermeiden; für EU/UK-Volumen fertigen wir 3.000+ Stk. in Bangladesch mit 0 % Zoll im Rahmen von EU EBA.',
+          'Die Kleinserienfertigung in China beginnt bei 200 Stk. pro Modell für Pilot- oder Mehrfarbenaufträge. Für US-Volumen fertigen wir ab 500 Stk. pro Modell in Indonesien, um den zusätzlichen 25 %-Zuschlag nach US Section 301 zu vermeiden; für EU/UK-Volumen fertigen wir ab 3.000 Stk. pro Modell in Bangladesch mit 0 % Zoll im Rahmen von EU EBA.',
       },
       {
         question: 'Was ist in der FOB-Referenz für ATSB26001 enthalten?',
@@ -174,14 +175,14 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       },
     ],
     quickSpecs: {
-      moq: '300–500 Stk. (China)',
+      moq: '200 Stk.',
       fabric: '600D wasserabweisendes Polyester',
       lining: '210D Polyester',
       capacity: '22 L',
       size: '30 × 13 × 45 cm',
       weight: '0,88 kg',
-      sampleTime: '7 Tage',
-      leadTime: '25–30 Tage',
+      sampleTime: '7–15 Werktage',
+      leadTime: '30–55 Werktage',
     },
   },
 
@@ -192,7 +193,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
     cardTitle: 'Modischer Anti-Diebstahl-Klappenrucksack für Damen — Polyester mit PU-Besatz',
     metaTitle: 'ATSB26002 Anti-Diebstahl-Klappenrucksack für Damen | Royalbudd',
     metaDescription:
-      'ATSB26002 Damen-Anti-Diebstahl-Rucksack aus Polyester mit PU-Besatz, Magnetklappe, goldfarbenen Beschlägen und abnehmbarem Umhängegurt. Muster in 7–10 Tagen; FOB 9,80–14,20 USD.',
+      'ATSB26002 Damen-Anti-Diebstahl-Rucksack aus Polyester mit PU-Besatz, Magnetklappe, goldfarbenen Beschlägen und abnehmbarem Umhängegurt. Muster in 7–15 Werktagen; FOB 9,80–14,20 USD.',
     metaKeywords:
       'Anti-Diebstahl-Rucksack Damen OEM, Polyester-Rucksack mit PU-Besatz, Klappenrucksack mit Magnetverschluss Private Label, Umhängetasche mit abnehmbarem Gurt, Rucksack mit Goldbeschlägen Lieferant',
     b2bDescription:
@@ -207,33 +208,34 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       currency: 'USD',
       unit: 'Stk.',
       basis: 'FOB Shenzhen / Jiangmen',
-      note: 'Referenzspanne für die Standardausführung bei 300–1.000 Stk.; das finale Angebot hängt vom PU-Anteil, dem Anhänger-Detail, dem Beschläge-Finish und der Verpackung ab.',
+      note: 'Referenzspanne für die Standardausführung bei 200–1.000 Stk.; das finale Angebot hängt vom PU-Anteil, dem Anhänger-Detail, dem Beschläge-Finish und der Verpackung ab.',
     },
-    samplingLeadTime: '7–10 Tage',
-    moqChina: '300–500 Stk.',
-    moqIdBd: '3.000+ Stk.',
+    samplingLeadTime: '7–15 Werktage',
+    moqChina: '200 Stk.',
+    moqId: '500 Stk.',
+    moqBd: '3.000+ Stk.',
     originOptions: [
       {
         code: 'CN',
-        label: 'China · F&E-Zentrum Jiangmen',
-        badge: 'Schnelle Musterfertigung',
+        label: 'China · Jiangmen – eigene Entwicklung & schnelle Musterfertigung',
+        badge: 'Eigene Entwicklung & schnelle Musterfertigung',
         bestFor:
-          'Saisonale Mode-Launches, bei denen Pompon-Anhänger, goldfarbene Beschläge und Klappenausrichtung in Kleinserien von 300–500 Stk. schnell iteriert werden müssen.',
-        moq: '300–500 Stk.',
-        sampling: '7–10 Tage (F&E Jiangmen)',
-        production: '25–30 Tage',
+          'Saisonale Mode-Launches, bei denen Pompon-Anhänger, goldfarbene Beschläge und Klappenausrichtung in Kleinserien von 200 Stk. schnell iteriert werden müssen.',
+        moq: '200 Stk.',
+        sampling: '7–15 Werktage (F&E Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Ursprungsgüter aus China unterliegen in den USA und der EU den regulären MFN-Zollsätzen; Jiangmen eignet sich für kleinere, schnell getaktete Modeprogramme.',
       },
       {
         code: 'ID',
-        label: 'Indonesien · Standort Zentraljava',
-        badge: 'US Section 301-Strategie',
+        label: 'Indonesien · Zentraljava – skalierbare OEM/ODM-Serienfertigung',
+        badge: 'Skalierbare OEM/ODM-Serienfertigung',
         bestFor:
           'Nachbestellungen für US-Boutiquen und Kaufhäuser in Mengen ab 3.000 Stk., die außerhalb des zusätzlichen 25 %-Zuschlags nach US Section 301 bleiben.',
-        moq: '3.000+ Stk.',
-        sampling: '7–10 Tage (Muster aus Jiangmen)',
-        production: '25–30 Tage',
+        moq: '500 Stk.',
+        sampling: '7–15 Werktage (Muster aus Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Ausfuhren aus Indonesien vermeiden den zusätzlichen 25 %-Zuschlag nach US Section 301, unterliegen jedoch weiterhin dem regulären MFN-Grundzollsatz; HS-Code bitte mit Ihrem Zollbroker bestätigen.',
       },
@@ -244,8 +246,8 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
         bestFor:
           'EU/UK-Modeaccessoire-Einkäufer, die saisonale Programme ab 3.000 Stk. mit zollfreier Einfuhr im Rahmen von EU EBA planen.',
         moq: '3.000+ Stk.',
-        sampling: '7–10 Tage (Muster aus Jiangmen)',
-        production: '25–30 Tage',
+        sampling: '7–15 Werktage (Muster aus Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Die zollfreie Behandlung nach EU EBA gilt für Waren mit Ursprung in Bangladesch nach den anwendbaren Ursprungsregeln; Unterlagen werden pro Lieferung erstellt.',
       },
@@ -319,7 +321,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       },
       {
         label: 'MOQ & Lieferzeit',
-        value: 'MOQ 300–500 Stk.; Muster in 7–10 Tagen (Jiangmen); Serienfertigung 25–30 Tage nach PPS',
+        value: 'MOQ 200 Stk.; Muster in 7–15 Werktagen (Jiangmen); Serienfertigung 30–55 Werktage nach Musterfreigabe & Anzahlung',
       },
     ],
     cartonInfo: {
@@ -355,18 +357,18 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       {
         question: 'Wie bestelle ich den ATSB26002 als Private-Label-Modell?',
         answer:
-          'Die MOQ liegt je nach Individualisierung bei 300–500 Stk. Muster entstehen in 7–10 Tagen in unserem F&E-Zentrum in Jiangmen, die Serienfertigung läuft 25–30 Tage nach PPS, und die FOB-Referenzspanne beträgt 9,80–14,20 USD pro Stück.',
+          'Die MOQ liegt bei 200 Stk. pro Modell. Muster entstehen in 7–15 Werktagen in unserem F&E-Zentrum in Jiangmen, die Serienfertigung läuft 30–55 Werktage nach Musterfreigabe & Anzahlung, und die FOB-Referenzspanne beträgt 9,80–14,20 USD pro Stück.',
       },
     ],
     quickSpecs: {
-      moq: '300 Stk.',
+      moq: '200 Stk.',
       fabric: 'Polyester mit PU-Besatz',
       lining: 'Polyester',
       capacity: '–',
       size: '–',
       weight: '–',
-      sampleTime: '7–10 Tage',
-      leadTime: '25–30 Tage',
+      sampleTime: '7–15 Werktage',
+      leadTime: '30–55 Werktage',
     },
   },
 
@@ -377,7 +379,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
     cardTitle: 'Casual Unisex-Laptop-Rucksack 16 Zoll — Wasserabweisendes Polyester',
     metaTitle: 'ATSB26003 16-Zoll-Laptop-Rucksack OEM-Hersteller | Royalbudd',
     metaDescription:
-      'ATSB26003 16-Zoll-Laptop-Rucksack: hochdichtes wasserabweisendes Polyester, Reflektorstreifen, seitliche Mesh-Taschen. Muster in 7–10 Tagen; FOB 6,90–9,80 USD.',
+      'ATSB26003 16-Zoll-Laptop-Rucksack: hochdichtes wasserabweisendes Polyester, Reflektorstreifen, seitliche Mesh-Taschen. Muster in 7–15 Werktagen; FOB 6,90–9,80 USD.',
     metaKeywords:
       '16-Zoll-Laptop-Rucksack OEM, Casual Unisex-Rucksack Hersteller, Rucksack mit Reflektorstreifen Lieferant, hochdichtes Polyester-Rucksack mit individuellem Logo, wasserabweisender Laptop-Rucksack China',
     b2bDescription:
@@ -392,33 +394,34 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       currency: 'USD',
       unit: 'Stk.',
       basis: 'FOB Shenzhen / Jiangmen',
-      note: 'Referenzspanne für die Standardausführung bei 300–1.000 Stk.; das finale Angebot richtet sich nach dem bestätigten Polyester-Denier, dem Futter, dem Reflektorbesatz und dem Logo-Verfahren.',
+      note: 'Referenzspanne für die Standardausführung bei 200–1.000 Stk.; das finale Angebot richtet sich nach dem bestätigten Polyester-Denier, dem Futter, dem Reflektorbesatz und dem Logo-Verfahren.',
     },
-    samplingLeadTime: '7–10 Tage',
-    moqChina: '300–500 Stk.',
-    moqIdBd: '3.000+ Stk.',
+    samplingLeadTime: '7–15 Werktage',
+    moqChina: '200 Stk.',
+    moqId: '500 Stk.',
+    moqBd: '3.000+ Stk.',
     originOptions: [
       {
         code: 'CN',
-        label: 'China · F&E-Zentrum Jiangmen',
-        badge: 'Schnelle Musterfertigung',
+        label: 'China · Jiangmen – eigene Entwicklung & schnelle Musterfertigung',
+        badge: 'Eigene Entwicklung & schnelle Musterfertigung',
         bestFor:
-          'Markteinführung eines 16-Zoll-Laptop-Rucksacks mit individuellem Futter oder geändertem Reflektorbesatz; die Pilotfertigung von 300–500 Stk. hält Muster und Überarbeitungen schnell.',
-        moq: '300–500 Stk.',
-        sampling: '7–10 Tage (F&E Jiangmen)',
-        production: '25–30 Tage',
+          'Markteinführung eines 16-Zoll-Laptop-Rucksacks mit individuellem Futter oder geändertem Reflektorbesatz; die Pilotfertigung von 200 Stk. hält Muster und Überarbeitungen schnell.',
+        moq: '200 Stk.',
+        sampling: '7–15 Werktage (F&E Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Ursprungsgüter aus China unterliegen in den USA und der EU den regulären MFN-Zollsätzen; geeignet, wenn schnelle Iterationen wichtiger sind als Zolloptimierung.',
       },
       {
         code: 'ID',
-        label: 'Indonesien · Standort Zentraljava',
-        badge: 'US Section 301-Strategie',
+        label: 'Indonesien · Zentraljava – skalierbare OEM/ODM-Serienfertigung',
+        badge: 'Skalierbare OEM/ODM-Serienfertigung',
         bestFor:
           'US-Campus- und Elektronikhandelsprogramme, die Mengen ab 3.000 Stk. dieses 16-Zoll-Laptop-Rucksacks ohne den zusätzlichen 25 %-Zuschlag nach US Section 301 benötigen.',
-        moq: '3.000+ Stk.',
-        sampling: '7–10 Tage (Muster aus Jiangmen)',
-        production: '25–30 Tage',
+        moq: '500 Stk.',
+        sampling: '7–15 Werktage (Muster aus Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301; HS-Code bitte mit Ihrem Zollbroker bestätigen.',
       },
@@ -429,8 +432,8 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
         bestFor:
           'Handels- und Firmenprogramme in der EU/UK, die Chargen ab 3.000 Stk. dieses Laptop-Rucksacks mit zollfreiem Zugang im Rahmen von EU EBA planen.',
         moq: '3.000+ Stk.',
-        sampling: '7–10 Tage (Muster aus Jiangmen)',
-        production: '25–30 Tage',
+        sampling: '7–15 Werktage (Muster aus Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Die zollfreie Behandlung nach EU EBA gilt für Waren mit Ursprung in Bangladesch nach den anwendbaren Ursprungsregeln; Versanddokumente werden pro Auftrag erstellt.',
       },
@@ -463,7 +466,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       {
         title: 'Bestätigung im virtuellen Sampling',
         description:
-          'Fachaufteilung, Passform des 16-Zoll-Laptopfachs und Logoposition werden auf einem 3D-Mock-up freigegeben, bevor das physische Muster in 7–10 Tagen in Jiangmen entsteht.',
+          'Fachaufteilung, Passform des 16-Zoll-Laptopfachs und Logoposition werden auf einem 3D-Mock-up freigegeben, bevor das physische Muster in 7–15 Werktagen in Jiangmen entsteht.',
         options: ['3D-Mock-up', 'Artwork-Proof', 'PPS-Freigabe'],
       },
     ],
@@ -504,7 +507,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       },
       {
         label: 'MOQ & Lieferzeit',
-        value: 'MOQ 300–500 Stk.; Muster in 7–10 Tagen (Jiangmen); Serienfertigung 25–30 Tage nach PPS',
+        value: 'MOQ 200 Stk.; Muster in 7–15 Werktagen (Jiangmen); Serienfertigung 30–55 Werktage nach Musterfreigabe & Anzahlung',
       },
     ],
     cartonInfo: {
@@ -540,18 +543,18 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       {
         question: 'Welche Farb- und MOQ-Optionen gibt es für den ATSB26003?',
         answer:
-          'Aktuelle Musterfarben sind Schwarz, Grün, Grau und Blau; Ihre Farbvariante bestätigen wir anhand physischer Muster. Die MOQ liegt bei 300 Stk., die Musterzeit bei 7–10 Tagen, die Serienfertigung bei 25–30 Tagen nach PPS; die FOB-Referenz beträgt 6,90–9,80 USD pro Stück.',
+          'Aktuelle Musterfarben sind Schwarz, Grün, Grau und Blau; Ihre Farbvariante bestätigen wir anhand physischer Muster. Die MOQ liegt bei 200 Stk., die Musterzeit bei 7–15 Werktagen, die Serienfertigung bei 30–55 Werktagen nach Musterfreigabe & Anzahlung; die FOB-Referenz beträgt 6,90–9,80 USD pro Stück.',
       },
     ],
     quickSpecs: {
-      moq: '300 Stk.',
+      moq: '200 Stk.',
       fabric: 'Hochdichtes wasserabweisendes Polyester',
       lining: '–',
       capacity: '–',
       size: 'Für 16-Zoll-Laptop',
       weight: '–',
-      sampleTime: '7–10 Tage',
-      leadTime: '25–30 Tage',
+      sampleTime: '7–15 Werktage',
+      leadTime: '30–55 Werktage',
     },
   },
 
@@ -562,7 +565,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
     cardTitle: 'Gesteppter Anti-Diebstahl-Rucksack mit mehreren Fächern, mittelgroß — PU-Leder',
     metaTitle: 'ATSB26004 Gesteppter Anti-Diebstahl-Rucksack aus PU-Leder | Royalbudd',
     metaDescription:
-      'ATSB26004 gesteppter Anti-Diebstahl-Rucksack aus PU-Leder mit Frontklappe, Seitentaschen und abnehmbarem Umhängegurt. Muster in 7–10 Tagen; FOB 10,20–14,80 USD.',
+      'ATSB26004 gesteppter Anti-Diebstahl-Rucksack aus PU-Leder mit Frontklappe, Seitentaschen und abnehmbarem Umhängegurt. Muster in 7–15 Werktagen; FOB 10,20–14,80 USD.',
     metaKeywords:
       'Gesteppter PU-Leder-Rucksack OEM, Anti-Diebstahl-Rucksack mit mehreren Fächern Hersteller, gesteppter Rucksack Private Label, Rucksack mit Silberbeschlägen Lieferant, PU-Leder-Umhängetaschen-Rucksack OEM',
     b2bDescription:
@@ -577,33 +580,34 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       currency: 'USD',
       unit: 'Stk.',
       basis: 'FOB Shenzhen / Jiangmen',
-      note: 'Referenzspanne für die Standardausführung aus gestepptem PU bei 300–1.000 Stk.; das finale Angebot richtet sich nach der Steppdichte, dem Beschläge-Finish, dem Futter und der Verpackung.',
+      note: 'Referenzspanne für die Standardausführung aus gestepptem PU bei 200–1.000 Stk.; das finale Angebot richtet sich nach der Steppdichte, dem Beschläge-Finish, dem Futter und der Verpackung.',
     },
-    samplingLeadTime: '7–10 Tage',
-    moqChina: '300–500 Stk.',
-    moqIdBd: '3.000+ Stk.',
+    samplingLeadTime: '7–15 Werktage',
+    moqChina: '200 Stk.',
+    moqId: '500 Stk.',
+    moqBd: '3.000+ Stk.',
     originOptions: [
       {
         code: 'CN',
-        label: 'China · F&E-Zentrum Jiangmen',
-        badge: 'Schnelle Musterfertigung',
+        label: 'China · Jiangmen – eigene Entwicklung & schnelle Musterfertigung',
+        badge: 'Eigene Entwicklung & schnelle Musterfertigung',
         bestFor:
-          'Gesteppte PU-Modelle, bei denen Steppdichte, Klappensymmetrie und silberfarbene Beschläge in Startmengen von 300–500 Stk. einer genauen Prüfung bedürfen.',
-        moq: '300–500 Stk.',
-        sampling: '7–10 Tage (F&E Jiangmen)',
-        production: '25–30 Tage',
+          'Gesteppte PU-Modelle, bei denen Steppdichte, Klappensymmetrie und silberfarbene Beschläge in Startmengen von 200 Stk. einer genauen Prüfung bedürfen.',
+        moq: '200 Stk.',
+        sampling: '7–15 Werktage (F&E Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Ursprungsgüter aus China unterliegen in den USA und der EU den regulären MFN-Zollsätzen. Jiangmen eignet sich für kleinere Chargen gesteppter PU-Modelle mit enger Qualitätskontrolle.',
       },
       {
         code: 'ID',
-        label: 'Indonesien · Standort Zentraljava',
-        badge: 'US Section 301-Strategie',
+        label: 'Indonesien · Zentraljava – skalierbare OEM/ODM-Serienfertigung',
+        badge: 'Skalierbare OEM/ODM-Serienfertigung',
         bestFor:
-          'US-Travel-Retail- und Unisex-Accessoireprogramme, die diesen gesteppten Rucksack auf 3.000+ Stk. skalieren und dabei den zusätzlichen 25 %-Zuschlag nach US Section 301 vermeiden.',
-        moq: '3.000+ Stk.',
-        sampling: '7–10 Tage (Muster aus Jiangmen)',
-        production: '25–30 Tage',
+          'US-Travel-Retail- und Unisex-Accessoireprogramme, die diesen gesteppten Rucksack auf 500 Stk. skalieren und dabei den zusätzlichen 25 %-Zuschlag nach US Section 301 vermeiden.',
+        moq: '500 Stk.',
+        sampling: '7–15 Werktage (Muster aus Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301; HS-Code und Zollbehandlung bitte mit Ihrem Zollbroker bestätigen.',
       },
@@ -614,8 +618,8 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
         bestFor:
           'Reise- und Lifestyle-Händler in der EU/UK, die Programme ab 3.000 Stk. dieses gesteppten Rucksacks mit 0 % Zoll im Rahmen von EU EBA planen.',
         moq: '3.000+ Stk.',
-        sampling: '7–10 Tage (Muster aus Jiangmen)',
-        production: '25–30 Tage',
+        sampling: '7–15 Werktage (Muster aus Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Die zollfreie Behandlung nach EU EBA gilt für Waren mit Ursprung in Bangladesch nach den anwendbaren Ursprungsregeln; Versanddokumente werden pro Lieferung erstellt.',
       },
@@ -685,7 +689,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       },
       {
         label: 'MOQ & Lieferzeit',
-        value: 'MOQ 300–500 Stk.; Muster in 7–10 Tagen (Jiangmen); Serienfertigung 25–30 Tage nach PPS',
+        value: 'MOQ 200 Stk.; Muster in 7–15 Werktagen (Jiangmen); Serienfertigung 30–55 Werktage nach Musterfreigabe & Anzahlung',
       },
     ],
     cartonInfo: {
@@ -721,18 +725,18 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       {
         question: 'Wie sind Musterzeit und MOQ beim ATSB26004?',
         answer:
-          'Die MOQ liegt bei 300 Stk. pro Modell/Farbe, die Musterfertigung in unserem F&E-Zentrum in Jiangmen dauert 7–10 Tage, die Serienfertigung 25–30 Tage nach PPS. Die FOB-Referenz beträgt 10,20–14,80 USD pro Stück für die Ausführung aus gestepptem PU.',
+          'Die MOQ liegt bei 200 Stk. pro Modell/Farbe, die Musterfertigung in unserem F&E-Zentrum in Jiangmen dauert 7–15 Werktage, die Serienfertigung 30–55 Werktage nach Musterfreigabe & Anzahlung. Die FOB-Referenz beträgt 10,20–14,80 USD pro Stück für die Ausführung aus gestepptem PU.',
       },
     ],
     quickSpecs: {
-      moq: '300 Stk.',
+      moq: '200 Stk.',
       fabric: 'Gestepptes PU-Leder',
       lining: 'Polyester',
       capacity: 'Mittel für den täglichen Bedarf',
       size: '–',
       weight: '–',
-      sampleTime: '7–10 Tage',
-      leadTime: '25–30 Tage',
+      sampleTime: '7–15 Werktage',
+      leadTime: '30–55 Werktage',
     },
   },
 
@@ -743,7 +747,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
     cardTitle: 'Minimalistischer Anti-Diebstahl-Rucksack für Damen 28 × 16 × 10 cm — PU-Leder',
     metaTitle: 'ATSB26005 Minimalistischer Anti-Diebstahl-Rucksack aus PU-Leder | Royalbudd',
     metaDescription:
-      'ATSB26005 Damen-Anti-Diebstahl-Rucksack aus PU-Leder, ca. 28 × 16 × 10 cm, mattschwarze Beschläge, abnehmbarer Pompon-Anhänger. Muster in 7–10 Tagen; FOB 9,50–13,80 USD.',
+      'ATSB26005 Damen-Anti-Diebstahl-Rucksack aus PU-Leder, ca. 28 × 16 × 10 cm, mattschwarze Beschläge, abnehmbarer Pompon-Anhänger. Muster in 7–15 Werktagen; FOB 9,50–13,80 USD.',
     metaKeywords:
       'Minimalistischer PU-Leder-Rucksack OEM, Damen-Anti-Diebstahl-Rucksack Hersteller, Rucksack mit Pompon-Anhänger Private Label, Rucksack mit mattschwarzen Beschlägen Lieferant, kleiner PU-Rucksack mit Logo',
     b2bDescription:
@@ -758,33 +762,34 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       currency: 'USD',
       unit: 'Stk.',
       basis: 'FOB Shenzhen / Jiangmen',
-      note: 'Referenzspanne für die Standardausführung aus glattem PU bei 300–1.000 Stk.; das finale Angebot richtet sich nach dem Beschläge-Finish, dem Anhänger-Detail, dem Futter und der Verpackung.',
+      note: 'Referenzspanne für die Standardausführung aus glattem PU bei 200–1.000 Stk.; das finale Angebot richtet sich nach dem Beschläge-Finish, dem Anhänger-Detail, dem Futter und der Verpackung.',
     },
-    samplingLeadTime: '7–10 Tage',
-    moqChina: '300–500 Stk.',
-    moqIdBd: '3.000+ Stk.',
+    samplingLeadTime: '7–15 Werktage',
+    moqChina: '200 Stk.',
+    moqId: '500 Stk.',
+    moqBd: '3.000+ Stk.',
     originOptions: [
       {
         code: 'CN',
-        label: 'China · F&E-Zentrum Jiangmen',
-        badge: 'Schnelle Musterfertigung',
+        label: 'China · Jiangmen – eigene Entwicklung & schnelle Musterfertigung',
+        badge: 'Eigene Entwicklung & schnelle Musterfertigung',
         bestFor:
-          'Kompakte PU-Rucksäcke mit bestimmtem Anhänger oder mattschwarzem Beschläge-Finish; Jiangmen fertigt Kleinserien von 300–500 Stk. und Detailüberarbeitungen zügig.',
-        moq: '300–500 Stk.',
-        sampling: '7–10 Tage (F&E Jiangmen)',
-        production: '25–30 Tage',
+          'Kompakte PU-Rucksäcke mit bestimmtem Anhänger oder mattschwarzem Beschläge-Finish; Jiangmen fertigt Kleinserien von 200 Stk. und Detailüberarbeitungen zügig.',
+        moq: '200 Stk.',
+        sampling: '7–15 Werktage (F&E Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Ursprungsgüter aus China unterliegen in den USA und der EU den regulären MFN-Zollsätzen; Jiangmen eignet sich für kleinere, detailgetriebene Accessoire-Chargen.',
       },
       {
         code: 'ID',
-        label: 'Indonesien · Standort Zentraljava',
-        badge: 'US Section 301-Strategie',
+        label: 'Indonesien · Zentraljava – skalierbare OEM/ODM-Serienfertigung',
+        badge: 'Skalierbare OEM/ODM-Serienfertigung',
         bestFor:
-          'US-Boutiqueketten, die diesen minimalistischen Damen-Rucksack auf 3.000+ Stk. für saisonale Nachbestellungen skalieren, ohne den zusätzlichen 25 %-Zuschlag nach US Section 301.',
-        moq: '3.000+ Stk.',
-        sampling: '7–10 Tage (Muster aus Jiangmen)',
-        production: '25–30 Tage',
+          'US-Boutiqueketten, die diesen minimalistischen Damen-Rucksack auf 500 Stk. für saisonale Nachbestellungen skalieren, ohne den zusätzlichen 25 %-Zuschlag nach US Section 301.',
+        moq: '500 Stk.',
+        sampling: '7–15 Werktage (Muster aus Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301; HS-Code bitte mit Ihrem Zollbroker bestätigen.',
       },
@@ -795,8 +800,8 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
         bestFor:
           'Accessoire-Kollektionen in der EU/UK, die Bestellungen ab 3.000 Stk. dieses kleinen PU-Rucksacks mit zollfreier Einfuhr im Rahmen von EU EBA planen.',
         moq: '3.000+ Stk.',
-        sampling: '7–10 Tage (Muster aus Jiangmen)',
-        production: '25–30 Tage',
+        sampling: '7–15 Werktage (Muster aus Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Die zollfreie Behandlung nach EU EBA gilt für Waren mit Ursprung in Bangladesch nach den anwendbaren Ursprungsregeln; Versanddokumente werden pro Auftrag erstellt.',
       },
@@ -829,7 +834,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       {
         title: 'Bestätigung im virtuellen Sampling',
         description:
-          'Glattes PU-Finish, Anhänger-Befestigung und Beschläge-Farbe werden auf einem virtuellen Mock-up freigegeben, bevor das Muster in 7–10 Tagen in Jiangmen entsteht.',
+          'Glattes PU-Finish, Anhänger-Befestigung und Beschläge-Farbe werden auf einem virtuellen Mock-up freigegeben, bevor das Muster in 7–15 Werktagen in Jiangmen entsteht.',
         options: ['3D-Mock-up', 'Artwork-Proof', 'PPS-Freigabe'],
       },
     ],
@@ -864,7 +869,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       },
       {
         label: 'MOQ & Lieferzeit',
-        value: 'MOQ 300 Stk.; Muster in 7–10 Tagen (Jiangmen); Serienfertigung 25–30 Tage nach PPS',
+        value: 'MOQ 200 Stk.; Muster in 7–15 Werktagen (Jiangmen); Serienfertigung 30–55 Werktage nach Musterfreigabe & Anzahlung',
       },
     ],
     cartonInfo: {
@@ -900,18 +905,18 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       {
         question: 'Welche MOQ, Musterzeit und FOB-Referenz gelten für den ATSB26005?',
         answer:
-          'Die MOQ beträgt 300 Stk. pro Modell/Farbe. Muster entstehen in 7–10 Tagen in Jiangmen, die Serienfertigung dauert 25–30 Tage nach PPS, und die FOB-Referenzspanne für diese Ausführung aus glattem PU beträgt 9,50–13,80 USD pro Stück.',
+          'Die MOQ beträgt 200 Stk. pro Modell/Farbe. Muster entstehen in 7–15 Werktagen in Jiangmen, die Serienfertigung dauert 30–55 Werktage nach Musterfreigabe & Anzahlung, und die FOB-Referenzspanne für diese Ausführung aus glattem PU beträgt 9,50–13,80 USD pro Stück.',
       },
     ],
     quickSpecs: {
-      moq: '300 Stk.',
+      moq: '200 Stk.',
       fabric: 'Glattes PU-Leder',
       lining: 'Polyester',
       capacity: '–',
       size: '28 × 16 × 10 cm (ca.)',
       weight: '–',
-      sampleTime: '7–10 Tage',
-      leadTime: '25–30 Tage',
+      sampleTime: '7–15 Werktage',
+      leadTime: '30–55 Werktage',
     },
   },
 
@@ -922,7 +927,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
     cardTitle: 'Color-Block-Anti-Diebstahl-Tote-Bag 30 × 25 × 12 cm — PU-Leder',
     metaTitle: 'ATSB26006 Color-Block-Anti-Diebstahl-Tote-Bag aus PU-Leder | Royalbudd',
     metaDescription:
-      'ATSB26006 Color-Block-Tote-Bag aus PU-Leder mit Diebstahlschutz, ca. 30 × 25 × 12 cm, oberem Tragegriff und abnehmbarem Schultergurt. Muster in 7–10 Tagen; FOB 10,80–15,50 USD.',
+      'ATSB26006 Color-Block-Tote-Bag aus PU-Leder mit Diebstahlschutz, ca. 30 × 25 × 12 cm, oberem Tragegriff und abnehmbarem Schultergurt. Muster in 7–15 Werktagen; FOB 10,80–15,50 USD.',
     metaKeywords:
       'Color-Block-Tote-Bag OEM, Anti-Diebstahl-Tote-Bag aus PU-Leder Hersteller, Damen-Tote-Bag Private Label, Patchwork-PU-Tote-Bag Lieferant, Tote-Bag mit abnehmbarem Schultergurt individuell',
     b2bDescription:
@@ -937,33 +942,34 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       currency: 'USD',
       unit: 'Stk.',
       basis: 'FOB Shenzhen / Jiangmen',
-      note: 'Referenzspanne für die Standard-Tote-Bag aus PU-Patchwork bei 300–1.000 Stk.; das finale Angebot hängt von der Anzahl der Panels, der PU-Qualität, den Gurtbeschlägen und der Verpackung ab.',
+      note: 'Referenzspanne für die Standard-Tote-Bag aus PU-Patchwork bei 200–1.000 Stk.; das finale Angebot hängt von der Anzahl der Panels, der PU-Qualität, den Gurtbeschlägen und der Verpackung ab.',
     },
-    samplingLeadTime: '7–10 Tage',
-    moqChina: '300–500 Stk.',
-    moqIdBd: '3.000+ Stk.',
+    samplingLeadTime: '7–15 Werktage',
+    moqChina: '200 Stk.',
+    moqId: '500 Stk.',
+    moqBd: '3.000+ Stk.',
     originOptions: [
       {
         code: 'CN',
-        label: 'China · F&E-Zentrum Jiangmen',
-        badge: 'Schnelle Musterfertigung',
+        label: 'China · Jiangmen – eigene Entwicklung & schnelle Musterfertigung',
+        badge: 'Eigene Entwicklung & schnelle Musterfertigung',
         bestFor:
-          'Entwicklung von Color-Block-Tote-Bags, bei denen Farbteilung der Panels und Nahtführung am Tragegriff schnell gemustert werden müssen, beginnend bei 300–500 Stk.',
-        moq: '300–500 Stk.',
-        sampling: '7–10 Tage (F&E Jiangmen)',
-        production: '25–30 Tage',
+          'Entwicklung von Color-Block-Tote-Bags, bei denen Farbteilung der Panels und Nahtführung am Tragegriff schnell gemustert werden müssen, beginnend bei 200 Stk.',
+        moq: '200 Stk.',
+        sampling: '7–15 Werktage (F&E Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Ursprungsgüter aus China unterliegen in den USA und der EU den regulären MFN-Zollsätzen; Jiangmen eignet sich für Kleinserien-Tests mit Color-Block-Tote-Bags.',
       },
       {
         code: 'ID',
-        label: 'Indonesien · Standort Zentraljava',
-        badge: 'US Section 301-Strategie',
+        label: 'Indonesien · Zentraljava – skalierbare OEM/ODM-Serienfertigung',
+        badge: 'Skalierbare OEM/ODM-Serienfertigung',
         bestFor:
           'Tote-Bag-Programme für US-Kaufhäuser und Boutiquen mit Bestellmengen ab 3.000 Stk., die den zusätzlichen 25 %-Zuschlag nach US Section 301 vermeiden.',
-        moq: '3.000+ Stk.',
-        sampling: '7–10 Tage (Muster aus Jiangmen)',
-        production: '25–30 Tage',
+        moq: '500 Stk.',
+        sampling: '7–15 Werktage (Muster aus Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301; HS-Code bitte mit Ihrem Zollbroker bestätigen.',
       },
@@ -974,8 +980,8 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
         bestFor:
           'Lifestyle-Händler in der EU/UK, die Color-Block-Tote-Bag-Bestellungen ab 3.000 Stk. planen und für zollfreie Einfuhr im Rahmen von EU EBA qualifiziert sind.',
         moq: '3.000+ Stk.',
-        sampling: '7–10 Tage (Muster aus Jiangmen)',
-        production: '25–30 Tage',
+        sampling: '7–15 Werktage (Muster aus Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Die zollfreie Behandlung nach EU EBA gilt für Waren mit Ursprung in Bangladesch nach den anwendbaren Ursprungsregeln; Versanddokumente werden pro Lieferung erstellt.',
       },
@@ -1008,7 +1014,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       {
         title: 'Bestätigung im virtuellen Sampling',
         description:
-          'Lage der Patchwork-Nähte, Farbteilung und Logoposition werden digital freigegeben, bevor das Muster in 7–10 Tagen in Jiangmen genäht wird.',
+          'Lage der Patchwork-Nähte, Farbteilung und Logoposition werden digital freigegeben, bevor das Muster in 7–15 Werktagen in Jiangmen genäht wird.',
         options: ['3D-Mock-up', 'Artwork-Proof', 'PPS-Freigabe'],
       },
     ],
@@ -1047,7 +1053,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       },
       {
         label: 'MOQ & Lieferzeit',
-        value: 'MOQ 300 Stk.; Muster in 7–10 Tagen (Jiangmen); Serienfertigung 25–30 Tage nach PPS',
+        value: 'MOQ 200 Stk.; Muster in 7–15 Werktagen (Jiangmen); Serienfertigung 30–55 Werktage nach Musterfreigabe & Anzahlung',
       },
     ],
     cartonInfo: {
@@ -1083,18 +1089,18 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       {
         question: 'Wie hoch sind MOQ und FOB-Referenz für diese Tote-Bag?',
         answer:
-          'Die MOQ beginnt bei 300 Stk. pro Modell/Farbe, Muster entstehen in 7–10 Tagen in Jiangmen, die Serienfertigung läuft 25–30 Tage nach PPS. Die FOB-Referenz beträgt 10,80–15,50 USD pro Stück für die Standardausführung aus PU-Patchwork.',
+          'Die MOQ beginnt bei 200 Stk. pro Modell/Farbe, Muster entstehen in 7–15 Werktagen in Jiangmen, die Serienfertigung läuft 30–55 Werktage nach Musterfreigabe & Anzahlung. Die FOB-Referenz beträgt 10,80–15,50 USD pro Stück für die Standardausführung aus PU-Patchwork.',
       },
     ],
     quickSpecs: {
-      moq: '300 Stk.',
+      moq: '200 Stk.',
       fabric: 'Color-Block-PU-Leder',
       lining: 'Polyester',
       capacity: '–',
       size: '30 × 25 × 12 cm (ca.)',
       weight: '–',
-      sampleTime: '7–10 Tage',
-      leadTime: '25–30 Tage',
+      sampleTime: '7–15 Werktage',
+      leadTime: '30–55 Werktage',
     },
   },
 
@@ -1105,7 +1111,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
     cardTitle: 'Klassischer Craquelé-PU-Anti-Diebstahl-Klappenrucksack 25 × 30 × 10 cm — PU-Leder',
     metaTitle: 'ATSB26007 Anti-Diebstahl-Klappenrucksack aus PU-Leder | Royalbudd',
     metaDescription:
-      'ATSB26007 Anti-Diebstahl-Klappenrucksack aus Craquelé-PU-Leder, 25 × 30 × 10 cm, Klappe mit Druckknöpfen, abnehmbarer Umhängegurt. Muster in 7–10 Tagen; FOB 11,50–16,80 USD.',
+      'ATSB26007 Anti-Diebstahl-Klappenrucksack aus Craquelé-PU-Leder, 25 × 30 × 10 cm, Klappe mit Druckknöpfen, abnehmbarer Umhängegurt. Muster in 7–15 Werktagen; FOB 11,50–16,80 USD.',
     metaKeywords:
       'Craquelé-PU-Leder Anti-Diebstahl-Rucksack OEM, klassischer Klappenrucksack Hersteller, Umhängetaschen-Rucksack mit abnehmbarem Gurt Private Label, PU-Rucksack mit individuellem Logo, Klappenrucksack mit Diebstahlschutz Lieferant',
     b2bDescription:
@@ -1120,33 +1126,34 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       currency: 'USD',
       unit: 'Stk.',
       basis: 'FOB Shenzhen / Jiangmen',
-      note: 'Referenzspanne für die Standardausführung aus Craquelé-PU bei 300–1.000 Stk.; das finale Angebot richtet sich nach der PU-Qualität, dem Craquelé-Finish, dem Beschläge-Finish und der Verpackung.',
+      note: 'Referenzspanne für die Standardausführung aus Craquelé-PU bei 200–1.000 Stk.; das finale Angebot richtet sich nach der PU-Qualität, dem Craquelé-Finish, dem Beschläge-Finish und der Verpackung.',
     },
-    samplingLeadTime: '7–10 Tage',
-    moqChina: '300–500 Stk.',
-    moqIdBd: '3.000+ Stk.',
+    samplingLeadTime: '7–15 Werktage',
+    moqChina: '200 Stk.',
+    moqId: '500 Stk.',
+    moqBd: '3.000+ Stk.',
     originOptions: [
       {
         code: 'CN',
-        label: 'China · F&E-Zentrum Jiangmen',
-        badge: 'Schnelle Musterfertigung',
+        label: 'China · Jiangmen – eigene Entwicklung & schnelle Musterfertigung',
+        badge: 'Eigene Entwicklung & schnelle Musterfertigung',
         bestFor:
-          'Hochwertige Craquelé-PU-Chargen, bei denen Klappenausrichtung, Prägetiefe und D-Ring-Farbe in Jiangmen genau geprüft werden, bevor von 300–500 Stk. aus skaliert wird.',
-        moq: '300–500 Stk.',
-        sampling: '7–10 Tage (F&E Jiangmen)',
-        production: '25–30 Tage',
+          'Hochwertige Craquelé-PU-Chargen, bei denen Klappenausrichtung, Prägetiefe und D-Ring-Farbe in Jiangmen genau geprüft werden, bevor von 200 Stk. aus skaliert wird.',
+        moq: '200 Stk.',
+        sampling: '7–15 Werktage (F&E Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Ursprungsgüter aus China unterliegen in den USA und der EU den regulären MFN-Zollsätzen; Jiangmen unterstützt kleinere Chargen mit detaillierten Endkontrollen.',
       },
       {
         code: 'ID',
-        label: 'Indonesien · Standort Zentraljava',
-        badge: 'US Section 301-Strategie',
+        label: 'Indonesien · Zentraljava – skalierbare OEM/ODM-Serienfertigung',
+        badge: 'Skalierbare OEM/ODM-Serienfertigung',
         bestFor:
           'Nachbestellungen für den US-Handel mit diesem Unisex-PU-Klappenrucksack ab 3.000 Stk.; die Montage in Indonesien hält den Auftrag außerhalb des zusätzlichen 25 %-Zuschlags nach US Section 301.',
-        moq: '3.000+ Stk.',
-        sampling: '7–10 Tage (Muster aus Jiangmen)',
-        production: '25–30 Tage',
+        moq: '500 Stk.',
+        sampling: '7–15 Werktage (Muster aus Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301; HS-Code und Zollbehandlung bitte mit Ihrem Zollbroker bestätigen.',
       },
@@ -1157,8 +1164,8 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
         bestFor:
           'Modeaccessoire-Programme in der EU/UK, die Chargen ab 3.000 Stk. dieses PU-Klappenrucksacks mit 0 % Zoll im Rahmen von EU EBA benötigen.',
         moq: '3.000+ Stk.',
-        sampling: '7–10 Tage (Muster aus Jiangmen)',
-        production: '25–30 Tage',
+        sampling: '7–15 Werktage (Muster aus Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Die zollfreie Behandlung nach EU EBA gilt für Waren mit Ursprung in Bangladesch nach den anwendbaren Ursprungsregeln; Unterlagen werden pro Lieferung erstellt.',
       },
@@ -1226,7 +1233,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       },
       {
         label: 'MOQ & Lieferzeit',
-        value: 'MOQ 300 Stk.; Muster in 7–10 Tagen (Jiangmen); Serienfertigung 25–30 Tage nach PPS',
+        value: 'MOQ 200 Stk.; Muster in 7–15 Werktagen (Jiangmen); Serienfertigung 30–55 Werktage nach Musterfreigabe & Anzahlung',
       },
     ],
     cartonInfo: {
@@ -1262,18 +1269,18 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       {
         question: 'Wie hoch sind MOQ und Musterzeit beim ATSB26007?',
         answer:
-          'Die MOQ beträgt 300 Stk. pro Modell/Farbe, individuelle Muster entstehen in 7–10 Tagen in Jiangmen, die Serienfertigung läuft 25–30 Tage nach PPS. Die FOB-Referenzspanne beträgt 11,50–16,80 USD pro Stück für die Standardausführung aus Craquelé-PU.',
+          'Die MOQ beträgt 200 Stk. pro Modell/Farbe, individuelle Muster entstehen in 7–15 Werktagen in Jiangmen, die Serienfertigung läuft 30–55 Werktage nach Musterfreigabe & Anzahlung. Die FOB-Referenzspanne beträgt 11,50–16,80 USD pro Stück für die Standardausführung aus Craquelé-PU.',
       },
     ],
     quickSpecs: {
-      moq: '300 Stk.',
+      moq: '200 Stk.',
       fabric: 'Craquelé-PU-Leder',
       lining: 'Polyester',
       capacity: '–',
       size: '25 × 30 × 10 cm (ca.)',
       weight: '–',
-      sampleTime: '7–10 Tage',
-      leadTime: '25–30 Tage',
+      sampleTime: '7–15 Werktage',
+      leadTime: '30–55 Werktage',
     },
   },
 
@@ -1284,7 +1291,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
     cardTitle: '3-teiliges Business-Rucksack-Set (großer Rucksack + Umhängetasche + Clutch) — Hochdichtes Polyester',
     metaTitle: 'BB26001 3-teiliges Business-Rucksack-Set OEM | Royalbudd',
     metaDescription:
-      'BB26001 3-teiliges Business-Set: großer Rucksack, Umhängetasche und kleine Clutch aus hochdichtem Polyester mit gepolstertem Rückenpanel. Muster in 7–10 Tagen; FOB 11,50–16,20 USD.',
+      'BB26001 3-teiliges Business-Set: großer Rucksack, Umhängetasche und kleine Clutch aus hochdichtem Polyester mit gepolstertem Rückenpanel. Muster in 7–15 Werktagen; FOB 11,50–16,20 USD.',
     metaKeywords:
       '3-teiliges Business-Rucksack-Set OEM, abgestimmtes Set aus Umhängetasche und Clutch Hersteller, Firmengeschenk-Rucksack-Set Private Label, hochdichtes Polyester-Rucksack-Set Lieferant, Business-Rucksack-Set mit mehreren Fächern',
     b2bDescription:
@@ -1299,33 +1306,34 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       currency: 'USD',
       unit: 'Stk.',
       basis: 'FOB Shenzhen / Jiangmen',
-      note: 'Referenzspanne pro 3-teiligem Set bei 300–1.000 Sets; das finale Angebot richtet sich nach den Teilegrößen, der Materialqualität, dem Logo-Verfahren und der Geschenkverpackung.',
+      note: 'Referenzspanne pro 3-teiligem Set bei 200–1.000 Sets; das finale Angebot richtet sich nach den Teilegrößen, der Materialqualität, dem Logo-Verfahren und der Geschenkverpackung.',
     },
-    samplingLeadTime: '7–10 Tage',
-    moqChina: '300–500 Stk.',
-    moqIdBd: '3.000+ Stk.',
+    samplingLeadTime: '7–15 Werktage',
+    moqChina: '200 Stk.',
+    moqId: '500 Stk.',
+    moqBd: '3.000+ Stk.',
     originOptions: [
       {
         code: 'CN',
-        label: 'China · F&E-Zentrum Jiangmen',
-        badge: 'Schnelle Musterfertigung',
+        label: 'China · Jiangmen – eigene Entwicklung & schnelle Musterfertigung',
+        badge: 'Eigene Entwicklung & schnelle Musterfertigung',
         bestFor:
-          'Abstimmung von drei passenden Teilen in einer Farbwelt für Firmengeschenk-Piloten, mit Testchargen von 300–500 Sets im Rahmen der MOQ von 300–500 Stk.',
-        moq: '300–500 Stk.',
-        sampling: '7–10 Tage (F&E Jiangmen)',
-        production: '25–30 Tage',
+          'Abstimmung von drei passenden Teilen in einer Farbwelt für Firmengeschenk-Piloten, mit Testchargen von 200 Sets im Rahmen der MOQ von 200 Stk.',
+        moq: '200 Stk.',
+        sampling: '7–15 Werktage (F&E Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Ursprungsgüter aus China unterliegen in den USA und der EU den regulären MFN-Zollsätzen; Jiangmen eignet sich für schnell getaktete Geschenksets und kleinere Farbstaffeln.',
       },
       {
         code: 'ID',
-        label: 'Indonesien · Standort Zentraljava',
-        badge: 'US Section 301-Strategie',
+        label: 'Indonesien · Zentraljava – skalierbare OEM/ODM-Serienfertigung',
+        badge: 'Skalierbare OEM/ODM-Serienfertigung',
         bestFor:
           'Firmengeschenk- und Handelsprogramme in den USA mit Bestellmengen ab 3.000 Sets; die Fertigung in Indonesien vermeidet den zusätzlichen 25 %-Zuschlag nach US Section 301.',
-        moq: '3.000+ Stk.',
-        sampling: '7–10 Tage (Muster aus Jiangmen)',
-        production: '25–30 Tage',
+        moq: '500 Stk.',
+        sampling: '7–15 Werktage (Muster aus Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301; HS-Code bitte mit Ihrem Zollbroker bestätigen.',
       },
@@ -1336,8 +1344,8 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
         bestFor:
           'Einkäufer für Firmengeschenke und Travel Retail in der EU/UK, die Programme ab 3.000 Sets planen und für zollfreie Einfuhr im Rahmen von EU EBA qualifiziert sind.',
         moq: '3.000+ Stk.',
-        sampling: '7–10 Tage (Muster aus Jiangmen)',
-        production: '25–30 Tage',
+        sampling: '7–15 Werktage (Muster aus Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Die zollfreie Behandlung nach EU EBA gilt für Waren mit Ursprung in Bangladesch nach den anwendbaren Ursprungsregeln; Unterlagen werden pro Lieferung erstellt.',
       },
@@ -1402,7 +1410,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       },
       {
         label: 'MOQ & Lieferzeit',
-        value: 'MOQ 300–500 Sets; Muster in 7–10 Tagen (Jiangmen); Serienfertigung 25–30 Tage nach PPS',
+        value: 'MOQ 200 Sets; Muster in 7–15 Werktagen (Jiangmen); Serienfertigung 30–55 Werktage nach Musterfreigabe & Anzahlung',
       },
     ],
     cartonInfo: {
@@ -1438,18 +1446,18 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       {
         question: 'Wie hoch sind MOQ und FOB-Referenz für das Set?',
         answer:
-          'Die MOQ liegt je nach Individualisierung bei 300–500 Sets. Muster entstehen in 7–10 Tagen in Jiangmen, die Serienfertigung läuft 25–30 Tage nach PPS, und die FOB-Referenzspanne beträgt 11,50–16,20 USD pro Set.',
+          'Die MOQ liegt bei 200 Sets pro Modell. Muster entstehen in 7–15 Werktagen in Jiangmen, die Serienfertigung läuft 30–55 Werktage nach Musterfreigabe & Anzahlung, und die FOB-Referenzspanne beträgt 11,50–16,20 USD pro Set.',
       },
     ],
     quickSpecs: {
-      moq: '300 Stk.',
+      moq: '200 Stk.',
       fabric: 'Hochdichtes Polyester',
       lining: 'Polyester',
       capacity: '3-teiliges Set',
       size: '–',
       weight: '–',
-      sampleTime: '7–10 Tage',
-      leadTime: '25–30 Tage',
+      sampleTime: '7–15 Werktage',
+      leadTime: '30–55 Werktage',
     },
   },
 
@@ -1460,7 +1468,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
     cardTitle: 'Geometrisches 3-teiliges Business-Rucksack-Set 30 × 15 × 45 cm — Wasserabweisendes Polyester',
     metaTitle: 'BB26004 Geometrisches 3-teiliges Business-Rucksack-Set | Royalbudd',
     metaDescription:
-      'BB26004 geometrisches 3-teiliges Set: Rucksack aus wasserabweisendem Polyester, 30 × 15 × 45 cm, plus Umhängetasche und kleines Beutelchen. Muster in 7–10 Tagen; FOB 11,80–16,50 USD.',
+      'BB26004 geometrisches 3-teiliges Set: Rucksack aus wasserabweisendem Polyester, 30 × 15 × 45 cm, plus Umhängetasche und kleines Beutelchen. Muster in 7–15 Werktagen; FOB 11,80–16,50 USD.',
     metaKeywords:
       'Geometrisches Business-Rucksack-Set OEM, 3-teiliges Set aus Rucksack, Umhängetasche und Beutel Hersteller, wasserabweisendes Polyester-Rucksack-Set Private Label, Rucksack mit gesplicten Panels Lieferant, modulares Business-Taschenset',
     b2bDescription:
@@ -1475,33 +1483,34 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       currency: 'USD',
       unit: 'Stk.',
       basis: 'FOB Shenzhen / Jiangmen',
-      note: 'Referenzspanne pro 3-teiligem Set bei 300–1.000 Sets; das finale Angebot richtet sich nach der Komplexität der Panel-Splicing-Verarbeitung, der Stoffqualität, dem Logo-Verfahren und der Verpackung.',
+      note: 'Referenzspanne pro 3-teiligem Set bei 200–1.000 Sets; das finale Angebot richtet sich nach der Komplexität der Panel-Splicing-Verarbeitung, der Stoffqualität, dem Logo-Verfahren und der Verpackung.',
     },
-    samplingLeadTime: '7–10 Tage',
-    moqChina: '300–500 Stk.',
-    moqIdBd: '3.000+ Stk.',
+    samplingLeadTime: '7–15 Werktage',
+    moqChina: '200 Stk.',
+    moqId: '500 Stk.',
+    moqBd: '3.000+ Stk.',
     originOptions: [
       {
         code: 'CN',
-        label: 'China · F&E-Zentrum Jiangmen',
-        badge: 'Schnelle Musterfertigung',
+        label: 'China · Jiangmen – eigene Entwicklung & schnelle Musterfertigung',
+        badge: 'Eigene Entwicklung & schnelle Musterfertigung',
         bestFor:
-          'Test gesplicter geometrischer Panels und abgestimmten Besatzes über ein dreiteiliges Set hinweg; Startchargen von 300–500 Sets werden in Jiangmen gefertigt.',
-        moq: '300–500 Stk.',
-        sampling: '7–10 Tage (F&E Jiangmen)',
-        production: '25–30 Tage',
+          'Test gesplicter geometrischer Panels und abgestimmten Besatzes über ein dreiteiliges Set hinweg; Startchargen von 200 Sets werden in Jiangmen gefertigt.',
+        moq: '200 Stk.',
+        sampling: '7–15 Werktage (F&E Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Ursprungsgüter aus China unterliegen in den USA und der EU den regulären MFN-Zollsätzen; Jiangmen eignet sich für designintensive Muster mit gesplicten Panels.',
       },
       {
         code: 'ID',
-        label: 'Indonesien · Standort Zentraljava',
-        badge: 'US Section 301-Strategie',
+        label: 'Indonesien · Zentraljava – skalierbare OEM/ODM-Serienfertigung',
+        badge: 'Skalierbare OEM/ODM-Serienfertigung',
         bestFor:
           'US-Business-Geschenk- und Travel-Retail-Programme mit Bestellmengen ab 3.000 Sets dieser wasserabweisenden dreiteiligen Kollektion; Indonesien vermeidet den zusätzlichen 25 %-Zuschlag nach US Section 301.',
-        moq: '3.000+ Stk.',
-        sampling: '7–10 Tage (Muster aus Jiangmen)',
-        production: '25–30 Tage',
+        moq: '500 Stk.',
+        sampling: '7–15 Werktage (Muster aus Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301; HS-Code und Zollbehandlung bitte mit Ihrem Zollbroker bestätigen.',
       },
@@ -1512,8 +1521,8 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
         bestFor:
           'Firmen- und Travel-Retail-Einkäufer in der EU/UK, die Bestellungen ab 3.000 Sets platzieren und für 0 % Zoll im Rahmen von EU EBA qualifiziert sind.',
         moq: '3.000+ Stk.',
-        sampling: '7–10 Tage (Muster aus Jiangmen)',
-        production: '25–30 Tage',
+        sampling: '7–15 Werktage (Muster aus Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Die zollfreie Behandlung nach EU EBA gilt für Waren mit Ursprung in Bangladesch nach den anwendbaren Ursprungsregeln; Versanddokumente werden pro Auftrag erstellt.',
       },
@@ -1577,7 +1586,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       },
       {
         label: 'MOQ & Lieferzeit',
-        value: 'MOQ 300–500 Sets; Muster in 7–10 Tagen (Jiangmen); Serienfertigung 25–30 Tage nach PPS',
+        value: 'MOQ 200 Sets; Muster in 7–15 Werktagen (Jiangmen); Serienfertigung 30–55 Werktage nach Musterfreigabe & Anzahlung',
       },
     ],
     cartonInfo: {
@@ -1613,18 +1622,18 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       {
         question: 'Wie hoch sind MOQ und FOB-Referenz für dieses dreiteilige Set?',
         answer:
-          'Die MOQ beträgt 300 Sets (Programm-MOQ 300–500 Sets), Muster entstehen in 7–10 Tagen in Jiangmen, die Serienfertigung läuft 25–30 Tage nach PPS-Freigabe. Die FOB-Referenz beträgt 11,80–16,50 USD pro Set für die Standardausführung aus wasserabweisendem Polyester.',
+          'Die MOQ beträgt 200 Sets pro Modell in Jiangmen, China; Indonesien startet bei 500 Sets und Bangladesch bei 3.000+ Sets. Muster entstehen in 7–15 Werktagen in Jiangmen, die Serienfertigung läuft 30–55 Werktage nach Musterfreigabe & Anzahlung. Die FOB-Referenz beträgt 11,80–16,50 USD pro Set für die Standardausführung aus wasserabweisendem Polyester.',
       },
     ],
     quickSpecs: {
-      moq: '300 Stk.',
+      moq: '200 Stk.',
       fabric: 'Hochdichtes wasserabweisendes Polyester',
       lining: 'Polyester',
       capacity: '3-teiliges Set',
       size: '30 × 15 × 45 cm (Hauptrucksack)',
       weight: '–',
-      sampleTime: '7–10 Tage',
-      leadTime: '25–30 Tage',
+      sampleTime: '7–15 Werktage',
+      leadTime: '30–55 Werktage',
     },
   },
 
@@ -1635,7 +1644,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
     cardTitle: 'Minimalistischer Laptop-Rucksack mit mehreren Fächern 18 × 12 × 7 Zoll — Wasserabweisendes Nylon',
     metaTitle: 'BP26002 Laptop-Rucksack mit mehreren Fächern OEM | Royalbudd',
     metaDescription:
-      'BP26002 Laptop-Rucksack mit mehreren Fächern, ca. 18 × 12 × 7 Zoll, wasserabweisendes Nylon, gepolstertes Laptopfach, vordere Reißverschlusstasche. Muster in 7–10 Tagen; FOB 7,20–10,40 USD.',
+      'BP26002 Laptop-Rucksack mit mehreren Fächern, ca. 18 × 12 × 7 Zoll, wasserabweisendes Nylon, gepolstertes Laptopfach, vordere Reißverschlusstasche. Muster in 7–15 Werktagen; FOB 7,20–10,40 USD.',
     metaKeywords:
       'Laptop-Rucksack mit mehreren Fächern OEM, minimalistischer Nylon-Rucksack Hersteller, wasserabweisender Rucksack Private Label, Rucksack mit gepolstertem Laptopfach Lieferant, Unisex-Tagesrucksack mit individuellem Logo',
     b2bDescription:
@@ -1650,33 +1659,34 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       currency: 'USD',
       unit: 'Stk.',
       basis: 'FOB Shenzhen / Jiangmen',
-      note: 'Referenzspanne für die Standardausführung bei 300–1.000 Stk.; das finale Angebot richtet sich nach der bestätigten Oberfaser (Nylon oder Polyester), dem Futter, der Polsterung des Laptopfachs und dem Logo-Verfahren.',
+      note: 'Referenzspanne für die Standardausführung bei 200–1.000 Stk.; das finale Angebot richtet sich nach der bestätigten Oberfaser (Nylon oder Polyester), dem Futter, der Polsterung des Laptopfachs und dem Logo-Verfahren.',
     },
-    samplingLeadTime: '7–10 Tage',
-    moqChina: '300–500 Stk.',
-    moqIdBd: '3.000+ Stk.',
+    samplingLeadTime: '7–15 Werktage',
+    moqChina: '200 Stk.',
+    moqId: '500 Stk.',
+    moqBd: '3.000+ Stk.',
     originOptions: [
       {
         code: 'CN',
-        label: 'China · F&E-Zentrum Jiangmen',
-        badge: 'Schnelle Musterfertigung',
+        label: 'China · Jiangmen – eigene Entwicklung & schnelle Musterfertigung',
+        badge: 'Eigene Entwicklung & schnelle Musterfertigung',
         bestFor:
-          'Pilotaufträge, bei denen Tiefe des gepolsterten Laptopfachs und innere Organizer-Aufteilung vor einem Rollout von 300–500 Stk. schnell angepasst werden müssen.',
-        moq: '300–500 Stk.',
-        sampling: '7–10 Tage (F&E Jiangmen)',
-        production: '25–30 Tage',
+          'Pilotaufträge, bei denen Tiefe des gepolsterten Laptopfachs und innere Organizer-Aufteilung vor einem Rollout von 200 Stk. schnell angepasst werden müssen.',
+        moq: '200 Stk.',
+        sampling: '7–15 Werktage (F&E Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Ursprungsgüter aus China unterliegen in den USA und der EU den regulären MFN-Zollsätzen; Jiangmen eignet sich für schnelle Kleinserien-Iterationen bei Tagesrucksäcken.',
       },
       {
         code: 'ID',
-        label: 'Indonesien · Standort Zentraljava',
-        badge: 'US Section 301-Strategie',
+        label: 'Indonesien · Zentraljava – skalierbare OEM/ODM-Serienfertigung',
+        badge: 'Skalierbare OEM/ODM-Serienfertigung',
         bestFor:
           'Nachbestellungen für US-Distributoren und den Handel mit diesem minimalistischen Tagesrucksack ab 3.000 Stk., außerhalb des zusätzlichen 25 %-Zuschlags nach US Section 301.',
-        moq: '3.000+ Stk.',
-        sampling: '7–10 Tage (Muster aus Jiangmen)',
-        production: '25–30 Tage',
+        moq: '500 Stk.',
+        sampling: '7–15 Werktage (Muster aus Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301; HS-Code bitte mit Ihrem Zollbroker bestätigen.',
       },
@@ -1687,8 +1697,8 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
         bestFor:
           'Großhandels- und Travel-Retail-Programme in der EU/UK mit Chargen ab 3.000 Stk., die für zollfreie Einfuhr im Rahmen von EU EBA qualifiziert sind.',
         moq: '3.000+ Stk.',
-        sampling: '7–10 Tage (Muster aus Jiangmen)',
-        production: '25–30 Tage',
+        sampling: '7–15 Werktage (Muster aus Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Die zollfreie Behandlung nach EU EBA gilt für Waren mit Ursprung in Bangladesch nach den anwendbaren Ursprungsregeln; Unterlagen werden pro Lieferung erstellt.',
       },
@@ -1764,7 +1774,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       },
       {
         label: 'MOQ & Lieferzeit',
-        value: 'MOQ 300–500 Stk.; Muster in 7–10 Tagen (Jiangmen); Serienfertigung 25–30 Tage nach PPS',
+        value: 'MOQ 200 Stk.; Muster in 7–15 Werktagen (Jiangmen); Serienfertigung 30–55 Werktage nach Musterfreigabe & Anzahlung',
       },
     ],
     cartonInfo: {
@@ -1800,18 +1810,18 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       {
         question: 'Wie hoch sind MOQ und FOB-Referenz für den BP26002?',
         answer:
-          'Die MOQ liegt bei 300 Stk. (je nach Individualisierung bis 500 Stk.), mit einer Musterzeit von 7–10 Tagen und einer Serienfertigung von 25–30 Tagen nach PPS. Die FOB-Referenzspanne beträgt 7,20–10,40 USD pro Stück für die leichte Standardausführung.',
+          'Die MOQ liegt bei 200 Stk. pro Modell, mit einer Musterzeit von 7–15 Werktagen und einer Serienfertigung von 30–55 Werktagen nach Musterfreigabe & Anzahlung. Die FOB-Referenzspanne beträgt 7,20–10,40 USD pro Stück für die leichte Standardausführung.',
       },
     ],
     quickSpecs: {
-      moq: '300 Stk.',
+      moq: '200 Stk.',
       fabric: 'Wasserabweisendes Nylon',
       lining: '–',
       capacity: '–',
       size: '18 × 12 × 7 Zoll (ca.)',
       weight: 'Leichtgewicht',
-      sampleTime: '7–10 Tage',
-      leadTime: '25–30 Tage',
+      sampleTime: '7–15 Werktage',
+      leadTime: '30–55 Werktage',
     },
   },
 
@@ -1822,7 +1832,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
     cardTitle: 'Laptop-Rucksack mit drei Fächern 15,6 Zoll — Wasserabweisendes Nylon',
     metaTitle: 'BP26003 15,6-Zoll-Laptop-Rucksack mit drei Fächern OEM | Royalbudd',
     metaDescription:
-      'BP26003 Laptop-Rucksack mit drei Fächern für 15,6 Zoll aus wasserabweisendem Nylon, mit oberem und seitlichem Tragegriff sowie gepolsterten Gurten. Muster in 7–10 Tagen; FOB 7,60–10,80 USD.',
+      'BP26003 Laptop-Rucksack mit drei Fächern für 15,6 Zoll aus wasserabweisendem Nylon, mit oberem und seitlichem Tragegriff sowie gepolsterten Gurten. Muster in 7–15 Werktagen; FOB 7,60–10,80 USD.',
     metaKeywords:
       'Laptop-Rucksack mit drei Fächern OEM, 15,6-Zoll-Laptop-Rucksack Hersteller, wasserabweisender Nylon-Rucksack Private Label, Rucksack mit Tragegriff Lieferant, minimalistischer Laptop-Rucksack individuell',
     b2bDescription:
@@ -1837,33 +1847,34 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       currency: 'USD',
       unit: 'Stk.',
       basis: 'FOB Shenzhen / Jiangmen',
-      note: 'Referenzspanne für die Standardausführung bei 300–1.000 Stk.; das finale Angebot richtet sich nach der bestätigten Oberfaser, der Fachkonstruktion, dem Futter und dem Logo-Verfahren.',
+      note: 'Referenzspanne für die Standardausführung bei 200–1.000 Stk.; das finale Angebot richtet sich nach der bestätigten Oberfaser, der Fachkonstruktion, dem Futter und dem Logo-Verfahren.',
     },
-    samplingLeadTime: '7–10 Tage',
-    moqChina: '300–500 Stk.',
-    moqIdBd: '3.000+ Stk.',
+    samplingLeadTime: '7–15 Werktage',
+    moqChina: '200 Stk.',
+    moqId: '500 Stk.',
+    moqBd: '3.000+ Stk.',
     originOptions: [
       {
         code: 'CN',
-        label: 'China · F&E-Zentrum Jiangmen',
-        badge: 'Schnelle Musterfertigung',
+        label: 'China · Jiangmen – eigene Entwicklung & schnelle Musterfertigung',
+        badge: 'Eigene Entwicklung & schnelle Musterfertigung',
         bestFor:
-          'Verfeinerung eines Drei-Fächer-Layouts und der Position der Tragegriffe anhand des Tech Packs; Pilotchargen von 300–500 Stk. werden in Jiangmen zügig gefertigt.',
-        moq: '300–500 Stk.',
-        sampling: '7–10 Tage (F&E Jiangmen)',
-        production: '25–30 Tage',
+          'Verfeinerung eines Drei-Fächer-Layouts und der Position der Tragegriffe anhand des Tech Packs; Pilotchargen von 200 Stk. werden in Jiangmen zügig gefertigt.',
+        moq: '200 Stk.',
+        sampling: '7–15 Werktage (F&E Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Ursprungsgüter aus China unterliegen in den USA und der EU den regulären MFN-Zollsätzen; Jiangmen eignet sich für designorientierte Piloten vor einer Mengenaufteilung.',
       },
       {
         code: 'ID',
-        label: 'Indonesien · Standort Zentraljava',
-        badge: 'US Section 301-Strategie',
+        label: 'Indonesien · Zentraljava – skalierbare OEM/ODM-Serienfertigung',
+        badge: 'Skalierbare OEM/ODM-Serienfertigung',
         bestFor:
           'US-Reise- und Elektronikhandelsprogramme mit Bestellmengen ab 3.000 Stk. dieses 15,6-Zoll-Laptop-Rucksacks ohne den zusätzlichen 25 %-Zuschlag nach US Section 301.',
-        moq: '3.000+ Stk.',
-        sampling: '7–10 Tage (Muster aus Jiangmen)',
-        production: '25–30 Tage',
+        moq: '500 Stk.',
+        sampling: '7–15 Werktage (Muster aus Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301; HS-Code und Zollbehandlung bitte mit Ihrem Zollbroker bestätigen.',
       },
@@ -1874,8 +1885,8 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
         bestFor:
           'Handels- und Firmenprogramme in der EU/UK, die Bestellungen ab 3.000 Stk. für diesen Drei-Fächer-Rucksack mit 0 % Zoll im Rahmen von EU EBA platzieren.',
         moq: '3.000+ Stk.',
-        sampling: '7–10 Tage (Muster aus Jiangmen)',
-        production: '25–30 Tage',
+        sampling: '7–15 Werktage (Muster aus Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Die zollfreie Behandlung nach EU EBA gilt für Waren mit Ursprung in Bangladesch nach den anwendbaren Ursprungsregeln; Unterlagen werden pro Lieferung erstellt.',
       },
@@ -1908,7 +1919,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       {
         title: 'Bestätigung im virtuellen Sampling',
         description:
-          'Fachvolumen, Griffposition und Logoplatzierung werden auf einem 3D-Mock-up geprüft, bevor das Muster in 7–10 Tagen zugeschnitten wird.',
+          'Fachvolumen, Griffposition und Logoplatzierung werden auf einem 3D-Mock-up geprüft, bevor das Muster in 7–15 Werktagen zugeschnitten wird.',
         options: ['3D-Mock-up', 'Artwork-Proof', 'PPS-Freigabe'],
       },
     ],
@@ -1944,7 +1955,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       },
       {
         label: 'MOQ & Lieferzeit',
-        value: 'MOQ 300–500 Stk.; Muster in 7–10 Tagen (Jiangmen); Serienfertigung 25–30 Tage nach PPS',
+        value: 'MOQ 200 Stk.; Muster in 7–15 Werktagen (Jiangmen); Serienfertigung 30–55 Werktage nach Musterfreigabe & Anzahlung',
       },
     ],
     cartonInfo: {
@@ -1980,18 +1991,18 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       {
         question: 'Welche Bestellmengen und Preisspanne gelten für den BP26003?',
         answer:
-          'Die MOQ liegt bei 300–500 Stk. pro Farbe/Design, Muster sind in 7–10 Tagen aus Jiangmen verfügbar, die Serienfertigung läuft 25–30 Tage nach PPS. Die FOB-Referenz beträgt 7,60–10,80 USD pro Stück für die Standardausführung mit drei Fächern.',
+          'Die MOQ liegt bei 200 Stk. pro Farbe/Design, Muster sind in 7–15 Werktagen aus Jiangmen verfügbar, die Serienfertigung läuft 30–55 Werktage nach Musterfreigabe & Anzahlung. Die FOB-Referenz beträgt 7,60–10,80 USD pro Stück für die Standardausführung mit drei Fächern.',
       },
     ],
     quickSpecs: {
-      moq: '300 Stk.',
+      moq: '200 Stk.',
       fabric: 'Wasserabweisendes Nylon',
       lining: 'Polyester',
       capacity: 'Für 15,6-Zoll-Laptop',
       size: '–',
       weight: '–',
-      sampleTime: '7–10 Tage',
-      leadTime: '25–30 Tage',
+      sampleTime: '7–15 Werktage',
+      leadTime: '30–55 Werktage',
     },
   },
 
@@ -2012,31 +2023,32 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       'Der Standard-Oberstoff ist wasserabweisendes Polyester; optional sind ein Nylon-Upgrade und GRS-zertifiziertes Recycling-RPET verfügbar. Größe und Laptopfach werden nach Kundenspezifikation und Ziel-Laptop angepasst und mit einem Materialmuster sowie am Vorserienmuster (PPS) bestätigt.',
     ],
     fobRange: null,
-    samplingLeadTime: '7–10 Tage',
-    moqChina: '300–500 Stk.',
-    moqIdBd: '3.000+ Stk.',
+    samplingLeadTime: '7–15 Werktage',
+    moqChina: '200 Stk.',
+    moqId: '500 Stk.',
+    moqBd: '3.000+ Stk.',
     originOptions: [
       {
         code: 'CN',
-        label: 'China · F&E-Zentrum Jiangmen',
-        badge: 'Schnelle Musterfertigung',
+        label: 'China · Jiangmen – eigene Entwicklung & schnelle Musterfertigung',
+        badge: 'Eigene Entwicklung & schnelle Musterfertigung',
         bestFor:
-          'Musterfertigung und Kleinserien für RB-BP-001 (Wasserabweisender Business-Laptop-Rucksack) aus Jiangmen mit 300–500 Stk. Pilotmengen und kurzen Iterationen bei Logo, Farbe oder Material.',
-        moq: '300–500 Stk.',
-        sampling: '7–10 Tage (F&E Jiangmen)',
-        production: '25–30 Tage',
+          'Musterfertigung und Kleinserien für RB-BP-001 (Wasserabweisender Business-Laptop-Rucksack) aus Jiangmen mit 200 Stk. Pilotmengen und kurzen Iterationen bei Logo, Farbe oder Material.',
+        moq: '200 Stk.',
+        sampling: '7–15 Werktage (F&E Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Ursprungsgüter aus China unterliegen in den USA und der EU den regulären MFN-Zollsätzen; Jiangmen eignet sich für schnelle Kleinserien und Musteriterationen.',
       },
       {
         code: 'ID',
-        label: 'Indonesien · Standort Zentraljava',
-        badge: 'US Section 301-Strategie',
+        label: 'Indonesien · Zentraljava – skalierbare OEM/ODM-Serienfertigung',
+        badge: 'Skalierbare OEM/ODM-Serienfertigung',
         bestFor:
           'Volumenprogramme für den US-Markt mit RB-BP-001, bei denen Bestellungen ab 3.000 Stk. nicht dem zusätzlichen 25 %-Zuschlag nach US Section 301 unterliegen.',
-        moq: '3.000+ Stk.',
-        sampling: '7–10 Tage (Muster aus Jiangmen)',
-        production: '25–30 Tage',
+        moq: '500 Stk.',
+        sampling: '7–15 Werktage (Muster aus Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301; HS-Code und Zollbehandlung bitte mit Ihrem Zollbroker bestätigen.',
       },
@@ -2047,8 +2059,8 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
         bestFor:
           'Volumenprogramme für EU/UK mit RB-BP-001 und zollfreier Einfuhr im Rahmen von EU EBA bei Bestellungen ab 3.000 Stk.',
         moq: '3.000+ Stk.',
-        sampling: '7–10 Tage (Muster aus Jiangmen)',
-        production: '25–30 Tage',
+        sampling: '7–15 Werktage (Muster aus Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Die zollfreie Behandlung nach EU EBA gilt für Waren mit Ursprung in Bangladesch nach den anwendbaren Ursprungsregeln; Versanddokumente werden pro Lieferung erstellt.',
       },
@@ -2125,7 +2137,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       {
         label: 'MOQ & Lieferzeit',
         value:
-          'China: 300–500 Stk., Muster in 7–10 Tagen; Indonesien / Bangladesch: 3.000+ Stk., Serienfertigung 25–30 Tage nach PPS',
+          'China: 200 Stk., Muster in 7–15 Werktagen; Indonesien: 500 Stk., Serienfertigung in 30–55 Werktagen nach Musterfreigabe & Anzahlung; Bangladesch: 3.000+ Stk., Serienfertigung in 30–55 Werktagen nach Musterfreigabe & Anzahlung',
       },
     ],
     cartonInfo: {
@@ -2165,14 +2177,14 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       },
     ],
     quickSpecs: {
-      moq: '300 Stk.',
+      moq: '200 Stk.',
       fabric: 'Wasserabweisendes Polyester',
       lining: '–',
       capacity: '–',
       size: 'Größe nach Kundenspezifikation',
       weight: '–',
-      sampleTime: '7–10 Tage',
-      leadTime: '25–30 Tage',
+      sampleTime: '7–15 Werktage',
+      leadTime: '30–55 Werktage',
     },
   },
 
@@ -2193,31 +2205,32 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       'Serienmäßig besteht der Oberstoff aus wasserabweisendem Polyester; alternativ stehen ein Optionales Nylon-Upgrade sowie GRS-zertifiziertes Recycling-RPET für Oberstoff oder Futter bereit. Größe und Laptopfach werden nach Kundenspezifikation angepasst und mit einem Materialmuster sowie am Vorserienmuster (PPS) bestätigt.',
     ],
     fobRange: null,
-    samplingLeadTime: '7–10 Tage',
-    moqChina: '300–500 Stk.',
-    moqIdBd: '3.000+ Stk.',
+    samplingLeadTime: '7–15 Werktage',
+    moqChina: '200 Stk.',
+    moqId: '500 Stk.',
+    moqBd: '3.000+ Stk.',
     originOptions: [
       {
         code: 'CN',
-        label: 'China · F&E-Zentrum Jiangmen',
-        badge: 'Schnelle Musterfertigung',
+        label: 'China · Jiangmen – eigene Entwicklung & schnelle Musterfertigung',
+        badge: 'Eigene Entwicklung & schnelle Musterfertigung',
         bestFor:
-          'Musterfertigung und Kleinserien für RB-BP-002 (Minimalistischer wasserabweisender Business-Laptop-Rucksack) aus Jiangmen mit 300–500 Stk. Pilotmengen und kurzen Iterationen bei Logo, Farbe oder Material.',
-        moq: '300–500 Stk.',
-        sampling: '7–10 Tage (F&E Jiangmen)',
-        production: '25–30 Tage',
+          'Musterfertigung und Kleinserien für RB-BP-002 (Minimalistischer wasserabweisender Business-Laptop-Rucksack) aus Jiangmen mit 200 Stk. Pilotmengen und kurzen Iterationen bei Logo, Farbe oder Material.',
+        moq: '200 Stk.',
+        sampling: '7–15 Werktage (F&E Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Ursprungsgüter aus China unterliegen in den USA und der EU den regulären MFN-Zollsätzen; Jiangmen eignet sich für schnelle Kleinserien und Musteriterationen.',
       },
       {
         code: 'ID',
-        label: 'Indonesien · Standort Zentraljava',
-        badge: 'US Section 301-Strategie',
+        label: 'Indonesien · Zentraljava – skalierbare OEM/ODM-Serienfertigung',
+        badge: 'Skalierbare OEM/ODM-Serienfertigung',
         bestFor:
           'Volumenprogramme für den US-Markt mit RB-BP-002, bei denen Bestellungen ab 3.000 Stk. nicht dem zusätzlichen 25 %-Zuschlag nach US Section 301 unterliegen.',
-        moq: '3.000+ Stk.',
-        sampling: '7–10 Tage (Muster aus Jiangmen)',
-        production: '25–30 Tage',
+        moq: '500 Stk.',
+        sampling: '7–15 Werktage (Muster aus Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301; HS-Code und Zollbehandlung bitte mit Ihrem Zollbroker bestätigen.',
       },
@@ -2228,8 +2241,8 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
         bestFor:
           'Volumenprogramme für EU/UK mit RB-BP-002 und zollfreier Einfuhr im Rahmen von EU EBA bei Bestellungen ab 3.000 Stk.',
         moq: '3.000+ Stk.',
-        sampling: '7–10 Tage (Muster aus Jiangmen)',
-        production: '25–30 Tage',
+        sampling: '7–15 Werktage (Muster aus Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Die zollfreie Behandlung nach EU EBA gilt für Waren mit Ursprung in Bangladesch nach den anwendbaren Ursprungsregeln; Versanddokumente werden pro Lieferung erstellt.',
       },
@@ -2300,7 +2313,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       {
         label: 'MOQ & Lieferzeit',
         value:
-          'China: 300–500 Stk., Muster in 7–10 Tagen; Indonesien / Bangladesch: 3.000+ Stk., 25–30 Tage nach PPS',
+          'China: 200 Stk., Muster in 7–15 Werktagen; Indonesien: 500 Stk., Serienfertigung in 30–55 Werktagen nach Musterfreigabe & Anzahlung; Bangladesch: 3.000+ Stk., Serienfertigung in 30–55 Werktagen nach Musterfreigabe & Anzahlung',
       },
     ],
     cartonInfo: {
@@ -2340,14 +2353,14 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       },
     ],
     quickSpecs: {
-      moq: '300 Stk.',
+      moq: '200 Stk.',
       fabric: 'Wasserabweisendes Polyester',
       lining: '–',
       capacity: '–',
       size: 'Größe nach Kundenspezifikation',
       weight: '–',
-      sampleTime: '7–10 Tage',
-      leadTime: '25–30 Tage',
+      sampleTime: '7–15 Werktage',
+      leadTime: '30–55 Werktage',
     },
   },
 
@@ -2368,31 +2381,32 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       'Die Standardausführung nutzt wasserabweisendes Polyester; optional sind ein Nylon-Upgrade oder GRS-zertifiziertes Recycling-RPET für Oberstoff oder Futter möglich. Klappenfarbe, Druckknopf-Finish, Reißverschlusszieher und Gurtpolsterung lassen sich anpassen und werden am Vorserienmuster (PPS) bestätigt.',
     ],
     fobRange: null,
-    samplingLeadTime: '7–10 Tage',
-    moqChina: '300–500 Stk.',
-    moqIdBd: '3.000+ Stk.',
+    samplingLeadTime: '7–15 Werktage',
+    moqChina: '200 Stk.',
+    moqId: '500 Stk.',
+    moqBd: '3.000+ Stk.',
     originOptions: [
       {
         code: 'CN',
-        label: 'China · F&E-Zentrum Jiangmen',
-        badge: 'Schnelle Musterfertigung',
+        label: 'China · Jiangmen – eigene Entwicklung & schnelle Musterfertigung',
+        badge: 'Eigene Entwicklung & schnelle Musterfertigung',
         bestFor:
-          'Musterfertigung und Kleinserien für RB-BP-003 (Wasserabweisender Business-Laptop-Rucksack mit Klappe) aus Jiangmen mit 300–500 Stk. Pilotmengen und kurzen Iterationen bei Logo, Farbe oder Material.',
-        moq: '300–500 Stk.',
-        sampling: '7–10 Tage (F&E Jiangmen)',
-        production: '25–30 Tage',
+          'Musterfertigung und Kleinserien für RB-BP-003 (Wasserabweisender Business-Laptop-Rucksack mit Klappe) aus Jiangmen mit 200 Stk. Pilotmengen und kurzen Iterationen bei Logo, Farbe oder Material.',
+        moq: '200 Stk.',
+        sampling: '7–15 Werktage (F&E Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Ursprungsgüter aus China unterliegen in den USA und der EU den regulären MFN-Zollsätzen; Jiangmen eignet sich für schnelle Kleinserien und Musteriterationen.',
       },
       {
         code: 'ID',
-        label: 'Indonesien · Standort Zentraljava',
-        badge: 'US Section 301-Strategie',
+        label: 'Indonesien · Zentraljava – skalierbare OEM/ODM-Serienfertigung',
+        badge: 'Skalierbare OEM/ODM-Serienfertigung',
         bestFor:
           'Volumenprogramme für den US-Markt mit RB-BP-003, bei denen Bestellungen ab 3.000 Stk. nicht dem zusätzlichen 25 %-Zuschlag nach US Section 301 unterliegen.',
-        moq: '3.000+ Stk.',
-        sampling: '7–10 Tage (Muster aus Jiangmen)',
-        production: '25–30 Tage',
+        moq: '500 Stk.',
+        sampling: '7–15 Werktage (Muster aus Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301; HS-Code und Zollbehandlung bitte mit Ihrem Zollbroker bestätigen.',
       },
@@ -2403,8 +2417,8 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
         bestFor:
           'Volumenprogramme für EU/UK mit RB-BP-003 und zollfreier Einfuhr im Rahmen von EU EBA bei Bestellungen ab 3.000 Stk.',
         moq: '3.000+ Stk.',
-        sampling: '7–10 Tage (Muster aus Jiangmen)',
-        production: '25–30 Tage',
+        sampling: '7–15 Werktage (Muster aus Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Die zollfreie Behandlung nach EU EBA gilt für Waren mit Ursprung in Bangladesch nach den anwendbaren Ursprungsregeln; Versanddokumente werden pro Lieferung erstellt.',
       },
@@ -2482,7 +2496,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       {
         label: 'MOQ & Lieferzeit',
         value:
-          'China: 300–500 Stk., Muster in 7–10 Tagen; Indonesien / Bangladesch: 3.000+ Stk., 25–30 Tage nach PPS',
+          'China: 200 Stk., Muster in 7–15 Werktagen; Indonesien: 500 Stk., Serienfertigung in 30–55 Werktagen nach Musterfreigabe & Anzahlung; Bangladesch: 3.000+ Stk., Serienfertigung in 30–55 Werktagen nach Musterfreigabe & Anzahlung',
       },
     ],
     cartonInfo: {
@@ -2522,14 +2536,14 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       },
     ],
     quickSpecs: {
-      moq: '300 Stk.',
+      moq: '200 Stk.',
       fabric: 'Wasserabweisendes Polyester',
       lining: '–',
       capacity: '–',
       size: 'Größe nach Kundenspezifikation',
       weight: '–',
-      sampleTime: '7–10 Tage',
-      leadTime: '25–30 Tage',
+      sampleTime: '7–15 Werktage',
+      leadTime: '30–55 Werktage',
     },
   },
 
@@ -2550,31 +2564,32 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       'Die fünf Standardfarben Schwarz, Rosa, Grau, Off-White und Khaki werden aus der Musterbibliothek gewählt und lassen sich mit Reißverschlussziehern, Paspelierung und Futter abstimmen. Tiefe der 3D-Tasche, Innenunterteilungen und Logoplatzierung werden auf einem 3D-Mock-up und am Vorserienmuster (PPS) bestätigt.',
     ],
     fobRange: null,
-    samplingLeadTime: '7–10 Tage',
-    moqChina: '300–500 Stk.',
-    moqIdBd: '3.000+ Stk.',
+    samplingLeadTime: '7–15 Werktage',
+    moqChina: '200 Stk.',
+    moqId: '500 Stk.',
+    moqBd: '3.000+ Stk.',
     originOptions: [
       {
         code: 'CN',
-        label: 'China · F&E-Zentrum Jiangmen',
-        badge: 'Schnelle Musterfertigung',
+        label: 'China · Jiangmen – eigene Entwicklung & schnelle Musterfertigung',
+        badge: 'Eigene Entwicklung & schnelle Musterfertigung',
         bestFor:
-          'Musterfertigung und Kleinserien für RB-BP-004 (Wasserabweisender Pendler-Laptop-Rucksack mit mehreren Fächern) aus Jiangmen mit 300–500 Stk. Pilotmengen und kurzen Iterationen bei Logo, Farbe oder Material.',
-        moq: '300–500 Stk.',
-        sampling: '7–10 Tage (F&E Jiangmen)',
-        production: '25–30 Tage',
+          'Musterfertigung und Kleinserien für RB-BP-004 (Wasserabweisender Pendler-Laptop-Rucksack mit mehreren Fächern) aus Jiangmen mit 200 Stk. Pilotmengen und kurzen Iterationen bei Logo, Farbe oder Material.',
+        moq: '200 Stk.',
+        sampling: '7–15 Werktage (F&E Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Ursprungsgüter aus China unterliegen in den USA und der EU den regulären MFN-Zollsätzen; Jiangmen eignet sich für schnelle Kleinserien und Musteriterationen.',
       },
       {
         code: 'ID',
-        label: 'Indonesien · Standort Zentraljava',
-        badge: 'US Section 301-Strategie',
+        label: 'Indonesien · Zentraljava – skalierbare OEM/ODM-Serienfertigung',
+        badge: 'Skalierbare OEM/ODM-Serienfertigung',
         bestFor:
           'Volumenprogramme für den US-Markt mit RB-BP-004, bei denen Bestellungen ab 3.000 Stk. nicht dem zusätzlichen 25 %-Zuschlag nach US Section 301 unterliegen.',
-        moq: '3.000+ Stk.',
-        sampling: '7–10 Tage (Muster aus Jiangmen)',
-        production: '25–30 Tage',
+        moq: '500 Stk.',
+        sampling: '7–15 Werktage (Muster aus Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301; HS-Code und Zollbehandlung bitte mit Ihrem Zollbroker bestätigen.',
       },
@@ -2585,8 +2600,8 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
         bestFor:
           'Volumenprogramme für EU/UK mit RB-BP-004 und zollfreier Einfuhr im Rahmen von EU EBA bei Bestellungen ab 3.000 Stk.',
         moq: '3.000+ Stk.',
-        sampling: '7–10 Tage (Muster aus Jiangmen)',
-        production: '25–30 Tage',
+        sampling: '7–15 Werktage (Muster aus Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Die zollfreie Behandlung nach EU EBA gilt für Waren mit Ursprung in Bangladesch nach den anwendbaren Ursprungsregeln; Versanddokumente werden pro Lieferung erstellt.',
       },
@@ -2663,7 +2678,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       {
         label: 'MOQ & Lieferzeit',
         value:
-          'China: 300–500 Stk., Muster in 7–10 Tagen; Indonesien / Bangladesch: 3.000+ Stk., 25–30 Tage nach PPS',
+          'China: 200 Stk., Muster in 7–15 Werktagen; Indonesien: 500 Stk., Serienfertigung in 30–55 Werktagen nach Musterfreigabe & Anzahlung; Bangladesch: 3.000+ Stk., Serienfertigung in 30–55 Werktagen nach Musterfreigabe & Anzahlung',
       },
     ],
     cartonInfo: {
@@ -2703,14 +2718,14 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       },
     ],
     quickSpecs: {
-      moq: '300 Stk.',
+      moq: '200 Stk.',
       fabric: 'Wasserabweisendes Polyester',
       lining: '–',
       capacity: '–',
       size: 'Größe nach Kundenspezifikation',
       weight: '–',
-      sampleTime: '7–10 Tage',
-      leadTime: '25–30 Tage',
+      sampleTime: '7–15 Werktage',
+      leadTime: '30–55 Werktage',
     },
   },
 
@@ -2731,31 +2746,32 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       'Die fünf Standardfarben Marineblau, Olivgrün, Grau, Beige und Altrosa lassen sich mit Paspelierung, Schnalle und Futter abstimmen. Rolltop-Höhe, Gurtbandfarbe, Taschentiefe und Logoplatzierung werden auf einem 3D-Mock-up geprüft und am Vorserienmuster (PPS) bestätigt.',
     ],
     fobRange: null,
-    samplingLeadTime: '7–10 Tage',
-    moqChina: '300–500 Stk.',
-    moqIdBd: '3.000+ Stk.',
+    samplingLeadTime: '7–15 Werktage',
+    moqChina: '200 Stk.',
+    moqId: '500 Stk.',
+    moqBd: '3.000+ Stk.',
     originOptions: [
       {
         code: 'CN',
-        label: 'China · F&E-Zentrum Jiangmen',
-        badge: 'Schnelle Musterfertigung',
+        label: 'China · Jiangmen – eigene Entwicklung & schnelle Musterfertigung',
+        badge: 'Eigene Entwicklung & schnelle Musterfertigung',
         bestFor:
-          'Musterfertigung und Kleinserien für RB-BP-005 (Wasserabweisender Rolltop-Business-Laptop-Rucksack) aus Jiangmen mit 300–500 Stk. Pilotmengen und kurzen Iterationen bei Logo, Farbe oder Material.',
-        moq: '300–500 Stk.',
-        sampling: '7–10 Tage (F&E Jiangmen)',
-        production: '25–30 Tage',
+          'Musterfertigung und Kleinserien für RB-BP-005 (Wasserabweisender Rolltop-Business-Laptop-Rucksack) aus Jiangmen mit 200 Stk. Pilotmengen und kurzen Iterationen bei Logo, Farbe oder Material.',
+        moq: '200 Stk.',
+        sampling: '7–15 Werktage (F&E Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Ursprungsgüter aus China unterliegen in den USA und der EU den regulären MFN-Zollsätzen; Jiangmen eignet sich für schnelle Kleinserien und Musteriterationen.',
       },
       {
         code: 'ID',
-        label: 'Indonesien · Standort Zentraljava',
-        badge: 'US Section 301-Strategie',
+        label: 'Indonesien · Zentraljava – skalierbare OEM/ODM-Serienfertigung',
+        badge: 'Skalierbare OEM/ODM-Serienfertigung',
         bestFor:
           'Volumenprogramme für den US-Markt mit RB-BP-005, bei denen Bestellungen ab 3.000 Stk. nicht dem zusätzlichen 25 %-Zuschlag nach US Section 301 unterliegen.',
-        moq: '3.000+ Stk.',
-        sampling: '7–10 Tage (Muster aus Jiangmen)',
-        production: '25–30 Tage',
+        moq: '500 Stk.',
+        sampling: '7–15 Werktage (Muster aus Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301; HS-Code und Zollbehandlung bitte mit Ihrem Zollbroker bestätigen.',
       },
@@ -2766,8 +2782,8 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
         bestFor:
           'Volumenprogramme für EU/UK mit RB-BP-005 und zollfreier Einfuhr im Rahmen von EU EBA bei Bestellungen ab 3.000 Stk.',
         moq: '3.000+ Stk.',
-        sampling: '7–10 Tage (Muster aus Jiangmen)',
-        production: '25–30 Tage',
+        sampling: '7–15 Werktage (Muster aus Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Die zollfreie Behandlung nach EU EBA gilt für Waren mit Ursprung in Bangladesch nach den anwendbaren Ursprungsregeln; Versanddokumente werden pro Lieferung erstellt.',
       },
@@ -2844,7 +2860,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       {
         label: 'MOQ & Lieferzeit',
         value:
-          'China: 300–500 Stk., Muster in 7–10 Tagen; Indonesien / Bangladesch: 3.000+ Stk., 25–30 Tage nach PPS',
+          'China: 200 Stk., Muster in 7–15 Werktagen; Indonesien: 500 Stk., Serienfertigung in 30–55 Werktagen nach Musterfreigabe & Anzahlung; Bangladesch: 3.000+ Stk., Serienfertigung in 30–55 Werktagen nach Musterfreigabe & Anzahlung',
       },
     ],
     cartonInfo: {
@@ -2884,14 +2900,14 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       },
     ],
     quickSpecs: {
-      moq: '300 Stk.',
+      moq: '200 Stk.',
       fabric: 'Wasserabweisendes Polyester',
       lining: '–',
       capacity: '–',
       size: 'Größe nach Kundenspezifikation',
       weight: '–',
-      sampleTime: '7–10 Tage',
-      leadTime: '25–30 Tage',
+      sampleTime: '7–15 Werktage',
+      leadTime: '30–55 Werktage',
     },
   },
 
@@ -2912,31 +2928,32 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       'Neben der Standardausführung aus wasserabweisendem veganem PU-Leder stehen eine Echtleder-Option, Mikrofaser-PU und ein Optionales Nylon-Upgrade zur Wahl. Blindprägung, Folienstempel, Metallplakette oder Lasergravur auf dem klaren Frontpanel werden vor der Musterfertigung digital geprüft und am Vorserienmuster (PPS) bestätigt.',
     ],
     fobRange: null,
-    samplingLeadTime: '7–10 Tage',
-    moqChina: '300–500 Stk.',
-    moqIdBd: '3.000+ Stk.',
+    samplingLeadTime: '7–15 Werktage',
+    moqChina: '200 Stk.',
+    moqId: '500 Stk.',
+    moqBd: '3.000+ Stk.',
     originOptions: [
       {
         code: 'CN',
-        label: 'China · F&E-Zentrum Jiangmen',
-        badge: 'Schnelle Musterfertigung',
+        label: 'China · Jiangmen – eigene Entwicklung & schnelle Musterfertigung',
+        badge: 'Eigene Entwicklung & schnelle Musterfertigung',
         bestFor:
-          'Musterfertigung und Kleinserien für RB-BP-006 (Eckiger Vintage-Business-Laptop-Rucksack) aus Jiangmen mit 300–500 Stk. Pilotmengen und kurzen Iterationen bei Logo, Farbe oder Material.',
-        moq: '300–500 Stk.',
-        sampling: '7–10 Tage (F&E Jiangmen)',
-        production: '25–30 Tage',
+          'Musterfertigung und Kleinserien für RB-BP-006 (Eckiger Vintage-Business-Laptop-Rucksack) aus Jiangmen mit 200 Stk. Pilotmengen und kurzen Iterationen bei Logo, Farbe oder Material.',
+        moq: '200 Stk.',
+        sampling: '7–15 Werktage (F&E Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Ursprungsgüter aus China unterliegen in den USA und der EU den regulären MFN-Zollsätzen; Jiangmen eignet sich für schnelle Kleinserien und Musteriterationen.',
       },
       {
         code: 'ID',
-        label: 'Indonesien · Standort Zentraljava',
-        badge: 'US Section 301-Strategie',
+        label: 'Indonesien · Zentraljava – skalierbare OEM/ODM-Serienfertigung',
+        badge: 'Skalierbare OEM/ODM-Serienfertigung',
         bestFor:
           'Volumenprogramme für den US-Markt mit RB-BP-006, bei denen Bestellungen ab 3.000 Stk. nicht dem zusätzlichen 25 %-Zuschlag nach US Section 301 unterliegen.',
-        moq: '3.000+ Stk.',
-        sampling: '7–10 Tage (Muster aus Jiangmen)',
-        production: '25–30 Tage',
+        moq: '500 Stk.',
+        sampling: '7–15 Werktage (Muster aus Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301; HS-Code und Zollbehandlung bitte mit Ihrem Zollbroker bestätigen.',
       },
@@ -2947,8 +2964,8 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
         bestFor:
           'Volumenprogramme für EU/UK mit RB-BP-006 und zollfreier Einfuhr im Rahmen von EU EBA bei Bestellungen ab 3.000 Stk.',
         moq: '3.000+ Stk.',
-        sampling: '7–10 Tage (Muster aus Jiangmen)',
-        production: '25–30 Tage',
+        sampling: '7–15 Werktage (Muster aus Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Die zollfreie Behandlung nach EU EBA gilt für Waren mit Ursprung in Bangladesch nach den anwendbaren Ursprungsregeln; Versanddokumente werden pro Lieferung erstellt.',
       },
@@ -3026,7 +3043,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       {
         label: 'MOQ & Lieferzeit',
         value:
-          'China: 300–500 Stk., Muster in 7–10 Tagen; Indonesien / Bangladesch: 3.000+ Stk., 25–30 Tage nach PPS',
+          'China: 200 Stk., Muster in 7–15 Werktagen; Indonesien: 500 Stk., Serienfertigung in 30–55 Werktagen nach Musterfreigabe & Anzahlung; Bangladesch: 3.000+ Stk., Serienfertigung in 30–55 Werktagen nach Musterfreigabe & Anzahlung',
       },
     ],
     cartonInfo: {
@@ -3065,14 +3082,14 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       },
     ],
     quickSpecs: {
-      moq: '300 Stk.',
+      moq: '200 Stk.',
       fabric: 'Wasserabweisendes Vintage-PU-Leder (vegan)',
       lining: '–',
       capacity: '–',
       size: 'Größe nach Kundenspezifikation',
       weight: '–',
-      sampleTime: '7–10 Tage',
-      leadTime: '25–30 Tage',
+      sampleTime: '7–15 Werktage',
+      leadTime: '30–55 Werktage',
     },
   },
 
@@ -3093,31 +3110,32 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       'Standardmäßig wird glattes veganes PU-Leder verarbeitet; Mikrofaserleder, ein Optionales Nylon-Upgrade sowie GRS-zertifiziertes Recycling-RPET für Futter oder Oberstoff sind verfügbar. Klappenkurve, Verschlussposition und Trageproportionen werden auf einem 3D-Mock-up geprüft und am Vorserienmuster (PPS) bestätigt.',
     ],
     fobRange: null,
-    samplingLeadTime: '7–10 Tage',
-    moqChina: '300–500 Stk.',
-    moqIdBd: '3.000+ Stk.',
+    samplingLeadTime: '7–15 Werktage',
+    moqChina: '200 Stk.',
+    moqId: '500 Stk.',
+    moqBd: '3.000+ Stk.',
     originOptions: [
       {
         code: 'CN',
-        label: 'China · F&E-Zentrum Jiangmen',
-        badge: 'Schnelle Musterfertigung',
+        label: 'China · Jiangmen – eigene Entwicklung & schnelle Musterfertigung',
+        badge: 'Eigene Entwicklung & schnelle Musterfertigung',
         bestFor:
-          'Musterfertigung und Kleinserien für RB-WM-001 (Damen-Business-Laptop-Rucksack mit Klappe) aus Jiangmen mit 300–500 Stk. Pilotmengen und kurzen Iterationen bei Logo, Farbe oder Material.',
-        moq: '300–500 Stk.',
-        sampling: '7–10 Tage (F&E Jiangmen)',
-        production: '25–30 Tage',
+          'Musterfertigung und Kleinserien für RB-WM-001 (Damen-Business-Laptop-Rucksack mit Klappe) aus Jiangmen mit 200 Stk. Pilotmengen und kurzen Iterationen bei Logo, Farbe oder Material.',
+        moq: '200 Stk.',
+        sampling: '7–15 Werktage (F&E Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Ursprungsgüter aus China unterliegen in den USA und der EU den regulären MFN-Zollsätzen; Jiangmen eignet sich für schnelle Kleinserien und Musteriterationen.',
       },
       {
         code: 'ID',
-        label: 'Indonesien · Standort Zentraljava',
-        badge: 'US Section 301-Strategie',
+        label: 'Indonesien · Zentraljava – skalierbare OEM/ODM-Serienfertigung',
+        badge: 'Skalierbare OEM/ODM-Serienfertigung',
         bestFor:
           'Volumenprogramme für den US-Markt mit RB-WM-001, bei denen Bestellungen ab 3.000 Stk. nicht dem zusätzlichen 25 %-Zuschlag nach US Section 301 unterliegen.',
-        moq: '3.000+ Stk.',
-        sampling: '7–10 Tage (Muster aus Jiangmen)',
-        production: '25–30 Tage',
+        moq: '500 Stk.',
+        sampling: '7–15 Werktage (Muster aus Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301; HS-Code und Zollbehandlung bitte mit Ihrem Zollbroker bestätigen.',
       },
@@ -3128,8 +3146,8 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
         bestFor:
           'Volumenprogramme für EU/UK mit RB-WM-001 und zollfreier Einfuhr im Rahmen von EU EBA bei Bestellungen ab 3.000 Stk.',
         moq: '3.000+ Stk.',
-        sampling: '7–10 Tage (Muster aus Jiangmen)',
-        production: '25–30 Tage',
+        sampling: '7–15 Werktage (Muster aus Jiangmen)',
+        production: '30–55 Werktage',
         tariffNote:
           'Die zollfreie Behandlung nach EU EBA gilt für Waren mit Ursprung in Bangladesch nach den anwendbaren Ursprungsregeln; Versanddokumente werden pro Lieferung erstellt.',
       },
@@ -3213,7 +3231,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       {
         label: 'MOQ & Lieferzeit',
         value:
-          'China: 300–500 Stk., Muster in 7–10 Tagen; Indonesien / Bangladesch: 3.000+ Stk., 25–30 Tage nach PPS',
+          'China: 200 Stk., Muster in 7–15 Werktagen; Indonesien: 500 Stk., Serienfertigung in 30–55 Werktagen nach Musterfreigabe & Anzahlung; Bangladesch: 3.000+ Stk., Serienfertigung in 30–55 Werktagen nach Musterfreigabe & Anzahlung',
       },
     ],
     cartonInfo: {
@@ -3253,14 +3271,14 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       },
     ],
     quickSpecs: {
-      moq: '300 Stk.',
+      moq: '200 Stk.',
       fabric: 'Glattes veganes PU-Leder',
       lining: '–',
       capacity: '–',
       size: 'Größe nach Kundenspezifikation',
       weight: '–',
-      sampleTime: '7–10 Tage',
-      leadTime: '25–30 Tage',
+      sampleTime: '7–15 Werktage',
+      leadTime: '30–55 Werktage',
     },
   },
 };

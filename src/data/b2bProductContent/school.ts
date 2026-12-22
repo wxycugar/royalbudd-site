@@ -12,7 +12,7 @@ export const schoolProductContent: PilotProductContent[] = [
     title: 'BP26004 USB-Charging Student School Backpack 15.6" — Water-Resistant Nylon',
     metaTitle: 'BP26004 USB-Charging Student School Backpack 15.6" | Royalbudd',
     metaDescription:
-      'BP26004 USB-charging school backpack: 15.6" laptop sleeve, water-resistant nylon, reflective option, CPSIA/REACH/EN71-ready. 7-day OEM sample.',
+      'BP26004 USB-charging school backpack: 15.6" laptop sleeve, water-resistant nylon, reflective option, CPSIA/REACH/EN71-ready. OEM sample in 7–15 working days.',
     metaKeywords:
       'school backpack OEM manufacturer, student backpack supplier, USB charging school bag, CPSIA EN71 school backpack, custom student backpack China',
     b2bDescription:
@@ -23,33 +23,34 @@ export const schoolProductContent: PilotProductContent[] = [
       currency: 'USD',
       unit: 'pc',
       basis: 'FOB Shenzhen / Jiangmen',
-      note: 'Reference range for the standard build at 300–1,000 pcs. Final quotation follows approved fabric, logo method, compliance testing and packaging.',
+      note: 'Reference range for the standard build at 200–1,000 pcs. Final quotation follows approved fabric, logo method, compliance testing and packaging.',
     },
-    samplingLeadTime: '7 Days',
-    moqChina: '300–500 pcs',
-    moqIdBd: '3,000+ pcs',
+    samplingLeadTime: '7–15 working days',
+    moqChina: '200 pcs',
+    moqId: '500 pcs',
+    moqBd: '3,000+ pcs',
     originOptions: [
       {
         code: 'CN',
-        label: 'China · Jiangmen R&D Hub',
-        badge: 'Fast-Track Prototyping',
+        label: 'China · Jiangmen Original R&D & Agile Sampling Hub',
+        badge: 'Original R&D & Agile Sampling',
         bestFor:
-          'Pilot runs, grade-level color assortments and logo development for school tenders, with 300–500 pcs produced quickly from Jiangmen.',
-        moq: '300–500 pcs',
-        sampling: '7 days (Jiangmen R&D)',
-        production: '25–30 days',
+          'Pilot runs, grade-level color assortments and logo development for school tenders, with 200 pcs produced quickly from Jiangmen.',
+        moq: '200 pcs',
+        sampling: '7–15 working days (Jiangmen R&D)',
+        production: '30–55 working days',
         tariffNote:
           'China-origin goods enter the US and EU at standard MFN rates. Choose Jiangmen for speed, small-lot flexibility and pre-production compliance testing.',
       },
       {
         code: 'ID',
-        label: 'Indonesia · Central Java Base',
-        badge: 'US 301 Tariff Strategy',
+        label: 'Indonesia · Central Java Scalable OEM/ODM Mass Production',
+        badge: 'Scalable OEM/ODM Mass Production',
         bestFor:
           'US-bound back-to-school and campus retail volume. Indonesia production avoids the additional 25% US Section 301 surcharge on large orders.',
-        moq: '3,000+ pcs',
-        sampling: '7 days (Jiangmen sample)',
-        production: '25–30 days',
+        moq: '500 pcs',
+        sampling: '7–15 working days (Jiangmen sample)',
+        production: '30–55 working days',
         tariffNote:
           'Indonesian exports remain subject to standard MFN base duty but avoid the 25% Section 301 surcharge. Confirm HS code and current duty treatment with your customs broker.',
       },
@@ -60,8 +61,8 @@ export const schoolProductContent: PilotProductContent[] = [
         bestFor:
           'EU/UK school retail, uniform programs and tenders. Bangladesh production enters the EU and UK duty-free under EBA.',
         moq: '3,000+ pcs',
-        sampling: '7 days (Jiangmen sample)',
-        production: '25–30 days',
+        sampling: '7–15 working days (Jiangmen sample)',
+        production: '30–55 working days',
         tariffNote:
           'EU/UK EBA duty-free treatment applies to Bangladesh-origin goods under the applicable rules of origin. Documentation is prepared per shipment.',
       },
@@ -94,7 +95,7 @@ export const schoolProductContent: PilotProductContent[] = [
       {
         title: 'Virtual Sampling Confirmation',
         description:
-          'Tech pack review, 3D mock-up and artwork placement sign-off, followed by a 7-day physical sample from Jiangmen before bulk cutting.',
+          'Tech pack review, 3D mock-up and artwork placement sign-off, followed by a physical sample in 7–15 working days from Jiangmen before bulk cutting.',
         options: ['3D mock-up', 'Artwork proof', 'PPS approval'],
       },
       {
@@ -139,7 +140,7 @@ export const schoolProductContent: PilotProductContent[] = [
       },
       {
         label: 'MOQ & Lead Time',
-        value: 'China: 300–500 pcs, 7-day sample; Indonesia / Bangladesh: 3,000+ pcs, 25–30 days after PPS',
+        value: 'China: 200 pcs, sample in 7–15 working days; Indonesia: 500 pcs, production in 30–55 working days after sample approval and deposit; Bangladesh: 3,000+ pcs, production in 30–55 working days after sample approval and deposit',
       },
     ],
     cartonInfo: {
@@ -171,7 +172,7 @@ export const schoolProductContent: PilotProductContent[] = [
       {
         question: 'What is the MOQ and how does dual-base production work?',
         answer:
-          'China production starts at 300–500 pcs with a 7-day sample from Jiangmen. For volume, Indonesia and Bangladesh produce 3,000+ pcs in 25–30 days after PPS approval: Indonesia avoids the 25% US Section 301 surcharge, while Bangladesh enjoys 0% EU/UK duty under EBA.',
+          'China production starts at 200 pcs per style with samples in 7–15 working days from Jiangmen. For volume, Indonesia produces from 500 pcs per style and Bangladesh from 3,000+ pcs per style in 30–55 working days after sample approval and deposit: Indonesia avoids the 25% US Section 301 surcharge, while Bangladesh enjoys 0% EU/UK duty under EBA.',
       },
       {
         question: 'What does the FOB reference cover for BP26004?',
@@ -180,14 +181,14 @@ export const schoolProductContent: PilotProductContent[] = [
       },
     ],
     quickSpecs: {
-      moq: '300–500 pcs (China)',
+      moq: '200 pcs',
       fabric: 'Water-resistant nylon',
       lining: '210D Polyester',
       capacity: '20 L',
       size: '29 × 13 × 43 cm',
       weight: '0.62 kg',
-      sampleTime: '7 days',
-      leadTime: '25–30 days',
+      sampleTime: '7–15 working days',
+      leadTime: '30–55 working days',
     },
   },
 
@@ -200,7 +201,7 @@ export const schoolProductContent: PilotProductContent[] = [
     title: "BB26003 Casual Women's Multi-Pocket School Backpack 15\" Laptop — Oxford Cloth & PU Trim",
     metaTitle: "BB26003 Women's School Backpack 15\" OEM | Royalbudd",
     metaDescription:
-      "BB26003 women's school backpack in Oxford cloth with PU accents, fits 15\" laptops, padded breathable back panel. 7–10 day sample; FOB $6.80–$9.60.",
+      "BB26003 women's school backpack in Oxford cloth with PU accents, fits 15\" laptops, padded breathable back panel. OEM sample in 7–15 working days; FOB $6.80–$9.60.",
     metaKeywords:
       'women school backpack OEM, Oxford cloth backpack manufacturer, 15 inch laptop backpack private label, back to school backpack supplier, PU trim school bag custom logo',
     b2bDescription:
@@ -211,33 +212,34 @@ export const schoolProductContent: PilotProductContent[] = [
       currency: 'USD',
       unit: 'pc',
       basis: 'FOB Shenzhen / Jiangmen',
-      note: 'Reference range for the standard Oxford/PU build at 300–1,000 pcs; final quote follows confirmed shell fiber, PU trim ratio, padding, logo method and packaging.',
+      note: 'Reference range for the standard Oxford/PU build at 200–1,000 pcs; final quote follows confirmed shell fiber, PU trim ratio, padding, logo method and packaging.',
     },
-    samplingLeadTime: '7–10 Days',
-    moqChina: '300–500 pcs',
-    moqIdBd: '3,000+ pcs',
+    samplingLeadTime: '7–15 working days',
+    moqChina: '200 pcs',
+    moqId: '500 pcs',
+    moqBd: '3,000+ pcs',
     originOptions: [
       {
         code: 'CN',
-        label: 'China · Jiangmen R&D Hub',
-        badge: 'Fast-Track Prototyping',
+        label: 'China · Jiangmen Original R&D & Agile Sampling Hub',
+        badge: 'Original R&D & Agile Sampling',
         bestFor:
-          'Back-to-school pilot programs and color/logo trials for this women\'s Oxford backpack, with 300–500 pcs produced quickly in Jiangmen before peak season.',
-        moq: '300–500 pcs',
-        sampling: '7–10 days (Jiangmen R&D)',
-        production: '25–30 days',
+          'Back-to-school pilot programs and color/logo trials for this women\\\'s Oxford backpack, with 200 pcs produced quickly in Jiangmen before peak season.',
+        moq: '200 pcs',
+        sampling: '7–15 working days (Jiangmen R&D)',
+        production: '30–55 working days',
         tariffNote:
           'China-origin goods enter the US and EU at standard MFN rates; Jiangmen fits small school-trial orders and late color changes.',
       },
       {
         code: 'ID',
-        label: 'Indonesia · Central Java Base',
-        badge: 'US 301 Tariff Strategy',
+        label: 'Indonesia · Central Java Scalable OEM/ODM Mass Production',
+        badge: 'Scalable OEM/ODM Mass Production',
         bestFor:
-          'US back-to-school and campus retail programs scaling this 15-inch school backpack to 3,000+ pcs while avoiding the extra 25% US Section 301 surcharge.',
-        moq: '3,000+ pcs',
-        sampling: '7–10 days (Jiangmen sample)',
-        production: '25–30 days',
+          'US back-to-school and campus retail programs scaling this 15-inch school backpack to 500 pcs while avoiding the extra 25% US Section 301 surcharge.',
+        moq: '500 pcs',
+        sampling: '7–15 working days (Jiangmen sample)',
+        production: '30–55 working days',
         tariffNote:
           'Indonesian exports remain subject to standard MFN base duty but avoid the 25% Section 301 surcharge; confirm HS code and duty treatment with your broker.',
       },
@@ -248,8 +250,8 @@ export const schoolProductContent: PilotProductContent[] = [
         bestFor:
           'EU/UK back-to-school retail and uniform programs ordering 3,000+ pcs of this student backpack with 0% duty under EBA.',
         moq: '3,000+ pcs',
-        sampling: '7–10 days (Jiangmen sample)',
-        production: '25–30 days',
+        sampling: '7–15 working days (Jiangmen sample)',
+        production: '30–55 working days',
         tariffNote:
           'EU/UK EBA duty-free treatment applies to Bangladesh-origin goods under applicable rules of origin; compliance documents and shipping paperwork are prepared per order.',
       },
@@ -311,7 +313,7 @@ export const schoolProductContent: PilotProductContent[] = [
       },
       {
         label: 'MOQ & Lead Time',
-        value: '300–500 pcs MOQ; 7–10 day sample (Jiangmen); 25–30 day production after PPS',
+        value: '200 pcs MOQ; sample in 7–15 working days (Jiangmen); production in 30–55 working days after sample approval and deposit',
       },
     ],
     cartonInfo: {
@@ -348,18 +350,18 @@ export const schoolProductContent: PilotProductContent[] = [
       {
         question: 'What is the MOQ for back-to-school orders of BB26003?',
         answer:
-          'MOQ is 300 pcs in China with 7–10 day samples. For back-to-school volumes, Indonesia runs 3,000+ pcs without the 25% US Section 301 surcharge, while Bangladesh runs 3,000+ pcs with 0% EU/UK duty under EBA. Reference FOB is $6.80–$9.60 per pc.',
+          'MOQ is 200 pcs per style in Jiangmen, China, with samples in 7–15 working days after sample fee and artwork confirmation. For back-to-school volumes, Indonesia starts at 500 pcs per style without the 25% US Section 301 surcharge, while Bangladesh starts at 3,000+ pcs per style with 0% EU/UK duty under EBA. Reference FOB is $6.80–$9.60 per pc.',
       },
     ],
     quickSpecs: {
-      moq: '300 Pcs',
+      moq: '200 pcs',
       fabric: 'Oxford cloth + PU accents',
       lining: 'Polyester',
       capacity: 'Fits 15" laptop',
       size: 'Medium (TBC upon PPS)',
       weight: 'TBC upon PPS',
-      sampleTime: '7–10 days',
-      leadTime: '25–30 days',
+      sampleTime: '7–15 working days',
+      leadTime: '30–55 working days',
     },
   },
 
@@ -372,7 +374,7 @@ export const schoolProductContent: PilotProductContent[] = [
     title: 'BB26002 Minimalist Roll-Top Student Backpack — High-Density Polyester',
     metaTitle: 'BB26002 Minimalist Roll-Top Student Backpack | Royalbudd',
     metaDescription:
-      'BB26002 minimalist roll-top student backpack in high-density polyester with black mesh lining. No external pockets. 7–10 day sample; FOB $5.90–$8.20.',
+      'BB26002 minimalist roll-top student backpack in high-density polyester with black mesh lining. No external pockets. OEM sample in 7–15 working days; FOB $5.90–$8.20.',
     metaKeywords:
       'minimalist roll top backpack OEM, student backpack manufacturer, no external pockets backpack private label, high density polyester school bag, roll top campus backpack supplier',
     b2bDescription:
@@ -383,33 +385,34 @@ export const schoolProductContent: PilotProductContent[] = [
       currency: 'USD',
       unit: 'pc',
       basis: 'FOB Shenzhen / Jiangmen',
-      note: 'Reference range for the standard minimalist roll-top build at 300–1,000 pcs; final quote follows fabric grade, lining, logo method and packaging.',
+      note: 'Reference range for the standard minimalist roll-top build at 200–1,000 pcs; final quote follows fabric grade, lining, logo method and packaging.',
     },
-    samplingLeadTime: '7–10 Days',
-    moqChina: '300–500 pcs',
-    moqIdBd: '3,000+ pcs',
+    samplingLeadTime: '7–15 working days',
+    moqChina: '200 pcs',
+    moqId: '500 pcs',
+    moqBd: '3,000+ pcs',
     originOptions: [
       {
         code: 'CN',
-        label: 'China · Jiangmen R&D Hub',
-        badge: 'Fast-Track Prototyping',
+        label: 'China · Jiangmen Original R&D & Agile Sampling Hub',
+        badge: 'Original R&D & Agile Sampling',
         bestFor:
-          'Cut-and-sew roll-top school backpack pilots where logo placement, roll-top height and lining need fast samples in 300–500 pc launch runs.',
-        moq: '300–500 pcs',
-        sampling: '7–10 days (Jiangmen R&D)',
-        production: '25–30 days',
+          'Cut-and-sew roll-top school backpack pilots where logo placement, roll-top height and lining need fast samples in 200 pc launch runs.',
+        moq: '200 pcs',
+        sampling: '7–15 working days (Jiangmen R&D)',
+        production: '30–55 working days',
         tariffNote:
           'China-origin goods enter the US and EU at standard MFN rates; Jiangmen suits private-label roll-top development with quick revisions.',
       },
       {
         code: 'ID',
-        label: 'Indonesia · Central Java Base',
-        badge: 'US 301 Tariff Strategy',
+        label: 'Indonesia · Central Java Scalable OEM/ODM Mass Production',
+        badge: 'Scalable OEM/ODM Mass Production',
         bestFor:
-          'US back-to-school and campus retail programs ordering 3,000+ pcs of this roll-top student backpack without the extra 25% US Section 301 surcharge.',
-        moq: '3,000+ pcs',
-        sampling: '7–10 days (Jiangmen sample)',
-        production: '25–30 days',
+          'US back-to-school and campus retail programs ordering 500 pcs of this roll-top student backpack without the extra 25% US Section 301 surcharge.',
+        moq: '500 pcs',
+        sampling: '7–15 working days (Jiangmen sample)',
+        production: '30–55 working days',
         tariffNote:
           'Indonesian exports remain subject to standard MFN base duty but avoid the 25% Section 301 surcharge; confirm HS code and duty treatment with your broker.',
       },
@@ -420,8 +423,8 @@ export const schoolProductContent: PilotProductContent[] = [
         bestFor:
           'EU/UK school retail and back-to-school tenders ordering 3,000+ pcs of this minimalist roll-top with duty-free entry under EBA.',
         moq: '3,000+ pcs',
-        sampling: '7–10 days (Jiangmen sample)',
-        production: '25–30 days',
+        sampling: '7–15 working days (Jiangmen sample)',
+        production: '30–55 working days',
         tariffNote:
           'EU/UK EBA duty-free treatment applies to Bangladesh-origin goods under applicable rules of origin; shipment documents and compliance files are prepared per order.',
       },
@@ -487,7 +490,7 @@ export const schoolProductContent: PilotProductContent[] = [
       },
       {
         label: 'MOQ & Lead Time',
-        value: '300–500 pcs MOQ; 7–10 day sample (Jiangmen); 25–30 day production after PPS',
+        value: '200 pcs MOQ; sample in 7–15 working days (Jiangmen); production in 30–55 working days after sample approval and deposit',
       },
     ],
     cartonInfo: {
@@ -524,18 +527,18 @@ export const schoolProductContent: PilotProductContent[] = [
       {
         question: 'What compliance and MOQ terms apply to this roll-top student backpack?',
         answer:
-          'MOQ is 300 pcs with 7–10 day samples in Jiangmen. CPSIA, REACH and EN71 testing can be arranged for US/EU school orders, and 3,000+ pc volumes run in Indonesia (US 301-exempt) or Bangladesh (0% EU/UK duty under EBA). Reference FOB is $5.90–$8.20 per pc.',
+          'MOQ is 200 pcs per style in Jiangmen, China, with samples in 7–15 working days after sample fee and artwork confirmation. CPSIA, REACH and EN71 testing can be arranged for US/EU school orders; Indonesia starts at 500 pcs (US Section 301-exempt) and Bangladesh at 3,000+ pcs (0% EU/UK duty under EBA). Reference FOB is $5.90–$8.20 per pc.',
       },
     ],
     quickSpecs: {
-      moq: '300 Pcs',
+      moq: '200 pcs',
       fabric: 'High-density polyester',
       lining: 'Black mesh lining',
       capacity: 'TBC upon PPS',
       size: 'TBC upon PPS',
       weight: 'TBC upon PPS',
-      sampleTime: '7–10 days',
-      leadTime: '25–30 days',
+      sampleTime: '7–15 working days',
+      leadTime: '30–55 working days',
     },
   },
 
@@ -548,7 +551,7 @@ export const schoolProductContent: PilotProductContent[] = [
     title: "BP26006 Minimalist Women's Roll-Top School Backpack 45×30×15 cm — Water-Resistant Polyester",
     metaTitle: "BP26006 Roll-Top School Backpack 45×30×15 cm | Royalbudd",
     metaDescription:
-      "BP26006 women's roll-top school backpack, approx. 45×30×15 cm, water-resistant polyester, side zip pockets. 7–10 day sample; FOB $6.40–$9.20.",
+      "BP26006 women's roll-top school backpack, approx. 45×30×15 cm, water-resistant polyester, side zip pockets. OEM sample in 7–15 working days; FOB $6.40–$9.20.",
     metaKeywords:
       'women roll top school backpack OEM, minimalist student backpack manufacturer, water resistant polyester backpack private label, side zip pockets backpack supplier, roll top campus bag custom',
     b2bDescription:
@@ -559,33 +562,34 @@ export const schoolProductContent: PilotProductContent[] = [
       currency: 'USD',
       unit: 'pc',
       basis: 'FOB Shenzhen / Jiangmen',
-      note: 'Reference range for the standard water-resistant polyester build at 300–1,000 pcs; final quote follows fabric grade, lining, padding, logo method and packaging.',
+      note: 'Reference range for the standard water-resistant polyester build at 200–1,000 pcs; final quote follows fabric grade, lining, padding, logo method and packaging.',
     },
-    samplingLeadTime: '7–10 Days',
-    moqChina: '300–500 pcs',
-    moqIdBd: '3,000+ pcs',
+    samplingLeadTime: '7–15 working days',
+    moqChina: '200 pcs',
+    moqId: '500 pcs',
+    moqBd: '3,000+ pcs',
     originOptions: [
       {
         code: 'CN',
-        label: 'China · Jiangmen R&D Hub',
-        badge: 'Fast-Track Prototyping',
+        label: 'China · Jiangmen Original R&D & Agile Sampling Hub',
+        badge: 'Original R&D & Agile Sampling',
         bestFor:
-          'Women\'s roll-top school programs needing fast sewing samples, thread-color changes and padding adjustments in 300–500 pc trial runs.',
-        moq: '300–500 pcs',
-        sampling: '7–10 days (Jiangmen R&D)',
-        production: '25–30 days',
+          'Women\\\'s roll-top school programs needing fast sewing samples, thread-color changes and padding adjustments in 200 pc trial runs.',
+        moq: '200 pcs',
+        sampling: '7–15 working days (Jiangmen R&D)',
+        production: '30–55 working days',
         tariffNote:
           'China-origin goods enter the US and EU at standard MFN rates; Jiangmen suits fast small-lot roll-top launches and color trials.',
       },
       {
         code: 'ID',
-        label: 'Indonesia · Central Java Base',
-        badge: 'US 301 Tariff Strategy',
+        label: 'Indonesia · Central Java Scalable OEM/ODM Mass Production',
+        badge: 'Scalable OEM/ODM Mass Production',
         bestFor:
-          'US back-to-school and campus retail programs scaling this women\'s roll-top backpack to 3,000+ pcs without the extra 25% US Section 301 surcharge.',
-        moq: '3,000+ pcs',
-        sampling: '7–10 days (Jiangmen sample)',
-        production: '25–30 days',
+          'US back-to-school and campus retail programs scaling this women\\\'s roll-top backpack to 500 pcs without the extra 25% US Section 301 surcharge.',
+        moq: '500 pcs',
+        sampling: '7–15 working days (Jiangmen sample)',
+        production: '30–55 working days',
         tariffNote:
           'Indonesian exports remain subject to standard MFN base duty but avoid the 25% Section 301 surcharge; confirm HS code and duty with your customs broker.',
       },
@@ -596,8 +600,8 @@ export const schoolProductContent: PilotProductContent[] = [
         bestFor:
           'EU/UK school retail and back-to-school buyers ordering 3,000+ pcs of this student roll-top with 0% duty under EBA.',
         moq: '3,000+ pcs',
-        sampling: '7–10 days (Jiangmen sample)',
-        production: '25–30 days',
+        sampling: '7–15 working days (Jiangmen sample)',
+        production: '30–55 working days',
         tariffNote:
           'EU/UK EBA duty-free treatment applies to Bangladesh-origin goods under applicable rules of origin; compliance and shipping documents are prepared per order.',
       },
@@ -662,7 +666,7 @@ export const schoolProductContent: PilotProductContent[] = [
       },
       {
         label: 'MOQ & Lead Time',
-        value: '300–500 pcs MOQ; 7–10 day sample (Jiangmen); 25–30 day production after PPS',
+        value: '200 pcs MOQ; sample in 7–15 working days (Jiangmen); production in 30–55 working days after sample approval and deposit',
       },
     ],
     cartonInfo: {
@@ -699,18 +703,18 @@ export const schoolProductContent: PilotProductContent[] = [
       {
         question: 'What are the MOQ and compliance options for this roll-top backpack?',
         answer:
-          'MOQ is 300–500 pcs, with samples in 7–10 days from Jiangmen. CPSIA, REACH and EN71 testing can be arranged for US/EU school orders; 3,000+ pc volumes run in Indonesia (US 301-exempt) or Bangladesh (0% EU/UK duty under EBA). Reference FOB is $6.40–$9.20 per pc.',
+          'MOQ is 200 pcs per style, with samples in 7–15 working days from Jiangmen after sample fee and artwork confirmation. CPSIA, REACH and EN71 testing can be arranged for US/EU school orders; Indonesia starts at 500 pcs (US Section 301-exempt) and Bangladesh at 3,000+ pcs (0% EU/UK duty under EBA). Reference FOB is $6.40–$9.20 per pc.',
       },
     ],
     quickSpecs: {
-      moq: '300 Pcs',
+      moq: '200 pcs',
       fabric: 'High-density water-resistant polyester',
       lining: '210D Polyester',
       capacity: 'TBC upon PPS',
       size: '45 × 30 × 15 cm (est.)',
       weight: 'Lightweight (TBC upon PPS)',
-      sampleTime: '7–10 days',
-      leadTime: '25–30 days',
+      sampleTime: '7–15 working days',
+      leadTime: '30–55 working days',
     },
   },
 
@@ -723,7 +727,7 @@ export const schoolProductContent: PilotProductContent[] = [
     title: "BP26001 Women's Multi-Pocket School Backpack 18×12×7\" — Water-Resistant Polyester",
     metaTitle: "BP26001 Women's Multi-Pocket School Backpack | Royalbudd",
     metaDescription:
-      "BP26001 women's multi-pocket school backpack, approx. 18×12×7\", water-resistant polyester, front zip and mesh pockets. 7–10 day sample; FOB $5.80–$8.60.",
+      "BP26001 women's multi-pocket school backpack, approx. 18×12×7\", water-resistant polyester, front zip and mesh pockets. OEM sample in 7–15 working days; FOB $5.80–$8.60.",
     metaKeywords:
       'women multi pocket school backpack OEM, water resistant polyester backpack manufacturer, back to school backpack private label, mesh side pocket backpack supplier, student backpack custom logo',
     b2bDescription:
@@ -734,33 +738,34 @@ export const schoolProductContent: PilotProductContent[] = [
       currency: 'USD',
       unit: 'pc',
       basis: 'FOB Shenzhen / Jiangmen',
-      note: 'Reference range for the standard water-resistant polyester build at 300–1,000 pcs; final quote follows fabric grade, lining, logo method and packaging.',
+      note: 'Reference range for the standard water-resistant polyester build at 200–1,000 pcs; final quote follows fabric grade, lining, logo method and packaging.',
     },
-    samplingLeadTime: '7–10 Days',
-    moqChina: '300–500 pcs',
-    moqIdBd: '3,000+ pcs',
+    samplingLeadTime: '7–15 working days',
+    moqChina: '200 pcs',
+    moqId: '500 pcs',
+    moqBd: '3,000+ pcs',
     originOptions: [
       {
         code: 'CN',
-        label: 'China · Jiangmen R&D Hub',
-        badge: 'Fast-Track Prototyping',
+        label: 'China · Jiangmen Original R&D & Agile Sampling Hub',
+        badge: 'Original R&D & Agile Sampling',
         bestFor:
-          'Back-to-school pilot runs and color matching for this women\'s multi-pocket backpack, with 300–500 pcs produced quickly in Jiangmen.',
-        moq: '300–500 pcs',
-        sampling: '7–10 days (Jiangmen R&D)',
-        production: '25–30 days',
+          'Back-to-school pilot runs and color matching for this women\\\'s multi-pocket backpack, with 200 pcs produced quickly in Jiangmen.',
+        moq: '200 pcs',
+        sampling: '7–15 working days (Jiangmen R&D)',
+        production: '30–55 working days',
         tariffNote:
           'China-origin goods enter the US and EU at standard MFN rates; Jiangmen suits pocket-layout changes and smaller school trial orders.',
       },
       {
         code: 'ID',
-        label: 'Indonesia · Central Java Base',
-        badge: 'US 301 Tariff Strategy',
+        label: 'Indonesia · Central Java Scalable OEM/ODM Mass Production',
+        badge: 'Scalable OEM/ODM Mass Production',
         bestFor:
-          'US back-to-school and campus retail programs scaling this multi-pocket student backpack to 3,000+ pcs while avoiding the 25% US Section 301 surcharge.',
-        moq: '3,000+ pcs',
-        sampling: '7–10 days (Jiangmen sample)',
-        production: '25–30 days',
+          'US back-to-school and campus retail programs scaling this multi-pocket student backpack to 500 pcs while avoiding the 25% US Section 301 surcharge.',
+        moq: '500 pcs',
+        sampling: '7–15 working days (Jiangmen sample)',
+        production: '30–55 working days',
         tariffNote:
           'Indonesian exports remain subject to standard MFN base duty but avoid the 25% Section 301 surcharge; confirm HS code and duty with your customs broker.',
       },
@@ -771,8 +776,8 @@ export const schoolProductContent: PilotProductContent[] = [
         bestFor:
           'EU/UK school retail and tender programs ordering 3,000+ pcs of this student backpack with 0% duty under EBA.',
         moq: '3,000+ pcs',
-        sampling: '7–10 days (Jiangmen sample)',
-        production: '25–30 days',
+        sampling: '7–15 working days (Jiangmen sample)',
+        production: '30–55 working days',
         tariffNote:
           'EU/UK EBA duty-free treatment applies to Bangladesh-origin goods under applicable rules of origin; compliance and shipping documents are prepared per order.',
       },
@@ -837,7 +842,7 @@ export const schoolProductContent: PilotProductContent[] = [
       },
       {
         label: 'MOQ & Lead Time',
-        value: '300–500 pcs MOQ; 7–10 day sample (Jiangmen); 25–30 day production after PPS',
+        value: '200 pcs MOQ; sample in 7–15 working days (Jiangmen); production in 30–55 working days after sample approval and deposit',
       },
     ],
     cartonInfo: {
@@ -874,18 +879,18 @@ export const schoolProductContent: PilotProductContent[] = [
       {
         question: 'What is the MOQ and FOB reference for BP26001?',
         answer:
-          'MOQ is 300–500 pcs per color/design, samples take 7–10 days from Jiangmen, and bulk production is 25–30 days after PPS. Reference FOB is $5.80–$8.60 per pc; 3,000+ pc school volumes can run in Indonesia (US 301-exempt) or Bangladesh (0% EU/UK duty under EBA).',
+          'MOQ is 200 pcs per color/design, samples take 7–15 working days from Jiangmen, and bulk production is 30–55 working days after sample approval and deposit. Reference FOB is $5.80–$8.60 per pc; Indonesia starts at 500 pcs (US Section 301-exempt) and Bangladesh at 3,000+ pcs (0% EU/UK duty under EBA).',
       },
     ],
     quickSpecs: {
-      moq: '300 Pcs',
+      moq: '200 pcs',
       fabric: 'High-density water-resistant polyester',
       lining: 'TBC upon PPS',
       capacity: 'TBC upon PPS',
       size: '18 × 12 × 7" (approx.)',
       weight: 'TBC upon PPS',
-      sampleTime: '7–10 days',
-      leadTime: '25–30 days',
+      sampleTime: '7–15 working days',
+      leadTime: '30–55 working days',
     },
   },
 ];

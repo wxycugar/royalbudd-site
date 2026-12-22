@@ -13,7 +13,7 @@ export const everydayProductContent: PilotProductContent[] = [
     title: 'BP26005 Professional Unisex Water-Resistant Backpack 25L — PU-Coated Polyester',
     metaTitle: 'BP26005 Professional Water-Resistant Backpack 25L | Royalbudd',
     metaDescription:
-      'BP26005 professional unisex commuter backpack, approx. 25L, PU-coated water-resistant polyester, padded back panel. 7–10 day sample; FOB $6.60–$9.40.',
+      'BP26005 professional unisex commuter backpack, approx. 25L, PU-coated water-resistant polyester, padded back panel. OEM sample in 7–15 working days; FOB $6.60–$9.40.',
     metaKeywords:
       'water resistant commuter backpack OEM, 25L laptop backpack manufacturer, professional unisex backpack private label, PU coated polyester backpack supplier, lightweight commuter bag custom logo',
     b2bDescription:
@@ -24,33 +24,34 @@ export const everydayProductContent: PilotProductContent[] = [
       currency: 'USD',
       unit: 'pc',
       basis: 'FOB Shenzhen / Jiangmen',
-      note: 'Reference range for the standard PU-coated polyester build at 300–1,000 pcs; final quote follows coating weight, lining, zipper brand, logo method and packaging.',
+      note: 'Reference range for the standard PU-coated polyester build at 200–1,000 pcs; final quote follows coating weight, lining, zipper brand, logo method and packaging.',
     },
-    samplingLeadTime: '7–10 Days',
-    moqChina: '300–500 pcs',
-    moqIdBd: '3,000+ pcs',
+    samplingLeadTime: '7–15 working days',
+    moqChina: '200 pcs',
+    moqId: '500 pcs',
+    moqBd: '3,000+ pcs',
     originOptions: [
       {
         code: 'CN',
-        label: 'China · Jiangmen R&D Hub',
-        badge: 'Fast-Track Prototyping',
+        label: 'China · Jiangmen Original R&D & Agile Sampling Hub',
+        badge: 'Original R&D & Agile Sampling',
         bestFor:
-          'Testing this 25L commuter pack with custom coating, rivet color or laptop-sleeve dimensions in 300–500 pc pilot runs before a seasonal launch.',
-        moq: '300–500 pcs',
-        sampling: '7–10 days (Jiangmen R&D)',
-        production: '25–30 days',
+          'Testing this 25L commuter pack with custom coating, rivet color or laptop-sleeve dimensions in 200 pc pilot runs before a seasonal launch.',
+        moq: '200 pcs',
+        sampling: '7–15 working days (Jiangmen R&D)',
+        production: '30–55 working days',
         tariffNote:
           'China-origin goods enter the US and EU at standard MFN rates; Jiangmen suits small-lot commuter launches and pocket-layout changes.',
       },
       {
         code: 'ID',
-        label: 'Indonesia · Central Java Base',
-        badge: 'US 301 Tariff Strategy',
+        label: 'Indonesia · Central Java Scalable OEM/ODM Mass Production',
+        badge: 'Scalable OEM/ODM Mass Production',
         bestFor:
-          'US commuter and electronics-retail programs reordering this 25L backpack at 3,000+ pcs while avoiding the extra 25% US Section 301 surcharge.',
-        moq: '3,000+ pcs',
-        sampling: '7–10 days (Jiangmen sample)',
-        production: '25–30 days',
+          'US commuter and electronics-retail programs reordering this 25L backpack at 500 pcs while avoiding the extra 25% US Section 301 surcharge.',
+        moq: '500 pcs',
+        sampling: '7–15 working days (Jiangmen sample)',
+        production: '30–55 working days',
         tariffNote:
           'Indonesian exports remain subject to standard MFN base duty but avoid the 25% Section 301 surcharge; confirm HS code and duty with your broker.',
       },
@@ -61,8 +62,8 @@ export const everydayProductContent: PilotProductContent[] = [
         bestFor:
           'EU/UK corporate and retail commuter programs ordering 3,000+ pcs of this water-resistant backpack with 0% duty under EBA.',
         moq: '3,000+ pcs',
-        sampling: '7–10 days (Jiangmen sample)',
-        production: '25–30 days',
+        sampling: '7–15 working days (Jiangmen sample)',
+        production: '30–55 working days',
         tariffNote:
           'EU/UK EBA duty-free treatment applies to Bangladesh-origin goods under applicable rules of origin; documents are prepared per shipment.',
       },
@@ -95,7 +96,7 @@ export const everydayProductContent: PilotProductContent[] = [
       {
         title: 'Virtual Sampling Confirmation',
         description:
-          'Pattern, pocket layout and hardware are checked on a 3D mock-up before the 7–10 day physical sample is sewn in Jiangmen.',
+          'Pattern, pocket layout and hardware are checked on a 3D mock-up before the physical sample in 7–15 working days is sewn in Jiangmen.',
         options: ['3D mock-up', 'Artwork proof', 'PPS approval'],
       },
     ],
@@ -131,7 +132,7 @@ export const everydayProductContent: PilotProductContent[] = [
       },
       {
         label: 'MOQ & Lead Time',
-        value: '300–500 pcs MOQ; 7–10 day sample (Jiangmen); 25–30 day production after PPS',
+        value: '200 pcs MOQ; sample in 7–15 working days (Jiangmen); production in 30–55 working days after sample approval and deposit',
       },
     ],
     cartonInfo: {
@@ -167,18 +168,18 @@ export const everydayProductContent: PilotProductContent[] = [
       {
         question: 'What makes BP26005 suitable for lightweight commuting?',
         answer:
-          'Its ~25L volume, padded back panel, side storage and front zip pocket cover daily carry without extra bulk. Silver-tone metal rivets and zippers are paired with durable stitching, and MOQ is 300–500 pcs with a reference FOB of $6.60–$9.40 per pc.',
+          'Its ~25L volume, padded back panel, side storage and front zip pocket cover daily carry without extra bulk. Silver-tone metal rivets and zippers are paired with durable stitching, and MOQ is 200 pcs with a reference FOB of $6.60–$9.40 per pc.',
       },
     ],
     quickSpecs: {
-      moq: '300 Pcs',
+      moq: '200 pcs',
       fabric: 'PU-coated water-resistant polyester',
       lining: 'Polyester',
       capacity: '25L (approx.)',
       size: 'TBC upon PPS',
       weight: 'TBC upon PPS',
-      sampleTime: '7–10 days',
-      leadTime: '25–30 days',
+      sampleTime: '7–15 working days',
+      leadTime: '30–55 working days',
     },
   },
 
@@ -191,7 +192,7 @@ export const everydayProductContent: PilotProductContent[] = [
     title: 'RB26008 Carry-On Rolling Backpack — Polyester',
     metaTitle: 'RB26008 Carry-On Rolling Backpack OEM | Royalbudd',
     metaDescription:
-      'RB26008 carry-on rolling backpack in polyester with 210D lining, three colorways. 7–10 day OEM sample; FOB $13.50–$19.80.',
+      'RB26008 carry-on rolling backpack in polyester with 210D lining, three colorways. OEM sample in 7–15 working days; FOB $13.50–$19.80.',
     metaKeywords:
       'carry on rolling backpack OEM, wheeled backpack manufacturer, airline carry on backpack private label, polyester rolling backpack supplier, travel rolling bag custom logo',
     b2bDescription:
@@ -202,33 +203,34 @@ export const everydayProductContent: PilotProductContent[] = [
       currency: 'USD',
       unit: 'pc',
       basis: 'FOB Shenzhen / Jiangmen',
-      note: 'Reference range for a rolling backpack with wheel/trolley hardware at 300–1,000 pcs; final quote follows confirmed dimensions, wheel set, handle system and fabric.',
+      note: 'Reference range for a rolling backpack with wheel/trolley hardware at 200–1,000 pcs; final quote follows confirmed dimensions, wheel set, handle system and fabric.',
     },
-    samplingLeadTime: '7–10 Days',
-    moqChina: '300–500 pcs',
-    moqIdBd: '3,000+ pcs',
+    samplingLeadTime: '7–15 working days',
+    moqChina: '200 pcs',
+    moqId: '500 pcs',
+    moqBd: '3,000+ pcs',
     originOptions: [
       {
         code: 'CN',
-        label: 'China · Jiangmen R&D Hub',
-        badge: 'Fast-Track Prototyping',
+        label: 'China · Jiangmen Original R&D & Agile Sampling Hub',
+        badge: 'Original R&D & Agile Sampling',
         bestFor:
-          'Cabin-bag pilots where dimensions, wheel housing and telescopic handle need tight integration, with 300–500 pc launch runs from Jiangmen.',
-        moq: '300–500 pcs',
-        sampling: '7–10 days (Jiangmen R&D)',
-        production: '25–30 days',
+          'Cabin-bag pilots where dimensions, wheel housing and telescopic handle need tight integration, with 200 pc launch runs from Jiangmen.',
+        moq: '200 pcs',
+        sampling: '7–15 working days (Jiangmen R&D)',
+        production: '30–55 working days',
         tariffNote:
           'China-origin goods enter the US and EU at standard MFN rates; Jiangmen suits engineering-heavy rolling-backpack sampling.',
       },
       {
         code: 'ID',
-        label: 'Indonesia · Central Java Base',
-        badge: 'US 301 Tariff Strategy',
+        label: 'Indonesia · Central Java Scalable OEM/ODM Mass Production',
+        badge: 'Scalable OEM/ODM Mass Production',
         bestFor:
-          'US travel-retail and e-commerce programs ordering 3,000+ pcs of this carry-on rolling backpack while steering clear of the 25% US Section 301 surcharge.',
-        moq: '3,000+ pcs',
-        sampling: '7–10 days (Jiangmen sample)',
-        production: '25–30 days',
+          'US travel-retail and e-commerce programs ordering 500 pcs of this carry-on rolling backpack while steering clear of the 25% US Section 301 surcharge.',
+        moq: '500 pcs',
+        sampling: '7–15 working days (Jiangmen sample)',
+        production: '30–55 working days',
         tariffNote:
           'Indonesian exports remain subject to standard MFN base duty but avoid the 25% Section 301 surcharge; confirm HS code and duty treatment with your broker.',
       },
@@ -239,8 +241,8 @@ export const everydayProductContent: PilotProductContent[] = [
         bestFor:
           'EU/UK travel-goods buyers planning 3,000+ pc rolling-backpack runs with duty-free entry under EBA.',
         moq: '3,000+ pcs',
-        sampling: '7–10 days (Jiangmen sample)',
-        production: '25–30 days',
+        sampling: '7–15 working days (Jiangmen sample)',
+        production: '30–55 working days',
         tariffNote:
           'EU/UK EBA duty-free treatment applies to Bangladesh-origin goods under applicable rules of origin; documentation is prepared per shipment.',
       },
@@ -273,7 +275,7 @@ export const everydayProductContent: PilotProductContent[] = [
       {
         title: 'Virtual Sampling Confirmation',
         description:
-          'Measurements, rolling hardware and logo position are approved on a 3D proof before the 7–10 day Jiangmen sample is built.',
+          'Measurements, rolling hardware and logo position are approved on a 3D proof before the Jiangmen sample in 7–15 working days is built.',
         options: ['3D mock-up', 'Artwork proof', 'PPS approval'],
       },
     ],
@@ -300,7 +302,7 @@ export const everydayProductContent: PilotProductContent[] = [
       },
       {
         label: 'MOQ & Lead Time',
-        value: '300–500 pcs MOQ; 7–10 day sample (Jiangmen); 25–30 day production after PPS',
+        value: '200 pcs MOQ; sample in 7–15 working days (Jiangmen); production in 30–55 working days after sample approval and deposit',
       },
     ],
     cartonInfo: {
@@ -336,18 +338,18 @@ export const everydayProductContent: PilotProductContent[] = [
       {
         question: 'What are the MOQ, sample time and FOB reference for RB26008?',
         answer:
-          'MOQ is 300–500 pcs, sampling takes 7–10 days in Jiangmen, and mass production runs 25–30 days after PPS. Reference FOB is $13.50–$19.80 per pc; 3,000+ pc volumes can run in Indonesia (US 301-exempt) or Bangladesh (0% EU/UK duty).',
+          'MOQ is 200 pcs, sampling takes 7–15 working days in Jiangmen, and mass production runs 30–55 working days after sample approval and deposit. Reference FOB is $13.50–$19.80 per pc; Indonesia starts at 500 pcs (US Section 301-exempt) and Bangladesh at 3,000+ pcs (0% EU/UK duty under EBA).',
       },
     ],
     quickSpecs: {
-      moq: '300 Pcs',
+      moq: '200 pcs',
       fabric: 'Polyester (confirm at PPS)',
       lining: '210D Polyester',
       capacity: 'TBC upon PPS',
       size: 'TBC upon PPS',
       weight: 'TBC upon PPS',
-      sampleTime: '7–10 days',
-      leadTime: '25–30 days',
+      sampleTime: '7–15 working days',
+      leadTime: '30–55 working days',
     },
   },
 
@@ -360,7 +362,7 @@ export const everydayProductContent: PilotProductContent[] = [
     title: 'RB26004 Rolling Travel Duffel Bag — Polyester',
     metaTitle: 'RB26004 Rolling Travel Duffel Bag OEM | Royalbudd',
     metaDescription:
-      'RB26004 rolling travel duffel bag in polyester with 210D lining, six colorways. 7–10 day OEM sample; FOB $16.50–$24.00.',
+      'RB26004 rolling travel duffel bag in polyester with 210D lining, six colorways. OEM sample in 7–15 working days; FOB $16.50–$24.00.',
     metaKeywords:
       'rolling travel duffel bag OEM, wheeled duffel manufacturer, nylon rolling duffel private label, polyester travel duffel supplier, custom luggage duffel bag China',
     b2bDescription:
@@ -371,33 +373,34 @@ export const everydayProductContent: PilotProductContent[] = [
       currency: 'USD',
       unit: 'pc',
       basis: 'FOB Shenzhen / Jiangmen',
-      note: 'Reference range for a wheeled travel duffel at 300–1,000 pcs; final quote follows confirmed capacity, wheel set, telescopic handle, fabric and packaging.',
+      note: 'Reference range for a wheeled travel duffel at 200–1,000 pcs; final quote follows confirmed capacity, wheel set, telescopic handle, fabric and packaging.',
     },
-    samplingLeadTime: '7–10 Days',
-    moqChina: '300–500 pcs',
-    moqIdBd: '3,000+ pcs',
+    samplingLeadTime: '7–15 working days',
+    moqChina: '200 pcs',
+    moqId: '500 pcs',
+    moqBd: '3,000+ pcs',
     originOptions: [
       {
         code: 'CN',
-        label: 'China · Jiangmen R&D Hub',
-        badge: 'Fast-Track Prototyping',
+        label: 'China · Jiangmen Original R&D & Agile Sampling Hub',
+        badge: 'Original R&D & Agile Sampling',
         bestFor:
-          'Rolling duffel development where capacity, wheel base and trolley alignment must be validated quickly, with 300–500 pc launch quantities in Jiangmen.',
-        moq: '300–500 pcs',
-        sampling: '7–10 days (Jiangmen R&D)',
-        production: '25–30 days',
+          'Rolling duffel development where capacity, wheel base and trolley alignment must be validated quickly, with 200 pc launch quantities in Jiangmen.',
+        moq: '200 pcs',
+        sampling: '7–15 working days (Jiangmen R&D)',
+        production: '30–55 working days',
         tariffNote:
           'China-origin goods enter the US and EU at standard MFN rates; Jiangmen suits engineering-led wheeled-duffel sampling.',
       },
       {
         code: 'ID',
-        label: 'Indonesia · Central Java Base',
-        badge: 'US 301 Tariff Strategy',
+        label: 'Indonesia · Central Java Scalable OEM/ODM Mass Production',
+        badge: 'Scalable OEM/ODM Mass Production',
         bestFor:
-          'US travel-retail and e-commerce programs ordering 3,000+ pcs of this rolling duffel without the additional 25% US Section 301 surcharge.',
-        moq: '3,000+ pcs',
-        sampling: '7–10 days (Jiangmen sample)',
-        production: '25–30 days',
+          'US travel-retail and e-commerce programs ordering 500 pcs of this rolling duffel without the additional 25% US Section 301 surcharge.',
+        moq: '500 pcs',
+        sampling: '7–15 working days (Jiangmen sample)',
+        production: '30–55 working days',
         tariffNote:
           'Indonesian exports remain subject to standard MFN base duty but avoid the 25% Section 301 surcharge; confirm HS code and duty treatment with your broker.',
       },
@@ -408,8 +411,8 @@ export const everydayProductContent: PilotProductContent[] = [
         bestFor:
           'EU/UK luggage and travel-goods importers planning 3,000+ pc duffel programs that qualify for duty-free entry under EBA.',
         moq: '3,000+ pcs',
-        sampling: '7–10 days (Jiangmen sample)',
-        production: '25–30 days',
+        sampling: '7–15 working days (Jiangmen sample)',
+        production: '30–55 working days',
         tariffNote:
           'EU/UK EBA duty-free treatment applies to Bangladesh-origin goods under applicable rules of origin; documents are prepared per shipment.',
       },
@@ -469,7 +472,7 @@ export const everydayProductContent: PilotProductContent[] = [
       },
       {
         label: 'MOQ & Lead Time',
-        value: '300–500 pcs MOQ; 7–10 day sample (Jiangmen); 25–30 day production after PPS',
+        value: '200 pcs MOQ; sample in 7–15 working days (Jiangmen); production in 30–55 working days after sample approval and deposit',
       },
     ],
     cartonInfo: {
@@ -505,18 +508,18 @@ export const everydayProductContent: PilotProductContent[] = [
       {
         question: 'What are the MOQ and FOB reference for this rolling duffel?',
         answer:
-          'MOQ is 300–500 pcs, samples are ready in 7–10 days from Jiangmen, and production runs 25–30 days after PPS. Reference FOB is $16.50–$24.00 per pc; 3,000+ pc volumes can be produced in Indonesia (US 301-exempt) or Bangladesh (0% EU/UK duty under EBA).',
+          'MOQ is 200 pcs, samples are ready in 7–15 working days from Jiangmen, and production runs 30–55 working days after sample approval and deposit. Reference FOB is $16.50–$24.00 per pc; Indonesia starts at 500 pcs (US Section 301-exempt) and Bangladesh at 3,000+ pcs (0% EU/UK duty under EBA).',
       },
     ],
     quickSpecs: {
-      moq: '300 Pcs',
+      moq: '200 pcs',
       fabric: 'Polyester (confirm at PPS)',
       lining: '210D Polyester',
       capacity: 'TBC upon PPS',
       size: 'TBC upon PPS',
       weight: 'TBC upon PPS',
-      sampleTime: '7–10 days',
-      leadTime: '25–30 days',
+      sampleTime: '7–15 working days',
+      leadTime: '30–55 working days',
     },
   },
 
@@ -529,7 +532,7 @@ export const everydayProductContent: PilotProductContent[] = [
     title: 'RB26003 Travel Duffel Bag 40L — Polyester',
     metaTitle: 'RB26003 40L Travel Duffel Bag OEM Manufacturer | Royalbudd',
     metaDescription:
-      'RB26003 40L travel duffel bag in polyester with 210D lining, black and red swatches. 7–10 day OEM sample; FOB $5.80–$8.90.',
+      'RB26003 40L travel duffel bag in polyester with 210D lining, black and red swatches. OEM sample in 7–15 working days; FOB $5.80–$8.90.',
     metaKeywords:
       '40L travel duffel bag OEM, lightweight travel duffel manufacturer, nylon duffel bag private label, polyester travel bag supplier, custom travel duffel China factory',
     b2bDescription:
@@ -540,33 +543,34 @@ export const everydayProductContent: PilotProductContent[] = [
       currency: 'USD',
       unit: 'pc',
       basis: 'FOB Shenzhen / Jiangmen',
-      note: 'Reference range for the standard 40L polyester duffel at 300–1,000 pcs; final quote follows confirmed fabric, lining, handles/strap spec, logo method and packaging.',
+      note: 'Reference range for the standard 40L polyester duffel at 200–1,000 pcs; final quote follows confirmed fabric, lining, handles/strap spec, logo method and packaging.',
     },
-    samplingLeadTime: '7–10 Days',
-    moqChina: '300–500 pcs',
-    moqIdBd: '3,000+ pcs',
+    samplingLeadTime: '7–15 working days',
+    moqChina: '200 pcs',
+    moqId: '500 pcs',
+    moqBd: '3,000+ pcs',
     originOptions: [
       {
         code: 'CN',
-        label: 'China · Jiangmen R&D Hub',
-        badge: 'Fast-Track Prototyping',
+        label: 'China · Jiangmen Original R&D & Agile Sampling Hub',
+        badge: 'Original R&D & Agile Sampling',
         bestFor:
-          'Lightweight 40L duffel trials where color, handle spec and packaging need fast review before a 300–500 pc launch run.',
-        moq: '300–500 pcs',
-        sampling: '7–10 days (Jiangmen R&D)',
-        production: '25–30 days',
+          'Lightweight 40L duffel trials where color, handle spec and packaging need fast review before a 200 pc launch run.',
+        moq: '200 pcs',
+        sampling: '7–15 working days (Jiangmen R&D)',
+        production: '30–55 working days',
         tariffNote:
           'China-origin goods enter the US and EU at standard MFN rates; Jiangmen suits small-lot duffel launches and quick color changes.',
       },
       {
         code: 'ID',
-        label: 'Indonesia · Central Java Base',
-        badge: 'US 301 Tariff Strategy',
+        label: 'Indonesia · Central Java Scalable OEM/ODM Mass Production',
+        badge: 'Scalable OEM/ODM Mass Production',
         bestFor:
-          'US travel and promotional programs scaling this 40L duffel to 3,000+ pcs without the added 25% US Section 301 surcharge.',
-        moq: '3,000+ pcs',
-        sampling: '7–10 days (Jiangmen sample)',
-        production: '25–30 days',
+          'US travel and promotional programs scaling this 40L duffel to 500 pcs without the added 25% US Section 301 surcharge.',
+        moq: '500 pcs',
+        sampling: '7–15 working days (Jiangmen sample)',
+        production: '30–55 working days',
         tariffNote:
           'Indonesian exports remain subject to standard MFN base duty but avoid the 25% Section 301 surcharge; confirm HS code and duty treatment with your broker.',
       },
@@ -577,8 +581,8 @@ export const everydayProductContent: PilotProductContent[] = [
         bestFor:
           'EU/UK travel and retail buyers placing 3,000+ pc orders of this 40L duffel with duty-free entry under EBA.',
         moq: '3,000+ pcs',
-        sampling: '7–10 days (Jiangmen sample)',
-        production: '25–30 days',
+        sampling: '7–15 working days (Jiangmen sample)',
+        production: '30–55 working days',
         tariffNote:
           'EU/UK EBA duty-free treatment applies to Bangladesh-origin goods under applicable rules of origin; shipping documents are prepared per order.',
       },
@@ -638,7 +642,7 @@ export const everydayProductContent: PilotProductContent[] = [
       },
       {
         label: 'MOQ & Lead Time',
-        value: '300–500 pcs MOQ; 7–10 day sample (Jiangmen); 25–30 day production after PPS',
+        value: '200 pcs MOQ; sample in 7–15 working days (Jiangmen); production in 30–55 working days after sample approval and deposit',
       },
     ],
     cartonInfo: {
@@ -674,18 +678,18 @@ export const everydayProductContent: PilotProductContent[] = [
       {
         question: 'What is the MOQ and FOB reference for this 40L duffel?',
         answer:
-          'MOQ is 300–500 pcs, with 7–10 day sampling in Jiangmen and 25–30 day production after PPS. Reference FOB is $5.80–$8.90 per pc, and 3,000+ pc volumes can run in Indonesia (US 301-exempt) or Bangladesh (0% EU/UK duty).',
+          'MOQ is 200 pcs per style, with sampling in 7–15 working days in Jiangmen after sample fee and artwork confirmation and production in 30–55 working days after sample approval and deposit. Reference FOB is $5.80–$8.90 per pc; Indonesia starts at 500 pcs (US Section 301-exempt) and Bangladesh at 3,000+ pcs (0% EU/UK duty under EBA).',
       },
     ],
     quickSpecs: {
-      moq: '300 Pcs',
+      moq: '200 pcs',
       fabric: 'Polyester (confirm at PPS)',
       lining: '210D Polyester',
       capacity: '40L',
       size: 'TBC upon PPS',
       weight: 'TBC upon PPS',
-      sampleTime: '7–10 days',
-      leadTime: '25–30 days',
+      sampleTime: '7–15 working days',
+      leadTime: '30–55 working days',
     },
   },
 
@@ -698,11 +702,11 @@ export const everydayProductContent: PilotProductContent[] = [
     title: 'D26001 Gym Duffel Bag 28L — Polyester',
     metaTitle: 'D26001 28L Gym Duffel Bag OEM Manufacturer | Royalbudd',
     metaDescription:
-      'D26001 28L gym duffel in polyester with 210D lining, orange/sky blue/light pink. MOQ 500 pcs; 7–10 day sample; FOB $3.00–$5.00.',
+      'D26001 28L gym duffel in polyester with 210D lining, orange/sky blue/light pink. MOQ 200 pcs; sample in 7–15 working days; FOB $3.00–$5.00.',
     metaKeywords:
       'gym duffel bag OEM, 28L sports duffel manufacturer, polyester gym bag private label, promotional duffel bag supplier, fitness bag custom logo China',
     b2bDescription:
-      'A 28-liter gym duffel in polyester with a 210D polyester lining, offered in orange, sky blue and light pink colorways. With a source MOQ of 500 pcs and a $3–$5 reference price point, it is positioned for fitness chains, promotional programs and mid-volume sports retail; logo, color and packaging are customized through our Jiangmen R&D hub, with a GRS RPET lining option available.',
+      'A 28-liter gym duffel in polyester with a 210D polyester lining, offered in orange, sky blue and light pink colorways. With a China MOQ of 200 pcs per style and a $3–$5 reference price point, it is positioned for fitness chains, promotional programs and mid-volume sports retail; logo, color and packaging are customized through our Jiangmen R&D hub, with a GRS RPET lining option available.',
     fobRange: {
       min: 3.0,
       max: 5.0,
@@ -711,31 +715,32 @@ export const everydayProductContent: PilotProductContent[] = [
       basis: 'FOB Shenzhen / Jiangmen',
       note: 'Reference range aligned with the source Target Price field ($3–$5/PCS); final quotation follows BOM, lining, logo method, packaging and order quantity.',
     },
-    samplingLeadTime: '7–10 Days',
-    moqChina: '500 pcs',
-    moqIdBd: '3,000+ pcs',
+    samplingLeadTime: '7–15 working days',
+    moqChina: '200 pcs',
+    moqId: '500 pcs',
+    moqBd: '3,000+ pcs',
     originOptions: [
       {
         code: 'CN',
-        label: 'China · Jiangmen R&D Hub',
-        badge: 'Fast-Track Prototyping',
+        label: 'China · Jiangmen Original R&D & Agile Sampling Hub',
+        badge: 'Original R&D & Agile Sampling',
         bestFor:
-          'Fitness and promotional pilot runs at the source MOQ of 500 pcs, with fast color and logo development for 28L gym duffels in Jiangmen.',
-        moq: '500 pcs',
-        sampling: '7–10 days (Jiangmen R&D)',
-        production: '25–30 days',
+          'Fitness and promotional pilot runs at the 200 pcs MOQ, with fast color and logo development for 28L gym duffels in Jiangmen.',
+        moq: '200 pcs',
+        sampling: '7–15 working days (Jiangmen R&D)',
+        production: '30–55 working days',
         tariffNote:
-          'China-origin goods enter the US and EU at standard MFN rates; Jiangmen suits 500 pc promotional tests and multi-color assortments.',
+          'China-origin goods enter the US and EU at standard MFN rates; Jiangmen suits 200 pc promotional tests and multi-color assortments.',
       },
       {
         code: 'ID',
-        label: 'Indonesia · Central Java Base',
-        badge: 'US 301 Tariff Strategy',
+        label: 'Indonesia · Central Java Scalable OEM/ODM Mass Production',
+        badge: 'Scalable OEM/ODM Mass Production',
         bestFor:
-          'US fitness chains and promotional buyers scaling this 28L gym duffel to 3,000+ pcs without the added 25% US Section 301 surcharge.',
-        moq: '3,000+ pcs',
-        sampling: '7–10 days (Jiangmen sample)',
-        production: '25–30 days',
+          'US fitness chains and promotional buyers scaling this 28L gym duffel to 500 pcs without the added 25% US Section 301 surcharge.',
+        moq: '500 pcs',
+        sampling: '7–15 working days (Jiangmen sample)',
+        production: '30–55 working days',
         tariffNote:
           'Indonesian exports remain subject to standard MFN base duty but avoid the 25% Section 301 surcharge; confirm HS code and duty treatment with your broker.',
       },
@@ -746,8 +751,8 @@ export const everydayProductContent: PilotProductContent[] = [
         bestFor:
           'EU/UK fitness chains and promotional programs ordering 3,000+ pcs of this gym duffel with 0% duty under EBA.',
         moq: '3,000+ pcs',
-        sampling: '7–10 days (Jiangmen sample)',
-        production: '25–30 days',
+        sampling: '7–15 working days (Jiangmen sample)',
+        production: '30–55 working days',
         tariffNote:
           'EU/UK EBA duty-free treatment applies to Bangladesh-origin goods under applicable rules of origin; documents are prepared per shipment.',
       },
@@ -789,7 +794,7 @@ export const everydayProductContent: PilotProductContent[] = [
       { label: 'Shell Material', value: 'Polyester' },
       { label: 'Lining', value: '210D polyester' },
       { label: 'Capacity', value: '28 L' },
-      { label: 'MOQ', value: '500 pcs (source MOQ)' },
+      { label: 'MOQ', value: '200 pcs (China) / 500 pcs (Indonesia) / 3,000+ pcs (Bangladesh)' },
       {
         label: 'Dimensions & Weight',
         value: 'TBC — not stated in source data; measured and confirmed on PPS sample',
@@ -806,7 +811,7 @@ export const everydayProductContent: PilotProductContent[] = [
       },
       {
         label: 'MOQ & Lead Time',
-        value: '500 pcs MOQ; 7–10 day sample (Jiangmen); 25–30 day production after PPS',
+        value: 'China: 200 pcs MOQ; Indonesia: 500 pcs MOQ; Bangladesh: 3,000+ pcs MOQ; sample in 7–15 working days (Jiangmen); production in 30–55 working days after sample approval and deposit',
       },
     ],
     cartonInfo: {
@@ -827,7 +832,7 @@ export const everydayProductContent: PilotProductContent[] = [
       {
         question: 'What is the capacity and MOQ of the D26001 gym duffel?',
         answer:
-          'The duffel has a 28L capacity and a source MOQ of 500 pieces. Samples take 7–10 days from our Jiangmen hub, with 25–30 day production after PPS approval.',
+          'The duffel has a 28L capacity and a China MOQ of 200 pieces per style (Indonesia 500 pieces; Bangladesh 3,000+ pieces). Samples take 7–15 working days from our Jiangmen hub, with production in 30–55 working days after sample approval and deposit.',
       },
       {
         question: 'What price and colors are available for D26001?',
@@ -846,14 +851,14 @@ export const everydayProductContent: PilotProductContent[] = [
       },
     ],
     quickSpecs: {
-      moq: '500 Pcs',
+      moq: '200 pcs',
       fabric: 'Polyester',
       lining: '210D Polyester',
       capacity: '28L',
       size: 'TBC upon PPS',
       weight: 'TBC upon PPS',
-      sampleTime: '7–10 days',
-      leadTime: '25–30 days',
+      sampleTime: '7–15 working days',
+      leadTime: '30–55 working days',
     },
   },
 
@@ -869,28 +874,29 @@ export const everydayProductContent: PilotProductContent[] = [
     "metaKeywords": "GRS RPET roll top backpack OEM, recycled eco backpack manufacturer, large capacity commuter backpack private label, elastic bungee drawcord backpack supplier, waterproof recycled RPET backpack custom",
     "b2bDescription": "RB-RP-001 is a large-capacity roll-top backpack made from GRS-certified recycled RPET for eco-conscious urban commuters and short-trip carry. A front elastic bungee drawcord system adds quick external storage, while the roll-top closure expands for larger loads; available in Charcoal Grey, Teal, Olive Green and Blue, with high-density waterproof nylon (Optional Nylon Upgrade) and eco waterproof coating options, plus customizable size.",
     "fobRange": null,
-    "samplingLeadTime": "7–10 Days",
-    "moqChina": "300–500 pcs",
-    "moqIdBd": "3,000+ pcs",
+    "samplingLeadTime": "7–15 working days",
+    "moqChina": "200 pcs",
+    "moqId": "500 pcs",
+    "moqBd": "3,000+ pcs",
     "originOptions": [
       {
         "code": "CN",
-        "label": "China · Jiangmen R&D Hub",
-        "badge": "Fast-Track Prototyping",
-        "bestFor": "Sampling and small-lot launches of RB-RP-001 (Large-Capacity Roll-Top RPET Backpack) from Jiangmen, with 300–500 pcs pilot quantities and fast logo, color or material iterations.",
-        "moq": "300–500 pcs",
-        "sampling": "7–10 Days (Jiangmen R&D)",
-        "production": "25–30 days",
+        "label": "China · Jiangmen Original R&D & Agile Sampling Hub",
+        "badge": "Original R&D & Agile Sampling",
+        "bestFor": "Sampling and small-lot launches of RB-RP-001 (Large-Capacity Roll-Top RPET Backpack) from Jiangmen, with 200 pcs pilot quantities and fast logo, color or material iterations.",
+        "moq": "200 pcs",
+        "sampling": "7–15 working days (Jiangmen R&D)",
+        "production": "30–55 working days",
         "tariffNote": "China-origin goods enter the US and EU at standard MFN rates; Jiangmen suits fast small-lot launches and sampling iterations."
       },
       {
         "code": "ID",
-        "label": "Indonesia · Central Java Base",
-        "badge": "US 301 Tariff Strategy",
-        "bestFor": "US-bound volume programs for RB-RP-001, keeping 3,000+ pcs orders outside the additional 25% US Section 301 surcharge.",
-        "moq": "3,000+ pcs",
-        "sampling": "7–10 Days (Jiangmen sample)",
-        "production": "25–30 days",
+        "label": "Indonesia · Central Java Scalable OEM/ODM Mass Production",
+        "badge": "Scalable OEM/ODM Mass Production",
+        "bestFor": "US-bound volume programs for RB-RP-001, keeping 500 pcs orders outside the additional 25% US Section 301 surcharge.",
+        "moq": "500 pcs",
+        "sampling": "7–15 working days (Jiangmen sample)",
+        "production": "30–55 working days",
         "tariffNote": "Indonesian exports remain subject to standard MFN base duty but avoid the 25% Section 301 surcharge; confirm HS code and duty with your broker."
       },
       {
@@ -899,8 +905,8 @@ export const everydayProductContent: PilotProductContent[] = [
         "badge": "EU / UK 0% Duty (EBA)",
         "bestFor": "EU/UK volume programs for RB-RP-001, with 0% duty entry under EBA on 3,000+ pcs orders.",
         "moq": "3,000+ pcs",
-        "sampling": "7–10 Days (Jiangmen sample)",
-        "production": "25–30 days",
+        "sampling": "7–15 working days (Jiangmen sample)",
+        "production": "30–55 working days",
         "tariffNote": "EU/UK EBA duty-free treatment applies to Bangladesh-origin goods under applicable rules of origin; shipping documents are prepared per shipment."
       }
     ],
@@ -1008,7 +1014,7 @@ export const everydayProductContent: PilotProductContent[] = [
       },
       {
         "label": "MOQ & Lead Time",
-        "value": "China: 300–500 pcs, 7–10 Days sample; Indonesia / Bangladesh: 3,000+ pcs, 25–30 days after PPS"
+        "value": "China: 200 pcs, sample in 7–15 working days; Indonesia: 500 pcs, production in 30–55 working days after sample approval and deposit; Bangladesh: 3,000+ pcs, production in 30–55 working days after sample approval and deposit"
       }
     ],
     "cartonInfo": {
@@ -1046,8 +1052,8 @@ export const everydayProductContent: PilotProductContent[] = [
     "quickSpecs": {
       "fabric": "GRS Certified Recycled RPET",
       "size": "Customizable per buyer specifications",
-      "sampleTime": "7–10 days",
-      "leadTime": "25–30 days"
+      "sampleTime": "7–15 working days",
+      "leadTime": "30–55 working days"
     }
   },
 ];

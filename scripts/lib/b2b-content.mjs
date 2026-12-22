@@ -95,7 +95,7 @@ function generateB2bDescription(meta, title) {
   const material = cleanText(meta.material || meta.fabric) || 'the specified shell material';
   const sizePart = cleanText(meta.sizeText || meta.capacity || meta.dimensions);
   const liningPart = meta.lining ? ` with ${cleanText(meta.lining)} lining` : '';
-  const moq = cleanText(meta.moqChina) || '300–500 pcs';
+  const moq = cleanText(meta.moqChina) || '200 pcs';
   return `${title} is an OEM/ODM ${label} program built around ${feature}${sizePart ? ` in ${sizePart}` : ''}. The standard build uses ${material}${liningPart}, with logo, color, lining and packaging customization supported from our Jiangmen R&D hub. Standard MOQ is ${moq} per style/color.`;
 }
 
@@ -108,28 +108,29 @@ function buildMetaDescription(meta, title, b2bDescription) {
 function defaultOriginOptions(meta) {
   const sku = cleanText(meta.sku);
   const feature = cleanText(meta.feature || meta.rawTitle || meta.title) || 'this style';
-  const moqChina = cleanText(meta.moqChina) || '300–500 pcs';
-  const moqIdBd = cleanText(meta.moqIdBd) || '3,000+ pcs';
-  const sampling = cleanText(meta.samplingLeadTime) || '7–10 Days';
-  const production = cleanText(meta.leadTime) || '25–30 days';
+  const moqChina = cleanText(meta.moqChina) || '200 pcs';
+  const moqId = cleanText(meta.moqId) || '500 pcs';
+  const moqBd = cleanText(meta.moqBd) || '3,000+ pcs';
+  const sampling = cleanText(meta.samplingLeadTime) || '7–15 working days';
+  const production = cleanText(meta.leadTime) || '30–55 working days';
   return [
     {
       code: 'CN',
-      label: 'China · Jiangmen R&D Hub',
-      badge: 'Fast-Track Prototyping',
+      label: 'China · Jiangmen Original R&D & Agile Sampling Hub',
+      badge: 'Original R&D & Agile Sampling',
       bestFor: `Sampling and small-lot launches of ${sku} (${feature}) from Jiangmen, with ${moqChina} pilot quantities and fast logo, color or material iterations.`,
       moq: moqChina,
       sampling: `${sampling} (Jiangmen R&D)`,
       production,
       tariffNote:
-        'China-origin goods enter the US and EU at standard MFN rates; Jiangmen suits fast small-lot launches and sampling iterations.',
+        'China-origin goods enter the US and EU at standard MFN rates; Jiangmen suits original R&D, agile sampling and small-lot launches.',
     },
     {
       code: 'ID',
-      label: 'Indonesia · Central Java Base',
-      badge: 'US 301 Tariff Strategy',
-      bestFor: `US-bound volume programs for ${sku}, keeping ${moqIdBd} orders outside the additional 25% US Section 301 surcharge.`,
-      moq: moqIdBd,
+      label: 'Indonesia · Central Java Scalable OEM/ODM Mass Production',
+      badge: 'Scalable OEM/ODM Mass Production',
+      bestFor: `US-bound volume programs for ${sku}, with scalable OEM/ODM mass production from ${moqId} per style and orders kept outside the additional 25% US Section 301 surcharge.`,
+      moq: moqId,
       sampling: `${sampling} (Jiangmen sample)`,
       production,
       tariffNote:
@@ -139,8 +140,8 @@ function defaultOriginOptions(meta) {
       code: 'BD',
       label: 'Bangladesh · Dhaka & Sylhet Bases',
       badge: 'EU / UK 0% Duty (EBA)',
-      bestFor: `EU/UK volume programs for ${sku}, with 0% duty entry under EBA on ${moqIdBd} orders.`,
-      moq: moqIdBd,
+      bestFor: `EU/UK volume programs for ${sku}, with 0% duty entry under EBA on ${moqBd} orders.`,
+      moq: moqBd,
       sampling: `${sampling} (Jiangmen sample)`,
       production,
       tariffNote:
@@ -204,10 +205,11 @@ function defaultCompliance(meta) {
 
 function defaultSpecs(meta) {
   const sku = cleanText(meta.sku) || 'SKU';
-  const moqChina = cleanText(meta.moqChina) || '300–500 pcs';
-  const moqIdBd = cleanText(meta.moqIdBd) || '3,000+ pcs';
-  const sampling = cleanText(meta.samplingLeadTime) || '7–10 Days';
-  const leadTime = cleanText(meta.leadTime) || '25–30 days';
+  const moqChina = cleanText(meta.moqChina) || '200 pcs';
+  const moqId = cleanText(meta.moqId) || '500 pcs';
+  const moqBd = cleanText(meta.moqBd) || '3,000+ pcs';
+  const sampling = cleanText(meta.samplingLeadTime) || '7–15 working days';
+  const leadTime = cleanText(meta.leadTime) || '30–55 working days';
   const material = cleanText(meta.material || meta.fabric);
   const lining = cleanText(meta.lining);
   const size = cleanText(meta.size || meta.dimensions || meta.sizeText);
@@ -233,7 +235,7 @@ function defaultSpecs(meta) {
     { label: 'Compliance & Testing', value: compliance },
     {
       label: 'MOQ & Lead Time',
-      value: `China: ${moqChina}, ${sampling} sample; Indonesia / Bangladesh: ${moqIdBd}, ${leadTime} after PPS`,
+      value: `China: ${moqChina}, sample in ${sampling}; Indonesia: ${moqId}, production in ${leadTime} after sample approval & deposit; Bangladesh: ${moqBd}, production in ${leadTime} after sample approval & deposit`,
     },
   ];
 
@@ -278,10 +280,11 @@ function formatFobForText(fobRange) {
 
 function defaultFaqs(meta, title) {
   const sku = cleanText(meta.sku) || 'this product';
-  const moqChina = cleanText(meta.moqChina) || '300–500 pcs';
-  const moqIdBd = cleanText(meta.moqIdBd) || '3,000+ pcs';
-  const sampling = cleanText(meta.samplingLeadTime) || '7–10 Days';
-  const leadTime = cleanText(meta.leadTime) || '25–30 days';
+  const moqChina = cleanText(meta.moqChina) || '200 pcs';
+  const moqId = cleanText(meta.moqId) || '500 pcs';
+  const moqBd = cleanText(meta.moqBd) || '3,000+ pcs';
+  const sampling = cleanText(meta.samplingLeadTime) || '7–15 working days';
+  const leadTime = cleanText(meta.leadTime) || '30–55 working days';
   const material = cleanText(meta.material || meta.fabric) || 'the specified shell material';
   const size = cleanText(meta.sizeText || meta.capacity || meta.dimensions);
   const fobText = formatFobForText(meta.fobRange);
@@ -293,7 +296,7 @@ function defaultFaqs(meta, title) {
   const faqs = [
     {
       question: `What is the MOQ and sample lead time for ${sku}?`,
-      answer: `MOQ for ${sku} is ${moqChina} per style/color in China, with samples in ${sampling} from Jiangmen. Volume production of ${moqIdBd} runs in Indonesia or Bangladesh in ${leadTime} after PPS. ${fobSentence}`,
+      answer: `MOQ for ${sku} is ${moqChina} per style in Jiangmen, China, ${moqId} per style in Central Java, Indonesia, and ${moqBd} per style in Bangladesh, with samples in ${sampling} from Jiangmen after sample fee and artwork confirmation. Volume production runs in ${leadTime} after sample approval and deposit. ${fobSentence}`,
     },
     {
       question: `Which materials and specifications are available for ${sku}?`,
@@ -309,7 +312,7 @@ function defaultFaqs(meta, title) {
     },
     {
       question: `Where is ${sku} produced and what tariff advantages are available?`,
-      answer: `Sampling and R&D for ${sku} take place in Jiangmen, China. Mass production can run in Indonesia, avoiding the additional 25% US Section 301 surcharge, or in Bangladesh, with 0% EU/UK duty under EBA. Production lead time is ${leadTime} after PPS approval.`,
+      answer: `Original R&D and sampling for ${sku} take place in Jiangmen, China. Scalable OEM/ODM mass production can run in Indonesia (${moqId} MOQ), avoiding the additional 25% US Section 301 surcharge, or in Bangladesh (${moqBd} MOQ), with 0% EU/UK duty under EBA. Production lead time is ${leadTime} after sample approval and deposit.`,
     },
   ];
   return faqs;
@@ -333,8 +336,8 @@ function buildQuickSpecs(meta) {
   const size = cleanText(meta.size || meta.dimensions || meta.sizeText);
   if (size) quick.size = size;
   if (meta.weight) quick.weight = cleanText(meta.weight);
-  quick.sampleTime = cleanText(meta.sampleTime || meta.samplingLeadTime) || '7–10 days';
-  quick.leadTime = cleanText(meta.leadTime) || '25–30 days';
+  quick.sampleTime = cleanText(meta.sampleTime || meta.samplingLeadTime) || '7–15 working days';
+  quick.leadTime = cleanText(meta.leadTime) || '30–55 working days';
   return quick;
 }
 
@@ -364,13 +367,14 @@ export function buildB2BEntry(meta) {
       }
     : null;
 
-  const samplingLeadTime = cleanText(meta.samplingLeadTime) || '7–10 Days';
-  const moqChina = cleanText(meta.moqChina) || '300–500 pcs';
-  const moqIdBd = cleanText(meta.moqIdBd) || '3,000+ pcs';
+  const samplingLeadTime = cleanText(meta.samplingLeadTime) || '7–15 working days';
+  const moqChina = cleanText(meta.moqChina) || '200 pcs';
+  const moqId = cleanText(meta.moqId) || '500 pcs';
+  const moqBd = cleanText(meta.moqBd) || '3,000+ pcs';
   const originOptions =
     Array.isArray(meta.originOptions) && meta.originOptions.length > 0
       ? meta.originOptions
-      : defaultOriginOptions({ ...meta, samplingLeadTime, moqChina, moqIdBd });
+      : defaultOriginOptions({ ...meta, samplingLeadTime, moqChina, moqId, moqBd });
   const customizationOptions =
     Array.isArray(meta.customizationOptions) && meta.customizationOptions.length > 0
       ? meta.customizationOptions
@@ -410,7 +414,8 @@ export function buildB2BEntry(meta) {
     fobRange,
     samplingLeadTime,
     moqChina,
-    moqIdBd,
+    moqId,
+    moqBd,
     originOptions,
     customizationOptions,
     b2bSpecs,

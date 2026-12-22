@@ -9,7 +9,7 @@ import imageUrlBuilder from "@sanity/image-url";
 import { getPosts } from '../../lib/catalog';
 
 const builder = imageUrlBuilder(sanityClient);
-function urlFor(source) { return source ? builder.image(source).auto('format').url() : ''; }
+function urlFor(source: any) { return source ? builder.image(source).auto('format').url() : ''; }
 
 export async function getStaticPaths() {
   const posts = await getPosts();
