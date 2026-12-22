@@ -58,6 +58,8 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site || SITE_URL).href;
 const hasB2B = Boolean(
   product.fobRange || product.b2bSpecs?.length || product.faqs?.length || product.originOptions?.length
 );
+// 英文遗留老品（非 29 款核心 B2B 产品）保留页面可访问，但不参与索引
+const noindex = !isDe && !hasB2B;
 
 function formatFob(range: any) {
   if (!range) return '';
@@ -195,6 +197,7 @@ const breadcrumbAria = isDe ? 'Brotkrümelnavigation' : 'Breadcrumb';
   title={pageTitle}
   description={seo.metaDescription}
   keywords={seo.keywords}
+  noindex={noindex}
 >
   <main class="bg-[#0a0a0a] min-h-screen pt-28 pb-24">
     <div class="container mx-auto px-6 max-w-7xl">

@@ -17,13 +17,15 @@ interface Props {
   description?: string;
   keywords?: string;
   locale?: Locale;
+  noindex?: boolean;
 }
 
 const {
   title = "Royalbudd | Global Bag Manufacturer & OEM Backpack Factory",
   description = "Defining Bag Aesthetics through 20 Years of Global Craftsmanship. We empower global brands with agile supply chains and scalable bases in Indonesia, Bangladesh and China.",
   keywords = "bag manufacturer, custom bags, OEM backpack factory, Indonesia bag supplier, Bangladesh duty free bags",
-  locale: localeProp
+  locale: localeProp,
+  noindex = false
 } = Astro.props;
 
 const pathname = Astro.url.pathname;
@@ -45,6 +47,7 @@ const ui = getUi(locale);
         <link rel="icon" href="/favicon.ico" />
         <meta name="generator" content={Astro.generator} />
         <link rel="canonical" href={canonicalURL} />
+        {noindex && <meta name="robots" content="noindex, follow" />}
         {hreflangLinks.map((link) => (
             <link rel="alternate" hreflang={link.hreflang} href={link.href} />
         ))}
