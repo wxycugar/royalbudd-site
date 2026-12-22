@@ -3,6 +3,10 @@
   "name": "royalbudd-site",
   "main": "worker/index.js",
   "compatibility_date": "2026-12-01",
+  "vars": {
+    "INQUIRY_FROM_EMAIL": "Royalbudd Website <inquiry@send.royalbudd.com>",
+    "INQUIRY_TO_EMAIL": "bert@royalbudd.com"
+  },
   "assets": {
     "directory": "./dist",
     "binding": "ASSETS",
