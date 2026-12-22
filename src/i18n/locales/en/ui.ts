@@ -152,23 +152,6 @@ const enUi = {
       'https://wa.me/8618872711490?text=Hello%2C%20I%20am%20interested%20in%20your%20bag%20manufacturing%20services.',
     inquiryLabel: 'Inquire Now',
   },
-  quoteModal: {
-    closeLabel: 'Close quote form',
-    title: 'Request a Quote',
-    intro: "Fill out the form and we'll get back to you within 12 hours.",
-    labels: {
-      name: 'Name',
-      country: 'Country',
-      company: 'Company',
-      phone: 'Phone/WhatsApp',
-      email: 'Email',
-      message: 'Message',
-    },
-    captchaPrompt: "Enter these numbers to verify you're human:",
-    captchaPlaceholder: 'Enter the numbers above',
-    captchaError: 'Incorrect code. Please try again.',
-    submit: 'Send Message',
-  },
   listing: {
     seo: {
       allTitle: 'All Bag Products | OEM Bag Manufacturer | Royalbudd',

@@ -104,10 +104,10 @@ const seo = {
               <h3 class="text-2xl font-black text-white mb-2">Anfrage senden</h3>
               <p class="text-gray-500 text-sm mb-8">Füllen Sie das Formular aus; unser Team meldet sich innerhalb von 24 Stunden.</p>
 
-              <form action="https://api.web3forms.com/submit" method="POST">
-                <input type="hidden" name="access_key" value="322fd0d9-be5f-4416-97a1-ffdf8365af21" />
-                <input type="hidden" name="language" value="de" />
-                <input type="checkbox" name="botcheck" class="hidden" style="display:none;" />
+              <form action="/api/inquiry" method="POST">
+                <input type="hidden" name="form_type" value="audit" />
+                <input type="hidden" name="locale" value="de" />
+                <input type="checkbox" name="botcheck" class="hidden" style="display:none;" tabindex="-1" autocomplete="off" aria-hidden="true" />
 
                 <div class="mb-5">
                   <label for="company" class="block text-gray-300 text-sm font-semibold mb-2 uppercase tracking-wider">Unternehmen <span class="text-[#D4AF37]">*</span></label>

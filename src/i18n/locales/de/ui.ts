@@ -154,23 +154,6 @@ const deUi: UiDictionary = {
       'https://wa.me/8618872711490?text=Guten%20Tag%2C%20ich%20interessiere%20mich%20f%C3%BCr%20Ihre%20OEM%2FODM-Taschenfertigung.',
     inquiryLabel: 'Jetzt anfragen',
   },
-  quoteModal: {
-    closeLabel: 'Anfrageformular schließen',
-    title: 'Angebot anfordern',
-    intro: 'Füllen Sie das Formular aus; wir melden uns innerhalb von 12 Stunden.',
-    labels: {
-      name: 'Name',
-      country: 'Land',
-      company: 'Unternehmen',
-      phone: 'Telefon/WhatsApp',
-      email: 'E-Mail',
-      message: 'Nachricht',
-    },
-    captchaPrompt: 'Bitte geben Sie die angezeigten Zahlen ein, um Ihre Anfrage zu bestätigen:',
-    captchaPlaceholder: 'Zahlen eingeben',
-    captchaError: 'Falscher Code. Bitte versuchen Sie es erneut.',
-    submit: 'Nachricht senden',
-  },
   listing: {
     seo: {
       allTitle: 'Alle Taschenprodukte | OEM-Taschenhersteller | Royalbudd',
