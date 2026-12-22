@@ -3,6 +3,7 @@
 
 import { sanityClient } from "sanity:client";
 import { CATEGORY_DEFS } from "../data/categories";
+import { normalizeLegacyText, normalizePortableText } from "./legacyCopy";
 import {
   B2B_PRODUCT_CONTENT,
   type ProductFobRange,
@@ -123,7 +124,8 @@ export interface CatalogProduct {
   fobRange?: ProductFobRange | null;
   samplingLeadTime?: string;
   moqChina?: string;
-  moqIdBd?: string;
+  moqId?: string;
+  moqBd?: string;
   originOptions?: OriginOption[];
   customizationOptions?: CustomizationOption[];
   b2bSpecs?: ProductSpecRow[];
@@ -198,9 +200,9 @@ function normalizeProduct(raw: any): CatalogProduct {
   }
   const seo = {
     ...rawSeo,
-    metaTitle: seoTitle,
-    metaDescription: seoDescription,
-    keywords: seoKeywords,
+    metaTitle: normalizeLegacyText(seoTitle),
+    metaDescription: normalizeLegacyText(seoDescription),
+    keywords: normalizeLegacyText(seoKeywords),
   };
 
   // 试点产品的快速参数覆盖（老产品保持原始清洗值）
@@ -228,9 +230,11 @@ function normalizeProduct(raw: any): CatalogProduct {
     },
     categorySlugs,
     price,
-    moq: cleanText(quick.moq ?? moq),
-    sampleTime: cleanText(quick.sampleTime ?? raw.sampleTime),
-    leadTime: cleanText(quick.leadTime ?? raw.leadTime),
+    // Unified public口径：China MOQ 200 pcs / style; sampling 7–15 working days; production 30–55 working days.
+    // For products with structured B2B content, quickSpecs/pilot values apply; legacy Sanity raw values are overridden.
+    moq: cleanText(quick.moq ?? (pilot ? pilot.moqChina || '200 pcs' : '200 pcs')),
+    sampleTime: cleanText(quick.sampleTime ?? (pilot ? pilot.samplingLeadTime || '7–15 working days' : '7–15 working days')),
+    leadTime: cleanText(quick.leadTime ?? '30–55 working days'),
     fabric: cleanText(quick.fabric ?? raw.fabric),
     lining: cleanText(quick.lining ?? raw.lining),
     capacity: cleanText(quick.capacity ?? raw.capacity),
@@ -239,6 +243,7 @@ function normalizeProduct(raw: any): CatalogProduct {
     tag2: cleanText(raw.tag2),
     tag3: cleanText(raw.tag3),
     colors,
+    body: normalizePortableText(raw.body),
     seo,
     // 仅试点产品注入可选 B2B 字段；老产品这些属性保持 undefined
     ...(pilot
@@ -247,7 +252,8 @@ function normalizeProduct(raw: any): CatalogProduct {
           fobRange: pilot.fobRange,
           samplingLeadTime: pilot.samplingLeadTime,
           moqChina: pilot.moqChina,
-          moqIdBd: pilot.moqIdBd,
+          moqId: pilot.moqId,
+          moqBd: pilot.moqBd,
           originOptions: pilot.originOptions,
           customizationOptions: pilot.customizationOptions,
           b2bSpecs: pilot.b2bSpecs,
@@ -297,6 +303,9 @@ async function loadPosts(): Promise<NormalizedPost[]> {
   return (rawPosts || []).map((post) => ({
     ...post,
     slug: normalizeSlug(post?.slug?.current),
+    title: normalizeLegacyText(post?.title),
+    excerpt: normalizeLegacyText(post?.excerpt),
+    body: normalizePortableText(post?.body),
   }));
 }
 

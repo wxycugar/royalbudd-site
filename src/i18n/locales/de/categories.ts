@@ -11,10 +11,10 @@ export const DE_CATEGORY_DEFS: CategoryDef[] = [
     cardTag: 'Kernkategorie',
     group: 'core',
     intro:
-      'OEM/ODM-Business-Rucksäcke für Firmenprogramme, Handelsmarken und Pendler. Entwicklung und Musterfertigung erfolgen am Standort Jiangmen, die Serienfertigung läuft in Indonesien und Bangladesch.',
+      'OEM/ODM-Business-Rucksäcke für Firmenprogramme, Handelsmarken und Pendler. Eigene F&E und schnelle Musterfertigung erfolgen am Standort Jiangmen, die skalierbare Serienfertigung läuft in Indonesien und Bangladesch.',
     metaTitle: 'Business-Rucksäcke OEM/ODM-Hersteller | Royalbudd',
     metaDescription:
-      'OEM-Business-Rucksäcke aus 1680D Ballistic Nylon oder GRS-zertifiziertem RPET mit stoßdämpfendem Laptopfach. Entwicklung in Jiangmen, Muster in 7–10 Tagen, MOQ 300 Stk.',
+      'OEM-Business-Rucksäcke aus 1680D Ballistic Nylon oder GRS-zertifiziertem RPET mit stoßdämpfendem Laptopfach. Eigene F&E in Jiangmen, Muster in 7–15 Werktagen, MOQ 200 Stk.',
     children: [],
   },
   {
@@ -29,7 +29,7 @@ export const DE_CATEGORY_DEFS: CategoryDef[] = [
       'OEM/ODM-Schul- und Studentenrucksäcke mit ergonomischer Rückenunterstützung, Reflektorsicherheit und Materialien für CPSIA-, REACH- und EN71-Anforderungen.',
     metaTitle: 'Schul- & Studentenrucksäcke OEM-Hersteller | Royalbudd',
     metaDescription:
-      'OEM-Schulrucksäcke mit ergonomischem Rückensystem, Reflektorstreifen und Materialien für CPSIA, REACH und EN71. Entwicklung in Jiangmen, Muster in 7–10 Tagen, MOQ 300 Stk.',
+      'OEM-Schulrucksäcke mit ergonomischem Rückensystem, Reflektorstreifen und Materialien für CPSIA, REACH und EN71. Eigene F&E in Jiangmen, Muster in 7–15 Werktagen, MOQ 200 Stk.',
     children: [],
   },
   {
@@ -44,7 +44,7 @@ export const DE_CATEGORY_DEFS: CategoryDef[] = [
       'OEM/ODM-Alltags- und Reiserucksäcke – von reduzierten Freizeitrucksäcken und Rolltop-Modellen bis zu kabinentauglichen Trolley-Rucksäcken und Reisetaschen für Marken, Distributoren und Travel Retail.',
     metaTitle: 'Alltags- & Reiserucksäcke OEM-Hersteller | Royalbudd',
     metaDescription:
-      'OEM-Alltags- und Reiserucksäcke aus wasserabweisendem Polyester: Freizeit-, Rolltop-, Trolley-Rucksäcke und Reisetaschen. Entwicklung in Jiangmen, Muster in 7–10 Tagen, MOQ 300 Stk.',
+      'OEM-Alltags- und Reiserucksäcke aus wasserabweisendem Polyester: Freizeit-, Rolltop-, Trolley-Rucksäcke und Reisetaschen. Eigene F&E in Jiangmen, Muster in 7–15 Werktagen, MOQ 200 Stk.',
     children: [],
   },
 ];

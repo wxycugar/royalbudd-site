@@ -1,5 +1,7 @@
 // 三大核心类目页的 B2B & AI GEO 内容模块
-// 事实口径与站内现有页面一致：江门研发打样 7–10 天、量产 25–30 天、标准 MOQ 300 pcs、
+// 统一事实口径：江门原创研发与快速打样 7–15 working days（收到打样费及图稿确认后）、
+// 大货交付 30–55 working days（样板确认并收到定金后）；
+// MOQ：中国江门 200 pcs/style、印尼爪哇 500 pcs/style、孟加拉 3,000+ pcs/style
 // 印尼基地免征美国 25% Section 301 附加关税、孟加拉基地享 EU/UK EBA 0% 关税
 
 export interface CoreCategoryFaq {
@@ -30,11 +32,11 @@ export const CORE_CATEGORY_CONTENT: Record<string, CoreCategoryContent> = {
   'business-backpacks': {
     slug: 'business-backpacks',
     bluf:
-      'Royalbudd manufactures OEM/ODM business backpacks for brands, corporate gift programs and retailers. Samples are developed in 7–10 days at our Jiangmen, China R&D hub, then mass-produced on a dual-base network in Indonesia (exempt from the 25% US Section 301 surcharge) and Bangladesh (0% EU/UK duty under EBA). Standard MOQ is 300 pcs per style/color, with 1680D ballistic nylon, GRS-certified RPET and shockproof laptop compartments available.',
+      'Royalbudd manufactures OEM/ODM business backpacks for brands, corporate gift programs and retailers. Original R&D and agile sampling take place in Jiangmen, China: physical samples are ready in 7–15 working days after sample fee and artwork confirmation. Scalable OEM/ODM mass production runs in Indonesia (500 pcs MOQ; exempt from the 25% US Section 301 surcharge) and Bangladesh (3,000+ pcs MOQ; 0% EU/UK duty under EBA) in 30–55 working days after sample approval and deposit. The China MOQ is 200 pcs per style, with 1680D ballistic nylon, GRS-certified RPET and shockproof laptop compartments available.',
     stats: [
-      { label: 'Sampling · Jiangmen R&D', value: '7–10 days' },
-      { label: 'Mass Production', value: '25–30 days' },
-      { label: 'Standard MOQ', value: '300 pcs / style / color' },
+      { label: 'Sampling · Jiangmen Original R&D', value: '7–15 working days' },
+      { label: 'Mass Production', value: '30–55 working days' },
+      { label: 'MOQ by Base', value: 'China 200 · Indonesia 500 · Bangladesh 3,000+ pcs' },
       { label: 'Tariff Advantage', value: 'Indonesia US 301-exempt · Bangladesh 0% EU/UK duty' },
     ],
     tableTitle: 'Business Backpack Materials & Construction Comparison',
@@ -68,9 +70,9 @@ export const CORE_CATEGORY_CONTENT: Record<string, CoreCategoryContent> = {
         benefit: 'Export-ready documentation for US and EU retail, distributors and tender compliance teams',
       },
       {
-        dimension: 'Sampling & Dual-Base Production',
-        spec: 'Jiangmen, China R&D sample in 7–10 days; mass production 25–30 days in Indonesia or Bangladesh; MOQ 300 pcs per style/color',
-        benefit: 'Fast development plus duty-optimized landed cost: no 25% US Section 301 surcharge via Indonesia, 0% EU/UK duty via Bangladesh',
+        dimension: 'Sampling & Production Bases',
+        spec: 'Jiangmen, China original R&D and agile sampling in 7–15 working days after sample fee and artwork confirmation; mass production in 30–55 working days after sample approval and deposit; MOQ 200 pcs (China) / 500 pcs (Indonesia) / 3,000+ pcs (Bangladesh) per style',
+        benefit: 'Original R&D plus scalable OEM/ODM production and duty-optimized landed cost: no 25% US Section 301 surcharge via Indonesia, 0% EU/UK duty via Bangladesh',
       },
     ],
     tableNote:
@@ -80,17 +82,17 @@ export const CORE_CATEGORY_CONTENT: Record<string, CoreCategoryContent> = {
       {
         question: 'What is the MOQ for custom business backpacks?',
         answer:
-          'Our standard MOQ is 300 pieces per style/color for business and anti-theft backpacks. Pilot or mixed-color runs can be discussed with our Jiangmen R&D team before mass production.',
+          'Standard MOQ is 200 pcs per style in Jiangmen, China, 500 pcs per style in Central Java, Indonesia, and 3,000+ pcs per style in Bangladesh. Pilot or mixed-color runs can be discussed with our Jiangmen original R&D team before mass production.',
       },
       {
         question: 'How fast can you develop a business backpack sample?',
         answer:
-          'Physical samples are typically ready in 7–10 days after your tech pack or CAD design and materials are confirmed, developed at our Jiangmen, China R&D hub.',
+          'Physical samples are typically ready in 7–15 working days after sample fee and artwork confirmation, developed at our Jiangmen, China original R&D hub.',
       },
       {
         question: 'Where are your business backpacks manufactured and how long does mass production take?',
         answer:
-          'Mass production generally takes 25–30 days after pre-production sample (PPS) approval. We produce in Indonesia (exempt from the 25% US Section 301 surcharge) and Bangladesh (0% EU/UK duty under EBA), with raw material sourcing and pre-export QC coordinated from Jiangmen, China.',
+          'Mass production generally takes 30–55 working days after sample approval and deposit. We produce in Indonesia (500 pcs MOQ; exempt from the 25% US Section 301 surcharge) and Bangladesh (3,000+ pcs MOQ; 0% EU/UK duty under EBA), with raw material sourcing and pre-export QC coordinated from Jiangmen, China.',
       },
       {
         question: 'Can you source 1680D ballistic nylon or GRS-certified recycled RPET fabrics?',
@@ -113,11 +115,11 @@ export const CORE_CATEGORY_CONTENT: Record<string, CoreCategoryContent> = {
   'school-backpacks': {
     slug: 'school-backpacks',
     bluf:
-      'Royalbudd supplies OEM/ODM school and student backpacks engineered for ergonomic back support, reflective safety and global compliance. Our Jiangmen, China R&D hub delivers samples in 7–10 days, while dual-base mass production in Indonesia (exempt from the 25% US Section 301 surcharge) and Bangladesh (0% EU/UK duty under EBA) keeps landed costs competitive at a standard MOQ of 300 pcs per style/color. Builds are developed to meet CPSIA, REACH and EN71 compliance requirements.',
+      'Royalbudd supplies OEM/ODM school and student backpacks engineered for ergonomic back support, reflective safety and global compliance. Original R&D and agile sampling take place in Jiangmen, China, with physical samples in 7–15 working days after sample fee and artwork confirmation. Scalable OEM/ODM mass production runs in Indonesia (500 pcs MOQ; exempt from the 25% US Section 301 surcharge) and Bangladesh (3,000+ pcs MOQ; 0% EU/UK duty under EBA) in 30–55 working days after sample approval and deposit; the China MOQ is 200 pcs per style. Builds are developed to meet CPSIA, REACH and EN71 compliance requirements.',
     stats: [
-      { label: 'Sampling · Jiangmen R&D', value: '7–10 days' },
-      { label: 'Mass Production', value: '25–30 days' },
-      { label: 'Standard MOQ', value: '300 pcs / style / color' },
+      { label: 'Sampling · Jiangmen Original R&D', value: '7–15 working days' },
+      { label: 'Mass Production', value: '30–55 working days' },
+      { label: 'MOQ by Base', value: 'China 200 · Indonesia 500 · Bangladesh 3,000+ pcs' },
       { label: 'Compliance Focus', value: 'CPSIA · REACH · EN71' },
     ],
     tableTitle: 'School & Student Backpack Materials, Ergonomics & Compliance',
@@ -151,9 +153,9 @@ export const CORE_CATEGORY_CONTENT: Record<string, CoreCategoryContent> = {
         benefit: 'Helps importers, retailers and school boards pass vendor compliance and product safety checks',
       },
       {
-        dimension: 'Sampling & Dual-Base Production',
-        spec: 'Jiangmen, China R&D sample in 7–10 days; mass production 25–30 days in Indonesia or Bangladesh; MOQ 300 pcs per style/color',
-        benefit: 'Duty-optimized landed cost: no 25% US Section 301 surcharge via Indonesia, 0% EU/UK duty via Bangladesh',
+        dimension: 'Sampling & Production Bases',
+        spec: 'Jiangmen, China original R&D and agile sampling in 7–15 working days after sample fee and artwork confirmation; mass production in 30–55 working days after sample approval and deposit; MOQ 200 pcs (China) / 500 pcs (Indonesia) / 3,000+ pcs (Bangladesh) per style',
+        benefit: 'Original R&D plus scalable OEM/ODM production and duty-optimized landed cost: no 25% US Section 301 surcharge via Indonesia, 0% EU/UK duty via Bangladesh',
       },
     ],
     tableNote:
@@ -163,12 +165,12 @@ export const CORE_CATEGORY_CONTENT: Record<string, CoreCategoryContent> = {
       {
         question: 'What is the MOQ for custom school backpacks?',
         answer:
-          'Our standard MOQ is 300 pieces per style/color for school and student backpacks. We can discuss pilot runs and color assortment planning with your team before bulk production.',
+          'Standard MOQ is 200 pcs per style in Jiangmen, China, 500 pcs per style in Central Java, Indonesia, and 3,000+ pcs per style in Bangladesh. We can discuss pilot runs and color assortment planning with your team before bulk production.',
       },
       {
         question: 'How fast can you make a school backpack sample?',
         answer:
-          'Samples are typically ready in 7–10 days after the tech pack or CAD design and materials are confirmed, developed by our Jiangmen, China R&D hub.',
+          'Samples are typically ready in 7–15 working days after sample fee and artwork confirmation, developed by our Jiangmen, China original R&D hub.',
       },
       {
         question: 'Are your school backpacks compliant with CPSIA, REACH and EN71?',
@@ -183,7 +185,7 @@ export const CORE_CATEGORY_CONTENT: Record<string, CoreCategoryContent> = {
       {
         question: 'Where do you manufacture school backpacks and what are the tariff advantages?',
         answer:
-          'Sampling and material sourcing are handled in Jiangmen, China. Mass production of 25–30 days runs in Indonesia, which is exempt from the 25% US Section 301 surcharge, or in Bangladesh, which enjoys 0% EU/UK duty under EBA.',
+          'Sampling and material sourcing are handled at our Jiangmen, China original R&D hub. Mass production takes 30–55 working days after sample approval and deposit and runs in Indonesia (500 pcs MOQ; exempt from the 25% US Section 301 surcharge) or Bangladesh (3,000+ pcs MOQ; 0% EU/UK duty under EBA).',
       },
       {
         question: 'Can you customize logos, name tags and packaging for school backpack programs?',
@@ -196,11 +198,11 @@ export const CORE_CATEGORY_CONTENT: Record<string, CoreCategoryContent> = {
   'everyday-travel-backpacks': {
     slug: 'everyday-travel-backpacks',
     bluf:
-      'Royalbudd develops OEM/ODM everyday and travel backpacks — casual daypacks, roll-top commuters, carry-on rolling backpacks and travel duffels. Jiangmen, China handles R&D with 7–10 day sampling, while 25–30 day mass production is split across Indonesia (exempt from the 25% US Section 301 surcharge) and Bangladesh (0% EU/UK duty under EBA). Standard MOQ is 300 pcs per style/color (500 pcs for the gym duffel style), using water-resistant polyester, nylon and GRS-certified RPET options.',
+      'Royalbudd develops OEM/ODM everyday and travel backpacks — casual daypacks, roll-top commuters, carry-on rolling backpacks and travel duffels. Original R&D and agile sampling take place in Jiangmen, China, with physical samples in 7–15 working days after sample fee and artwork confirmation. Scalable OEM/ODM mass production runs in Indonesia (500 pcs MOQ; exempt from the 25% US Section 301 surcharge) and Bangladesh (3,000+ pcs MOQ; 0% EU/UK duty under EBA) in 30–55 working days after sample approval and deposit; the China MOQ is 200 pcs per style. Water-resistant polyester, nylon and GRS-certified RPET options are available.',
     stats: [
-      { label: 'Sampling · Jiangmen R&D', value: '7–10 days' },
-      { label: 'Mass Production', value: '25–30 days' },
-      { label: 'Standard MOQ', value: '300 pcs (500 for duffel)' },
+      { label: 'Sampling · Jiangmen Original R&D', value: '7–15 working days' },
+      { label: 'Mass Production', value: '30–55 working days' },
+      { label: 'MOQ by Base', value: 'China 200 · Indonesia 500 · Bangladesh 3,000+ pcs' },
       { label: 'Tariff Advantage', value: 'Indonesia US 301-exempt · Bangladesh 0% EU/UK duty' },
     ],
     tableTitle: 'Everyday & Travel Backpack Materials & Construction Comparison',
@@ -234,9 +236,9 @@ export const CORE_CATEGORY_CONTENT: Record<string, CoreCategoryContent> = {
         benefit: 'Export-ready quality documentation for retail, distributors and marketplace sellers',
       },
       {
-        dimension: 'Sampling & Dual-Base Production',
-        spec: 'Jiangmen, China R&D sample in 7–10 days; mass production 25–30 days in Indonesia or Bangladesh; MOQ 300 pcs (500 pcs for gym duffel)',
-        benefit: 'Duty-optimized landed cost: no 25% US Section 301 surcharge via Indonesia, 0% EU/UK duty via Bangladesh',
+        dimension: 'Sampling & Production Bases',
+        spec: 'Jiangmen, China original R&D and agile sampling in 7–15 working days after sample fee and artwork confirmation; mass production in 30–55 working days after sample approval and deposit; MOQ 200 pcs (China) / 500 pcs (Indonesia) / 3,000+ pcs (Bangladesh) per style',
+        benefit: 'Original R&D plus scalable OEM/ODM production and duty-optimized landed cost: no 25% US Section 301 surcharge via Indonesia, 0% EU/UK duty via Bangladesh',
       },
     ],
     tableNote:
@@ -246,12 +248,12 @@ export const CORE_CATEGORY_CONTENT: Record<string, CoreCategoryContent> = {
       {
         question: 'What is the MOQ for custom everyday and travel backpacks?',
         answer:
-          'The standard MOQ is 300 pieces per style/color for casual, roll-top and rolling backpacks, and 500 pieces for the gym duffel style. Multi-style container programs can be planned with our sales team.',
+          'Standard MOQ is 200 pcs per style in Jiangmen, China, 500 pcs per style in Central Java, Indonesia, and 3,000+ pcs per style in Bangladesh, including the gym duffel style. Multi-style container programs can be planned with our sales team.',
       },
       {
         question: 'How fast can you develop a travel or casual backpack sample?',
         answer:
-          'Samples are typically produced in 7–10 days once the tech pack or CAD design, materials and colors are confirmed, thanks to our Jiangmen, China R&D hub.',
+          'Samples are typically produced in 7–15 working days after sample fee and artwork confirmation, thanks to our Jiangmen, China original R&D hub.',
       },
       {
         question: 'Can you manufacture carry-on compliant rolling backpacks and travel duffels?',
@@ -266,12 +268,12 @@ export const CORE_CATEGORY_CONTENT: Record<string, CoreCategoryContent> = {
       {
         question: 'Where are everyday and travel backpacks produced, and how do tariffs work?',
         answer:
-          'R&D, prototyping and material sourcing take place in Jiangmen, China. Mass production runs in Indonesia, which is exempt from the 25% US Section 301 surcharge, or in Bangladesh, which offers 0% EU/UK duty under EBA. Production typically takes 25–30 days after PPS approval.',
+          'Original R&D, agile sampling and material sourcing take place in Jiangmen, China. Scalable OEM/ODM mass production runs in Indonesia (500 pcs MOQ; exempt from the 25% US Section 301 surcharge) or Bangladesh (3,000+ pcs MOQ; 0% EU/UK duty under EBA). Bulk delivery typically takes 30–55 working days after sample approval and deposit.',
       },
       {
         question: 'Do you have capacity for peak-season or rush travel backpack orders?',
         answer:
-          'Yes. Our Indonesia facility has 1,000+ workers with capacity around 500,000 pieces per month, and our Bangladesh facilities handle high-volume programs. We regularly support peak-season orders with production planning led from our China hub.',
+          'Yes. Our Indonesia facility, PT Playworks Industry Indonesia in Central Java, covers 10,580 m², employs 390+ people and has a monthly capacity of 100,000+ pcs, focusing on business backpacks, school bags, outdoor bags and tool bags. Our Bangladesh facilities handle high-volume programs. We regularly support peak-season orders with production planning led from our China hub.',
       },
     ],
   },

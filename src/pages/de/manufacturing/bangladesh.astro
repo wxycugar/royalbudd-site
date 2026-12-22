@@ -17,6 +17,34 @@ const seo = {
   keywords:
     'Taschenhersteller Bangladesch, Rucksackfabrik Bangladesch, EU EBA zollfrei Taschen, Großserien Taschenfertigung, OEM Taschenlieferant Bangladesch',
 };
+
+interface GalleryItem {
+  src: string;
+  alt: string;
+  label: string;
+}
+const galleryItems: GalleryItem[] = [];
+if (pageData?.galleryMain) {
+  galleryItems.push({
+    src: urlFor(pageData.galleryMain).width(1200).url(),
+    alt: 'Hauptproduktionslinie',
+    label: 'Hauptproduktionslinie',
+  });
+}
+if (pageData?.galleryTopRight) {
+  galleryItems.push({
+    src: urlFor(pageData.galleryTopRight).width(600).url(),
+    alt: 'Inline-Qualitätskontrolle',
+    label: 'Inline-Qualitätskontrolle',
+  });
+}
+if (pageData?.galleryBottomRight) {
+  galleryItems.push({
+    src: urlFor(pageData.galleryBottomRight).width(600).url(),
+    alt: 'Warenausgang',
+    label: 'Warenausgang',
+  });
+}
 ---
 
 <Layout locale="de" title={seo.title} description={seo.description} keywords={seo.keywords}>
@@ -174,39 +202,34 @@ const seo = {
           </p>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 h-[600px]">
-          <div class="md:col-span-2 relative rounded-xl overflow-hidden group">
-            {pageData?.galleryMain ? (
-              <img src={urlFor(pageData.galleryMain).width(1200).url()} alt="Hauptproduktionslinie" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
-            ) : (
-              <div class="w-full h-full bg-[#111111] flex items-center justify-center text-gray-600 border border-gray-800">Aufnahme folgt: Hauptproduktionslinie</div>
-            )}
-            <div class="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-all"></div>
-            <span class="absolute bottom-6 left-6 text-white font-bold tracking-wider text-sm uppercase bg-black/60 px-3 py-1 backdrop-blur">Hauptproduktionslinie</span>
-          </div>
-
-          <div class="grid grid-rows-2 gap-4">
-            <div class="relative rounded-xl overflow-hidden group">
-              {pageData?.galleryTopRight ? (
-                <img src={urlFor(pageData.galleryTopRight).width(600).url()} alt="Inline-Qualitätskontrolle" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
-              ) : (
-                <div class="w-full h-full bg-[#111111] flex items-center justify-center text-gray-600 border border-gray-800">Aufnahme folgt: Inline-Qualitätskontrolle</div>
-              )}
+        {galleryItems.length === 3 ? (
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4 h-[520px] md:h-[600px]">
+            <div class="md:col-span-2 relative rounded-xl overflow-hidden group">
+              <img src={galleryItems[0].src} alt={galleryItems[0].alt} class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
               <div class="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-all"></div>
-              <span class="absolute bottom-4 left-4 text-white font-bold tracking-wider text-xs uppercase bg-black/60 px-2 py-1 backdrop-blur">Inline-Qualitätskontrolle</span>
+              <span class="absolute bottom-6 left-6 text-white font-bold tracking-wider text-sm uppercase bg-black/60 px-3 py-1 backdrop-blur">{galleryItems[0].label}</span>
             </div>
-
-            <div class="relative rounded-xl overflow-hidden group">
-              {pageData?.galleryBottomRight ? (
-                <img src={urlFor(pageData.galleryBottomRight).width(600).url()} alt="Warenausgang" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
-              ) : (
-                <div class="w-full h-full bg-[#111111] flex items-center justify-center text-gray-600 border border-gray-800">Aufnahme folgt: Warenausgang</div>
-              )}
-              <div class="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-all"></div>
-              <span class="absolute bottom-4 left-4 text-white font-bold tracking-wider text-xs uppercase bg-black/60 px-2 py-1 backdrop-blur">Warenausgang</span>
+            <div class="grid grid-rows-2 gap-4">
+              {galleryItems.slice(1).map((item) => (
+                <div class="relative rounded-xl overflow-hidden group">
+                  <img src={item.src} alt={item.alt} class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
+                  <div class="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-all"></div>
+                  <span class="absolute bottom-4 left-4 text-white font-bold tracking-wider text-xs uppercase bg-black/60 px-2 py-1 backdrop-blur">{item.label}</span>
+                </div>
+              ))}
             </div>
           </div>
-        </div>
+        ) : galleryItems.length > 0 ? (
+          <div class={`grid grid-cols-1 ${galleryItems.length === 2 ? 'md:grid-cols-2' : ''} gap-4`}>
+            {galleryItems.map((item) => (
+              <div class="relative rounded-xl overflow-hidden group h-[320px] md:h-[420px]">
+                <img src={item.src} alt={item.alt} class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
+                <div class="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-all"></div>
+                <span class="absolute bottom-6 left-6 text-white font-bold tracking-wider text-sm uppercase bg-black/60 px-3 py-1 backdrop-blur">{item.label}</span>
+              </div>
+            ))}
+          </div>
+        ) : null}
       </div>
     </section>
 

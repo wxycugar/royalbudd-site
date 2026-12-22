@@ -31,7 +31,7 @@ export const CATEGORY_DEFS: CategoryDef[] = [
     group: 'core',
     intro: 'OEM/ODM business backpacks engineered for corporate programs, retail labels and daily commuters — developed at our Jiangmen R&D hub and mass-produced across Indonesia and Bangladesh.',
     metaTitle: 'Business Backpacks OEM/ODM Manufacturer | Royalbudd',
-    metaDescription: 'OEM business backpacks in 1680D ballistic nylon or GRS RPET with shockproof laptop compartments. Jiangmen R&D, 7–10 day samples, 300-pc MOQ.',
+    metaDescription: 'OEM business backpacks in 1680D ballistic nylon or GRS RPET with shockproof laptop compartments. Original R&D in Jiangmen, 7–15 working day samples, 200-pc MOQ.',
     children: [],
   },
   {
@@ -43,7 +43,7 @@ export const CATEGORY_DEFS: CategoryDef[] = [
     group: 'core',
     intro: 'OEM/ODM school and student backpacks built around ergonomic back support, reflective safety and CPSIA, REACH and EN71 compliance requirements for global school and retail buyers.',
     metaTitle: 'School & Student Backpacks OEM Manufacturer | Royalbudd',
-    metaDescription: 'OEM school backpacks with ergonomic back support, reflective strips and CPSIA, REACH & EN71-ready materials. Jiangmen R&D, 7–10 day samples, 300-pc MOQ.',
+    metaDescription: 'OEM school backpacks with ergonomic back support, reflective strips and CPSIA, REACH & EN71-ready materials. Original R&D in Jiangmen, 7–15 working day samples, 200-pc MOQ.',
     children: [],
   },
   {
@@ -55,7 +55,7 @@ export const CATEGORY_DEFS: CategoryDef[] = [
     group: 'core',
     intro: 'OEM/ODM everyday and travel backpacks — from minimalist casual daypacks and roll-tops to carry-on rolling backpacks and travel duffels — built for brands, distributors and travel retail.',
     metaTitle: 'Everyday & Travel Backpacks OEM Manufacturer | Royalbudd',
-    metaDescription: 'OEM everyday & travel backpacks in water-resistant polyester: casual, roll-top, rolling backpacks and duffels. Jiangmen R&D, 7–10 day samples, 300-pc MOQ.',
+    metaDescription: 'OEM everyday & travel backpacks in water-resistant polyester: casual, roll-top, rolling backpacks and duffels. Original R&D in Jiangmen, 7–15 working day samples, 200-pc MOQ.',
     children: [],
   },
   {
@@ -67,7 +67,7 @@ export const CATEGORY_DEFS: CategoryDef[] = [
     group: 'supporting',
     intro: 'OEM/ODM laptop briefcases, sleeves and business totes with padded device protection and private-label finishing.',
     metaTitle: 'Laptop Briefcases & Sleeves OEM Manufacturer | Royalbudd',
-    metaDescription: 'OEM/ODM laptop briefcases, sleeves and totes with padded laptop protection. Jiangmen, China R&D, 7–10 day sampling, 300-pc MOQ, BSCI & ISO 9001 factories.',
+    metaDescription: 'OEM/ODM laptop briefcases, sleeves and totes with padded laptop protection. Jiangmen, China original R&D, 7–15 working day sampling, 200-pc MOQ, BSCI & ISO 9001 factories.',
     children: [],
   },
   {
@@ -79,7 +79,7 @@ export const CATEGORY_DEFS: CategoryDef[] = [
     group: 'supporting',
     intro: 'OEM/ODM messenger bags, crossbody bags and multi-pocket totes in PU, genuine leather and water-resistant polyester.',
     metaTitle: 'Messenger Bags OEM/ODM Manufacturer | Royalbudd',
-    metaDescription: 'Custom messenger bags, crossbody bags and multi-pocket totes in PU, leather and polyester. OEM/ODM from Jiangmen, China with 7–10 day samples and 300-pc MOQ.',
+    metaDescription: 'Custom messenger bags, crossbody bags and multi-pocket totes in PU, leather and polyester. OEM/ODM from Jiangmen, China with 7–15 working day samples and 200-pc MOQ.',
     children: [],
   },
   {

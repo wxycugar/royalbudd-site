@@ -389,9 +389,9 @@ export function buildProductDocument({ meta, staged, categoryDoc, colorBindings 
     detailImages,
     colors,
     price: meta.price ?? '',
-    moq: meta.moq || '300 Pcs',
-    sampleTime: meta.sampleTime || '7–10 days',
-    leadTime: meta.leadTime || '25–30 days',
+    moq: meta.moq || '200 Pcs',
+    sampleTime: meta.sampleTime || '7–15 working days',
+    leadTime: meta.leadTime || '30–55 working days',
     tag2: meta.tag2 || 'SUPPORT ODM/OEM',
     tag3: meta.tag3 || 'BLANK LABEL',
   };
