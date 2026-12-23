@@ -159,7 +159,7 @@ function defaultCustomizationOptions(meta) {
     },
     {
       title: 'GRS RPET Fabric Switch',
-      description: `Switch the ${sku} shell or lining (${material}) to GRS-certified recycled RPET while keeping the approved pattern and trim.`,
+      description: `Switch the ${sku} shell or lining (${material}) to GRS-compliant recycled RPET while keeping the approved pattern and trim.`,
       options: ['GRS RPET shell', 'GRS RPET lining'],
     },
     {
@@ -179,15 +179,15 @@ function defaultCompliance(meta) {
       'CPSIA (US) testing available',
       'REACH (EU) testing available',
       'EN71 testing available',
-      'GRS-certified RPET option',
-      'BSCI, SEDEX & ISO 9001:2015 audited factories',
+      'GRS-compliant RPET option',
+      'REACH / GRS compliant fabrics and third-party testing available on request',
     ];
   }
   return [
     'REACH-compliant material review at PPS',
-    'GRS-certified RPET option',
+    'GRS-compliant RPET option',
     'CPSIA / EN71 testing on request',
-    'BSCI, SEDEX & ISO 9001:2015 audited factories',
+    'REACH / GRS compliant fabrics and third-party testing available on request',
   ];
 }
 
@@ -293,8 +293,8 @@ function defaultFaqs(meta, title) {
         ? `Does ${sku} support CPSIA, REACH and EN71 compliance testing?`
         : `Can ${sku} be customized with our logo, color and packaging?`,
       answer: isSchool
-        ? `Yes. ${sku} is developed to meet CPSIA (US), REACH (EU) and EN71 requirements; third-party testing and documentation can be arranged per order, and GRS-certified RPET is available as an option. Logo, color and packaging are confirmed on a virtual proof.`
-        : `Yes. ${sku} supports logo printing, embroidery or rubber patch, custom zipper pulls, custom lining and GRS-certified RPET options. Colors, labels and packaging are confirmed on a virtual proof before sampling.`,
+        ? `Yes. ${sku} is developed to meet CPSIA (US), REACH (EU) and EN71 requirements; third-party testing and documentation can be arranged per order, and GRS-compliant RPET is available as an option. Logo, color and packaging are confirmed on a virtual proof.`
+        : `Yes. ${sku} supports logo printing, embroidery or rubber patch, custom zipper pulls, custom lining and GRS-compliant RPET options. Colors, labels and packaging are confirmed on a virtual proof before sampling.`,
     },
     {
       question: `Where is ${sku} produced and what tariff advantages are available?`,
@@ -463,7 +463,7 @@ export function buildPortableTextBody(meta) {
   }
 
   paragraphs.push(
-    `OEM/ODM customization for ${sku} covers logo application, colorway matching, lining and packaging options, with GRS-certified RPET available on request. Sampling is handled in Jiangmen, and volume production runs at our licensed Kawasan Berikat bonded facility in Central Java, Indonesia for tariff-optimized programs.`
+    `OEM/ODM customization for ${sku} covers logo application, colorway matching, lining and packaging options, with GRS-compliant RPET available on request. Sampling is handled in Jiangmen, and volume production runs at our licensed Kawasan Berikat bonded facility in Central Java, Indonesia for tariff-optimized programs.`
   );
 
   return paragraphs.map(block);

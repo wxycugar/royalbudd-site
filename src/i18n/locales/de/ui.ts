@@ -43,8 +43,9 @@ const deUi: UiDictionary = {
       faq: 'FAQ & Support',
     },
     chinaHubTitle: 'F&E-Zentrum China',
-    chinaHubLine1: 'Jiangmen, Guangdong, China',
-    chinaHubLine2: 'Zentrum für Materialbeschaffung und Taschenentwicklung.',
+    chinaHubLine1: 'Jiangmen Royalbudd Luggage Co., Ltd.',
+    chinaHubLine2: 'No. 21-2, Haitanwei, Zhoujun, Pengjiang District, Jiangmen, Guangdong, China',
+    chinaHubLine3: 'Zentrum für Materialbeschaffung und Taschenentwicklung.',
     seaTitle: 'Produktionsstandort Indonesien',
     seaLine1: 'Zentraljava, Indonesien',
     seaLine2: 'PT Playworks Industry Indonesia',
@@ -61,7 +62,7 @@ const deUi: UiDictionary = {
       description:
         'Taschenhersteller mit zwei Produktionsstandorten: Jiangmen, China, verantwortet eigene F&E, Design, die 3D- und technische Bewertung innerhalb von 48 Stunden, Musterfertigung in 7–15 Werktagen und hochwertige Kleinserien ab 200 Stk. pro Modell; unser lizenziertes Zolllager-Produktionswerk (Kawasan Berikat) in Zentraljava, Indonesien, fertigt Serien ab 500 Stk. MOQ mit US Section 301-befreiter Produktion.',
       keywords:
-        'OEM Rucksack Hersteller, Taschenhersteller China, Taschenfabrik Jiangmen, Taschenfabrik Zentraljava Indonesien, Zolllager-Produktionswerk, Kleinserien Rucksack OEM, Serienfertigung Taschen, US Section 301-befreit, BSCI, GRS',
+        'OEM Rucksack Hersteller, Taschenhersteller China, Taschenfabrik Jiangmen, Taschenfabrik Zentraljava Indonesien, Zolllager-Produktionswerk, Kleinserien Rucksack OEM, Serienfertigung Taschen, US Section 301-befreit, Drittaudit-bereit, REACH-konforme Materialien',
     },
     hero: {
       eyebrow: 'OEM/ODM-Fertigung mit zwei Standorten: China und Indonesien',
@@ -75,10 +76,10 @@ const deUi: UiDictionary = {
       title: 'Vertrauen internationaler Handelsunternehmen',
       subtitle: 'F&E in China & Produktion im Zolllagerwerk in Indonesien',
       certs: [
-        { name: 'BSCI-zertifiziert', description: 'Soziale Compliance' },
-        { name: 'ISO 9001:2015', description: 'Qualitätsmanagement' },
-        { name: 'SEDEX-Mitglied', description: 'Ethischer Handel' },
-        { name: 'GRS-zertifiziert', description: 'Nachhaltige Materialien' },
+        { name: 'Kawasan Berikat Zolllagerwerk', description: 'Lizenziertes Werk in Zentraljava' },
+        { name: 'AQL 2.5 Qualitätskontrolle', description: 'Mehrstufige Qualitätsprüfung' },
+        { name: 'Bereit für Drittaudits', description: 'Audits durch Einkäufer' },
+        { name: 'REACH- / GRS-Materialbeschaffung', description: 'Konforme Materialien auf Anfrage' },
       ],
     },
     footprint: {

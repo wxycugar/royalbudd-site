@@ -57,6 +57,21 @@ const LEGACY_REPLACEMENTS: Array<[RegExp, Replacement]> = [
   [/to offer zero-tariff and G[S]P advantages/gi, 'through our licensed Kawasan Berikat bonded facility in Central Java, Indonesia'],
   [/\bzero-tariff and G[S]P advantages\b/gi, 'through our licensed Kawasan Berikat bonded facility in Central Java, Indonesia'],
   [/\bG[S]P advantages\b/gi, 'tariff-optimized production in Indonesia'],
+  // Phase 5B: use compliant material wording for legacy Sanity product and post copy
+  [/\bGRS[-\s]certified\b/gi, 'GRS-compliant'],
+  [/GRS-zertifiziertes/g, 'GRS-konformes'],
+  [/GRS-zertifiziertem/g, 'GRS-konformem'],
+  [/GRS-zertifizierten/g, 'GRS-konformen'],
+  [/GRS-zertifizierte/g, 'GRS-konforme'],
+  // Phase 5B: replace legacy unverified held-certificate FAQ answers from Sanity
+  [
+    /We have passed BSCI certification./g,
+    'We do not claim a held BSCI, SEDEX or SA8000 certificate. Our facilities support buyer-designated third-party audits, such as BSCI, SEDEX, SGS or Intertek, and we can share facility licences and audit documentation on request.',
+  ],
+  [
+    /Yes, we have passed ISO 9001 quality management system certification./g,
+    'We do not claim a held ISO 9001:2015 certificate. Our quality system uses multi-stage internal QC and AQL 2.5 final inspection, and buyer-designated third-party audits or inspections can be scheduled on request.',
+  ],
   [/Bangladesch/g, 'Indonesien'],
   [/\bBangladesh\b/gi, 'Indonesia'],
 ];

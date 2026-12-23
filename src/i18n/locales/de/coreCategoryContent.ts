@@ -5,7 +5,7 @@ export const DE_CORE_CATEGORY_CONTENT: Record<string, CoreCategoryContent> = {
   'business-backpacks': {
     slug: 'business-backpacks',
     bluf:
-      'Royalbudd fertigt OEM/ODM-Business-Rucksäcke für Marken, Firmengeschenk-Programme und Handelsunternehmen. Eigene F&E, Design und schnelle Musterfertigung erfolgen in Jiangmen, China: Die 3D- und technische Bewertung erhalten Sie innerhalb von 48 Stunden; physische Muster entstehen in 7–15 Werktagen nach Mustergebühr und Artwork-Freigabe. Die skalierbare OEM/ODM-Serienfertigung läuft in unserem lizenzierten Zolllager-Produktionswerk in Zentraljava, Indonesien (500 Stk. MOQ; US Section 301-befreite Produktion; Befreiung von Importzoll und Einfuhrumsatzsteuer (VAT/PPh 22 Exemption) für importierte Vormaterialien sowie beschleunigte Zollabfertigung (Fast-Track Customs Clearance)) in 30–55 Werktagen nach Musterfreigabe und Anzahlung. Die MOQ in Jiangmen, China, beträgt 200 Stk. pro Modell; 1680D Ballistic Nylon, GRS-zertifiziertes Recycling-RPET und stoßdämpfende Laptopfächer sind verfügbar.',
+      'Royalbudd fertigt OEM/ODM-Business-Rucksäcke für Marken, Firmengeschenk-Programme und Handelsunternehmen. Eigene F&E, Design und schnelle Musterfertigung erfolgen in Jiangmen, China: Die 3D- und technische Bewertung erhalten Sie innerhalb von 48 Stunden; physische Muster entstehen in 7–15 Werktagen nach Mustergebühr und Artwork-Freigabe. Die skalierbare OEM/ODM-Serienfertigung läuft in unserem lizenzierten Zolllager-Produktionswerk in Zentraljava, Indonesien (500 Stk. MOQ; US Section 301-befreite Produktion; Befreiung von Importzoll und Einfuhrumsatzsteuer (VAT/PPh 22 Exemption) für importierte Vormaterialien sowie beschleunigte Zollabfertigung (Fast-Track Customs Clearance)) in 30–55 Werktagen nach Musterfreigabe und Anzahlung. Die MOQ in Jiangmen, China, beträgt 200 Stk. pro Modell; 1680D Ballistic Nylon, GRS-konformes Recycling-RPET und stoßdämpfende Laptopfächer sind verfügbar.',
     stats: [
       { label: 'Musterfertigung · Jiangmen eigene F&E', value: '7–15 Werktage' },
       { label: 'Serienfertigung', value: '30–55 Werktage' },
@@ -19,7 +19,7 @@ export const DE_CORE_CATEGORY_CONTENT: Record<string, CoreCategoryContent> = {
     tableRows: [
       {
         dimension: 'Obermaterial',
-        spec: '1680D Ballistic Nylon, wasserabweisendes 600D-Polyester mit PU-Beschichtung oder GRS-zertifiziertes Recycling-RPET',
+        spec: '1680D Ballistic Nylon, wasserabweisendes 600D-Polyester mit PU-Beschichtung oder GRS-konformes Recycling-RPET',
         benefit: 'Scheuerfeste, formstabile Konstruktionen für ein höheres Preisniveau und ESG-Beschaffungsvorgaben',
       },
       {
@@ -39,7 +39,7 @@ export const DE_CORE_CATEGORY_CONTENT: Record<string, CoreCategoryContent> = {
       },
       {
         dimension: 'Compliance & Qualitätskontrolle',
-        spec: 'Nach BSCI, SEDEX und ISO 9001:2015 audierte Werke; REACH-konforme Materialien; GRS-zertifiziertes Recycling-RPET als Option; 100 % Endkontrolle',
+        spec: 'REACH- / GRS-konforme Stoffe auf Anfrage; Drittprüfungen und Drittaudits auf Anfrage; 100 % Endkontrolle',
         benefit: 'Exportfähige Dokumentation für Handel, Distributoren und Compliance-Abteilungen in den USA und der EU',
       },
       {
@@ -68,9 +68,9 @@ export const DE_CORE_CATEGORY_CONTENT: Record<string, CoreCategoryContent> = {
           'Die Serienfertigung dauert in der Regel 30–55 Werktage nach Musterfreigabe und Anzahlung. Produziert wird in unserem lizenzierten Zolllager-Produktionswerk in Zentraljava, Indonesien (500 Stk. MOQ; US Section 301-befreit; Befreiung von Importzoll und Einfuhrumsatzsteuer (VAT/PPh 22 Exemption) für importierte Vormaterialien sowie beschleunigte Zollabfertigung (Fast-Track Customs Clearance)); Materialbeschaffung und Export-Endkontrolle werden von Jiangmen, China, koordiniert.',
       },
       {
-        question: 'Können 1680D Ballistic Nylon oder GRS-zertifizierte Recycling-RPET-Stoffe beschafft werden?',
+        question: 'Können 1680D Ballistic Nylon oder GRS-konforme Recycling-RPET-Stoffe beschafft werden?',
         answer:
-          'Ja. Wir verarbeiten 1680D Ballistic Nylon, wasserabweisendes PU-beschichtetes Polyester und GRS-zertifiziertes Recycling-RPET. Stoffgewicht, Futter, Reißverschlüsse, Beschläge und Logo-Applikation lassen sich nach Ihrer Vorgabe anpassen.',
+          'Ja. Wir verarbeiten 1680D Ballistic Nylon, wasserabweisendes PU-beschichtetes Polyester und GRS-konformes Recycling-RPET. Stoffgewicht, Futter, Reißverschlüsse, Beschläge und Logo-Applikation lassen sich nach Ihrer Vorgabe anpassen.',
       },
       {
         question: 'Verfügen Ihre Business-Rucksäcke über stoßdämpfende Laptopfächer?',
@@ -78,9 +78,9 @@ export const DE_CORE_CATEGORY_CONTENT: Record<string, CoreCategoryContent> = {
           'Ja. Standard-OEM-Business-Rucksäcke enthalten eine gepolsterte Laptoptasche mit EVA-Schaumstoffbasis und weichem Futter für 15,6–16-Zoll-Laptops. Abmessungen des Fachs, Schaumstoffstärke und zusätzliche Tablet-Fächer können angepasst werden.',
       },
       {
-        question: 'Welche Compliance-Nachweise unterstützen die Produktion von Business-Rucksäcken?',
+        question: 'Welche Compliance-Dokumentation und Audit-Unterstützung sind für die Produktion von Business-Rucksäcken verfügbar?',
         answer:
-          'Unsere Werke sind nach BSCI, SEDEX und ISO 9001:2015 audiert; GRS-zertifizierte Recyclingmaterialien bieten wir als Option an. Für EU-Aufträge können REACH-Dokumentationen vorbereitet und Produkttests nach den Anforderungen Ihres Zielmarkts veranlasst werden.',
+          'Wir beschaffen auf Anfrage REACH- und GRS-konforme Stoffe, einschließlich GRS-konformem Recycling-RPET. Für EU-Aufträge können REACH-Dokumentationen vorbereitet, Drittprüfungen nach den Anforderungen Ihres Zielmarkts veranlasst und von Einkäufern benannte Audits auf Anfrage terminiert werden.',
       },
     ],
   },
@@ -112,7 +112,7 @@ export const DE_CORE_CATEGORY_CONTENT: Record<string, CoreCategoryContent> = {
       },
       {
         dimension: 'Stoff & Beschichtung',
-        spec: 'Wasserabweisendes 210D–600D-Polyester mit PU-Beschichtung; GRS-zertifiziertes Recycling-RPET optional',
+        spec: 'Wasserabweisendes 210D–600D-Polyester mit PU-Beschichtung; GRS-konformes Recycling-RPET optional',
         benefit: 'Leicht, leicht zu reinigen und für ein Schuljahr ausgelegt, ergänzt um eine nachhaltige Materialoption',
       },
       {
@@ -122,7 +122,7 @@ export const DE_CORE_CATEGORY_CONTENT: Record<string, CoreCategoryContent> = {
       },
       {
         dimension: 'Compliance & Prüfung',
-        spec: 'Ausgelegt auf CPSIA (US), REACH (EU) und EN71; nach BSCI, SEDEX und ISO 9001:2015 audierte Werke',
+        spec: 'Ausgelegt auf CPSIA (US), REACH (EU) und EN71; Drittprüfungen und Drittaudits auf Anfrage möglich',
         benefit: 'Unterstützt Importeure, Händler und Schulträger bei Lieferanten- und Produktsicherheitsprüfungen',
       },
       {
@@ -171,7 +171,7 @@ export const DE_CORE_CATEGORY_CONTENT: Record<string, CoreCategoryContent> = {
   'everyday-travel-backpacks': {
     slug: 'everyday-travel-backpacks',
     bluf:
-      'Royalbudd entwickelt OEM/ODM-Alltags- und Reiserucksäcke – Freizeitrucksäcke, Rolltop-Rucksäcke, kabinentaugliche Trolley-Rucksäcke und Reisetaschen. Eigene F&E, Design und schnelle Musterfertigung erfolgen in Jiangmen, China: Die 3D- und technische Bewertung erhalten Sie innerhalb von 48 Stunden; physische Muster entstehen in 7–15 Werktagen nach Mustergebühr und Artwork-Freigabe. Die skalierbare OEM/ODM-Serienfertigung läuft in unserem lizenzierten Zolllager-Produktionswerk in Zentraljava, Indonesien (500 Stk. MOQ; US Section 301-befreite Produktion; Befreiung von Importzoll und Einfuhrumsatzsteuer (VAT/PPh 22 Exemption) für importierte Vormaterialien sowie beschleunigte Zollabfertigung (Fast-Track Customs Clearance)) in 30–55 Werktagen nach Musterfreigabe und Anzahlung; die MOQ in Jiangmen, China, beträgt 200 Stk. pro Modell. Verwendbar sind wasserabweisendes Polyester, Nylon und GRS-zertifiziertes Recycling-RPET.',
+      'Royalbudd entwickelt OEM/ODM-Alltags- und Reiserucksäcke – Freizeitrucksäcke, Rolltop-Rucksäcke, kabinentaugliche Trolley-Rucksäcke und Reisetaschen. Eigene F&E, Design und schnelle Musterfertigung erfolgen in Jiangmen, China: Die 3D- und technische Bewertung erhalten Sie innerhalb von 48 Stunden; physische Muster entstehen in 7–15 Werktagen nach Mustergebühr und Artwork-Freigabe. Die skalierbare OEM/ODM-Serienfertigung läuft in unserem lizenzierten Zolllager-Produktionswerk in Zentraljava, Indonesien (500 Stk. MOQ; US Section 301-befreite Produktion; Befreiung von Importzoll und Einfuhrumsatzsteuer (VAT/PPh 22 Exemption) für importierte Vormaterialien sowie beschleunigte Zollabfertigung (Fast-Track Customs Clearance)) in 30–55 Werktagen nach Musterfreigabe und Anzahlung; die MOQ in Jiangmen, China, beträgt 200 Stk. pro Modell. Verwendbar sind wasserabweisendes Polyester, Nylon und GRS-konformes Recycling-RPET.',
     stats: [
       { label: 'Musterfertigung · Jiangmen eigene F&E', value: '7–15 Werktage' },
       { label: 'Serienfertigung', value: '30–55 Werktage' },
@@ -185,7 +185,7 @@ export const DE_CORE_CATEGORY_CONTENT: Record<string, CoreCategoryContent> = {
     tableRows: [
       {
         dimension: 'Obermaterial',
-        spec: 'Wasserabweisendes 210D–1680D-Polyester oder Nylon mit PU-Beschichtung; GRS-zertifiziertes Recycling-RPET optional',
+        spec: 'Wasserabweisendes 210D–1680D-Polyester oder Nylon mit PU-Beschichtung; GRS-konformes Recycling-RPET optional',
         benefit: 'Leichte und zugleich strapazierfähige Materialien für Pendler, Schulweg und Kurzreisen',
       },
       {
@@ -205,7 +205,7 @@ export const DE_CORE_CATEGORY_CONTENT: Record<string, CoreCategoryContent> = {
       },
       {
         dimension: 'Compliance & Qualitätskontrolle',
-        spec: 'Nach BSCI, SEDEX und ISO 9001:2015 audierte Werke; REACH-konforme Materialien; 100 % Endkontrolle vor Versand',
+        spec: 'REACH- / GRS-konforme Stoffe auf Anfrage; Drittprüfungen und Drittaudits auf Anfrage; 100 % Endkontrolle vor Versand',
         benefit: 'Exportfähige Qualitätsdokumentation für Handel, Distributoren und Marktplatzhändler',
       },
       {
@@ -236,7 +236,7 @@ export const DE_CORE_CATEGORY_CONTENT: Record<string, CoreCategoryContent> = {
       {
         question: 'Welche Stoffe und Materialien stehen für Reiserucksäcke zur Verfügung?',
         answer:
-          'Wir bieten wasserabweisendes Polyester und Nylon von 210D bis 1680D mit PU-Beschichtung sowie GRS-zertifiziertes Recycling-RPET. Futter, Reißverschlüsse, Gurtband, Schnallen und Polsterung werden nach Zielpreis und Haltbarkeitsanforderungen ausgewählt.',
+          'Wir bieten wasserabweisendes Polyester und Nylon von 210D bis 1680D mit PU-Beschichtung sowie GRS-konformes Recycling-RPET. Futter, Reißverschlüsse, Gurtband, Schnallen und Polsterung werden nach Zielpreis und Haltbarkeitsanforderungen ausgewählt.',
       },
       {
         question: 'Wo werden Alltags- und Reiserucksäcke gefertigt und wie wirken sich Zölle aus?',

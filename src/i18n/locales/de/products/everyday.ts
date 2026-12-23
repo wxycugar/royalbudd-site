@@ -17,7 +17,7 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
       'BP26005 ist ein leichter Pendlerrucksack mit rund 25 L Fassungsvermögen für Laptop und tägliche Utensilien, gefertigt aus wasserabweisendem, PU-beschichtetem Polyester. Eine vordere Reißverschlusstasche, seitliche Staufächer, ein gepolstertes Rückenpanel sowie silberfarbene Metallnieten und Reißverschlüsse machen ihn zu einer praktischen OEM-Basis für den täglichen Bedarf und Serien für den modernen Büroalltag.',
     bodyParagraphs: [
       'BP26005 ist ein leichter Pendlerrucksack für den Arbeitsweg und den täglichen Bedarf. Das Fassungsvermögen von rund 25 L bietet Platz für einen Laptop und persönliche Utensilien; eine vordere Reißverschlusstasche und seitliche Staufächer halten kleinere Gegenstände griffbereit. Das gepolsterte Rückenpanel sowie silberfarbene Metallnieten und Reißverschlüsse prägen die reduzierte, professionelle Optik.',
-      'Der Oberstoff besteht aus wasserabweisendem, PU-beschichtetem Polyester; optional sind GRS-zertifiziertes Recycling-RPET für Oberstoff oder Futter verfügbar. Beschichtungsgewicht, Futterfarbe, passende Laptophülle und Beschläge werden mit Stoffmustern und am Vorserienmuster (PPS) bestätigt.',
+      'Der Oberstoff besteht aus wasserabweisendem, PU-beschichtetem Polyester; optional sind GRS-konformes Recycling-RPET für Oberstoff oder Futter verfügbar. Beschichtungsgewicht, Futterfarbe, passende Laptophülle und Beschläge werden mit Stoffmustern und am Vorserienmuster (PPS) bestätigt.',
     ],
     fobRange: {
       min: 6.6,
@@ -66,7 +66,7 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
       {
         title: 'Beschichtung & GRS-RPET-Wechsel',
         description:
-          'Der Oberstoff aus PU-beschichtetem Polyester kann auf GRS-zertifiziertes RPET mit passender wasserabweisender Ausrüstung umgestellt werden; Beschichtungsgewicht und Farbe werden mit einem Stoffmuster beim PPS festgelegt.',
+          'Der Oberstoff aus PU-beschichtetem Polyester kann auf GRS-konformes RPET mit passender wasserabweisender Ausrüstung umgestellt werden; Beschichtungsgewicht und Farbe werden mit einem Stoffmuster beim PPS festgelegt.',
         options: ['PU-beschichtetes Polyester', 'GRS-RPET-Oberstoff', 'GRS-RPET-Futter'],
       },
       {
@@ -121,7 +121,7 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
       {
         label: 'Compliance & Prüfung',
         value:
-          'REACH-konforme Materialprüfung beim PPS; GRS-zertifiziertes RPET als Option; CPSIA-/EN71-Prüfung auf Anfrage; nach BSCI, SEDEX und ISO 9001:2015 audierte Werke',
+          'REACH-konforme Materialprüfung beim PPS; GRS-konformes RPET als Option; CPSIA-/EN71-Prüfung auf Anfrage; Drittaudits auf Anfrage möglich',
       },
       {
         label: 'MOQ & Lieferzeit',
@@ -139,9 +139,9 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
     },
     compliance: [
       'REACH-konforme Materialprüfung beim PPS',
-      'GRS-zertifiziertes RPET als Option',
+      'GRS-konformes RPET als Option',
       'CPSIA-/EN71-Prüfung auf Anfrage',
-      'Nach BSCI, SEDEX und ISO 9001:2015 audierte Werke',
+      'REACH- / GRS-konforme Stoffe und Drittprüfungen auf Anfrage verfügbar',
     ],
     faqs: [
       {
@@ -157,7 +157,7 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
       {
         question: 'Kann der BP26005 aus Recyclingmaterial gefertigt werden?',
         answer:
-          'Ja. Der Oberstoff aus PU-beschichtetem Polyester oder das Polyesterfutter lässt sich auf GRS-zertifiziertes RPET umstellen, während die wasserabweisende Ausrüstung und der Schnitt erhalten bleiben; die GRS-Dokumentation wird für den Umfang Ihrer Bestellung ausgestellt.',
+          'Ja. Der Oberstoff aus PU-beschichtetem Polyester oder das Polyesterfutter lässt sich auf GRS-konformes RPET umstellen, während die wasserabweisende Ausrüstung und der Schnitt erhalten bleiben; die GRS-Dokumentation wird für den Umfang Ihrer Bestellung ausgestellt.',
       },
       {
         question: 'Was macht den BP26005 für den leichten Arbeitsweg geeignet?',
@@ -191,7 +191,7 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
       'RB26008 ist ein auf Handgepäck ausgerichteter Rollrucksack mit Polyester-Oberstoff und 210D-Polyesterfutter, konzipiert für leichte Pendelstrecken und Kurzreisen. Das Rollformat und die Positionierung als Handgepäck eignen sich für Sortimente im Flugreise- und Reisehandel; genaue Abmessungen, Rollen, Trolleygriff und Fassungsvermögen werden anhand Ihres Tech Packs beim PPS bestätigt.',
     bodyParagraphs: [
       'RB26008 ist ein Handgepäck-Rollrucksack mit Polyester-Oberstoff und 210D-Polyesterfutter für Pendler und Kurzreisen. Das Rollformat erlaubt den Wechsel zwischen Tragen und Ziehen; die Ausrichtung als Handgepäck macht ihn für Flugreise- und Reisehandelssortimente interessant.',
-      'Abmessungen, Fassungsvermögen, Rollensatz und Trolleygriff werden aus Ihrem Tech Pack abgeleitet und am Vorserienmuster (PPS) bestätigt. Oberstoff und Futter können optional auf GRS-zertifiziertes Recycling-RPET umgestellt werden; die Farben Schwarz, Grau und Marineblau sind laut aktuellen Farbmustern verfügbar.',
+      'Abmessungen, Fassungsvermögen, Rollensatz und Trolleygriff werden aus Ihrem Tech Pack abgeleitet und am Vorserienmuster (PPS) bestätigt. Oberstoff und Futter können optional auf GRS-konformes Recycling-RPET umgestellt werden; die Farben Schwarz, Grau und Marineblau sind laut aktuellen Farbmustern verfügbar.',
     ],
     fobRange: {
       min: 13.5,
@@ -246,7 +246,7 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
       {
         title: 'Stoff & RPET-Wechsel',
         description:
-          'Der Rucksack besteht aus Polyester mit 210D-Polyesterfutter. Wählen Sie Polyester, Nylon oder GRS-zertifiziertes RPET und legen Sie den Stoff mit einem Muster beim PPS fest.',
+          'Der Rucksack besteht aus Polyester mit 210D-Polyesterfutter. Wählen Sie Polyester, Nylon oder GRS-konformes RPET und legen Sie den Stoff mit einem Muster beim PPS fest.',
         options: ['Polyester-Oberstoff', 'Nylon-Oberstoff', 'GRS-RPET-Oberstoff'],
       },
       {
@@ -284,7 +284,7 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
       {
         label: 'Compliance & Prüfung',
         value:
-          'REACH-konforme Materialprüfung beim PPS; GRS-zertifiziertes RPET als Option; CPSIA-/EN71-Prüfung auf Anfrage; nach BSCI, SEDEX und ISO 9001:2015 audierte Werke',
+          'REACH-konforme Materialprüfung beim PPS; GRS-konformes RPET als Option; CPSIA-/EN71-Prüfung auf Anfrage; Drittaudits auf Anfrage möglich',
       },
       {
         label: 'MOQ & Lieferzeit',
@@ -302,9 +302,9 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
     },
     compliance: [
       'REACH-konforme Materialprüfung beim PPS',
-      'GRS-zertifiziertes RPET als Option',
+      'GRS-konformes RPET als Option',
       'CPSIA-/EN71-Prüfung auf Anfrage',
-      'Nach BSCI, SEDEX und ISO 9001:2015 audierte Werke',
+      'REACH- / GRS-konforme Stoffe und Drittprüfungen auf Anfrage verfügbar',
     ],
     faqs: [
       {
@@ -315,7 +315,7 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
       {
         question: 'Besteht der Oberstoff des RB26008 aus Nylon oder Polyester?',
         answer:
-          'Der Rucksack besteht aus Polyester mit 210D-Polyesterfutter. Polyester, Nylon oder GRS-zertifiziertes RPET bestätigen wir mit einem Stoffmuster beim PPS.',
+          'Der Rucksack besteht aus Polyester mit 210D-Polyesterfutter. Polyester, Nylon oder GRS-konformes RPET bestätigen wir mit einem Stoffmuster beim PPS.',
       },
       {
         question: 'Welche Rollen und welches Trolleysystem verwendet dieser Rollrucksack?',
@@ -354,7 +354,7 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
       'RB26004 ist ein Reise-Duffelbag mit Rollen für Sortimente im Gepäck- und Reisezubehörbereich, mit Polyester-Oberstoff und 210D-Polyesterfutter in sechs aktuellen Farbvarianten. Das Rollformat gibt Reisemarken eine praktische OEM-Großform; Fassungsvermögen, Abmessungen, Rollensatz und Trolleygriff werden anhand Ihres Tech Packs beim PPS bestätigt.',
     bodyParagraphs: [
       'RB26004 ist ein rollbarer Reise-Duffelbag mit Polyester-Oberstoff und 210D-Polyesterfutter, erhältlich in den sechs aktuellen Farbvarianten Schwarz, Blau, Grau, Rot, Braun und Grün. Die Kombination aus Duffel-Volumen und Rollensystem richtet sich an Gepäck- und Reisezubehörprogramme.',
-      'Fassungsvermögen, Abmessungen, Teleskopgriff und Rollensatz werden aus Ihrem Tech Pack abgeleitet und am Vorserienmuster (PPS) bestätigt. Für den Oberstoff stehen Polyester, Nylon oder GRS-zertifiziertes Recycling-RPET zur Wahl; das 210D-Polyesterfutter kann um Packfächer, Schuhfach oder Markenetiketten ergänzt werden.',
+      'Fassungsvermögen, Abmessungen, Teleskopgriff und Rollensatz werden aus Ihrem Tech Pack abgeleitet und am Vorserienmuster (PPS) bestätigt. Für den Oberstoff stehen Polyester, Nylon oder GRS-konformes Recycling-RPET zur Wahl; das 210D-Polyesterfutter kann um Packfächer, Schuhfach oder Markenetiketten ergänzt werden.',
     ],
     fobRange: {
       min: 16.5,
@@ -409,7 +409,7 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
       {
         title: 'Stoff & Farbvarianten',
         description:
-          'Aktuelle Farbmuster umfassen Schwarz, Blau, Grau, Rot, Braun und Grün. Als Oberstoff stehen Polyester, Nylon oder GRS-zertifiziertes RPET zur Wahl; den Stoff bestätigen Sie beim PPS.',
+          'Aktuelle Farbmuster umfassen Schwarz, Blau, Grau, Rot, Braun und Grün. Als Oberstoff stehen Polyester, Nylon oder GRS-konformes RPET zur Wahl; den Stoff bestätigen Sie beim PPS.',
         options: ['Polyester-Oberstoff', 'Nylon-Oberstoff', 'GRS-RPET-Oberstoff'],
       },
       {
@@ -446,7 +446,7 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
       {
         label: 'Compliance & Prüfung',
         value:
-          'REACH-konforme Materialprüfung beim PPS; GRS-zertifiziertes RPET als Option; CPSIA-/EN71-Prüfung auf Anfrage; nach BSCI, SEDEX und ISO 9001:2015 audierte Werke',
+          'REACH-konforme Materialprüfung beim PPS; GRS-konformes RPET als Option; CPSIA-/EN71-Prüfung auf Anfrage; Drittaudits auf Anfrage möglich',
       },
       {
         label: 'MOQ & Lieferzeit',
@@ -464,9 +464,9 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
     },
     compliance: [
       'REACH-konforme Materialprüfung beim PPS',
-      'GRS-zertifiziertes RPET als Option',
+      'GRS-konformes RPET als Option',
       'CPSIA-/EN71-Prüfung auf Anfrage',
-      'Nach BSCI, SEDEX und ISO 9001:2015 audierte Werke',
+      'REACH- / GRS-konforme Stoffe und Drittprüfungen auf Anfrage verfügbar',
     ],
     faqs: [
       {
@@ -482,7 +482,7 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
       {
         question: 'Besteht der Oberstoff des RB26004 aus Nylon oder Polyester?',
         answer:
-          'Der Duffelbag besteht aus Polyester. Die finale Oberstofffaser und Beschichtung bestätigen wir mit einer Stoffmusterkarte beim PPS; GRS-zertifiziertes RPET ist ebenfalls als Option verfügbar.',
+          'Der Duffelbag besteht aus Polyester. Die finale Oberstofffaser und Beschichtung bestätigen wir mit einer Stoffmusterkarte beim PPS; GRS-konformes RPET ist ebenfalls als Option verfügbar.',
       },
       {
         question: 'Wie lauten MOQ und FOB-Referenz für diesen Roll-Duffelbag?',
@@ -513,10 +513,10 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
     metaKeywords:
       '40-L-Reise-Duffelbag OEM, leichter Reise-Duffelbag Hersteller, Nylon-Duffelbag Private Label, Polyester-Reisetasche Lieferant, individueller Reise-Duffelbag China',
     b2bDescription:
-      'RB26003 ist ein Reise-Duffelbag mit 40 L Fassungsvermögen, Polyester-Oberstoff und 210D-Polyesterfutter, ausgelegt für kompaktes Reisegepäck und Wochenendtrips. Die 40 L bieten Reise- und Sportmarken eine praktische mittlere Duffelbag-Größe; die Oberstofffaser lässt sich als Polyester oder Nylon bestätigen und beim PPS auf GRS-zertifiziertes Recycling-RPET umstellen.',
+      'RB26003 ist ein Reise-Duffelbag mit 40 L Fassungsvermögen, Polyester-Oberstoff und 210D-Polyesterfutter, ausgelegt für kompaktes Reisegepäck und Wochenendtrips. Die 40 L bieten Reise- und Sportmarken eine praktische mittlere Duffelbag-Größe; die Oberstofffaser lässt sich als Polyester oder Nylon bestätigen und beim PPS auf GRS-konformes Recycling-RPET umstellen.',
     bodyParagraphs: [
       'RB26003 ist ein Reise-Duffelbag mit 40 L Fassungsvermögen für kompaktes Packen auf Kurzreisen und Wochenendtrips. Der Polyester-Oberstoff und das 210D-Polyesterfutter bilden die Basis; aktuelle Farbmuster liegen in Schwarz und Rot vor.',
-      'Außenmaße, Gewicht sowie Griff- und Gurtausstattung werden aus Ihrem Tech Pack abgeleitet und am Vorserienmuster (PPS) bestätigt. Der Oberstoff kann optional auf Nylon oder GRS-zertifiziertes Recycling-RPET umgestellt werden; CPSIA-, REACH- und EN71-Prüfungen sind für Jugend- und Sportprogramme auf Anfrage verfügbar.',
+      'Außenmaße, Gewicht sowie Griff- und Gurtausstattung werden aus Ihrem Tech Pack abgeleitet und am Vorserienmuster (PPS) bestätigt. Der Oberstoff kann optional auf Nylon oder GRS-konformes Recycling-RPET umgestellt werden; CPSIA-, REACH- und EN71-Prüfungen sind für Jugend- und Sportprogramme auf Anfrage verfügbar.',
     ],
     fobRange: {
       min: 5.8,
@@ -571,7 +571,7 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
       {
         title: 'Stoff & RPET-Wechsel',
         description:
-          'Polyester-Oberstoff und 210D-Polyesterfutter bilden die Standardausführung. Wählen Sie Polyester, Nylon oder GRS-zertifiziertes RPET und bestätigen Sie den Stoff mit einem Muster beim PPS.',
+          'Polyester-Oberstoff und 210D-Polyesterfutter bilden die Standardausführung. Wählen Sie Polyester, Nylon oder GRS-konformes RPET und bestätigen Sie den Stoff mit einem Muster beim PPS.',
         options: ['Polyester-Oberstoff', 'Nylon-Oberstoff', 'GRS-RPET-Oberstoff/Futter'],
       },
       {
@@ -608,7 +608,7 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
       {
         label: 'Compliance & Prüfung',
         value:
-          'REACH-konforme Materialprüfung beim PPS; GRS-zertifiziertes RPET als Option; CPSIA-/EN71-Prüfung auf Anfrage; nach BSCI, SEDEX und ISO 9001:2015 audierte Werke',
+          'REACH-konforme Materialprüfung beim PPS; GRS-konformes RPET als Option; CPSIA-/EN71-Prüfung auf Anfrage; Drittaudits auf Anfrage möglich',
       },
       {
         label: 'MOQ & Lieferzeit',
@@ -626,9 +626,9 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
     },
     compliance: [
       'REACH-konforme Materialprüfung beim PPS',
-      'GRS-zertifiziertes RPET als Option',
+      'GRS-konformes RPET als Option',
       'CPSIA-/EN71-Prüfung auf Anfrage',
-      'Nach BSCI, SEDEX und ISO 9001:2015 audierte Werke',
+      'REACH- / GRS-konforme Stoffe und Drittprüfungen auf Anfrage verfügbar',
     ],
     faqs: [
       {
@@ -639,7 +639,7 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
       {
         question: 'Besteht der RB26003 aus Nylon oder Polyester?',
         answer:
-          'Der Duffelbag besteht aus Polyester mit 210D-Polyesterfutter. Die Oberstofffaser bestätigen wir beim PPS und bieten GRS-zertifiziertes RPET als nachhaltige Option an.',
+          'Der Duffelbag besteht aus Polyester mit 210D-Polyesterfutter. Die Oberstofffaser bestätigen wir beim PPS und bieten GRS-konformes RPET als nachhaltige Option an.',
       },
       {
         question: 'Welche Tragegriffe oder Gurte gehören zum RB26003?',
@@ -678,7 +678,7 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
       'D26001 ist ein Fitness-Duffelbag mit 28 L Fassungsvermögen aus Polyester mit 210D-Polyesterfutter, erhältlich in den Farben Orange, Himmelblau und Hellrosa. Mit einer MOQ von 200 Stk. pro Modell in Jiangmen und einer Referenzpreisspanne von 3,00–5,00 USD ist er für Fitnessketten, Werbeprogramme und mittlere Stückzahlen im Sporteinzelhandel positioniert; Logo, Farbe und Verpackung werden über unser F&E-Zentrum in Jiangmen individualisiert, eine GRS-RPET-Futteroption ist verfügbar.',
     bodyParagraphs: [
       'D26001 ist ein Fitness-Duffelbag mit 28 L Fassungsvermögen für den Sportbereich, Werbeaktionen und den mittleren Sporteinzelhandel. Der Polyester-Oberstoff und das 210D-Polyesterfutter sind in Orange, Himmelblau und Hellrosa erhältlich und lassen sich mit Logo, Farbvarianten und Verpackung an Ihr Programm anpassen.',
-      "Die MOQ beträgt 200 Stk. pro Modell in Jiangmen, China und 500 Stk. pro Modell in unserem lizenzierten Zolllager-Produktionswerk in Zentraljava, Indonesien; die Referenzpreisspanne von 3,00–5,00 USD pro Stk. gilt für Pilotchargen im F&E-Zentrum Jiangmen. Oberstoff und Futter können optional auf GRS-zertifiziertes Recycling-RPET umgestellt werden; alle Details werden am Vorserienmuster (PPS) bestätigt.",
+      "Die MOQ beträgt 200 Stk. pro Modell in Jiangmen, China und 500 Stk. pro Modell in unserem lizenzierten Zolllager-Produktionswerk in Zentraljava, Indonesien; die Referenzpreisspanne von 3,00–5,00 USD pro Stk. gilt für Pilotchargen im F&E-Zentrum Jiangmen. Oberstoff und Futter können optional auf GRS-konformes Recycling-RPET umgestellt werden; alle Details werden am Vorserienmuster (PPS) bestätigt.",
     ],
     fobRange: {
       min: 3.0,
@@ -739,7 +739,7 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
       {
         title: 'Futter & GRS-RPET-Wechsel',
         description:
-          '210D-Polyesterfutter ist Standard; stellen Sie Oberstoff oder Futter für nachhaltige Fitness- und Werbeprogramme auf GRS-zertifiziertes RPET um.',
+          '210D-Polyesterfutter ist Standard; stellen Sie Oberstoff oder Futter für nachhaltige Fitness- und Werbeprogramme auf GRS-konformes RPET um.',
         options: ['210D-Polyesterfutter', 'GRS-RPET-Oberstoff', 'GRS-RPET-Futter'],
       },
       {
@@ -772,7 +772,7 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
       {
         label: 'Compliance & Prüfung',
         value:
-          'REACH-konforme Materialprüfung beim PPS; GRS-zertifiziertes RPET als Option; CPSIA-/EN71-Prüfung auf Anfrage; nach BSCI, SEDEX und ISO 9001:2015 audierte Werke',
+          'REACH-konforme Materialprüfung beim PPS; GRS-konformes RPET als Option; CPSIA-/EN71-Prüfung auf Anfrage; Drittaudits auf Anfrage möglich',
       },
       {
         label: 'MOQ & Lieferzeit',
@@ -790,9 +790,9 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
     },
     compliance: [
       'REACH-konforme Materialprüfung beim PPS',
-      'GRS-zertifiziertes RPET als Option',
+      'GRS-konformes RPET als Option',
       'CPSIA-/EN71-Prüfung auf Anfrage',
-      'Nach BSCI, SEDEX und ISO 9001:2015 audierte Werke',
+      'REACH- / GRS-konforme Stoffe und Drittprüfungen auf Anfrage verfügbar',
     ],
     faqs: [
       {
@@ -806,9 +806,9 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
           'Die FOB-Referenzspanne liegt bei 3,00–5,00 USD pro Stück für die Standardausführung; aktuelle Farbmuster sind Orange, Himmelblau und Hellrosa. Individuelle Farben und Besätze können abgestimmt werden; der finale Preis wird anhand der BOM bestätigt.',
       },
       {
-        question: 'Kann der D26001 aus GRS-zertifiziertem Recyclingstoff gefertigt werden?',
+        question: 'Kann der D26001 aus GRS-konformem Recyclingstoff gefertigt werden?',
         answer:
-          'Ja. Der Standard-Oberstoff aus Polyester und das 210D-Polyesterfutter können auf GRS-zertifiziertes RPET umgestellt werden, während Schnitt und Farboptionen mit 28 L erhalten bleiben; die GRS-Dokumentation richtet sich nach dem Auftragsumfang.',
+          'Ja. Der Standard-Oberstoff aus Polyester und das 210D-Polyesterfutter können auf GRS-konformes RPET umgestellt werden, während Schnitt und Farboptionen mit 28 L erhalten bleiben; die GRS-Dokumentation richtet sich nach dem Auftragsumfang.',
       },
       {
         question: 'Welche Individualisierungsoptionen stehen für diesen Fitness-Duffelbag zur Verfügung?',
@@ -831,17 +831,17 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
   'RB-RP-001': {
     sku: 'RB-RP-001',
     slug: 'large-capacity-rpet-backpack-rb-rp-001',
-    title: 'RB-RP-001 Großvolumiger Rolltop-Rucksack aus RPET Größe nach Kundenspezifikation — GRS-zertifiziertes Recycling-RPET',
+    title: 'RB-RP-001 Großvolumiger Rolltop-Rucksack aus RPET Größe nach Kundenspezifikation — GRS-konformes Recycling-RPET',
     cardTitle: 'Großvolumiger Rolltop-Rucksack aus RPET',
     metaTitle: 'RB-RP-001 GRS-RPET-Rolltop-Rucksack | Royalbudd',
     metaDescription:
-      'RB-RP-001 großvolumiger Rolltop-Rucksack aus GRS-zertifiziertem Recycling-RPET mit elastischem Kordelzug vorne. Größe nach Kundenspezifikation; 4 Farben; OEM/ODM.',
+      'RB-RP-001 großvolumiger Rolltop-Rucksack aus GRS-konformem Recycling-RPET mit elastischem Kordelzug vorne. Größe nach Kundenspezifikation; 4 Farben; OEM/ODM.',
     metaKeywords:
       'GRS RPET Rolltop-Rucksack OEM, Recycling-Rucksack Hersteller, großvolumiger Pendler-Rucksack Private Label, Rucksack mit elastischem Kordelzug, wasserabweisender RPET-Rucksack individuell',
     b2bDescription:
-      'RB-RP-001 ist ein großvolumiger Rolltop-Rucksack aus GRS-zertifiziertem Recycling-RPET für urbane Pendler und Kurzreisen. Ein elastisches Kordelzugsystem an der Front bietet schnellen externen Stauraum; der Rolltop-Verschluss lässt sich für größere Volumen erweitern. Erhältlich in Anthrazitgrau, Petrol, Olivgrün und Blau, mit umweltfreundlicher wasserabweisender Beschichtung und hochdichtem, wasserabweisendem Nylon (Optionales Nylon-Upgrade) sowie anpassbarer Größe.',
+      'RB-RP-001 ist ein großvolumiger Rolltop-Rucksack aus GRS-konformem Recycling-RPET für urbane Pendler und Kurzreisen. Ein elastisches Kordelzugsystem an der Front bietet schnellen externen Stauraum; der Rolltop-Verschluss lässt sich für größere Volumen erweitern. Erhältlich in Anthrazitgrau, Petrol, Olivgrün und Blau, mit umweltfreundlicher wasserabweisender Beschichtung und hochdichtem, wasserabweisendem Nylon (Optionales Nylon-Upgrade) sowie anpassbarer Größe.',
     bodyParagraphs: [
-      'RB-RP-001 ist ein großvolumiger Rolltop-Rucksack aus GRS-zertifiziertem Recycling-RPET für Marken im Bereich urbaner Pendler, Campus und Kurzreisen.',
+      'RB-RP-001 ist ein großvolumiger Rolltop-Rucksack aus GRS-konformem Recycling-RPET für Marken im Bereich urbaner Pendler, Campus und Kurzreisen.',
       'Das elastische Kordelzugsystem an der Front bietet schnellen externen Stauraum für eine Jacke oder eine Flasche; die Rolltop-Öffnung lässt sich für größere Volumen erweitern. Vier Farbvarianten stehen zur Auswahl – Anthrazitgrau, Petrol, Olivgrün und Blau –, ergänzt um eine umweltfreundliche wasserabweisende Beschichtung und hochdichtes, wasserabweisendes Nylon (Optionales Nylon-Upgrade). Die Größe wird nach Kundenspezifikation angepasst.',
     ],
     fobRange: null,
@@ -878,14 +878,14 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
       {
         title: 'GRS-RPET-Stoffe & Farbvarianten',
         description:
-          'RB-RP-001 wird standardmäßig aus GRS-zertifiziertem Recycling-RPET gefertigt; die Farben Anthrazitgrau, Petrol, Olivgrün und Blau sind verfügbar. GRS-Transaktionszertifikate werden für den bestätigten Auftragsumfang ausgestellt.',
+          'RB-RP-001 wird standardmäßig aus GRS-konformem Recycling-RPET gefertigt; die Farben Anthrazitgrau, Petrol, Olivgrün und Blau sind verfügbar. Die GRS-Transaktionsdokumentation wird für den bestätigten Auftragsumfang bereitgestellt.',
         options: ['Anthrazitgrau', 'Petrol', 'Olivgrün', 'Blau', 'Individuelle RPET-Farbe'],
       },
       {
         title: 'Optionales Nylon-Upgrade',
         description:
           'Upgrade des Oberstoffs auf hochdichtes, wasserabweisendes Nylon für höhere Wasserabweisung und Abriebfestigkeit; Schnitt und Kordelzugsystem bleiben erhalten.',
-        options: ['GRS-zertifiziertes Recycling-RPET (Standard)', 'Hochdichtes, wasserabweisendes Nylon (Optionales Nylon-Upgrade)'],
+        options: ['GRS-konformes Recycling-RPET (Standard)', 'Hochdichtes, wasserabweisendes Nylon (Optionales Nylon-Upgrade)'],
       },
       {
         title: 'Umweltfreundliche wasserabweisende Beschichtung',
@@ -917,12 +917,12 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
       {
         label: 'Oberstoff',
         value:
-          'GRS-zertifiziertes Recycling-RPET (Standard); Optionales Nylon-Upgrade (hochdichtes, wasserabweisendes Nylon) verfügbar; umweltfreundliche wasserabweisende Beschichtung als Option',
+          'GRS-konformes Recycling-RPET (Standard); Optionales Nylon-Upgrade (hochdichtes, wasserabweisendes Nylon) verfügbar; umweltfreundliche wasserabweisende Beschichtung als Option',
       },
       {
         label: 'Recyclinganteil',
         value:
-          'GRS-zertifiziertes Recycling-RPET laut Spezifikation; Recyclinganteil und Umfang des GRS-Transaktionszertifikats werden pro Auftrag bestätigt',
+          'GRS-konformes Recycling-RPET laut Spezifikation; Recyclinganteil und Umfang der GRS-Transaktionsdokumentation werden pro Auftrag bestätigt',
       },
       { label: 'Futter', value: 'Bestätigung mit PPS' },
       { label: 'Reißverschlüsse', value: 'Bestätigung mit PPS (YKK / SBS auf Anfrage angeboten)' },
@@ -946,7 +946,7 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
       {
         label: 'Compliance & Prüfung',
         value:
-          'GRS-Zertifikat gemäß Auftragsumfang; REACH-Prüfung beim PPS; CPSIA-/EN71-Prüfung auf Anfrage; nach BSCI, SEDEX und ISO 9001:2015 audierte Werke',
+          'GRS-Dokumentation gemäß Auftragsumfang; REACH-Prüfung beim PPS; CPSIA-/EN71-Prüfung auf Anfrage; Drittaudits auf Anfrage möglich',
       },
       {
         label: 'MOQ & Lieferzeit',
@@ -963,16 +963,16 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
       note: 'Kartonabmessungen, Gewichte und 20GP-Beladung werden nach PPS und Verpackungsfreigabe bestätigt.',
     },
     compliance: [
-      'GRS-Zertifikat gemäß Auftragsumfang',
+      'GRS-Dokumentation gemäß Auftragsumfang',
       'REACH-konforme Materialprüfung beim PPS',
       'CPSIA-/EN71-Prüfung auf Anfrage',
-      'Nach BSCI, SEDEX und ISO 9001:2015 audierte Werke',
+      'REACH- / GRS-konforme Stoffe und Drittprüfungen auf Anfrage verfügbar',
     ],
     faqs: [
       {
         question: 'Wird RB-RP-001 aus Recyclingmaterial gefertigt?',
         answer:
-          'Ja. RB-RP-001 wird standardmäßig aus GRS-zertifiziertem Recycling-RPET gefertigt und nicht aus Neuware-Polyester. Recyclinganteil und Umfang des GRS-Transaktionszertifikats werden pro Auftrag beim PPS bestätigt.',
+          'Ja. RB-RP-001 wird standardmäßig aus GRS-konformem Recycling-RPET gefertigt und nicht aus Neuware-Polyester. Recyclinganteil und Umfang der GRS-Transaktionsdokumentation werden pro Auftrag beim PPS bestätigt.',
       },
       {
         question: 'Welche Funktion hat der Front-Kordelzug bei RB-RP-001?',
@@ -992,7 +992,7 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
     ],
     quickSpecs: {
       moq: '200 Stk.',
-      fabric: 'GRS-zertifiziertes Recycling-RPET',
+      fabric: 'GRS-konformes Recycling-RPET',
       lining: '–',
       capacity: '–',
       size: 'Größe nach Kundenspezifikation',

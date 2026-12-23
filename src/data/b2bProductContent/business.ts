@@ -77,7 +77,7 @@ export const businessProductContent: PilotProductContent[] = [
       {
         title: 'GRS RPET Fabric Switch',
         description:
-          'Swap the standard water-resistant polyester shell for GRS-certified recycled RPET with matching hand-feel, coating and color standards.',
+          'Swap the standard water-resistant polyester shell for GRS-compliant recycled RPET with matching hand-feel, coating and color standards.',
         options: ['GRS RPET 600D', 'GRS RPET 1680D'],
       },
       {
@@ -114,7 +114,7 @@ export const businessProductContent: PilotProductContent[] = [
       { label: 'Dimensions & Weight', value: '30 × 13 × 45 cm; 0.88 kg net (standard build)' },
       {
         label: 'Compliance & Testing',
-        value: 'REACH-compliant materials, GRS-certified RPET option; CPSIA and EN71 testing available for US/EU gift and youth programs; BSCI, SEDEX and ISO 9001:2015 audited factories',
+        value: 'REACH-compliant materials, GRS-compliant RPET option; CPSIA and EN71 testing available for US/EU gift and youth programs; third-party audit support available on request',
       },
       {
         label: 'MOQ & Lead Time',
@@ -131,9 +131,9 @@ export const businessProductContent: PilotProductContent[] = [
     },
     compliance: [
       'REACH (EU)',
-      'GRS-certified RPET option',
+      'GRS-compliant RPET option',
       'CPSIA / EN71 testing on request',
-      'BSCI & ISO 9001:2015 audited factory',
+      'REACH / GRS compliant fabrics and third-party testing available on request',
     ],
     faqs: [
       {
@@ -154,7 +154,7 @@ export const businessProductContent: PilotProductContent[] = [
       {
         question: 'Which compliance documents are available for this backpack?',
         answer:
-          'Materials are REACH-compliant, GRS-certified RPET is available as an option, and CPSIA or EN71 testing can be arranged for US/EU gift and youth programs. Our factories hold BSCI, SEDEX and ISO 9001:2015 audits, and test reports are issued to the order specification.',
+          'Materials are REACH-compliant, GRS-compliant RPET is available as an option, and CPSIA or EN71 testing can be arranged for US/EU gift and youth programs. Third-party audits and test reports can be arranged to the order specification on request.',
       },
     ],
     quickSpecs: {
@@ -278,7 +278,7 @@ export const businessProductContent: PilotProductContent[] = [
       },
       {
         label: 'Compliance & Testing',
-        value: 'REACH review of PU accents and lining at PPS; GRS-certified RPET lining option; CPSIA / EN71 testing on request; BSCI, SEDEX & ISO 9001:2015 audited factories',
+        value: 'REACH review of PU accents and lining at PPS; GRS-compliant RPET lining option; CPSIA / EN71 testing on request; third-party audit support available on request',
       },
       {
         label: 'MOQ & Lead Time',
@@ -295,9 +295,9 @@ export const businessProductContent: PilotProductContent[] = [
     },
     compliance: [
       'REACH review of PU accents & lining at PPS',
-      'GRS-certified RPET lining option',
+      'GRS-compliant RPET lining option',
       'CPSIA / EN71 testing on request',
-      'BSCI, SEDEX & ISO 9001:2015 audited factories',
+      'REACH / GRS compliant fabrics and third-party testing available on request',
     ],
     faqs: [
       {
@@ -404,7 +404,7 @@ export const businessProductContent: PilotProductContent[] = [
       {
         title: 'Material & Colorways',
         description:
-          'Select high-density polyester or upgrade to GRS-certified RPET; current swatches are black, green, gray and blue, and custom colors can be matched.',
+          'Select high-density polyester or upgrade to GRS-compliant RPET; current swatches are black, green, gray and blue, and custom colors can be matched.',
         options: ['High-density polyester', 'GRS RPET option', 'Custom color'],
       },
       {
@@ -442,7 +442,7 @@ export const businessProductContent: PilotProductContent[] = [
       },
       {
         label: 'Compliance & Testing',
-        value: 'REACH-compliant material options at PPS; GRS-certified RPET option; CPSIA / EN71 testing on request; BSCI, SEDEX & ISO 9001:2015 audited factories',
+        value: 'REACH-compliant material options at PPS; GRS-compliant RPET option; CPSIA / EN71 testing on request; third-party audit support available on request',
       },
       {
         label: 'MOQ & Lead Time',
@@ -459,9 +459,9 @@ export const businessProductContent: PilotProductContent[] = [
     },
     compliance: [
       'REACH-compliant material review at PPS',
-      'GRS-certified RPET option',
+      'GRS-compliant RPET option',
       'CPSIA / EN71 testing on request',
-      'BSCI, SEDEX & ISO 9001:2015 audited factories',
+      'REACH / GRS compliant fabrics and third-party testing available on request',
     ],
     faqs: [
       {
@@ -602,7 +602,7 @@ export const businessProductContent: PilotProductContent[] = [
       },
       {
         label: 'Compliance & Testing',
-        value: 'REACH review of PU and lining at PPS; GRS-certified RPET lining option; CPSIA / EN71 testing on request; BSCI, SEDEX & ISO 9001:2015 audited factories',
+        value: 'REACH review of PU and lining at PPS; GRS-compliant RPET lining option; CPSIA / EN71 testing on request; third-party audit support available on request',
       },
       {
         label: 'MOQ & Lead Time',
@@ -619,9 +619,9 @@ export const businessProductContent: PilotProductContent[] = [
     },
     compliance: [
       'REACH review of quilted PU & lining at PPS',
-      'GRS-certified RPET lining option',
+      'GRS-compliant RPET lining option',
       'CPSIA / EN71 testing on request',
-      'BSCI, SEDEX & ISO 9001:2015 audited factories',
+      'REACH / GRS compliant fabrics and third-party testing available on request',
     ],
     faqs: [
       {
@@ -761,7 +761,7 @@ export const businessProductContent: PilotProductContent[] = [
       },
       {
         label: 'Compliance & Testing',
-        value: 'REACH review of smooth PU and lining at PPS; GRS-certified RPET lining option; CPSIA / EN71 testing on request; BSCI, SEDEX & ISO 9001:2015 audited factories',
+        value: 'REACH review of smooth PU and lining at PPS; GRS-compliant RPET lining option; CPSIA / EN71 testing on request; third-party audit support available on request',
       },
       {
         label: 'MOQ & Lead Time',
@@ -778,9 +778,9 @@ export const businessProductContent: PilotProductContent[] = [
     },
     compliance: [
       'REACH review of smooth PU & lining at PPS',
-      'GRS-certified RPET lining option',
+      'GRS-compliant RPET lining option',
       'CPSIA / EN71 testing on request',
-      'BSCI, SEDEX & ISO 9001:2015 audited factories',
+      'REACH / GRS compliant fabrics and third-party testing available on request',
     ],
     faqs: [
       {
@@ -920,7 +920,7 @@ export const businessProductContent: PilotProductContent[] = [
       },
       {
         label: 'Compliance & Testing',
-        value: 'REACH review of PU panels and lining at PPS; GRS-certified RPET lining option; CPSIA / EN71 testing on request; BSCI, SEDEX & ISO 9001:2015 audited factories',
+        value: 'REACH review of PU panels and lining at PPS; GRS-compliant RPET lining option; CPSIA / EN71 testing on request; third-party audit support available on request',
       },
       {
         label: 'MOQ & Lead Time',
@@ -937,9 +937,9 @@ export const businessProductContent: PilotProductContent[] = [
     },
     compliance: [
       'REACH review of PU panels & lining at PPS',
-      'GRS-certified RPET lining option',
+      'GRS-compliant RPET lining option',
       'CPSIA / EN71 testing on request',
-      'BSCI, SEDEX & ISO 9001:2015 audited factories',
+      'REACH / GRS compliant fabrics and third-party testing available on request',
     ],
     faqs: [
       {
@@ -1080,7 +1080,7 @@ export const businessProductContent: PilotProductContent[] = [
       },
       {
         label: 'Compliance & Testing',
-        value: 'REACH review of crackled PU and lining at PPS; GRS-certified RPET lining option; CPSIA / EN71 testing on request; BSCI, SEDEX & ISO 9001:2015 audited factories',
+        value: 'REACH review of crackled PU and lining at PPS; GRS-compliant RPET lining option; CPSIA / EN71 testing on request; third-party audit support available on request',
       },
       {
         label: 'MOQ & Lead Time',
@@ -1097,9 +1097,9 @@ export const businessProductContent: PilotProductContent[] = [
     },
     compliance: [
       'REACH review of crackled PU & lining at PPS',
-      'GRS-certified RPET lining option',
+      'GRS-compliant RPET lining option',
       'CPSIA / EN71 testing on request',
-      'BSCI, SEDEX & ISO 9001:2015 audited factories',
+      'REACH / GRS compliant fabrics and third-party testing available on request',
     ],
     faqs: [
       {
@@ -1234,7 +1234,7 @@ export const businessProductContent: PilotProductContent[] = [
       },
       {
         label: 'Compliance & Testing',
-        value: 'REACH-compliant material review at PPS; GRS-certified RPET option; CPSIA / EN71 testing on request; BSCI, SEDEX & ISO 9001:2015 audited factories',
+        value: 'REACH-compliant material review at PPS; GRS-compliant RPET option; CPSIA / EN71 testing on request; third-party audit support available on request',
       },
       {
         label: 'MOQ & Lead Time',
@@ -1251,9 +1251,9 @@ export const businessProductContent: PilotProductContent[] = [
     },
     compliance: [
       'REACH-compliant material review at PPS',
-      'GRS-certified RPET option',
+      'GRS-compliant RPET option',
       'CPSIA / EN71 testing on request',
-      'BSCI, SEDEX & ISO 9001:2015 audited factories',
+      'REACH / GRS compliant fabrics and third-party testing available on request',
     ],
     faqs: [
       {
@@ -1354,7 +1354,7 @@ export const businessProductContent: PilotProductContent[] = [
       {
         title: 'Material & Water Resistance',
         description:
-          'High-density water-resistant polyester is standard; upgrade to GRS-certified RPET shell or a heavier denier for premium programs.',
+          'High-density water-resistant polyester is standard; upgrade to GRS-compliant RPET shell or a heavier denier for premium programs.',
         options: ['High-density polyester', 'GRS RPET shell', 'Heavier denier'],
       },
       {
@@ -1389,7 +1389,7 @@ export const businessProductContent: PilotProductContent[] = [
       },
       {
         label: 'Compliance & Testing',
-        value: 'REACH-compliant material review at PPS; GRS-certified RPET option; CPSIA / EN71 testing on request; BSCI, SEDEX & ISO 9001:2015 audited factories',
+        value: 'REACH-compliant material review at PPS; GRS-compliant RPET option; CPSIA / EN71 testing on request; third-party audit support available on request',
       },
       {
         label: 'MOQ & Lead Time',
@@ -1406,9 +1406,9 @@ export const businessProductContent: PilotProductContent[] = [
     },
     compliance: [
       'REACH-compliant material review at PPS',
-      'GRS-certified RPET option',
+      'GRS-compliant RPET option',
       'CPSIA / EN71 testing on request',
-      'BSCI, SEDEX & ISO 9001:2015 audited factories',
+      'REACH / GRS compliant fabrics and third-party testing available on request',
     ],
     faqs: [
       {
@@ -1515,7 +1515,7 @@ export const businessProductContent: PilotProductContent[] = [
       {
         title: 'Material Confirmation & RPET',
         description:
-          'Switch shell or lining to GRS-certified RPET for sustainable collections; source lists polyester and nylon, so the final fiber is agreed on the tech pack.',
+          'Switch shell or lining to GRS-compliant RPET for sustainable collections; source lists polyester and nylon, so the final fiber is agreed on the tech pack.',
         options: ['GRS RPET shell', 'RPET lining', 'Material confirmation'],
       },
       {
@@ -1555,7 +1555,7 @@ export const businessProductContent: PilotProductContent[] = [
       },
       {
         label: 'Compliance & Testing',
-        value: 'REACH-compliant material options at PPS; GRS-certified RPET option; CPSIA / EN71 testing on request; BSCI, SEDEX & ISO 9001:2015 audited factories',
+        value: 'REACH-compliant material options at PPS; GRS-compliant RPET option; CPSIA / EN71 testing on request; third-party audit support available on request',
       },
       {
         label: 'MOQ & Lead Time',
@@ -1572,9 +1572,9 @@ export const businessProductContent: PilotProductContent[] = [
     },
     compliance: [
       'REACH-compliant material review at PPS',
-      'GRS-certified RPET option',
+      'GRS-compliant RPET option',
       'CPSIA / EN71 testing on request',
-      'BSCI, SEDEX & ISO 9001:2015 audited factories',
+      'REACH / GRS compliant fabrics and third-party testing available on request',
     ],
     faqs: [
       {
@@ -1681,7 +1681,7 @@ export const businessProductContent: PilotProductContent[] = [
       {
         title: 'Nylon & Color Upgrade',
         description:
-          'Switch to GRS-certified RPET or a heavier denier; current swatches are gray, cream, pink and black, and custom color matching is available.',
+          'Switch to GRS-compliant RPET or a heavier denier; current swatches are gray, cream, pink and black, and custom color matching is available.',
         options: ['GRS RPET option', 'Custom color', 'Water-resistant finish'],
       },
       {
@@ -1715,7 +1715,7 @@ export const businessProductContent: PilotProductContent[] = [
       },
       {
         label: 'Compliance & Testing',
-        value: 'REACH-compliant material options at PPS; GRS-certified RPET option; CPSIA / EN71 testing on request; BSCI, SEDEX & ISO 9001:2015 audited factories',
+        value: 'REACH-compliant material options at PPS; GRS-compliant RPET option; CPSIA / EN71 testing on request; third-party audit support available on request',
       },
       {
         label: 'MOQ & Lead Time',
@@ -1732,9 +1732,9 @@ export const businessProductContent: PilotProductContent[] = [
     },
     compliance: [
       'REACH-compliant material review at PPS',
-      'GRS-certified RPET option',
+      'GRS-compliant RPET option',
       'CPSIA / EN71 testing on request',
-      'BSCI, SEDEX & ISO 9001:2015 audited factories',
+      'REACH / GRS compliant fabrics and third-party testing available on request',
     ],
     faqs: [
       {
@@ -1780,7 +1780,7 @@ export const businessProductContent: PilotProductContent[] = [
     "metaTitle": "RB-BP-001 Waterproof Business Laptop Backpack | Royalbudd",
     "metaDescription": "RB-BP-001 waterproof business laptop backpack with side carry handle, rear luggage strap and large-opening multi-compartment storage. Custom size; OEM/ODM.",
     "metaKeywords": "waterproof business laptop backpack OEM, minimalist business backpack manufacturer, custom size laptop backpack, side carry handle backpack, luggage strap backpack",
-    "b2bDescription": "RB-BP-001 is a minimalist black waterproof business laptop backpack built for daily commutes and business travel. It combines a side carry handle for horizontal carry or backpack dual use, a rear luggage strap for sliding over rolling luggage, and a large-opening main compartment with laptop and multi-compartment organization. Waterproof Polyester is the standard shell, with an Optional Nylon Upgrade and GRS-certified RPET fabric available for customization; size and laptop fit are customizable per buyer specifications and target laptop dimensions.",
+    "b2bDescription": "RB-BP-001 is a minimalist black waterproof business laptop backpack built for daily commutes and business travel. It combines a side carry handle for horizontal carry or backpack dual use, a rear luggage strap for sliding over rolling luggage, and a large-opening main compartment with laptop and multi-compartment organization. Waterproof Polyester is the standard shell, with an Optional Nylon Upgrade and GRS-compliant RPET fabric available for customization; size and laptop fit are customizable per buyer specifications and target laptop dimensions.",
     "fobRange": null,
     "samplingLeadTime": "7–15 working days",
     "moqChina": "200 pcs",
@@ -1818,7 +1818,7 @@ export const businessProductContent: PilotProductContent[] = [
       },
       {
         "title": "GRS RPET Fabric Option",
-        "description": "Switch the shell or lining to GRS-certified recycled RPET while keeping the waterproof business silhouette; GRS documentation is issued to the scope of your order.",
+        "description": "Switch the shell or lining to GRS-compliant recycled RPET while keeping the waterproof business silhouette; GRS documentation is issued to the scope of your order.",
         "options": [
           "GRS RPET shell",
           "GRS RPET lining"
@@ -1869,7 +1869,7 @@ export const businessProductContent: PilotProductContent[] = [
       },
       {
         "label": "Shell Fabric",
-        "value": "Waterproof Polyester (standard); Optional Nylon Upgrade or GRS-certified RPET available via customizationOptions"
+        "value": "Waterproof Polyester (standard); Optional Nylon Upgrade or GRS-compliant RPET available via customizationOptions"
       },
       {
         "label": "Lining",
@@ -1901,7 +1901,7 @@ export const businessProductContent: PilotProductContent[] = [
       },
       {
         "label": "Compliance & Testing",
-        "value": "REACH-compliant material review at PPS; GRS-certified RPET option; CPSIA / EN71 testing on request; BSCI, SEDEX & ISO 9001:2015 audited factories"
+        "value": "REACH-compliant material review at PPS; GRS-compliant RPET option; CPSIA / EN71 testing on request; third-party audit support available on request"
       },
       {
         "label": "MOQ & Lead Time",
@@ -1918,14 +1918,14 @@ export const businessProductContent: PilotProductContent[] = [
     },
     "compliance": [
       "REACH-compliant material review at PPS",
-      "GRS-certified RPET option",
+      "GRS-compliant RPET option",
       "CPSIA / EN71 testing on request",
-      "BSCI, SEDEX & ISO 9001:2015 audited factories"
+      "REACH / GRS compliant fabrics and third-party testing available on request"
     ],
     "faqs": [
       {
         "question": "What material is the RB-BP-001 backpack made from?",
-        "answer": "The standard shell is Waterproof Polyester. For OEM/ODM orders, the shell can be upgraded to custom nylon (Optional Nylon Upgrade) or switched to GRS-certified RPET. Fabric weight, coating and color are confirmed with a material swatch at PPS."
+        "answer": "The standard shell is Waterproof Polyester. For OEM/ODM orders, the shell can be upgraded to custom nylon (Optional Nylon Upgrade) or switched to GRS-compliant RPET. Fabric weight, coating and color are confirmed with a material swatch at PPS."
       },
       {
         "question": "Can RB-BP-001 be sized to fit our target laptop?",
@@ -1958,7 +1958,7 @@ export const businessProductContent: PilotProductContent[] = [
     "metaTitle": "RB-BP-002 Minimalist Waterproof Laptop Backpack | Royalbudd",
     "metaDescription": "RB-BP-002 minimalist waterproof business laptop backpack with front zip pocket, side slip pockets and padded straps. Custom size; 3 colors; OEM/ODM.",
     "metaKeywords": "minimalist waterproof laptop backpack OEM, business backpack manufacturer custom size, 3 color business backpack private label, front zip pocket laptop backpack supplier",
-    "b2bDescription": "RB-BP-002 is a clean-lined waterproof business laptop backpack offered in Black, Grey and Navy Blue. The front zippered pocket, dual side slip pockets and padded shoulder straps handle daily commuter essentials, while the minimalist shell keeps branding areas open for private-label logo application. Built as an OEM/ODM base with customizable size, an Optional Nylon Upgrade and GRS-certified RPET shell options.",
+    "b2bDescription": "RB-BP-002 is a clean-lined waterproof business laptop backpack offered in Black, Grey and Navy Blue. The front zippered pocket, dual side slip pockets and padded shoulder straps handle daily commuter essentials, while the minimalist shell keeps branding areas open for private-label logo application. Built as an OEM/ODM base with customizable size, an Optional Nylon Upgrade and GRS-compliant RPET shell options.",
     "fobRange": null,
     "samplingLeadTime": "7–15 working days",
     "moqChina": "200 pcs",
@@ -1996,7 +1996,7 @@ export const businessProductContent: PilotProductContent[] = [
       },
       {
         "title": "GRS RPET Fabric Option",
-        "description": "Switch the RB-BP-002 shell or lining to GRS-certified recycled RPET while preserving the minimalist pattern and waterproof construction; GRS documentation follows your order scope.",
+        "description": "Switch the RB-BP-002 shell or lining to GRS-compliant recycled RPET while preserving the minimalist pattern and waterproof construction; GRS documentation follows your order scope.",
         "options": [
           "GRS RPET shell",
           "GRS RPET lining"
@@ -2039,7 +2039,7 @@ export const businessProductContent: PilotProductContent[] = [
       },
       {
         "label": "Shell Fabric",
-        "value": "Waterproof Polyester (standard); Optional Nylon Upgrade or GRS-certified RPET available"
+        "value": "Waterproof Polyester (standard); Optional Nylon Upgrade or GRS-compliant RPET available"
       },
       {
         "label": "Lining",
@@ -2071,7 +2071,7 @@ export const businessProductContent: PilotProductContent[] = [
       },
       {
         "label": "Compliance & Testing",
-        "value": "REACH review at PPS; GRS-certified RPET option; CPSIA / EN71 testing on request; BSCI, SEDEX & ISO 9001:2015 audited factories"
+        "value": "REACH review at PPS; GRS-compliant RPET option; CPSIA / EN71 testing on request; third-party audit support available on request"
       },
       {
         "label": "MOQ & Lead Time",
@@ -2088,9 +2088,9 @@ export const businessProductContent: PilotProductContent[] = [
     },
     "compliance": [
       "REACH-compliant material review at PPS",
-      "GRS-certified RPET option",
+      "GRS-compliant RPET option",
       "CPSIA / EN71 testing on request",
-      "BSCI, SEDEX & ISO 9001:2015 audited factories"
+      "REACH / GRS compliant fabrics and third-party testing available on request"
     ],
     "faqs": [
       {
@@ -2107,7 +2107,7 @@ export const businessProductContent: PilotProductContent[] = [
       },
       {
         "question": "Can RB-BP-002 use nylon or GRS RPET instead of polyester?",
-        "answer": "Yes. Waterproof Polyester is standard, with Optional Nylon Upgrade and GRS-certified RPET available for the shell or lining. Fabric weight, coating and color are confirmed with a swatch card at PPS; pricing is Custom Quote per BOM."
+        "answer": "Yes. Waterproof Polyester is standard, with Optional Nylon Upgrade and GRS-compliant RPET available for the shell or lining. Fabric weight, coating and color are confirmed with a swatch card at PPS; pricing is Custom Quote per BOM."
       }
     ],
     "quickSpecs": {
@@ -2128,7 +2128,7 @@ export const businessProductContent: PilotProductContent[] = [
     "metaTitle": "RB-BP-003 Flap-Top Business Laptop Backpack | Royalbudd",
     "metaDescription": "RB-BP-003 flap-top waterproof business laptop backpack with snap flap, rear luggage strap and large-opening multi-compartment storage. Custom size; OEM/ODM.",
     "metaKeywords": "flap top business laptop backpack OEM, waterproof backpack manufacturer, rear luggage strap backpack private label, snap flap laptop backpack supplier, minimalist business backpack custom",
-    "b2bDescription": "RB-BP-003 is a minimalist flap-top business laptop backpack with a structured front flap, vertical front zipper and dual side pockets. A rear luggage strap lets it slide over a rolling suitcase, while the large-opening main bay with multi-compartment organization handles laptop and office gear. Default shell is Waterproof Polyester, with Optional Nylon Upgrade and GRS-certified RPET available; size is customizable per buyer specifications.",
+    "b2bDescription": "RB-BP-003 is a minimalist flap-top business laptop backpack with a structured front flap, vertical front zipper and dual side pockets. A rear luggage strap lets it slide over a rolling suitcase, while the large-opening main bay with multi-compartment organization handles laptop and office gear. Default shell is Waterproof Polyester, with Optional Nylon Upgrade and GRS-compliant RPET available; size is customizable per buyer specifications.",
     "fobRange": null,
     "samplingLeadTime": "7–15 working days",
     "moqChina": "200 pcs",
@@ -2166,7 +2166,7 @@ export const businessProductContent: PilotProductContent[] = [
       },
       {
         "title": "GRS RPET Fabric Option",
-        "description": "Produce the RB-BP-003 shell or lining in GRS-certified recycled RPET while keeping the flap pattern and waterproof construction; certificates are issued to the order scope.",
+        "description": "Produce the RB-BP-003 shell or lining in GRS-compliant recycled RPET while keeping the flap pattern and waterproof construction; GRS documentation is available for the order scope.",
         "options": [
           "GRS RPET shell",
           "GRS RPET lining"
@@ -2216,7 +2216,7 @@ export const businessProductContent: PilotProductContent[] = [
       },
       {
         "label": "Shell Fabric",
-        "value": "Waterproof Polyester (standard); Optional Nylon Upgrade or GRS-certified RPET available"
+        "value": "Waterproof Polyester (standard); Optional Nylon Upgrade or GRS-compliant RPET available"
       },
       {
         "label": "Lining",
@@ -2252,7 +2252,7 @@ export const businessProductContent: PilotProductContent[] = [
       },
       {
         "label": "Compliance & Testing",
-        "value": "REACH review at PPS; GRS-certified RPET option; CPSIA / EN71 testing on request; BSCI, SEDEX & ISO 9001:2015 audited factories"
+        "value": "REACH review at PPS; GRS-compliant RPET option; CPSIA / EN71 testing on request; third-party audit support available on request"
       },
       {
         "label": "MOQ & Lead Time",
@@ -2269,9 +2269,9 @@ export const businessProductContent: PilotProductContent[] = [
     },
     "compliance": [
       "REACH-compliant material review at PPS",
-      "GRS-certified RPET option",
+      "GRS-compliant RPET option",
       "CPSIA / EN71 testing on request",
-      "BSCI, SEDEX & ISO 9001:2015 audited factories"
+      "REACH / GRS compliant fabrics and third-party testing available on request"
     ],
     "faqs": [
       {
@@ -2284,7 +2284,7 @@ export const businessProductContent: PilotProductContent[] = [
       },
       {
         "question": "What colors and materials are offered for RB-BP-003?",
-        "answer": "The standard colorways are Black and Grey, with Waterproof Polyester as the default shell. Optional Nylon Upgrade and GRS-certified RPET are available; exact fabric weight, coating and color are confirmed with a material swatch at PPS."
+        "answer": "The standard colorways are Black and Grey, with Waterproof Polyester as the default shell. Optional Nylon Upgrade and GRS-compliant RPET are available; exact fabric weight, coating and color are confirmed with a material swatch at PPS."
       },
       {
         "question": "Is the size of RB-BP-003 customizable?",
@@ -2309,7 +2309,7 @@ export const businessProductContent: PilotProductContent[] = [
     "metaTitle": "RB-BP-004 Multi-Compartment Commuter Backpack | Royalbudd",
     "metaDescription": "RB-BP-004 multi-compartment commuter laptop backpack with front 3D zip pockets and wide-opening storage. Custom size; 5 colors; OEM/ODM.",
     "metaKeywords": "multi compartment commuter backpack OEM, business laptop backpack manufacturer, 5 color commuter backpack private label, front 3d zip pocket backpack supplier, waterproof commuter bag custom",
-    "b2bDescription": "RB-BP-004 is a multi-compartment commuter laptop backpack built for organized everyday carry, featuring a raised 3D front zippered pocket, secondary front organizer pockets, dual side pockets and a wide-opening main compartment. The five-color palette (Black, Pink, Grey, Off-White and Khaki) covers corporate, campus and lifestyle programs; default Waterproof Polyester can be upgraded to nylon or GRS-certified RPET, with size customizable per buyer specs.",
+    "b2bDescription": "RB-BP-004 is a multi-compartment commuter laptop backpack built for organized everyday carry, featuring a raised 3D front zippered pocket, secondary front organizer pockets, dual side pockets and a wide-opening main compartment. The five-color palette (Black, Pink, Grey, Off-White and Khaki) covers corporate, campus and lifestyle programs; default Waterproof Polyester can be upgraded to nylon or GRS-compliant RPET, with size customizable per buyer specs.",
     "fobRange": null,
     "samplingLeadTime": "7–15 working days",
     "moqChina": "200 pcs",
@@ -2347,7 +2347,7 @@ export const businessProductContent: PilotProductContent[] = [
       },
       {
         "title": "GRS RPET Fabric Option",
-        "description": "Produce the RB-BP-004 shell or lining with GRS-certified recycled RPET while keeping the multi-compartment pattern; GRS documentation follows your order scope.",
+        "description": "Produce the RB-BP-004 shell or lining with GRS-compliant recycled RPET while keeping the multi-compartment pattern; GRS documentation follows your order scope.",
         "options": [
           "GRS RPET shell",
           "GRS RPET lining"
@@ -2401,7 +2401,7 @@ export const businessProductContent: PilotProductContent[] = [
       },
       {
         "label": "Shell Fabric",
-        "value": "Waterproof Polyester (standard); Optional Nylon Upgrade or GRS-certified RPET available"
+        "value": "Waterproof Polyester (standard); Optional Nylon Upgrade or GRS-compliant RPET available"
       },
       {
         "label": "Lining",
@@ -2433,7 +2433,7 @@ export const businessProductContent: PilotProductContent[] = [
       },
       {
         "label": "Compliance & Testing",
-        "value": "REACH review at PPS; GRS-certified RPET option; CPSIA / EN71 testing on request; BSCI, SEDEX & ISO 9001:2015 audited factories"
+        "value": "REACH review at PPS; GRS-compliant RPET option; CPSIA / EN71 testing on request; third-party audit support available on request"
       },
       {
         "label": "MOQ & Lead Time",
@@ -2450,9 +2450,9 @@ export const businessProductContent: PilotProductContent[] = [
     },
     "compliance": [
       "REACH-compliant material review at PPS",
-      "GRS-certified RPET option",
+      "GRS-compliant RPET option",
       "CPSIA / EN71 testing on request",
-      "BSCI, SEDEX & ISO 9001:2015 audited factories"
+      "REACH / GRS compliant fabrics and third-party testing available on request"
     ],
     "faqs": [
       {
@@ -2469,7 +2469,7 @@ export const businessProductContent: PilotProductContent[] = [
       },
       {
         "question": "Can RB-BP-004 be made with recycled or nylon fabric?",
-        "answer": "Waterproof Polyester is standard, with Optional Nylon Upgrade and GRS-certified RPET available for the shell or lining. Fabric weight and coating are confirmed with a swatch at PPS and documented per order."
+        "answer": "Waterproof Polyester is standard, with Optional Nylon Upgrade and GRS-compliant RPET available for the shell or lining. Fabric weight and coating are confirmed with a swatch at PPS and documented per order."
       }
     ],
     "quickSpecs": {
@@ -2490,7 +2490,7 @@ export const businessProductContent: PilotProductContent[] = [
     "metaTitle": "RB-BP-005 Roll-Top Waterproof Business Backpack | Royalbudd",
     "metaDescription": "RB-BP-005 roll-top waterproof business laptop backpack with buckle closure and vertical quick-access zipper pockets. Custom size; 5 colors; OEM/ODM.",
     "metaKeywords": "roll top business backpack OEM, waterproof laptop backpack manufacturer, buckle roll top backpack private label, vertical zipper pocket backpack supplier, minimalist commuter backpack custom",
-    "b2bDescription": "RB-BP-005 is a clean roll-top business laptop backpack with an adjustable webbing buckle closure for rain protection, vertical zippered quick-access pockets on the front and a streamlined commuter profile. Available in Navy Blue, Olive Green, Grey, Beige and Dusty Pink; default Waterproof Polyester can be upgraded to nylon or GRS-certified RPET, and size is customizable per buyer specifications.",
+    "b2bDescription": "RB-BP-005 is a clean roll-top business laptop backpack with an adjustable webbing buckle closure for rain protection, vertical zippered quick-access pockets on the front and a streamlined commuter profile. Available in Navy Blue, Olive Green, Grey, Beige and Dusty Pink; default Waterproof Polyester can be upgraded to nylon or GRS-compliant RPET, and size is customizable per buyer specifications.",
     "fobRange": null,
     "samplingLeadTime": "7–15 working days",
     "moqChina": "200 pcs",
@@ -2528,7 +2528,7 @@ export const businessProductContent: PilotProductContent[] = [
       },
       {
         "title": "GRS RPET Fabric Option",
-        "description": "Produce the RB-BP-005 shell or lining in GRS-certified recycled RPET while retaining the roll-top pattern and buckle closure; certificates follow the order scope.",
+        "description": "Produce the RB-BP-005 shell or lining in GRS-compliant recycled RPET while retaining the roll-top pattern and buckle closure; GRS documentation follows the order scope.",
         "options": [
           "GRS RPET shell",
           "GRS RPET lining"
@@ -2581,7 +2581,7 @@ export const businessProductContent: PilotProductContent[] = [
       },
       {
         "label": "Shell Fabric",
-        "value": "Waterproof Polyester (standard); Optional Nylon Upgrade or GRS-certified RPET available"
+        "value": "Waterproof Polyester (standard); Optional Nylon Upgrade or GRS-compliant RPET available"
       },
       {
         "label": "Lining",
@@ -2613,7 +2613,7 @@ export const businessProductContent: PilotProductContent[] = [
       },
       {
         "label": "Compliance & Testing",
-        "value": "REACH review at PPS; GRS-certified RPET option; CPSIA / EN71 testing on request; BSCI, SEDEX & ISO 9001:2015 audited factories"
+        "value": "REACH review at PPS; GRS-compliant RPET option; CPSIA / EN71 testing on request; third-party audit support available on request"
       },
       {
         "label": "MOQ & Lead Time",
@@ -2630,9 +2630,9 @@ export const businessProductContent: PilotProductContent[] = [
     },
     "compliance": [
       "REACH-compliant material review at PPS",
-      "GRS-certified RPET option",
+      "GRS-compliant RPET option",
       "CPSIA / EN71 testing on request",
-      "BSCI, SEDEX & ISO 9001:2015 audited factories"
+      "REACH / GRS compliant fabrics and third-party testing available on request"
     ],
     "faqs": [
       {
@@ -2649,7 +2649,7 @@ export const businessProductContent: PilotProductContent[] = [
       },
       {
         "question": "Can RB-BP-005 use nylon or recycled fabric and a custom size?",
-        "answer": "Yes. Waterproof Polyester is standard with Optional Nylon Upgrade and GRS-certified RPET available; size and laptop compartment dimensions are customizable per buyer specifications. Pricing is Custom Quote per BOM."
+        "answer": "Yes. Waterproof Polyester is standard with Optional Nylon Upgrade and GRS-compliant RPET available; size and laptop compartment dimensions are customizable per buyer specifications. Pricing is Custom Quote per BOM."
       }
     ],
     "quickSpecs": {
@@ -2792,7 +2792,7 @@ export const businessProductContent: PilotProductContent[] = [
       },
       {
         "label": "Compliance & Testing",
-        "value": "REACH review at PPS; CPSIA / EN71 testing on request; BSCI, SEDEX & ISO 9001:2015 audited factories"
+        "value": "REACH review at PPS; CPSIA / EN71 testing on request; third-party audit support available on request"
       },
       {
         "label": "MOQ & Lead Time",
@@ -2810,7 +2810,7 @@ export const businessProductContent: PilotProductContent[] = [
     "compliance": [
       "REACH-compliant material review at PPS",
       "CPSIA / EN71 testing on request",
-      "BSCI, SEDEX & ISO 9001:2015 audited factories"
+      "REACH / GRS compliant fabrics and third-party testing available on request"
     ],
     "faqs": [
       {
@@ -2893,7 +2893,7 @@ export const businessProductContent: PilotProductContent[] = [
       },
       {
         "title": "GRS RPET Lining / Fabric Switch",
-        "description": "Specify GRS-certified recycled RPET for the lining or outer fabric to support sustainability claims; certificate scope follows the confirmed order.",
+        "description": "Specify GRS-compliant recycled RPET for the lining or outer fabric to support sustainability claims; GRS documentation scope follows the confirmed order.",
         "options": [
           "GRS RPET lining",
           "GRS RPET fabric"
@@ -2936,11 +2936,11 @@ export const businessProductContent: PilotProductContent[] = [
       },
       {
         "label": "Shell Fabric",
-        "value": "Smooth Vegan PU Leather (standard); Microfiber Leather, Optional Nylon Upgrade or GRS-certified RPET lining/fabric available"
+        "value": "Smooth Vegan PU Leather (standard); Microfiber Leather, Optional Nylon Upgrade or GRS-compliant RPET lining/fabric available"
       },
       {
         "label": "Lining",
-        "value": "TBC — confirmed upon PPS (GRS-certified RPET lining option available)"
+        "value": "TBC — confirmed upon PPS (GRS-compliant RPET lining option available)"
       },
       {
         "label": "Zippers",
@@ -2972,7 +2972,7 @@ export const businessProductContent: PilotProductContent[] = [
       },
       {
         "label": "Compliance & Testing",
-        "value": "REACH review at PPS; GRS-certified RPET option; CPSIA / EN71 testing on request; BSCI, SEDEX & ISO 9001:2015 audited factories"
+        "value": "REACH review at PPS; GRS-compliant RPET option; CPSIA / EN71 testing on request; third-party audit support available on request"
       },
       {
         "label": "MOQ & Lead Time",
@@ -2989,9 +2989,9 @@ export const businessProductContent: PilotProductContent[] = [
     },
     "compliance": [
       "REACH-compliant material review at PPS",
-      "GRS-certified RPET option",
+      "GRS-compliant RPET option",
       "CPSIA / EN71 testing on request",
-      "BSCI, SEDEX & ISO 9001:2015 audited factories"
+      "REACH / GRS compliant fabrics and third-party testing available on request"
     ],
     "faqs": [
       {
@@ -3000,7 +3000,7 @@ export const businessProductContent: PilotProductContent[] = [
       },
       {
         "question": "What material is used on RB-WM-001?",
-        "answer": "The standard shell is Smooth Vegan PU Leather. Microfiber Leather, an Optional Nylon Upgrade and GRS-certified RPET lining or fabric switches are available; exact material and color are confirmed with swatches at PPS."
+        "answer": "The standard shell is Smooth Vegan PU Leather. Microfiber Leather, an Optional Nylon Upgrade and GRS-compliant RPET lining or fabric switches are available; exact material and color are confirmed with swatches at PPS."
       },
       {
         "question": "Which colors are available for the women's flap backpack?",
@@ -3008,7 +3008,7 @@ export const businessProductContent: PilotProductContent[] = [
       },
       {
         "question": "Can RB-WM-001 be customized in size and lining?",
-        "answer": "Yes. Size and laptop compartment dimensions are customizable per buyer specifications, and the lining can be specified in GRS-certified RPET. Final dimensions and materials are locked on the PPS sample; pricing is Custom Quote per BOM."
+        "answer": "Yes. Size and laptop compartment dimensions are customizable per buyer specifications, and the lining can be specified in GRS-compliant RPET. Final dimensions and materials are locked on the PPS sample; pricing is Custom Quote per BOM."
       }
     ],
     "quickSpecs": {

@@ -76,7 +76,7 @@ export const schoolProductContent: PilotProductContent[] = [
       {
         title: 'GRS RPET Fabric Switch',
         description:
-          'Switch the standard water-resistant nylon shell and lining to GRS-certified recycled RPET using the same pattern and trim.',
+          'Switch the standard water-resistant nylon shell and lining to GRS-compliant recycled RPET using the same pattern and trim.',
         options: ['GRS RPET shell', 'GRS RPET lining'],
       },
       {
@@ -96,7 +96,7 @@ export const schoolProductContent: PilotProductContent[] = [
       { label: 'Model / SKU', value: 'BP26004' },
       {
         label: 'Shell Fabric',
-        value: 'Water-resistant nylon with PU coating; GRS-certified RPET option',
+        value: 'Water-resistant nylon with PU coating; GRS-compliant RPET option',
       },
       {
         label: 'Lining',
@@ -123,7 +123,7 @@ export const schoolProductContent: PilotProductContent[] = [
       { label: 'Dimensions & Weight', value: '29 × 13 × 43 cm; 0.62 kg net (standard build)' },
       {
         label: 'Compliance & Testing',
-        value: 'CPSIA (US), REACH (EU) and EN71-ready materials; GRS-certified RPET option; BSCI, SEDEX and ISO 9001:2015 audited factories',
+        value: 'CPSIA (US), REACH (EU) and EN71-ready materials; GRS-compliant RPET option; third-party audit support available on request',
       },
       {
         label: 'MOQ & Lead Time',
@@ -142,8 +142,8 @@ export const schoolProductContent: PilotProductContent[] = [
       'CPSIA (US)',
       'REACH (EU)',
       'EN71-ready materials',
-      'GRS-certified RPET option',
-      'BSCI & ISO 9001:2015 audited factory',
+      'GRS-compliant RPET option',
+      'REACH / GRS compliant fabrics and third-party testing available on request',
     ],
     faqs: [
       {
@@ -152,9 +152,9 @@ export const schoolProductContent: PilotProductContent[] = [
           'Yes. This student backpack is developed to meet CPSIA (US), REACH (EU) and EN71 safety requirements, and third-party testing plus compliance documentation can be arranged for your destination market as specified in the purchase order.',
       },
       {
-        question: 'Can you produce this style with GRS-certified recycled fabric?',
+        question: 'Can you produce this style with GRS-compliant recycled fabric?',
         answer:
-          'Yes. The shell and lining can be switched to GRS-certified RPET using the same pattern and trim. The GRS transaction certificate is issued to the scope of your order.',
+          'Yes. The shell and lining can be switched to GRS-compliant RPET using the same pattern and trim. GRS transaction documentation is available for the scope of your order.',
       },
       {
         question: 'What is the MOQ and how does dual-base production work?',
@@ -258,7 +258,7 @@ export const schoolProductContent: PilotProductContent[] = [
       {
         title: 'Compliance & RPET Option',
         description:
-          'Arrange CPSIA, REACH and EN71 testing per destination market, and switch the polyester lining to GRS-certified RPET without changing the pattern.',
+          'Arrange CPSIA, REACH and EN71 testing per destination market, and switch the polyester lining to GRS-compliant RPET without changing the pattern.',
         options: ['CPSIA testing', 'REACH testing', 'EN71 testing', 'GRS RPET lining'],
       },
     ],
@@ -283,7 +283,7 @@ export const schoolProductContent: PilotProductContent[] = [
       { label: 'Weight', value: 'TBC — not stated in source; confirmed on PPS sample' },
       {
         label: 'Compliance & Testing',
-        value: 'CPSIA (US), REACH (EU) and EN71 testing available per order; GRS-certified RPET lining option; BSCI, SEDEX & ISO 9001:2015 audited factories',
+        value: 'CPSIA (US), REACH (EU) and EN71 testing available per order; GRS-compliant RPET lining option; third-party audit support available on request',
       },
       {
         label: 'MOQ & Lead Time',
@@ -302,8 +302,8 @@ export const schoolProductContent: PilotProductContent[] = [
       'CPSIA (US) testing available',
       'REACH (EU) testing available',
       'EN71 testing available',
-      'GRS-certified RPET lining option',
-      'BSCI, SEDEX & ISO 9001:2015 audited factories',
+      'GRS-compliant RPET lining option',
+      'REACH / GRS compliant fabrics and third-party testing available on request',
     ],
     faqs: [
       {
@@ -319,7 +319,7 @@ export const schoolProductContent: PilotProductContent[] = [
       {
         question: 'Can the BB26003 be tested to CPSIA, REACH and EN71?',
         answer:
-          'Yes. We arrange CPSIA (US), REACH (EU) and EN71 testing through accredited labs for school-age products and issue reports to the order specification. GRS-certified RPET lining is available as an option.',
+          'Yes. We arrange CPSIA (US), REACH (EU) and EN71 testing through accredited labs for school-age products and issue reports to the order specification. GRS-compliant RPET lining is available as an option.',
       },
       {
         question: 'What is the MOQ for back-to-school orders of BB26003?',
@@ -412,7 +412,7 @@ export const schoolProductContent: PilotProductContent[] = [
       {
         title: 'Fabric & RPET Switch',
         description:
-          'Keep high-density polyester or switch shell or mesh lining to GRS-certified RPET; custom colors are available beyond the current gray swatch.',
+          'Keep high-density polyester or switch shell or mesh lining to GRS-compliant RPET; custom colors are available beyond the current gray swatch.',
         options: ['High-density polyester', 'GRS RPET shell', 'GRS RPET lining'],
       },
       {
@@ -447,7 +447,7 @@ export const schoolProductContent: PilotProductContent[] = [
       },
       {
         label: 'Compliance & Testing',
-        value: 'CPSIA (US), REACH (EU) and EN71 testing available per order; GRS-certified RPET option; BSCI, SEDEX & ISO 9001:2015 audited factories',
+        value: 'CPSIA (US), REACH (EU) and EN71 testing available per order; GRS-compliant RPET option; third-party audit support available on request',
       },
       {
         label: 'MOQ & Lead Time',
@@ -466,8 +466,8 @@ export const schoolProductContent: PilotProductContent[] = [
       'CPSIA (US) testing available',
       'REACH (EU) testing available',
       'EN71 testing available',
-      'GRS-certified RPET option',
-      'BSCI, SEDEX & ISO 9001:2015 audited factories',
+      'GRS-compliant RPET option',
+      'REACH / GRS compliant fabrics and third-party testing available on request',
     ],
     faqs: [
       {
@@ -570,7 +570,7 @@ export const schoolProductContent: PilotProductContent[] = [
       {
         title: 'Water-Resistant Fabric & RPET',
         description:
-          'Keep high-density water-resistant polyester or switch to GRS-certified RPET without changing the pattern; custom colors from apricot, pink, blue and black swatches.',
+          'Keep high-density water-resistant polyester or switch to GRS-compliant RPET without changing the pattern; custom colors from apricot, pink, blue and black swatches.',
         options: ['High-density polyester', 'GRS RPET shell', 'GRS RPET lining'],
       },
       {
@@ -610,7 +610,7 @@ export const schoolProductContent: PilotProductContent[] = [
       },
       {
         label: 'Compliance & Testing',
-        value: 'CPSIA (US), REACH (EU) and EN71 testing available per order; GRS-certified RPET option; BSCI, SEDEX & ISO 9001:2015 audited factories',
+        value: 'CPSIA (US), REACH (EU) and EN71 testing available per order; GRS-compliant RPET option; third-party audit support available on request',
       },
       {
         label: 'MOQ & Lead Time',
@@ -629,8 +629,8 @@ export const schoolProductContent: PilotProductContent[] = [
       'CPSIA (US) testing available',
       'REACH (EU) testing available',
       'EN71 testing available',
-      'GRS-certified RPET option',
-      'BSCI, SEDEX & ISO 9001:2015 audited factories',
+      'GRS-compliant RPET option',
+      'REACH / GRS compliant fabrics and third-party testing available on request',
     ],
     faqs: [
       {
@@ -646,7 +646,7 @@ export const schoolProductContent: PilotProductContent[] = [
       {
         question: 'Does the BP26006 have a water-resistant material?',
         answer:
-          'It uses high-density polyester with a water-resistant finish and a 210D polyester lining. For sustainable ranges, the shell or lining can switch to GRS-certified RPET and be confirmed with a fabric swatch at PPS.',
+          'It uses high-density polyester with a water-resistant finish and a 210D polyester lining. For sustainable ranges, the shell or lining can switch to GRS-compliant RPET and be confirmed with a fabric swatch at PPS.',
       },
       {
         question: 'What are the MOQ and compliance options for this roll-top backpack?',
@@ -739,7 +739,7 @@ export const schoolProductContent: PilotProductContent[] = [
       {
         title: 'Fabric, Colorways & RPET',
         description:
-          'High-density water-resistant polyester with custom colors; switch shell or lining to GRS-certified RPET for sustainable school programs.',
+          'High-density water-resistant polyester with custom colors; switch shell or lining to GRS-compliant RPET for sustainable school programs.',
         options: ['High-density polyester', 'GRS RPET shell', 'GRS RPET lining'],
       },
       {
@@ -773,7 +773,7 @@ export const schoolProductContent: PilotProductContent[] = [
       },
       {
         label: 'Compliance & Testing',
-        value: 'CPSIA (US), REACH (EU) and EN71 testing available per order; GRS-certified RPET option; BSCI, SEDEX & ISO 9001:2015 audited factories',
+        value: 'CPSIA (US), REACH (EU) and EN71 testing available per order; GRS-compliant RPET option; third-party audit support available on request',
       },
       {
         label: 'MOQ & Lead Time',
@@ -792,8 +792,8 @@ export const schoolProductContent: PilotProductContent[] = [
       'CPSIA (US) testing available',
       'REACH (EU) testing available',
       'EN71 testing available',
-      'GRS-certified RPET option',
-      'BSCI, SEDEX & ISO 9001:2015 audited factories',
+      'GRS-compliant RPET option',
+      'REACH / GRS compliant fabrics and third-party testing available on request',
     ],
     faqs: [
       {

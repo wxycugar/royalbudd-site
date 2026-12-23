@@ -32,7 +32,7 @@ export const CORE_CATEGORY_CONTENT: Record<string, CoreCategoryContent> = {
   'business-backpacks': {
     slug: 'business-backpacks',
     bluf:
-      'Royalbudd manufactures OEM/ODM business backpacks for brands, corporate gift programs and retailers. Original R&D, design and agile sampling take place in Jiangmen, China: 3D and technical reviews are returned within 48 hours, and physical samples are ready in 7–15 working days after sample fee and artwork confirmation. Scaled OEM/ODM mass production runs at our licensed bonded manufacturing facility in Central Java, Indonesia (500 pcs MOQ; US Section 301-exempt production; import duty and VAT/PPh 22 exemption on imported materials with fast-track customs clearance) in 30–55 working days after sample approval and deposit. The China MOQ is 200 pcs per style, with 1680D ballistic nylon, GRS-certified RPET and shockproof laptop compartments available.',
+      'Royalbudd manufactures OEM/ODM business backpacks for brands, corporate gift programs and retailers. Original R&D, design and agile sampling take place in Jiangmen, China: 3D and technical reviews are returned within 48 hours, and physical samples are ready in 7–15 working days after sample fee and artwork confirmation. Scaled OEM/ODM mass production runs at our licensed bonded manufacturing facility in Central Java, Indonesia (500 pcs MOQ; US Section 301-exempt production; import duty and VAT/PPh 22 exemption on imported materials with fast-track customs clearance) in 30–55 working days after sample approval and deposit. The China MOQ is 200 pcs per style, with 1680D ballistic nylon, GRS-compliant RPET and shockproof laptop compartments available.',
     stats: [
       { label: 'Sampling · Jiangmen Original R&D', value: '7–15 working days' },
       { label: 'Mass Production', value: '30–55 working days' },
@@ -46,7 +46,7 @@ export const CORE_CATEGORY_CONTENT: Record<string, CoreCategoryContent> = {
     tableRows: [
       {
         dimension: 'Shell Fabric',
-        spec: '1680D ballistic nylon, 600D water-resistant polyester with PU coating, or GRS-certified recycled RPET',
+        spec: '1680D ballistic nylon, 600D water-resistant polyester with PU coating, or GRS-compliant recycled RPET',
         benefit: 'Abrasion-resistant, structured silhouettes that support premium pricing and ESG sourcing briefs',
       },
       {
@@ -66,7 +66,7 @@ export const CORE_CATEGORY_CONTENT: Record<string, CoreCategoryContent> = {
       },
       {
         dimension: 'Compliance & QC',
-        spec: 'BSCI, SEDEX and ISO 9001:2015 audited factories; REACH-compliant materials; GRS-certified RPET option; 100% final inspection',
+        spec: 'REACH / GRS compliant fabrics available on request; third-party testing and audit support on request; 100% final inspection',
         benefit: 'Export-ready documentation for US and EU retail, distributors and tender compliance teams',
       },
       {
@@ -95,9 +95,9 @@ export const CORE_CATEGORY_CONTENT: Record<string, CoreCategoryContent> = {
           'Mass production generally takes 30–55 working days after sample approval and deposit. We produce at our licensed bonded manufacturing facility in Central Java, Indonesia (500 pcs MOQ; US Section 301-exempt; import duty and VAT/PPh 22 exemption on imported materials with fast-track customs clearance), with raw material sourcing and pre-export QC coordinated from Jiangmen, China.',
       },
       {
-        question: 'Can you source 1680D ballistic nylon or GRS-certified recycled RPET fabrics?',
+        question: 'Can you source 1680D ballistic nylon or GRS-compliant recycled RPET fabrics?',
         answer:
-          'Yes. We work with 1680D ballistic nylon, water-resistant PU-coated polyester and GRS-certified recycled RPET fabrics. Fabric weight, lining, zippers, hardware and logo application can all be customized to your brief.',
+          'Yes. We work with 1680D ballistic nylon, water-resistant PU-coated polyester and GRS-compliant recycled RPET fabrics. Fabric weight, lining, zippers, hardware and logo application can all be customized to your brief.',
       },
       {
         question: 'Do your business backpacks include shockproof laptop compartments?',
@@ -105,9 +105,9 @@ export const CORE_CATEGORY_CONTENT: Record<string, CoreCategoryContent> = {
           'Yes. Standard OEM business backpacks include a padded laptop sleeve with EVA foam base and soft lining for 15.6–16-inch laptops. Compartment dimensions, foam thickness and added tablet pockets can be customized.',
       },
       {
-        question: 'Which compliance certifications support your business backpack production?',
+        question: 'Which compliance documentation and audit support is available for your business backpack production?',
         answer:
-          'Our factories are audited to BSCI, SEDEX and ISO 9001:2015, and we offer GRS-certified recycled materials. REACH compliance documentation can be prepared for EU orders, and product testing can be arranged to your destination market requirements.',
+          'We can source REACH- and GRS-compliant fabrics on request, including GRS-compliant recycled RPET. REACH compliance documentation can be prepared for EU orders, third-party testing can be arranged to your destination market requirements, and buyer-designated audits can be scheduled on request.',
       },
     ],
   },
@@ -139,7 +139,7 @@ export const CORE_CATEGORY_CONTENT: Record<string, CoreCategoryContent> = {
       },
       {
         dimension: 'Fabric & Coating',
-        spec: 'Water-resistant 210D–600D polyester with PU coating; recycled GRS-certified RPET fabric option',
+        spec: 'Water-resistant 210D–600D polyester with PU coating; recycled GRS-compliant RPET fabric option',
         benefit: 'Lightweight, easy-clean, school-year durability with a sustainable material story',
       },
       {
@@ -149,7 +149,7 @@ export const CORE_CATEGORY_CONTENT: Record<string, CoreCategoryContent> = {
       },
       {
         dimension: 'Compliance & Testing',
-        spec: 'Developed to meet CPSIA (US), REACH (EU) and EN71 safety requirements; BSCI, SEDEX and ISO 9001:2015 factory audits',
+        spec: 'Developed to meet CPSIA (US), REACH (EU) and EN71 safety requirements; third-party testing and audit support available on request',
         benefit: 'Helps importers, retailers and school boards pass vendor compliance and product safety checks',
       },
       {
@@ -198,7 +198,7 @@ export const CORE_CATEGORY_CONTENT: Record<string, CoreCategoryContent> = {
   'everyday-travel-backpacks': {
     slug: 'everyday-travel-backpacks',
     bluf:
-      'Royalbudd develops OEM/ODM everyday and travel backpacks — casual daypacks, roll-top commuters, carry-on rolling backpacks and travel duffels. Original R&D, design and agile sampling take place in Jiangmen, China, with 3D and technical reviews returned within 48 hours and physical samples in 7–15 working days after sample fee and artwork confirmation. Scaled OEM/ODM mass production runs at our licensed bonded manufacturing facility in Central Java, Indonesia (500 pcs MOQ; US Section 301-exempt production; import duty and VAT/PPh 22 exemption on imported materials with fast-track customs clearance) in 30–55 working days after sample approval and deposit; the China MOQ is 200 pcs per style. Water-resistant polyester, nylon and GRS-certified RPET options are available.',
+      'Royalbudd develops OEM/ODM everyday and travel backpacks — casual daypacks, roll-top commuters, carry-on rolling backpacks and travel duffels. Original R&D, design and agile sampling take place in Jiangmen, China, with 3D and technical reviews returned within 48 hours and physical samples in 7–15 working days after sample fee and artwork confirmation. Scaled OEM/ODM mass production runs at our licensed bonded manufacturing facility in Central Java, Indonesia (500 pcs MOQ; US Section 301-exempt production; import duty and VAT/PPh 22 exemption on imported materials with fast-track customs clearance) in 30–55 working days after sample approval and deposit; the China MOQ is 200 pcs per style. Water-resistant polyester, nylon and GRS-compliant RPET options are available.',
     stats: [
       { label: 'Sampling · Jiangmen Original R&D', value: '7–15 working days' },
       { label: 'Mass Production', value: '30–55 working days' },
@@ -212,7 +212,7 @@ export const CORE_CATEGORY_CONTENT: Record<string, CoreCategoryContent> = {
     tableRows: [
       {
         dimension: 'Shell Fabric',
-        spec: '210D–1680D water-resistant polyester or nylon with PU coating; GRS-certified recycled RPET option',
+        spec: '210D–1680D water-resistant polyester or nylon with PU coating; GRS-compliant recycled RPET option',
         benefit: 'Lightweight yet durable shells suited to daily commuting, campus carry and short-haul travel',
       },
       {
@@ -232,7 +232,7 @@ export const CORE_CATEGORY_CONTENT: Record<string, CoreCategoryContent> = {
       },
       {
         dimension: 'Compliance & QC',
-        spec: 'BSCI, SEDEX and ISO 9001:2015 audited factories; REACH-compliant materials; 100% final inspection before shipment',
+        spec: 'REACH / GRS compliant fabrics available on request; third-party testing and audit support on request; 100% final inspection before shipment',
         benefit: 'Export-ready quality documentation for retail, distributors and marketplace sellers',
       },
       {
@@ -263,7 +263,7 @@ export const CORE_CATEGORY_CONTENT: Record<string, CoreCategoryContent> = {
       {
         question: 'What fabrics and materials do you offer for travel backpacks?',
         answer:
-          'We offer water-resistant polyester and nylon from 210D to 1680D with PU coating, plus GRS-certified recycled RPET options. Lining, zippers, webbing, buckles and padding are selected to match your target price and durability requirements.',
+          'We offer water-resistant polyester and nylon from 210D to 1680D with PU coating, plus GRS-compliant recycled RPET options. Lining, zippers, webbing, buckles and padding are selected to match your target price and durability requirements.',
       },
       {
         question: 'Where are everyday and travel backpacks produced, and how do tariffs work?',
