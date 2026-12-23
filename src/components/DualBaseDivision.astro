@@ -1,0 +1,197 @@
+---
+// 江门 + 印尼双基地分工对比模块（英文 / 德语复用）
+import type { Locale } from '../i18n/config';
+
+interface Props {
+  locale?: Locale;
+}
+
+const { locale = 'en' } = Astro.props;
+const isDe = locale === 'de';
+
+const copy = isDe
+  ? {
+      eyebrow: 'China + Indonesien (China+1) · Aufgabenteilung',
+      title: 'Eine Lieferkette, zwei spezialisierte Standorte.',
+      intro:
+        'Das China+1-Modell von Royalbudd trennt Entwicklung und hochwertige Kleinserien in Jiangmen von der skalierbaren Serienfertigung in Zentraljava. Beide Standorte arbeiten nach einem gemeinsamen Qualitätsstandard und einer zentralen Spezifikation.',
+      china: {
+        badge: 'HUB: CN',
+        title: 'Jiangmen, China',
+        subtitle: 'F&E- und Kleinserienzentrum',
+        note: 'Standard-MOQ: 200 Stk. pro Modell',
+        points: [
+          {
+            title: 'Eigene F&E und Design',
+            desc: 'Tech-Pack-Prüfung, 3D-CAD-Konstruktion, Schnittentwicklung und Materialauswahl werden von Jiangmen aus gesteuert.',
+          },
+          {
+            title: '3D- und technische Bewertung in 48 Stunden',
+            desc: '3D-Mock-ups und technische Bewertungen erhalten Sie innerhalb von 48 Stunden nach Prüfung des Tech Packs.',
+          },
+          {
+            title: 'Physische Muster in 7–15 Werktagen',
+            desc: 'Musterfertigung nach Mustergebühr und Artwork-Freigabe.',
+          },
+          {
+            title: 'Hochwertige, komplexe Verarbeitung',
+            desc: 'Komplexe Konstruktionen, Logo-Applikationen und Beschlagsentwicklung.',
+          },
+          {
+            title: 'Flexible Kleinserien · MOQ 200 Stk.',
+            desc: 'Pilot- und Mehrfarbenaufträge ab 200 Stk. pro Modell.',
+          },
+          {
+            title: 'Lieferkette und Materialentwicklung',
+            desc: 'Zentrale Beschaffung und Export-Vorprüfung vor dem Versand an das Werk in Zentraljava.',
+          },
+        ],
+      },
+      indonesia: {
+        badge: 'PLANT: ID',
+        title: 'Zentraljava, Indonesien',
+        subtitle: 'PT Playworks Industry Indonesia · Serienfertigungsstandort',
+        note: 'Standard-MOQ: 500 Stk. pro Modell',
+        points: [
+          {
+            title: '10.580 m² Betriebsfläche · 390+ Mitarbeitende',
+            desc: 'Eigenständiger Serienfertigungsstandort mit 100.000+ Stk. Monatskapazität.',
+          },
+          {
+            title: 'Skalierbare OEM/ODM-Serienfertigung · MOQ 500 Stk.',
+            desc: 'Serienaufträge ab 500 Stk. pro Modell in 30–55 Werktagen nach Musterfreigabe und Anzahlung.',
+          },
+          {
+            title: 'Lizenziertes Zolllager-Produktionswerk (Kawasan Berikat)',
+            desc: 'Importierte Stoffe, Reißverschlüsse und Beschläge werden mit Befreiung von Importzoll und Einfuhrumsatzsteuer (VAT/PPh 22 Exemption) eingeführt; hinzu kommt eine beschleunigte Zollabfertigung (Fast-Track Customs Clearance).',
+          },
+          {
+            title: 'Zolloptimierung für US-Programme',
+            desc: 'US Section 301-befreite Produktion für Aufträge mit Zielmarkt USA.',
+          },
+          {
+            title: 'Hauptkategorien',
+            desc: 'Business-Rucksäcke, Schulrucksäcke, Outdoor-Taschen und Werkzeugtaschen.',
+          },
+        ],
+      },
+    }
+  : {
+      eyebrow: 'China + Indonesia (China+1) · Division of Labor',
+      title: 'One Supply Chain, Two Specialized Bases.',
+      intro:
+        'Royalbudd operates a China+1 dual-base model that separates R&D and high-end small-batch production in Jiangmen from scaled mass production in Central Java. Both bases work to one quality standard and one centrally controlled specification.',
+      china: {
+        badge: 'HUB: CN',
+        title: 'Jiangmen, China',
+        subtitle: 'R&D & High-End Small-Batch Center',
+        note: 'Standard MOQ: 200 pcs per style',
+        points: [
+          {
+            title: 'Original R&D and design',
+            desc: 'Tech pack review, 3D CAD modelling, pattern engineering and material selection are led from Jiangmen.',
+          },
+          {
+            title: '48-hour 3D and technical review',
+            desc: '3D mock-ups and technical assessments are returned within 48 hours after tech pack review.',
+          },
+          {
+            title: '7–15 working day physical sampling',
+            desc: 'Physical samples after sample fee and artwork confirmation.',
+          },
+          {
+            title: 'High-end complex processes',
+            desc: 'Complex constructions, logo applications and custom hardware development.',
+          },
+          {
+            title: 'Flexible small-batch runs · MOQ 200 pcs',
+            desc: 'Pilot and multi-color orders from 200 pcs per style.',
+          },
+          {
+            title: 'Supply chain and material R&D sourcing',
+            desc: 'Centralized sourcing and pre-export quality checks before shipment to our Central Java plant.',
+          },
+        ],
+      },
+      indonesia: {
+        badge: 'PLANT: ID',
+        title: 'Central Java, Indonesia',
+        subtitle: 'PT Playworks Industry Indonesia · Mass Production Base',
+        note: 'Standard MOQ: 500 pcs per style',
+        points: [
+          {
+            title: '10,580 m² facility · 390+ employees',
+            desc: 'Dedicated mass production site with 100,000+ pcs monthly capacity.',
+          },
+          {
+            title: 'Scaled OEM/ODM mass production · MOQ 500 pcs',
+            desc: 'Volume orders from 500 pcs per style in 30–55 working days after sample approval and deposit.',
+          },
+          {
+            title: 'Licensed Bonded Manufacturing Facility (Kawasan Berikat)',
+            desc: 'Imported fabrics, zippers and hardware enter bonded production with import duty and VAT/PPh 22 exemption and fast-track customs clearance.',
+          },
+          {
+            title: 'Tariff optimization for US programs',
+            desc: 'US Section 301-Exempt production for US-bound orders.',
+          },
+          {
+            title: 'Main categories',
+            desc: 'Business backpacks, school bags, outdoor bags and tool bags.',
+          },
+        ],
+      },
+    };
+---
+
+<section class="relative py-20 bg-[#0a0a0a] border-t border-gray-900" aria-labelledby="dual-base-title">
+  <div class="container mx-auto px-6">
+    <div class="text-center max-w-3xl mx-auto mb-12">
+      <span class="text-[#D4AF37] font-bold tracking-wider text-xs uppercase block mb-4">{copy.eyebrow}</span>
+      <h2 id="dual-base-title" class="text-3xl md:text-5xl font-bold text-white mb-5 leading-tight">{copy.title}</h2>
+      <p class="text-gray-400 text-base md:text-lg leading-relaxed">{copy.intro}</p>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+      <article class="bg-[#111111] border border-[#D4AF37]/30 rounded-2xl p-7 md:p-8 flex flex-col">
+        <div class="flex items-center gap-3 mb-4 flex-wrap">
+          <span class="bg-gray-900 text-[#D4AF37] text-[10px] font-bold px-2 py-1 rounded border border-gray-700">{copy.china.badge}</span>
+          <h3 class="text-white font-bold text-xl md:text-2xl">{copy.china.title}</h3>
+        </div>
+        <p class="text-[#D4AF37] text-sm font-semibold mb-6">{copy.china.subtitle}</p>
+        <ul class="space-y-4 flex-grow">
+          {copy.china.points.map((point) => (
+            <li class="flex items-start gap-3">
+              <svg class="w-5 h-5 text-[#D4AF37] mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+              <div>
+                <h4 class="text-gray-100 font-bold text-sm mb-1">{point.title}</h4>
+                <p class="text-gray-400 text-sm leading-relaxed">{point.desc}</p>
+              </div>
+            </li>
+          ))}
+        </ul>
+        <p class="mt-6 pt-4 border-t border-gray-800 text-[#D4AF37] text-xs font-bold uppercase tracking-wider">{copy.china.note}</p>
+      </article>
+
+      <article class="bg-gradient-to-br from-[#111111] to-blue-900/10 border border-blue-500/30 rounded-2xl p-7 md:p-8 flex flex-col">
+        <div class="flex items-center gap-3 mb-4 flex-wrap">
+          <span class="bg-gray-900 text-blue-300 text-[10px] font-bold px-2 py-1 rounded border border-gray-700">{copy.indonesia.badge}</span>
+          <h3 class="text-white font-bold text-xl md:text-2xl">{copy.indonesia.title}</h3>
+        </div>
+        <p class="text-blue-400 text-sm font-semibold mb-6">{copy.indonesia.subtitle}</p>
+        <ul class="space-y-4 flex-grow">
+          {copy.indonesia.points.map((point) => (
+            <li class="flex items-start gap-3">
+              <svg class="w-5 h-5 text-blue-400 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+              <div>
+                <h4 class="text-gray-100 font-bold text-sm mb-1">{point.title}</h4>
+                <p class="text-gray-400 text-sm leading-relaxed">{point.desc}</p>
+              </div>
+            </li>
+          ))}
+        </ul>
+        <p class="mt-6 pt-4 border-t border-gray-800 text-[#D4AF37] text-xs font-bold uppercase tracking-wider">{copy.indonesia.note}</p>
+      </article>
+    </div>
+  </div>
+</section>

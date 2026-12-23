@@ -26,7 +26,6 @@ export type GermanProductOverlay = {
   samplingLeadTime: string;
   moqChina: string;
   moqId: string;
-  moqBd: string;
   originOptions: OriginOption[];
   customizationOptions: CustomizationOption[];
   b2bSpecs: ProductSpecRow[];

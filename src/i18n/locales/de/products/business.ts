@@ -30,8 +30,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
     samplingLeadTime: '7–15 Werktage',
     moqChina: '200 Stk.',
     moqId: '500 Stk.',
-    moqBd: '3.000+ Stk.',
-    originOptions: [
+        originOptions: [
       {
         code: 'CN',
         label: 'China · Jiangmen – eigene Entwicklung & schnelle Musterfertigung',
@@ -46,29 +45,17 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       },
       {
         code: 'ID',
-        label: 'Indonesien · Zentraljava – skalierbare OEM/ODM-Serienfertigung',
-        badge: 'Skalierbare OEM/ODM-Serienfertigung',
+        label: "Indonesien · Zentraljava – Zolllager-Serienfertigung",
+        badge: "Kawasan Berikat · US Section 301-befreit",
         bestFor:
-          'Volumenprogramme für den US-Markt. Die Fertigung dieses Modells in Indonesien vermeidet den zusätzlichen 25 %-Zuschlag nach US Section 301 und sichert die Marge bei großen Handels- und Firmenaufträgen.',
-        moq: '500 Stk.',
-        sampling: '7–15 Werktage (Muster aus Jiangmen)',
-        production: '30–55 Werktage',
+          "Serienprogramme für den US-Markt und internationale Handelsaufträge. Die Fertigung in unserem lizenzierten Zolllager-Produktionswerk in Zentraljava hält diese Bestellung außerhalb des zusätzlichen 25 %-Zuschlags nach US Section 301; importierte Stoffe, Reißverschlüsse und Beschläge werden mit Befreiung von Importzoll und Einfuhrumsatzsteuer (VAT/PPh 22 Exemption) in das Zolllagerverfahren eingeführt.",
+        moq: "500 Stk.",
+        sampling: "7–15 Werktage (Muster aus Jiangmen)",
+        production: "30–55 Werktage",
         tariffNote:
-          'Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301; HS-Code und Zollbehandlung bitte mit Ihrem Zollbroker bestätigen.',
+          "Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301. Das lizenzierte Zolllager-Produktionswerk ermöglicht die zoll- und einfuhrumsatzsteuerfreie Einfuhr von Vormaterialien (Import Duty & VAT/PPh 22 Exemption) sowie eine beschleunigte Zollabfertigung (Fast-Track Customs Clearance). Bitte bestätigen Sie HS-Code und Zollbehandlung mit Ihrem Zollbroker.",
       },
-      {
-        code: 'BD',
-        label: 'Bangladesch · Standorte Dhaka & Sylhet',
-        badge: 'EU/UK 0 % Zoll (EBA)',
-        bestFor:
-          'Volumenprogramme für die EU und das Vereinigte Königreich. Die Fertigung in Bangladesch ist im Rahmen von EU EBA zollfrei in die EU und das Vereinigte Königreich und nimmt rund 9 % Regelzoll aus den Einstandskosten großer Business-Linien.',
-        moq: '3.000+ Stk.',
-        sampling: '7–15 Werktage (Muster aus Jiangmen)',
-        production: '30–55 Werktage',
-        tariffNote:
-          'Die zollfreie Behandlung nach EU EBA gilt für Waren mit Ursprung in Bangladesch nach den anwendbaren Ursprungsregeln; Versanddokumente werden pro Lieferung erstellt.',
-      },
-    ],
+          ],
     customizationOptions: [
       {
         title: 'Logo-Applikation',
@@ -135,7 +122,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       {
         label: 'MOQ & Lieferzeit',
         value:
-          'China: 200 Stk., Muster in 7–15 Werktagen; Indonesien: 500 Stk., Serienfertigung in 30–55 Werktagen nach Musterfreigabe & Anzahlung; Bangladesch: 3.000+ Stk., Serienfertigung in 30–55 Werktagen nach Musterfreigabe & Anzahlung',
+          "China: 200 Stk., Muster in 7–15 Werktagen; Indonesien: 500 Stk. im lizenzierten Zolllager-Produktionswerk, Serienfertigung in 30–55 Werktagen nach Musterfreigabe & Anzahlung",
       },
     ],
     cartonInfo: {
@@ -161,7 +148,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       {
         question: 'Wie funktioniert die MOQ im Zwei-Standorte-Modell für dieses Modell?',
         answer:
-          'Die Kleinserienfertigung in China beginnt bei 200 Stk. pro Modell für Pilot- oder Mehrfarbenaufträge. Für US-Volumen fertigen wir ab 500 Stk. pro Modell in Indonesien, um den zusätzlichen 25 %-Zuschlag nach US Section 301 zu vermeiden; für EU/UK-Volumen fertigen wir ab 3.000 Stk. pro Modell in Bangladesch mit 0 % Zoll im Rahmen von EU EBA.',
+          "Die Kleinserienfertigung in China beginnt bei 200 Stk. pro Modell für Pilot- oder Mehrfarbenaufträge. Für Serienaufträge fertigen wir ab 500 Stk. pro Modell in unserem lizenzierten Zolllager-Produktionswerk in Zentraljava, Indonesien, um US-Aufträge außerhalb des zusätzlichen 25 %-Zuschlags nach US Section 301 zu halten; importierte Vormaterialien werden mit Befreiung von Importzoll und Einfuhrumsatzsteuer (VAT/PPh 22 Exemption) eingeführt.",
       },
       {
         question: 'Was ist in der FOB-Referenz für ATSB26001 enthalten?',
@@ -213,8 +200,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
     samplingLeadTime: '7–15 Werktage',
     moqChina: '200 Stk.',
     moqId: '500 Stk.',
-    moqBd: '3.000+ Stk.',
-    originOptions: [
+        originOptions: [
       {
         code: 'CN',
         label: 'China · Jiangmen – eigene Entwicklung & schnelle Musterfertigung',
@@ -229,29 +215,17 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       },
       {
         code: 'ID',
-        label: 'Indonesien · Zentraljava – skalierbare OEM/ODM-Serienfertigung',
-        badge: 'Skalierbare OEM/ODM-Serienfertigung',
+        label: "Indonesien · Zentraljava – Zolllager-Serienfertigung",
+        badge: "Kawasan Berikat · US Section 301-befreit",
         bestFor:
-          'Nachbestellungen für US-Boutiquen und Kaufhäuser in Mengen ab 3.000 Stk., die außerhalb des zusätzlichen 25 %-Zuschlags nach US Section 301 bleiben.',
-        moq: '500 Stk.',
-        sampling: '7–15 Werktage (Muster aus Jiangmen)',
-        production: '30–55 Werktage',
+          "Serienprogramme für den US-Markt und internationale Handelsaufträge. Die Fertigung in unserem lizenzierten Zolllager-Produktionswerk in Zentraljava hält diese Bestellung außerhalb des zusätzlichen 25 %-Zuschlags nach US Section 301; importierte Stoffe, Reißverschlüsse und Beschläge werden mit Befreiung von Importzoll und Einfuhrumsatzsteuer (VAT/PPh 22 Exemption) in das Zolllagerverfahren eingeführt.",
+        moq: "500 Stk.",
+        sampling: "7–15 Werktage (Muster aus Jiangmen)",
+        production: "30–55 Werktage",
         tariffNote:
-          'Ausfuhren aus Indonesien vermeiden den zusätzlichen 25 %-Zuschlag nach US Section 301, unterliegen jedoch weiterhin dem regulären MFN-Grundzollsatz; HS-Code bitte mit Ihrem Zollbroker bestätigen.',
+          "Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301. Das lizenzierte Zolllager-Produktionswerk ermöglicht die zoll- und einfuhrumsatzsteuerfreie Einfuhr von Vormaterialien (Import Duty & VAT/PPh 22 Exemption) sowie eine beschleunigte Zollabfertigung (Fast-Track Customs Clearance). Bitte bestätigen Sie HS-Code und Zollbehandlung mit Ihrem Zollbroker.",
       },
-      {
-        code: 'BD',
-        label: 'Bangladesch · Standorte Dhaka & Sylhet',
-        badge: 'EU/UK 0 % Zoll (EBA)',
-        bestFor:
-          'EU/UK-Modeaccessoire-Einkäufer, die saisonale Programme ab 3.000 Stk. mit zollfreier Einfuhr im Rahmen von EU EBA planen.',
-        moq: '3.000+ Stk.',
-        sampling: '7–15 Werktage (Muster aus Jiangmen)',
-        production: '30–55 Werktage',
-        tariffNote:
-          'Die zollfreie Behandlung nach EU EBA gilt für Waren mit Ursprung in Bangladesch nach den anwendbaren Ursprungsregeln; Unterlagen werden pro Lieferung erstellt.',
-      },
-    ],
+          ],
     customizationOptions: [
       {
         title: 'Logo-Applikation',
@@ -399,8 +373,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
     samplingLeadTime: '7–15 Werktage',
     moqChina: '200 Stk.',
     moqId: '500 Stk.',
-    moqBd: '3.000+ Stk.',
-    originOptions: [
+        originOptions: [
       {
         code: 'CN',
         label: 'China · Jiangmen – eigene Entwicklung & schnelle Musterfertigung',
@@ -415,29 +388,17 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       },
       {
         code: 'ID',
-        label: 'Indonesien · Zentraljava – skalierbare OEM/ODM-Serienfertigung',
-        badge: 'Skalierbare OEM/ODM-Serienfertigung',
+        label: "Indonesien · Zentraljava – Zolllager-Serienfertigung",
+        badge: "Kawasan Berikat · US Section 301-befreit",
         bestFor:
-          'US-Campus- und Elektronikhandelsprogramme, die Mengen ab 3.000 Stk. dieses 16-Zoll-Laptop-Rucksacks ohne den zusätzlichen 25 %-Zuschlag nach US Section 301 benötigen.',
-        moq: '500 Stk.',
-        sampling: '7–15 Werktage (Muster aus Jiangmen)',
-        production: '30–55 Werktage',
+          "Serienprogramme für den US-Markt und internationale Handelsaufträge. Die Fertigung in unserem lizenzierten Zolllager-Produktionswerk in Zentraljava hält diese Bestellung außerhalb des zusätzlichen 25 %-Zuschlags nach US Section 301; importierte Stoffe, Reißverschlüsse und Beschläge werden mit Befreiung von Importzoll und Einfuhrumsatzsteuer (VAT/PPh 22 Exemption) in das Zolllagerverfahren eingeführt.",
+        moq: "500 Stk.",
+        sampling: "7–15 Werktage (Muster aus Jiangmen)",
+        production: "30–55 Werktage",
         tariffNote:
-          'Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301; HS-Code bitte mit Ihrem Zollbroker bestätigen.',
+          "Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301. Das lizenzierte Zolllager-Produktionswerk ermöglicht die zoll- und einfuhrumsatzsteuerfreie Einfuhr von Vormaterialien (Import Duty & VAT/PPh 22 Exemption) sowie eine beschleunigte Zollabfertigung (Fast-Track Customs Clearance). Bitte bestätigen Sie HS-Code und Zollbehandlung mit Ihrem Zollbroker.",
       },
-      {
-        code: 'BD',
-        label: 'Bangladesch · Standorte Dhaka & Sylhet',
-        badge: 'EU/UK 0 % Zoll (EBA)',
-        bestFor:
-          'Handels- und Firmenprogramme in der EU/UK, die Chargen ab 3.000 Stk. dieses Laptop-Rucksacks mit zollfreiem Zugang im Rahmen von EU EBA planen.',
-        moq: '3.000+ Stk.',
-        sampling: '7–15 Werktage (Muster aus Jiangmen)',
-        production: '30–55 Werktage',
-        tariffNote:
-          'Die zollfreie Behandlung nach EU EBA gilt für Waren mit Ursprung in Bangladesch nach den anwendbaren Ursprungsregeln; Versanddokumente werden pro Auftrag erstellt.',
-      },
-    ],
+          ],
     customizationOptions: [
       {
         title: 'Logo-Applikation',
@@ -585,8 +546,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
     samplingLeadTime: '7–15 Werktage',
     moqChina: '200 Stk.',
     moqId: '500 Stk.',
-    moqBd: '3.000+ Stk.',
-    originOptions: [
+        originOptions: [
       {
         code: 'CN',
         label: 'China · Jiangmen – eigene Entwicklung & schnelle Musterfertigung',
@@ -601,29 +561,17 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       },
       {
         code: 'ID',
-        label: 'Indonesien · Zentraljava – skalierbare OEM/ODM-Serienfertigung',
-        badge: 'Skalierbare OEM/ODM-Serienfertigung',
+        label: "Indonesien · Zentraljava – Zolllager-Serienfertigung",
+        badge: "Kawasan Berikat · US Section 301-befreit",
         bestFor:
-          'US-Travel-Retail- und Unisex-Accessoireprogramme, die diesen gesteppten Rucksack auf 500 Stk. skalieren und dabei den zusätzlichen 25 %-Zuschlag nach US Section 301 vermeiden.',
-        moq: '500 Stk.',
-        sampling: '7–15 Werktage (Muster aus Jiangmen)',
-        production: '30–55 Werktage',
+          "Serienprogramme für den US-Markt und internationale Handelsaufträge. Die Fertigung in unserem lizenzierten Zolllager-Produktionswerk in Zentraljava hält diese Bestellung außerhalb des zusätzlichen 25 %-Zuschlags nach US Section 301; importierte Stoffe, Reißverschlüsse und Beschläge werden mit Befreiung von Importzoll und Einfuhrumsatzsteuer (VAT/PPh 22 Exemption) in das Zolllagerverfahren eingeführt.",
+        moq: "500 Stk.",
+        sampling: "7–15 Werktage (Muster aus Jiangmen)",
+        production: "30–55 Werktage",
         tariffNote:
-          'Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301; HS-Code und Zollbehandlung bitte mit Ihrem Zollbroker bestätigen.',
+          "Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301. Das lizenzierte Zolllager-Produktionswerk ermöglicht die zoll- und einfuhrumsatzsteuerfreie Einfuhr von Vormaterialien (Import Duty & VAT/PPh 22 Exemption) sowie eine beschleunigte Zollabfertigung (Fast-Track Customs Clearance). Bitte bestätigen Sie HS-Code und Zollbehandlung mit Ihrem Zollbroker.",
       },
-      {
-        code: 'BD',
-        label: 'Bangladesch · Standorte Dhaka & Sylhet',
-        badge: 'EU/UK 0 % Zoll (EBA)',
-        bestFor:
-          'Reise- und Lifestyle-Händler in der EU/UK, die Programme ab 3.000 Stk. dieses gesteppten Rucksacks mit 0 % Zoll im Rahmen von EU EBA planen.',
-        moq: '3.000+ Stk.',
-        sampling: '7–15 Werktage (Muster aus Jiangmen)',
-        production: '30–55 Werktage',
-        tariffNote:
-          'Die zollfreie Behandlung nach EU EBA gilt für Waren mit Ursprung in Bangladesch nach den anwendbaren Ursprungsregeln; Versanddokumente werden pro Lieferung erstellt.',
-      },
-    ],
+          ],
     customizationOptions: [
       {
         title: 'Logo-Applikation',
@@ -767,8 +715,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
     samplingLeadTime: '7–15 Werktage',
     moqChina: '200 Stk.',
     moqId: '500 Stk.',
-    moqBd: '3.000+ Stk.',
-    originOptions: [
+        originOptions: [
       {
         code: 'CN',
         label: 'China · Jiangmen – eigene Entwicklung & schnelle Musterfertigung',
@@ -783,29 +730,17 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       },
       {
         code: 'ID',
-        label: 'Indonesien · Zentraljava – skalierbare OEM/ODM-Serienfertigung',
-        badge: 'Skalierbare OEM/ODM-Serienfertigung',
+        label: "Indonesien · Zentraljava – Zolllager-Serienfertigung",
+        badge: "Kawasan Berikat · US Section 301-befreit",
         bestFor:
-          'US-Boutiqueketten, die diesen minimalistischen Damen-Rucksack auf 500 Stk. für saisonale Nachbestellungen skalieren, ohne den zusätzlichen 25 %-Zuschlag nach US Section 301.',
-        moq: '500 Stk.',
-        sampling: '7–15 Werktage (Muster aus Jiangmen)',
-        production: '30–55 Werktage',
+          "Serienprogramme für den US-Markt und internationale Handelsaufträge. Die Fertigung in unserem lizenzierten Zolllager-Produktionswerk in Zentraljava hält diese Bestellung außerhalb des zusätzlichen 25 %-Zuschlags nach US Section 301; importierte Stoffe, Reißverschlüsse und Beschläge werden mit Befreiung von Importzoll und Einfuhrumsatzsteuer (VAT/PPh 22 Exemption) in das Zolllagerverfahren eingeführt.",
+        moq: "500 Stk.",
+        sampling: "7–15 Werktage (Muster aus Jiangmen)",
+        production: "30–55 Werktage",
         tariffNote:
-          'Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301; HS-Code bitte mit Ihrem Zollbroker bestätigen.',
+          "Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301. Das lizenzierte Zolllager-Produktionswerk ermöglicht die zoll- und einfuhrumsatzsteuerfreie Einfuhr von Vormaterialien (Import Duty & VAT/PPh 22 Exemption) sowie eine beschleunigte Zollabfertigung (Fast-Track Customs Clearance). Bitte bestätigen Sie HS-Code und Zollbehandlung mit Ihrem Zollbroker.",
       },
-      {
-        code: 'BD',
-        label: 'Bangladesch · Standorte Dhaka & Sylhet',
-        badge: 'EU/UK 0 % Zoll (EBA)',
-        bestFor:
-          'Accessoire-Kollektionen in der EU/UK, die Bestellungen ab 3.000 Stk. dieses kleinen PU-Rucksacks mit zollfreier Einfuhr im Rahmen von EU EBA planen.',
-        moq: '3.000+ Stk.',
-        sampling: '7–15 Werktage (Muster aus Jiangmen)',
-        production: '30–55 Werktage',
-        tariffNote:
-          'Die zollfreie Behandlung nach EU EBA gilt für Waren mit Ursprung in Bangladesch nach den anwendbaren Ursprungsregeln; Versanddokumente werden pro Auftrag erstellt.',
-      },
-    ],
+          ],
     customizationOptions: [
       {
         title: 'Logo-Applikation',
@@ -947,8 +882,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
     samplingLeadTime: '7–15 Werktage',
     moqChina: '200 Stk.',
     moqId: '500 Stk.',
-    moqBd: '3.000+ Stk.',
-    originOptions: [
+        originOptions: [
       {
         code: 'CN',
         label: 'China · Jiangmen – eigene Entwicklung & schnelle Musterfertigung',
@@ -963,29 +897,17 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       },
       {
         code: 'ID',
-        label: 'Indonesien · Zentraljava – skalierbare OEM/ODM-Serienfertigung',
-        badge: 'Skalierbare OEM/ODM-Serienfertigung',
+        label: "Indonesien · Zentraljava – Zolllager-Serienfertigung",
+        badge: "Kawasan Berikat · US Section 301-befreit",
         bestFor:
-          'Tote-Bag-Programme für US-Kaufhäuser und Boutiquen mit Bestellmengen ab 3.000 Stk., die den zusätzlichen 25 %-Zuschlag nach US Section 301 vermeiden.',
-        moq: '500 Stk.',
-        sampling: '7–15 Werktage (Muster aus Jiangmen)',
-        production: '30–55 Werktage',
+          "Serienprogramme für den US-Markt und internationale Handelsaufträge. Die Fertigung in unserem lizenzierten Zolllager-Produktionswerk in Zentraljava hält diese Bestellung außerhalb des zusätzlichen 25 %-Zuschlags nach US Section 301; importierte Stoffe, Reißverschlüsse und Beschläge werden mit Befreiung von Importzoll und Einfuhrumsatzsteuer (VAT/PPh 22 Exemption) in das Zolllagerverfahren eingeführt.",
+        moq: "500 Stk.",
+        sampling: "7–15 Werktage (Muster aus Jiangmen)",
+        production: "30–55 Werktage",
         tariffNote:
-          'Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301; HS-Code bitte mit Ihrem Zollbroker bestätigen.',
+          "Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301. Das lizenzierte Zolllager-Produktionswerk ermöglicht die zoll- und einfuhrumsatzsteuerfreie Einfuhr von Vormaterialien (Import Duty & VAT/PPh 22 Exemption) sowie eine beschleunigte Zollabfertigung (Fast-Track Customs Clearance). Bitte bestätigen Sie HS-Code und Zollbehandlung mit Ihrem Zollbroker.",
       },
-      {
-        code: 'BD',
-        label: 'Bangladesch · Standorte Dhaka & Sylhet',
-        badge: 'EU/UK 0 % Zoll (EBA)',
-        bestFor:
-          'Lifestyle-Händler in der EU/UK, die Color-Block-Tote-Bag-Bestellungen ab 3.000 Stk. planen und für zollfreie Einfuhr im Rahmen von EU EBA qualifiziert sind.',
-        moq: '3.000+ Stk.',
-        sampling: '7–15 Werktage (Muster aus Jiangmen)',
-        production: '30–55 Werktage',
-        tariffNote:
-          'Die zollfreie Behandlung nach EU EBA gilt für Waren mit Ursprung in Bangladesch nach den anwendbaren Ursprungsregeln; Versanddokumente werden pro Lieferung erstellt.',
-      },
-    ],
+          ],
     customizationOptions: [
       {
         title: 'Logo & Branding',
@@ -1131,8 +1053,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
     samplingLeadTime: '7–15 Werktage',
     moqChina: '200 Stk.',
     moqId: '500 Stk.',
-    moqBd: '3.000+ Stk.',
-    originOptions: [
+        originOptions: [
       {
         code: 'CN',
         label: 'China · Jiangmen – eigene Entwicklung & schnelle Musterfertigung',
@@ -1147,29 +1068,17 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       },
       {
         code: 'ID',
-        label: 'Indonesien · Zentraljava – skalierbare OEM/ODM-Serienfertigung',
-        badge: 'Skalierbare OEM/ODM-Serienfertigung',
+        label: "Indonesien · Zentraljava – Zolllager-Serienfertigung",
+        badge: "Kawasan Berikat · US Section 301-befreit",
         bestFor:
-          'Nachbestellungen für den US-Handel mit diesem Unisex-PU-Klappenrucksack ab 3.000 Stk.; die Montage in Indonesien hält den Auftrag außerhalb des zusätzlichen 25 %-Zuschlags nach US Section 301.',
-        moq: '500 Stk.',
-        sampling: '7–15 Werktage (Muster aus Jiangmen)',
-        production: '30–55 Werktage',
+          "Serienprogramme für den US-Markt und internationale Handelsaufträge. Die Fertigung in unserem lizenzierten Zolllager-Produktionswerk in Zentraljava hält diese Bestellung außerhalb des zusätzlichen 25 %-Zuschlags nach US Section 301; importierte Stoffe, Reißverschlüsse und Beschläge werden mit Befreiung von Importzoll und Einfuhrumsatzsteuer (VAT/PPh 22 Exemption) in das Zolllagerverfahren eingeführt.",
+        moq: "500 Stk.",
+        sampling: "7–15 Werktage (Muster aus Jiangmen)",
+        production: "30–55 Werktage",
         tariffNote:
-          'Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301; HS-Code und Zollbehandlung bitte mit Ihrem Zollbroker bestätigen.',
+          "Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301. Das lizenzierte Zolllager-Produktionswerk ermöglicht die zoll- und einfuhrumsatzsteuerfreie Einfuhr von Vormaterialien (Import Duty & VAT/PPh 22 Exemption) sowie eine beschleunigte Zollabfertigung (Fast-Track Customs Clearance). Bitte bestätigen Sie HS-Code und Zollbehandlung mit Ihrem Zollbroker.",
       },
-      {
-        code: 'BD',
-        label: 'Bangladesch · Standorte Dhaka & Sylhet',
-        badge: 'EU/UK 0 % Zoll (EBA)',
-        bestFor:
-          'Modeaccessoire-Programme in der EU/UK, die Chargen ab 3.000 Stk. dieses PU-Klappenrucksacks mit 0 % Zoll im Rahmen von EU EBA benötigen.',
-        moq: '3.000+ Stk.',
-        sampling: '7–15 Werktage (Muster aus Jiangmen)',
-        production: '30–55 Werktage',
-        tariffNote:
-          'Die zollfreie Behandlung nach EU EBA gilt für Waren mit Ursprung in Bangladesch nach den anwendbaren Ursprungsregeln; Unterlagen werden pro Lieferung erstellt.',
-      },
-    ],
+          ],
     customizationOptions: [
       {
         title: 'Logo-Applikation',
@@ -1311,8 +1220,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
     samplingLeadTime: '7–15 Werktage',
     moqChina: '200 Stk.',
     moqId: '500 Stk.',
-    moqBd: '3.000+ Stk.',
-    originOptions: [
+        originOptions: [
       {
         code: 'CN',
         label: 'China · Jiangmen – eigene Entwicklung & schnelle Musterfertigung',
@@ -1327,29 +1235,17 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       },
       {
         code: 'ID',
-        label: 'Indonesien · Zentraljava – skalierbare OEM/ODM-Serienfertigung',
-        badge: 'Skalierbare OEM/ODM-Serienfertigung',
+        label: "Indonesien · Zentraljava – Zolllager-Serienfertigung",
+        badge: "Kawasan Berikat · US Section 301-befreit",
         bestFor:
-          'Firmengeschenk- und Handelsprogramme in den USA mit Bestellmengen ab 3.000 Sets; die Fertigung in Indonesien vermeidet den zusätzlichen 25 %-Zuschlag nach US Section 301.',
-        moq: '500 Stk.',
-        sampling: '7–15 Werktage (Muster aus Jiangmen)',
-        production: '30–55 Werktage',
+          "Serienprogramme für den US-Markt und internationale Handelsaufträge. Die Fertigung in unserem lizenzierten Zolllager-Produktionswerk in Zentraljava hält diese Bestellung außerhalb des zusätzlichen 25 %-Zuschlags nach US Section 301; importierte Stoffe, Reißverschlüsse und Beschläge werden mit Befreiung von Importzoll und Einfuhrumsatzsteuer (VAT/PPh 22 Exemption) in das Zolllagerverfahren eingeführt.",
+        moq: "500 Stk.",
+        sampling: "7–15 Werktage (Muster aus Jiangmen)",
+        production: "30–55 Werktage",
         tariffNote:
-          'Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301; HS-Code bitte mit Ihrem Zollbroker bestätigen.',
+          "Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301. Das lizenzierte Zolllager-Produktionswerk ermöglicht die zoll- und einfuhrumsatzsteuerfreie Einfuhr von Vormaterialien (Import Duty & VAT/PPh 22 Exemption) sowie eine beschleunigte Zollabfertigung (Fast-Track Customs Clearance). Bitte bestätigen Sie HS-Code und Zollbehandlung mit Ihrem Zollbroker.",
       },
-      {
-        code: 'BD',
-        label: 'Bangladesch · Standorte Dhaka & Sylhet',
-        badge: 'EU/UK 0 % Zoll (EBA)',
-        bestFor:
-          'Einkäufer für Firmengeschenke und Travel Retail in der EU/UK, die Programme ab 3.000 Sets planen und für zollfreie Einfuhr im Rahmen von EU EBA qualifiziert sind.',
-        moq: '3.000+ Stk.',
-        sampling: '7–15 Werktage (Muster aus Jiangmen)',
-        production: '30–55 Werktage',
-        tariffNote:
-          'Die zollfreie Behandlung nach EU EBA gilt für Waren mit Ursprung in Bangladesch nach den anwendbaren Ursprungsregeln; Unterlagen werden pro Lieferung erstellt.',
-      },
-    ],
+          ],
     customizationOptions: [
       {
         title: 'Logo-Applikation',
@@ -1488,8 +1384,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
     samplingLeadTime: '7–15 Werktage',
     moqChina: '200 Stk.',
     moqId: '500 Stk.',
-    moqBd: '3.000+ Stk.',
-    originOptions: [
+        originOptions: [
       {
         code: 'CN',
         label: 'China · Jiangmen – eigene Entwicklung & schnelle Musterfertigung',
@@ -1504,29 +1399,17 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       },
       {
         code: 'ID',
-        label: 'Indonesien · Zentraljava – skalierbare OEM/ODM-Serienfertigung',
-        badge: 'Skalierbare OEM/ODM-Serienfertigung',
+        label: "Indonesien · Zentraljava – Zolllager-Serienfertigung",
+        badge: "Kawasan Berikat · US Section 301-befreit",
         bestFor:
-          'US-Business-Geschenk- und Travel-Retail-Programme mit Bestellmengen ab 3.000 Sets dieser wasserabweisenden dreiteiligen Kollektion; Indonesien vermeidet den zusätzlichen 25 %-Zuschlag nach US Section 301.',
-        moq: '500 Stk.',
-        sampling: '7–15 Werktage (Muster aus Jiangmen)',
-        production: '30–55 Werktage',
+          "Serienprogramme für den US-Markt und internationale Handelsaufträge. Die Fertigung in unserem lizenzierten Zolllager-Produktionswerk in Zentraljava hält diese Bestellung außerhalb des zusätzlichen 25 %-Zuschlags nach US Section 301; importierte Stoffe, Reißverschlüsse und Beschläge werden mit Befreiung von Importzoll und Einfuhrumsatzsteuer (VAT/PPh 22 Exemption) in das Zolllagerverfahren eingeführt.",
+        moq: "500 Stk.",
+        sampling: "7–15 Werktage (Muster aus Jiangmen)",
+        production: "30–55 Werktage",
         tariffNote:
-          'Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301; HS-Code und Zollbehandlung bitte mit Ihrem Zollbroker bestätigen.',
+          "Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301. Das lizenzierte Zolllager-Produktionswerk ermöglicht die zoll- und einfuhrumsatzsteuerfreie Einfuhr von Vormaterialien (Import Duty & VAT/PPh 22 Exemption) sowie eine beschleunigte Zollabfertigung (Fast-Track Customs Clearance). Bitte bestätigen Sie HS-Code und Zollbehandlung mit Ihrem Zollbroker.",
       },
-      {
-        code: 'BD',
-        label: 'Bangladesch · Standorte Dhaka & Sylhet',
-        badge: 'EU/UK 0 % Zoll (EBA)',
-        bestFor:
-          'Firmen- und Travel-Retail-Einkäufer in der EU/UK, die Bestellungen ab 3.000 Sets platzieren und für 0 % Zoll im Rahmen von EU EBA qualifiziert sind.',
-        moq: '3.000+ Stk.',
-        sampling: '7–15 Werktage (Muster aus Jiangmen)',
-        production: '30–55 Werktage',
-        tariffNote:
-          'Die zollfreie Behandlung nach EU EBA gilt für Waren mit Ursprung in Bangladesch nach den anwendbaren Ursprungsregeln; Versanddokumente werden pro Auftrag erstellt.',
-      },
-    ],
+          ],
     customizationOptions: [
       {
         title: 'Logo-Applikation',
@@ -1622,7 +1505,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       {
         question: 'Wie hoch sind MOQ und FOB-Referenz für dieses dreiteilige Set?',
         answer:
-          'Die MOQ beträgt 200 Sets pro Modell in Jiangmen, China; Indonesien startet bei 500 Sets und Bangladesch bei 3.000+ Sets. Muster entstehen in 7–15 Werktagen in Jiangmen, die Serienfertigung läuft 30–55 Werktage nach Musterfreigabe & Anzahlung. Die FOB-Referenz beträgt 11,80–16,50 USD pro Set für die Standardausführung aus wasserabweisendem Polyester.',
+          "Die MOQ beträgt 200 Sets pro Modell in Jiangmen, China; die Serienfertigung in Indonesien startet bei 500 Sets in unserem lizenzierten Zolllager-Produktionswerk. Muster entstehen in 7–15 Werktagen in Jiangmen, die Serienfertigung läuft 30–55 Werktage nach Musterfreigabe & Anzahlung. Die FOB-Referenz beträgt 11,80–16,50 USD pro Set für die Standardausführung aus wasserabweisendem Polyester.",
       },
     ],
     quickSpecs: {
@@ -1664,8 +1547,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
     samplingLeadTime: '7–15 Werktage',
     moqChina: '200 Stk.',
     moqId: '500 Stk.',
-    moqBd: '3.000+ Stk.',
-    originOptions: [
+        originOptions: [
       {
         code: 'CN',
         label: 'China · Jiangmen – eigene Entwicklung & schnelle Musterfertigung',
@@ -1680,29 +1562,17 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       },
       {
         code: 'ID',
-        label: 'Indonesien · Zentraljava – skalierbare OEM/ODM-Serienfertigung',
-        badge: 'Skalierbare OEM/ODM-Serienfertigung',
+        label: "Indonesien · Zentraljava – Zolllager-Serienfertigung",
+        badge: "Kawasan Berikat · US Section 301-befreit",
         bestFor:
-          'Nachbestellungen für US-Distributoren und den Handel mit diesem minimalistischen Tagesrucksack ab 3.000 Stk., außerhalb des zusätzlichen 25 %-Zuschlags nach US Section 301.',
-        moq: '500 Stk.',
-        sampling: '7–15 Werktage (Muster aus Jiangmen)',
-        production: '30–55 Werktage',
+          "Serienprogramme für den US-Markt und internationale Handelsaufträge. Die Fertigung in unserem lizenzierten Zolllager-Produktionswerk in Zentraljava hält diese Bestellung außerhalb des zusätzlichen 25 %-Zuschlags nach US Section 301; importierte Stoffe, Reißverschlüsse und Beschläge werden mit Befreiung von Importzoll und Einfuhrumsatzsteuer (VAT/PPh 22 Exemption) in das Zolllagerverfahren eingeführt.",
+        moq: "500 Stk.",
+        sampling: "7–15 Werktage (Muster aus Jiangmen)",
+        production: "30–55 Werktage",
         tariffNote:
-          'Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301; HS-Code bitte mit Ihrem Zollbroker bestätigen.',
+          "Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301. Das lizenzierte Zolllager-Produktionswerk ermöglicht die zoll- und einfuhrumsatzsteuerfreie Einfuhr von Vormaterialien (Import Duty & VAT/PPh 22 Exemption) sowie eine beschleunigte Zollabfertigung (Fast-Track Customs Clearance). Bitte bestätigen Sie HS-Code und Zollbehandlung mit Ihrem Zollbroker.",
       },
-      {
-        code: 'BD',
-        label: 'Bangladesch · Standorte Dhaka & Sylhet',
-        badge: 'EU/UK 0 % Zoll (EBA)',
-        bestFor:
-          'Großhandels- und Travel-Retail-Programme in der EU/UK mit Chargen ab 3.000 Stk., die für zollfreie Einfuhr im Rahmen von EU EBA qualifiziert sind.',
-        moq: '3.000+ Stk.',
-        sampling: '7–15 Werktage (Muster aus Jiangmen)',
-        production: '30–55 Werktage',
-        tariffNote:
-          'Die zollfreie Behandlung nach EU EBA gilt für Waren mit Ursprung in Bangladesch nach den anwendbaren Ursprungsregeln; Unterlagen werden pro Lieferung erstellt.',
-      },
-    ],
+          ],
     customizationOptions: [
       {
         title: 'Logo-Applikation',
@@ -1852,8 +1722,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
     samplingLeadTime: '7–15 Werktage',
     moqChina: '200 Stk.',
     moqId: '500 Stk.',
-    moqBd: '3.000+ Stk.',
-    originOptions: [
+        originOptions: [
       {
         code: 'CN',
         label: 'China · Jiangmen – eigene Entwicklung & schnelle Musterfertigung',
@@ -1868,29 +1737,17 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       },
       {
         code: 'ID',
-        label: 'Indonesien · Zentraljava – skalierbare OEM/ODM-Serienfertigung',
-        badge: 'Skalierbare OEM/ODM-Serienfertigung',
+        label: "Indonesien · Zentraljava – Zolllager-Serienfertigung",
+        badge: "Kawasan Berikat · US Section 301-befreit",
         bestFor:
-          'US-Reise- und Elektronikhandelsprogramme mit Bestellmengen ab 3.000 Stk. dieses 15,6-Zoll-Laptop-Rucksacks ohne den zusätzlichen 25 %-Zuschlag nach US Section 301.',
-        moq: '500 Stk.',
-        sampling: '7–15 Werktage (Muster aus Jiangmen)',
-        production: '30–55 Werktage',
+          "Serienprogramme für den US-Markt und internationale Handelsaufträge. Die Fertigung in unserem lizenzierten Zolllager-Produktionswerk in Zentraljava hält diese Bestellung außerhalb des zusätzlichen 25 %-Zuschlags nach US Section 301; importierte Stoffe, Reißverschlüsse und Beschläge werden mit Befreiung von Importzoll und Einfuhrumsatzsteuer (VAT/PPh 22 Exemption) in das Zolllagerverfahren eingeführt.",
+        moq: "500 Stk.",
+        sampling: "7–15 Werktage (Muster aus Jiangmen)",
+        production: "30–55 Werktage",
         tariffNote:
-          'Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301; HS-Code und Zollbehandlung bitte mit Ihrem Zollbroker bestätigen.',
+          "Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301. Das lizenzierte Zolllager-Produktionswerk ermöglicht die zoll- und einfuhrumsatzsteuerfreie Einfuhr von Vormaterialien (Import Duty & VAT/PPh 22 Exemption) sowie eine beschleunigte Zollabfertigung (Fast-Track Customs Clearance). Bitte bestätigen Sie HS-Code und Zollbehandlung mit Ihrem Zollbroker.",
       },
-      {
-        code: 'BD',
-        label: 'Bangladesch · Standorte Dhaka & Sylhet',
-        badge: 'EU/UK 0 % Zoll (EBA)',
-        bestFor:
-          'Handels- und Firmenprogramme in der EU/UK, die Bestellungen ab 3.000 Stk. für diesen Drei-Fächer-Rucksack mit 0 % Zoll im Rahmen von EU EBA platzieren.',
-        moq: '3.000+ Stk.',
-        sampling: '7–15 Werktage (Muster aus Jiangmen)',
-        production: '30–55 Werktage',
-        tariffNote:
-          'Die zollfreie Behandlung nach EU EBA gilt für Waren mit Ursprung in Bangladesch nach den anwendbaren Ursprungsregeln; Unterlagen werden pro Lieferung erstellt.',
-      },
-    ],
+          ],
     customizationOptions: [
       {
         title: 'Logo-Applikation',
@@ -2026,8 +1883,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
     samplingLeadTime: '7–15 Werktage',
     moqChina: '200 Stk.',
     moqId: '500 Stk.',
-    moqBd: '3.000+ Stk.',
-    originOptions: [
+        originOptions: [
       {
         code: 'CN',
         label: 'China · Jiangmen – eigene Entwicklung & schnelle Musterfertigung',
@@ -2042,29 +1898,17 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       },
       {
         code: 'ID',
-        label: 'Indonesien · Zentraljava – skalierbare OEM/ODM-Serienfertigung',
-        badge: 'Skalierbare OEM/ODM-Serienfertigung',
+        label: "Indonesien · Zentraljava – Zolllager-Serienfertigung",
+        badge: "Kawasan Berikat · US Section 301-befreit",
         bestFor:
-          'Volumenprogramme für den US-Markt mit RB-BP-001, bei denen Bestellungen ab 3.000 Stk. nicht dem zusätzlichen 25 %-Zuschlag nach US Section 301 unterliegen.',
-        moq: '500 Stk.',
-        sampling: '7–15 Werktage (Muster aus Jiangmen)',
-        production: '30–55 Werktage',
+          "Serienprogramme für den US-Markt und internationale Handelsaufträge. Die Fertigung in unserem lizenzierten Zolllager-Produktionswerk in Zentraljava hält diese Bestellung außerhalb des zusätzlichen 25 %-Zuschlags nach US Section 301; importierte Stoffe, Reißverschlüsse und Beschläge werden mit Befreiung von Importzoll und Einfuhrumsatzsteuer (VAT/PPh 22 Exemption) in das Zolllagerverfahren eingeführt.",
+        moq: "500 Stk.",
+        sampling: "7–15 Werktage (Muster aus Jiangmen)",
+        production: "30–55 Werktage",
         tariffNote:
-          'Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301; HS-Code und Zollbehandlung bitte mit Ihrem Zollbroker bestätigen.',
+          "Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301. Das lizenzierte Zolllager-Produktionswerk ermöglicht die zoll- und einfuhrumsatzsteuerfreie Einfuhr von Vormaterialien (Import Duty & VAT/PPh 22 Exemption) sowie eine beschleunigte Zollabfertigung (Fast-Track Customs Clearance). Bitte bestätigen Sie HS-Code und Zollbehandlung mit Ihrem Zollbroker.",
       },
-      {
-        code: 'BD',
-        label: 'Bangladesch · Standorte Dhaka & Sylhet',
-        badge: 'EU/UK 0 % Zoll (EBA)',
-        bestFor:
-          'Volumenprogramme für EU/UK mit RB-BP-001 und zollfreier Einfuhr im Rahmen von EU EBA bei Bestellungen ab 3.000 Stk.',
-        moq: '3.000+ Stk.',
-        sampling: '7–15 Werktage (Muster aus Jiangmen)',
-        production: '30–55 Werktage',
-        tariffNote:
-          'Die zollfreie Behandlung nach EU EBA gilt für Waren mit Ursprung in Bangladesch nach den anwendbaren Ursprungsregeln; Versanddokumente werden pro Lieferung erstellt.',
-      },
-    ],
+          ],
     customizationOptions: [
       {
         title: 'Optionales Nylon-Upgrade',
@@ -2137,7 +1981,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       {
         label: 'MOQ & Lieferzeit',
         value:
-          'China: 200 Stk., Muster in 7–15 Werktagen; Indonesien: 500 Stk., Serienfertigung in 30–55 Werktagen nach Musterfreigabe & Anzahlung; Bangladesch: 3.000+ Stk., Serienfertigung in 30–55 Werktagen nach Musterfreigabe & Anzahlung',
+          "China: 200 Stk., Muster in 7–15 Werktagen; Indonesien: 500 Stk. im lizenzierten Zolllager-Produktionswerk, Serienfertigung in 30–55 Werktagen nach Musterfreigabe & Anzahlung",
       },
     ],
     cartonInfo: {
@@ -2208,8 +2052,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
     samplingLeadTime: '7–15 Werktage',
     moqChina: '200 Stk.',
     moqId: '500 Stk.',
-    moqBd: '3.000+ Stk.',
-    originOptions: [
+        originOptions: [
       {
         code: 'CN',
         label: 'China · Jiangmen – eigene Entwicklung & schnelle Musterfertigung',
@@ -2224,29 +2067,17 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       },
       {
         code: 'ID',
-        label: 'Indonesien · Zentraljava – skalierbare OEM/ODM-Serienfertigung',
-        badge: 'Skalierbare OEM/ODM-Serienfertigung',
+        label: "Indonesien · Zentraljava – Zolllager-Serienfertigung",
+        badge: "Kawasan Berikat · US Section 301-befreit",
         bestFor:
-          'Volumenprogramme für den US-Markt mit RB-BP-002, bei denen Bestellungen ab 3.000 Stk. nicht dem zusätzlichen 25 %-Zuschlag nach US Section 301 unterliegen.',
-        moq: '500 Stk.',
-        sampling: '7–15 Werktage (Muster aus Jiangmen)',
-        production: '30–55 Werktage',
+          "Serienprogramme für den US-Markt und internationale Handelsaufträge. Die Fertigung in unserem lizenzierten Zolllager-Produktionswerk in Zentraljava hält diese Bestellung außerhalb des zusätzlichen 25 %-Zuschlags nach US Section 301; importierte Stoffe, Reißverschlüsse und Beschläge werden mit Befreiung von Importzoll und Einfuhrumsatzsteuer (VAT/PPh 22 Exemption) in das Zolllagerverfahren eingeführt.",
+        moq: "500 Stk.",
+        sampling: "7–15 Werktage (Muster aus Jiangmen)",
+        production: "30–55 Werktage",
         tariffNote:
-          'Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301; HS-Code und Zollbehandlung bitte mit Ihrem Zollbroker bestätigen.',
+          "Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301. Das lizenzierte Zolllager-Produktionswerk ermöglicht die zoll- und einfuhrumsatzsteuerfreie Einfuhr von Vormaterialien (Import Duty & VAT/PPh 22 Exemption) sowie eine beschleunigte Zollabfertigung (Fast-Track Customs Clearance). Bitte bestätigen Sie HS-Code und Zollbehandlung mit Ihrem Zollbroker.",
       },
-      {
-        code: 'BD',
-        label: 'Bangladesch · Standorte Dhaka & Sylhet',
-        badge: 'EU/UK 0 % Zoll (EBA)',
-        bestFor:
-          'Volumenprogramme für EU/UK mit RB-BP-002 und zollfreier Einfuhr im Rahmen von EU EBA bei Bestellungen ab 3.000 Stk.',
-        moq: '3.000+ Stk.',
-        sampling: '7–15 Werktage (Muster aus Jiangmen)',
-        production: '30–55 Werktage',
-        tariffNote:
-          'Die zollfreie Behandlung nach EU EBA gilt für Waren mit Ursprung in Bangladesch nach den anwendbaren Ursprungsregeln; Versanddokumente werden pro Lieferung erstellt.',
-      },
-    ],
+          ],
     customizationOptions: [
       {
         title: 'Optionales Nylon-Upgrade',
@@ -2313,7 +2144,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       {
         label: 'MOQ & Lieferzeit',
         value:
-          'China: 200 Stk., Muster in 7–15 Werktagen; Indonesien: 500 Stk., Serienfertigung in 30–55 Werktagen nach Musterfreigabe & Anzahlung; Bangladesch: 3.000+ Stk., Serienfertigung in 30–55 Werktagen nach Musterfreigabe & Anzahlung',
+          "China: 200 Stk., Muster in 7–15 Werktagen; Indonesien: 500 Stk. im lizenzierten Zolllager-Produktionswerk, Serienfertigung in 30–55 Werktagen nach Musterfreigabe & Anzahlung",
       },
     ],
     cartonInfo: {
@@ -2384,8 +2215,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
     samplingLeadTime: '7–15 Werktage',
     moqChina: '200 Stk.',
     moqId: '500 Stk.',
-    moqBd: '3.000+ Stk.',
-    originOptions: [
+        originOptions: [
       {
         code: 'CN',
         label: 'China · Jiangmen – eigene Entwicklung & schnelle Musterfertigung',
@@ -2400,29 +2230,17 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       },
       {
         code: 'ID',
-        label: 'Indonesien · Zentraljava – skalierbare OEM/ODM-Serienfertigung',
-        badge: 'Skalierbare OEM/ODM-Serienfertigung',
+        label: "Indonesien · Zentraljava – Zolllager-Serienfertigung",
+        badge: "Kawasan Berikat · US Section 301-befreit",
         bestFor:
-          'Volumenprogramme für den US-Markt mit RB-BP-003, bei denen Bestellungen ab 3.000 Stk. nicht dem zusätzlichen 25 %-Zuschlag nach US Section 301 unterliegen.',
-        moq: '500 Stk.',
-        sampling: '7–15 Werktage (Muster aus Jiangmen)',
-        production: '30–55 Werktage',
+          "Serienprogramme für den US-Markt und internationale Handelsaufträge. Die Fertigung in unserem lizenzierten Zolllager-Produktionswerk in Zentraljava hält diese Bestellung außerhalb des zusätzlichen 25 %-Zuschlags nach US Section 301; importierte Stoffe, Reißverschlüsse und Beschläge werden mit Befreiung von Importzoll und Einfuhrumsatzsteuer (VAT/PPh 22 Exemption) in das Zolllagerverfahren eingeführt.",
+        moq: "500 Stk.",
+        sampling: "7–15 Werktage (Muster aus Jiangmen)",
+        production: "30–55 Werktage",
         tariffNote:
-          'Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301; HS-Code und Zollbehandlung bitte mit Ihrem Zollbroker bestätigen.',
+          "Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301. Das lizenzierte Zolllager-Produktionswerk ermöglicht die zoll- und einfuhrumsatzsteuerfreie Einfuhr von Vormaterialien (Import Duty & VAT/PPh 22 Exemption) sowie eine beschleunigte Zollabfertigung (Fast-Track Customs Clearance). Bitte bestätigen Sie HS-Code und Zollbehandlung mit Ihrem Zollbroker.",
       },
-      {
-        code: 'BD',
-        label: 'Bangladesch · Standorte Dhaka & Sylhet',
-        badge: 'EU/UK 0 % Zoll (EBA)',
-        bestFor:
-          'Volumenprogramme für EU/UK mit RB-BP-003 und zollfreier Einfuhr im Rahmen von EU EBA bei Bestellungen ab 3.000 Stk.',
-        moq: '3.000+ Stk.',
-        sampling: '7–15 Werktage (Muster aus Jiangmen)',
-        production: '30–55 Werktage',
-        tariffNote:
-          'Die zollfreie Behandlung nach EU EBA gilt für Waren mit Ursprung in Bangladesch nach den anwendbaren Ursprungsregeln; Versanddokumente werden pro Lieferung erstellt.',
-      },
-    ],
+          ],
     customizationOptions: [
       {
         title: 'Optionales Nylon-Upgrade',
@@ -2496,7 +2314,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       {
         label: 'MOQ & Lieferzeit',
         value:
-          'China: 200 Stk., Muster in 7–15 Werktagen; Indonesien: 500 Stk., Serienfertigung in 30–55 Werktagen nach Musterfreigabe & Anzahlung; Bangladesch: 3.000+ Stk., Serienfertigung in 30–55 Werktagen nach Musterfreigabe & Anzahlung',
+          "China: 200 Stk., Muster in 7–15 Werktagen; Indonesien: 500 Stk. im lizenzierten Zolllager-Produktionswerk, Serienfertigung in 30–55 Werktagen nach Musterfreigabe & Anzahlung",
       },
     ],
     cartonInfo: {
@@ -2567,8 +2385,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
     samplingLeadTime: '7–15 Werktage',
     moqChina: '200 Stk.',
     moqId: '500 Stk.',
-    moqBd: '3.000+ Stk.',
-    originOptions: [
+        originOptions: [
       {
         code: 'CN',
         label: 'China · Jiangmen – eigene Entwicklung & schnelle Musterfertigung',
@@ -2583,29 +2400,17 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       },
       {
         code: 'ID',
-        label: 'Indonesien · Zentraljava – skalierbare OEM/ODM-Serienfertigung',
-        badge: 'Skalierbare OEM/ODM-Serienfertigung',
+        label: "Indonesien · Zentraljava – Zolllager-Serienfertigung",
+        badge: "Kawasan Berikat · US Section 301-befreit",
         bestFor:
-          'Volumenprogramme für den US-Markt mit RB-BP-004, bei denen Bestellungen ab 3.000 Stk. nicht dem zusätzlichen 25 %-Zuschlag nach US Section 301 unterliegen.',
-        moq: '500 Stk.',
-        sampling: '7–15 Werktage (Muster aus Jiangmen)',
-        production: '30–55 Werktage',
+          "Serienprogramme für den US-Markt und internationale Handelsaufträge. Die Fertigung in unserem lizenzierten Zolllager-Produktionswerk in Zentraljava hält diese Bestellung außerhalb des zusätzlichen 25 %-Zuschlags nach US Section 301; importierte Stoffe, Reißverschlüsse und Beschläge werden mit Befreiung von Importzoll und Einfuhrumsatzsteuer (VAT/PPh 22 Exemption) in das Zolllagerverfahren eingeführt.",
+        moq: "500 Stk.",
+        sampling: "7–15 Werktage (Muster aus Jiangmen)",
+        production: "30–55 Werktage",
         tariffNote:
-          'Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301; HS-Code und Zollbehandlung bitte mit Ihrem Zollbroker bestätigen.',
+          "Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301. Das lizenzierte Zolllager-Produktionswerk ermöglicht die zoll- und einfuhrumsatzsteuerfreie Einfuhr von Vormaterialien (Import Duty & VAT/PPh 22 Exemption) sowie eine beschleunigte Zollabfertigung (Fast-Track Customs Clearance). Bitte bestätigen Sie HS-Code und Zollbehandlung mit Ihrem Zollbroker.",
       },
-      {
-        code: 'BD',
-        label: 'Bangladesch · Standorte Dhaka & Sylhet',
-        badge: 'EU/UK 0 % Zoll (EBA)',
-        bestFor:
-          'Volumenprogramme für EU/UK mit RB-BP-004 und zollfreier Einfuhr im Rahmen von EU EBA bei Bestellungen ab 3.000 Stk.',
-        moq: '3.000+ Stk.',
-        sampling: '7–15 Werktage (Muster aus Jiangmen)',
-        production: '30–55 Werktage',
-        tariffNote:
-          'Die zollfreie Behandlung nach EU EBA gilt für Waren mit Ursprung in Bangladesch nach den anwendbaren Ursprungsregeln; Versanddokumente werden pro Lieferung erstellt.',
-      },
-    ],
+          ],
     customizationOptions: [
       {
         title: 'Optionales Nylon-Upgrade',
@@ -2678,7 +2483,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       {
         label: 'MOQ & Lieferzeit',
         value:
-          'China: 200 Stk., Muster in 7–15 Werktagen; Indonesien: 500 Stk., Serienfertigung in 30–55 Werktagen nach Musterfreigabe & Anzahlung; Bangladesch: 3.000+ Stk., Serienfertigung in 30–55 Werktagen nach Musterfreigabe & Anzahlung',
+          "China: 200 Stk., Muster in 7–15 Werktagen; Indonesien: 500 Stk. im lizenzierten Zolllager-Produktionswerk, Serienfertigung in 30–55 Werktagen nach Musterfreigabe & Anzahlung",
       },
     ],
     cartonInfo: {
@@ -2749,8 +2554,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
     samplingLeadTime: '7–15 Werktage',
     moqChina: '200 Stk.',
     moqId: '500 Stk.',
-    moqBd: '3.000+ Stk.',
-    originOptions: [
+        originOptions: [
       {
         code: 'CN',
         label: 'China · Jiangmen – eigene Entwicklung & schnelle Musterfertigung',
@@ -2765,29 +2569,17 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       },
       {
         code: 'ID',
-        label: 'Indonesien · Zentraljava – skalierbare OEM/ODM-Serienfertigung',
-        badge: 'Skalierbare OEM/ODM-Serienfertigung',
+        label: "Indonesien · Zentraljava – Zolllager-Serienfertigung",
+        badge: "Kawasan Berikat · US Section 301-befreit",
         bestFor:
-          'Volumenprogramme für den US-Markt mit RB-BP-005, bei denen Bestellungen ab 3.000 Stk. nicht dem zusätzlichen 25 %-Zuschlag nach US Section 301 unterliegen.',
-        moq: '500 Stk.',
-        sampling: '7–15 Werktage (Muster aus Jiangmen)',
-        production: '30–55 Werktage',
+          "Serienprogramme für den US-Markt und internationale Handelsaufträge. Die Fertigung in unserem lizenzierten Zolllager-Produktionswerk in Zentraljava hält diese Bestellung außerhalb des zusätzlichen 25 %-Zuschlags nach US Section 301; importierte Stoffe, Reißverschlüsse und Beschläge werden mit Befreiung von Importzoll und Einfuhrumsatzsteuer (VAT/PPh 22 Exemption) in das Zolllagerverfahren eingeführt.",
+        moq: "500 Stk.",
+        sampling: "7–15 Werktage (Muster aus Jiangmen)",
+        production: "30–55 Werktage",
         tariffNote:
-          'Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301; HS-Code und Zollbehandlung bitte mit Ihrem Zollbroker bestätigen.',
+          "Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301. Das lizenzierte Zolllager-Produktionswerk ermöglicht die zoll- und einfuhrumsatzsteuerfreie Einfuhr von Vormaterialien (Import Duty & VAT/PPh 22 Exemption) sowie eine beschleunigte Zollabfertigung (Fast-Track Customs Clearance). Bitte bestätigen Sie HS-Code und Zollbehandlung mit Ihrem Zollbroker.",
       },
-      {
-        code: 'BD',
-        label: 'Bangladesch · Standorte Dhaka & Sylhet',
-        badge: 'EU/UK 0 % Zoll (EBA)',
-        bestFor:
-          'Volumenprogramme für EU/UK mit RB-BP-005 und zollfreier Einfuhr im Rahmen von EU EBA bei Bestellungen ab 3.000 Stk.',
-        moq: '3.000+ Stk.',
-        sampling: '7–15 Werktage (Muster aus Jiangmen)',
-        production: '30–55 Werktage',
-        tariffNote:
-          'Die zollfreie Behandlung nach EU EBA gilt für Waren mit Ursprung in Bangladesch nach den anwendbaren Ursprungsregeln; Versanddokumente werden pro Lieferung erstellt.',
-      },
-    ],
+          ],
     customizationOptions: [
       {
         title: 'Optionales Nylon-Upgrade',
@@ -2860,7 +2652,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       {
         label: 'MOQ & Lieferzeit',
         value:
-          'China: 200 Stk., Muster in 7–15 Werktagen; Indonesien: 500 Stk., Serienfertigung in 30–55 Werktagen nach Musterfreigabe & Anzahlung; Bangladesch: 3.000+ Stk., Serienfertigung in 30–55 Werktagen nach Musterfreigabe & Anzahlung',
+          "China: 200 Stk., Muster in 7–15 Werktagen; Indonesien: 500 Stk. im lizenzierten Zolllager-Produktionswerk, Serienfertigung in 30–55 Werktagen nach Musterfreigabe & Anzahlung",
       },
     ],
     cartonInfo: {
@@ -2931,8 +2723,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
     samplingLeadTime: '7–15 Werktage',
     moqChina: '200 Stk.',
     moqId: '500 Stk.',
-    moqBd: '3.000+ Stk.',
-    originOptions: [
+        originOptions: [
       {
         code: 'CN',
         label: 'China · Jiangmen – eigene Entwicklung & schnelle Musterfertigung',
@@ -2947,29 +2738,17 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       },
       {
         code: 'ID',
-        label: 'Indonesien · Zentraljava – skalierbare OEM/ODM-Serienfertigung',
-        badge: 'Skalierbare OEM/ODM-Serienfertigung',
+        label: "Indonesien · Zentraljava – Zolllager-Serienfertigung",
+        badge: "Kawasan Berikat · US Section 301-befreit",
         bestFor:
-          'Volumenprogramme für den US-Markt mit RB-BP-006, bei denen Bestellungen ab 3.000 Stk. nicht dem zusätzlichen 25 %-Zuschlag nach US Section 301 unterliegen.',
-        moq: '500 Stk.',
-        sampling: '7–15 Werktage (Muster aus Jiangmen)',
-        production: '30–55 Werktage',
+          "Serienprogramme für den US-Markt und internationale Handelsaufträge. Die Fertigung in unserem lizenzierten Zolllager-Produktionswerk in Zentraljava hält diese Bestellung außerhalb des zusätzlichen 25 %-Zuschlags nach US Section 301; importierte Stoffe, Reißverschlüsse und Beschläge werden mit Befreiung von Importzoll und Einfuhrumsatzsteuer (VAT/PPh 22 Exemption) in das Zolllagerverfahren eingeführt.",
+        moq: "500 Stk.",
+        sampling: "7–15 Werktage (Muster aus Jiangmen)",
+        production: "30–55 Werktage",
         tariffNote:
-          'Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301; HS-Code und Zollbehandlung bitte mit Ihrem Zollbroker bestätigen.',
+          "Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301. Das lizenzierte Zolllager-Produktionswerk ermöglicht die zoll- und einfuhrumsatzsteuerfreie Einfuhr von Vormaterialien (Import Duty & VAT/PPh 22 Exemption) sowie eine beschleunigte Zollabfertigung (Fast-Track Customs Clearance). Bitte bestätigen Sie HS-Code und Zollbehandlung mit Ihrem Zollbroker.",
       },
-      {
-        code: 'BD',
-        label: 'Bangladesch · Standorte Dhaka & Sylhet',
-        badge: 'EU/UK 0 % Zoll (EBA)',
-        bestFor:
-          'Volumenprogramme für EU/UK mit RB-BP-006 und zollfreier Einfuhr im Rahmen von EU EBA bei Bestellungen ab 3.000 Stk.',
-        moq: '3.000+ Stk.',
-        sampling: '7–15 Werktage (Muster aus Jiangmen)',
-        production: '30–55 Werktage',
-        tariffNote:
-          'Die zollfreie Behandlung nach EU EBA gilt für Waren mit Ursprung in Bangladesch nach den anwendbaren Ursprungsregeln; Versanddokumente werden pro Lieferung erstellt.',
-      },
-    ],
+          ],
     customizationOptions: [
       {
         title: 'Echtleder-Option',
@@ -3043,7 +2822,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       {
         label: 'MOQ & Lieferzeit',
         value:
-          'China: 200 Stk., Muster in 7–15 Werktagen; Indonesien: 500 Stk., Serienfertigung in 30–55 Werktagen nach Musterfreigabe & Anzahlung; Bangladesch: 3.000+ Stk., Serienfertigung in 30–55 Werktagen nach Musterfreigabe & Anzahlung',
+          "China: 200 Stk., Muster in 7–15 Werktagen; Indonesien: 500 Stk. im lizenzierten Zolllager-Produktionswerk, Serienfertigung in 30–55 Werktagen nach Musterfreigabe & Anzahlung",
       },
     ],
     cartonInfo: {
@@ -3113,8 +2892,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
     samplingLeadTime: '7–15 Werktage',
     moqChina: '200 Stk.',
     moqId: '500 Stk.',
-    moqBd: '3.000+ Stk.',
-    originOptions: [
+        originOptions: [
       {
         code: 'CN',
         label: 'China · Jiangmen – eigene Entwicklung & schnelle Musterfertigung',
@@ -3129,29 +2907,17 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       },
       {
         code: 'ID',
-        label: 'Indonesien · Zentraljava – skalierbare OEM/ODM-Serienfertigung',
-        badge: 'Skalierbare OEM/ODM-Serienfertigung',
+        label: "Indonesien · Zentraljava – Zolllager-Serienfertigung",
+        badge: "Kawasan Berikat · US Section 301-befreit",
         bestFor:
-          'Volumenprogramme für den US-Markt mit RB-WM-001, bei denen Bestellungen ab 3.000 Stk. nicht dem zusätzlichen 25 %-Zuschlag nach US Section 301 unterliegen.',
-        moq: '500 Stk.',
-        sampling: '7–15 Werktage (Muster aus Jiangmen)',
-        production: '30–55 Werktage',
+          "Serienprogramme für den US-Markt und internationale Handelsaufträge. Die Fertigung in unserem lizenzierten Zolllager-Produktionswerk in Zentraljava hält diese Bestellung außerhalb des zusätzlichen 25 %-Zuschlags nach US Section 301; importierte Stoffe, Reißverschlüsse und Beschläge werden mit Befreiung von Importzoll und Einfuhrumsatzsteuer (VAT/PPh 22 Exemption) in das Zolllagerverfahren eingeführt.",
+        moq: "500 Stk.",
+        sampling: "7–15 Werktage (Muster aus Jiangmen)",
+        production: "30–55 Werktage",
         tariffNote:
-          'Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301; HS-Code und Zollbehandlung bitte mit Ihrem Zollbroker bestätigen.',
+          "Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301. Das lizenzierte Zolllager-Produktionswerk ermöglicht die zoll- und einfuhrumsatzsteuerfreie Einfuhr von Vormaterialien (Import Duty & VAT/PPh 22 Exemption) sowie eine beschleunigte Zollabfertigung (Fast-Track Customs Clearance). Bitte bestätigen Sie HS-Code und Zollbehandlung mit Ihrem Zollbroker.",
       },
-      {
-        code: 'BD',
-        label: 'Bangladesch · Standorte Dhaka & Sylhet',
-        badge: 'EU/UK 0 % Zoll (EBA)',
-        bestFor:
-          'Volumenprogramme für EU/UK mit RB-WM-001 und zollfreier Einfuhr im Rahmen von EU EBA bei Bestellungen ab 3.000 Stk.',
-        moq: '3.000+ Stk.',
-        sampling: '7–15 Werktage (Muster aus Jiangmen)',
-        production: '30–55 Werktage',
-        tariffNote:
-          'Die zollfreie Behandlung nach EU EBA gilt für Waren mit Ursprung in Bangladesch nach den anwendbaren Ursprungsregeln; Versanddokumente werden pro Lieferung erstellt.',
-      },
-    ],
+          ],
     customizationOptions: [
       {
         title: 'Mikrofaserleder',
@@ -3231,7 +2997,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       {
         label: 'MOQ & Lieferzeit',
         value:
-          'China: 200 Stk., Muster in 7–15 Werktagen; Indonesien: 500 Stk., Serienfertigung in 30–55 Werktagen nach Musterfreigabe & Anzahlung; Bangladesch: 3.000+ Stk., Serienfertigung in 30–55 Werktagen nach Musterfreigabe & Anzahlung',
+          "China: 200 Stk., Muster in 7–15 Werktagen; Indonesien: 500 Stk. im lizenzierten Zolllager-Produktionswerk, Serienfertigung in 30–55 Werktagen nach Musterfreigabe & Anzahlung",
       },
     ],
     cartonInfo: {

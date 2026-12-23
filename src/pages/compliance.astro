@@ -17,6 +17,8 @@ const pageData = await sanityClient.fetch(query) || {};
 // ✨ 核心 SEO 提取与保底逻辑
 const seo = pageData.seo || {};
 const pageTitle = seo.metaTitle || "Compliance & ESG | Royalbudd Bag Manufacturing";
+const pageDesc = seo.metaDescription || "Compliance & ESG at Royalbudd: BSCI, SEDEX, ISO 9001:2015 and GRS standards across our Jiangmen R&D hub in China and our licensed Kawasan Berikat bonded manufacturing facility in Central Java, Indonesia.";
+const pageKeywords = seo.keywords || "Compliance ESG bag manufacturer, BSCI, SEDEX, ISO 9001, GRS, REACH, Kawasan Berikat bonded facility, Jiangmen, Central Java";
 
 const heroTitle = pageData.heroTitle || "Uncompromising Ethics & Quality.";
 const heroSub = pageData.heroSub || "Global sourcing demands absolute transparency. Royalbudd operates under the strictest international standards for social compliance, quality management, and environmental sustainability.";
@@ -31,14 +33,14 @@ const certs = pageData.certifications && pageData.certifications.length > 0 ? pa
 
 const esg = pageData.esgInitiatives && pageData.esgInitiatives.length > 0 ? pageData.esgInitiatives : [
   { title: 'Sustainable Material Sourcing', desc: 'We offer an extensive library of GRS-certified recycled RPET fabrics, drastically reducing carbon footprint without compromising durability.', image: null },
-  { title: 'Fair Labor & Worker Welfare', desc: 'Our facilities in China, Indonesia, and Bangladesh strictly adhere to local labor laws, zero-tolerance for forced labor, and prioritize a safe, ergonomic working environment.', image: null }
+  { title: 'Fair Labor & Worker Welfare', desc: 'Our facilities in Jiangmen, China, and Central Java, Indonesia strictly adhere to local labor laws, zero-tolerance for forced labor, and prioritize a safe, ergonomic working environment.', image: null }
 ];
 ---
 
 <Layout 
   title={pageTitle}
-  description={seo.metaDescription}
-  keywords={seo.keywords}
+  description={pageDesc}
+  keywords={pageKeywords}
 >
   <main class="bg-[#0a0a0a] min-h-screen">
     

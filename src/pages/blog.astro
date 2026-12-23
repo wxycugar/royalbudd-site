@@ -4,17 +4,17 @@ import Layout from '../layouts/Layout.astro';
 // 💡 已移除多余的 Footer 引入
 import { sanityClient } from "sanity:client";
 import imageUrlBuilder from "@sanity/image-url";
-import { normalizeSlug } from '../lib/catalog';
+import { getPosts } from '../lib/catalog';
 
 const builder = imageUrlBuilder(sanityClient);
 function urlFor(source: any) { return source ? builder.image(source).auto('format').url() : ''; }
 
-// 核心：只抓取 postType == 'blog' 的文章
-const posts = await sanityClient.fetch(`*[_type == "post" && postType == "blog"] | order(publishedAt desc)`);
+// 核心：只保留 postType == 'blog' 的文章（统一走 catalog 过滤与 legacyCopy 清洗）
+const posts = (await getPosts()).filter((post) => post.postType === 'blog');
 
 // ✨ 新增：为行业博客聚合页硬编码专属的 B2B SEO 数据
 const pageTitle = "Bag Manufacturing Industry Blog & Supply Chain Insights | Royalbudd";
-const pageDesc = "Explore expert insights on bag manufacturing, global supply chain trends, zero-tariff strategies, and material innovations from Royalbudd's industry blog.";
+const pageDesc = "Explore expert insights on bag manufacturing, global supply chain trends, tariff-optimized sourcing, and material innovations from Royalbudd's industry blog.";
 const pageKeywords = "bag manufacturing blog, supply chain insights, backpack OEM trends, bag factory news, textile material innovations, B2B bag supplier guide";
 ---
 
@@ -33,7 +33,7 @@ const pageKeywords = "bag manufacturing blog, supply chain insights, backpack OE
 
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
         {posts.map((post: any) => (
-          <a href={`/post/${normalizeSlug(post.slug.current)}/`} class="group bg-[#111111] border border-gray-800 rounded-3xl overflow-hidden hover:border-[#D4AF37]/50 transition-all flex flex-col">
+          <a href={`/post/${post.slug}/`} class="group bg-[#111111] border border-gray-800 rounded-3xl overflow-hidden hover:border-[#D4AF37]/50 transition-all flex flex-col">
             <div class="aspect-[4/3] bg-gray-900 relative overflow-hidden">
               {post.mainImage && (
                 <img src={urlFor(post.mainImage)} alt={post.title} class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 opacity-80 group-hover:opacity-100" />

@@ -30,8 +30,7 @@ export const schoolProductOverlays: Record<string, GermanProductOverlay> = {
     samplingLeadTime: '7–15 Werktage',
     moqChina: '200 Stk.',
     moqId: '500 Stk.',
-    moqBd: '3.000+ Stk.',
-    originOptions: [
+        originOptions: [
       {
         code: 'CN',
         label: 'China · Jiangmen – eigene Entwicklung & schnelle Musterfertigung',
@@ -46,29 +45,17 @@ export const schoolProductOverlays: Record<string, GermanProductOverlay> = {
       },
       {
         code: 'ID',
-        label: 'Indonesien · Zentraljava – skalierbare OEM/ODM-Serienfertigung',
-        badge: 'Skalierbare OEM/ODM-Serienfertigung',
+        label: "Indonesien · Zentraljava – Zolllager-Serienfertigung",
+        badge: "Kawasan Berikat · US Section 301-befreit",
         bestFor:
-          'Back-to-School- und Campus-Handelsvolumen für den US-Markt. Die Fertigung in Indonesien vermeidet den zusätzlichen 25 %-Zuschlag nach US Section 301 bei Großbestellungen.',
-        moq: '500 Stk.',
-        sampling: '7–15 Werktage (Muster aus Jiangmen)',
-        production: '30–55 Werktage',
+          "Serienprogramme für den US-Markt und internationale Handelsaufträge. Die Fertigung in unserem lizenzierten Zolllager-Produktionswerk in Zentraljava hält diese Bestellung außerhalb des zusätzlichen 25 %-Zuschlags nach US Section 301; importierte Stoffe, Reißverschlüsse und Beschläge werden mit Befreiung von Importzoll und Einfuhrumsatzsteuer (VAT/PPh 22 Exemption) in das Zolllagerverfahren eingeführt.",
+        moq: "500 Stk.",
+        sampling: "7–15 Werktage (Muster aus Jiangmen)",
+        production: "30–55 Werktage",
         tariffNote:
-          'Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301. HS-Code und aktuelle Zollbehandlung bitte mit Ihrem Zollbroker bestätigen.',
+          "Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301. Das lizenzierte Zolllager-Produktionswerk ermöglicht die zoll- und einfuhrumsatzsteuerfreie Einfuhr von Vormaterialien (Import Duty & VAT/PPh 22 Exemption) sowie eine beschleunigte Zollabfertigung (Fast-Track Customs Clearance). Bitte bestätigen Sie HS-Code und Zollbehandlung mit Ihrem Zollbroker.",
       },
-      {
-        code: 'BD',
-        label: 'Bangladesch · Standorte Dhaka & Sylhet',
-        badge: 'EU/UK 0 % Zoll (EBA)',
-        bestFor:
-          'Schulhandel, Uniformprogramme und Ausschreibungen in der EU/UK. Die Fertigung in Bangladesch ist im Rahmen von EU EBA zollfrei in die EU und das Vereinigte Königreich.',
-        moq: '3.000+ Stk.',
-        sampling: '7–15 Werktage (Muster aus Jiangmen)',
-        production: '30–55 Werktage',
-        tariffNote:
-          'Die zollfreie Behandlung nach EU EBA gilt für Waren mit Ursprung in Bangladesch nach den anwendbaren Ursprungsregeln. Die Dokumentation wird pro Lieferung erstellt.',
-      },
-    ],
+          ],
     customizationOptions: [
       {
         title: 'Logo-Applikation',
@@ -138,7 +125,7 @@ export const schoolProductOverlays: Record<string, GermanProductOverlay> = {
       {
         label: 'MOQ & Lieferzeit',
         value:
-          'China: 200 Stk., Muster in 7–15 Werktagen; Indonesien: 500 Stk., Serienfertigung in 30–55 Werktagen nach Musterfreigabe & Anzahlung; Bangladesch: 3.000+ Stk., Serienfertigung in 30–55 Werktagen nach Musterfreigabe & Anzahlung',
+          "China: 200 Stk., Muster in 7–15 Werktagen; Indonesien: 500 Stk. im lizenzierten Zolllager-Produktionswerk, Serienfertigung in 30–55 Werktagen nach Musterfreigabe & Anzahlung",
       },
     ],
     cartonInfo: {
@@ -170,7 +157,7 @@ export const schoolProductOverlays: Record<string, GermanProductOverlay> = {
       {
         question: 'Wie hoch ist die MOQ und wie funktioniert die Produktion an zwei Standorten?',
         answer:
-          'Die Produktion in China beginnt bei 200 Stk. pro Modell mit einem Muster in 7–15 Werktagen aus Jiangmen. Für Großmengen produziert Indonesien ab 500 Stk. pro Modell und Bangladesch ab 3.000 Stk. pro Modell in 30–55 Werktagen nach Musterfreigabe & Anzahlung: Indonesien vermeidet die zusätzlichen 25 % US Section 301-Zölle, Bangladesch bietet 0 % EU/UK-Zoll im Rahmen von EU EBA.',
+          "Die Produktion in China beginnt bei 200 Stk. pro Modell mit einem Muster in 7–15 Werktagen aus Jiangmen. Für Großmengen produziert unser lizenziertes Zolllager-Produktionswerk in Zentraljava, Indonesien ab 500 Stk. pro Modell in 30–55 Werktagen nach Musterfreigabe & Anzahlung und vermeidet die zusätzlichen 25 % US Section 301-Zölle.",
       },
       {
         question: 'Welche Leistungen umfasst die FOB-Referenz für BP26004?',
@@ -217,8 +204,7 @@ export const schoolProductOverlays: Record<string, GermanProductOverlay> = {
     samplingLeadTime: '7–15 Werktage',
     moqChina: '200 Stk.',
     moqId: '500 Stk.',
-    moqBd: '3.000+ Stk.',
-    originOptions: [
+        originOptions: [
       {
         code: 'CN',
         label: 'China · Jiangmen – eigene Entwicklung & schnelle Musterfertigung',
@@ -233,29 +219,17 @@ export const schoolProductOverlays: Record<string, GermanProductOverlay> = {
       },
       {
         code: 'ID',
-        label: 'Indonesien · Zentraljava – skalierbare OEM/ODM-Serienfertigung',
-        badge: 'Skalierbare OEM/ODM-Serienfertigung',
+        label: "Indonesien · Zentraljava – Zolllager-Serienfertigung",
+        badge: "Kawasan Berikat · US Section 301-befreit",
         bestFor:
-          'Back-to-School- und Campus-Handelsprogramme für den US-Markt, die diesen 15-Zoll-Schulrucksack auf 500 Stk. skalieren und den zusätzlichen 25 %-Zuschlag nach US Section 301 vermeiden.',
-        moq: '500 Stk.',
-        sampling: '7–15 Werktage (Muster aus Jiangmen)',
-        production: '30–55 Werktage',
+          "Serienprogramme für den US-Markt und internationale Handelsaufträge. Die Fertigung in unserem lizenzierten Zolllager-Produktionswerk in Zentraljava hält diese Bestellung außerhalb des zusätzlichen 25 %-Zuschlags nach US Section 301; importierte Stoffe, Reißverschlüsse und Beschläge werden mit Befreiung von Importzoll und Einfuhrumsatzsteuer (VAT/PPh 22 Exemption) in das Zolllagerverfahren eingeführt.",
+        moq: "500 Stk.",
+        sampling: "7–15 Werktage (Muster aus Jiangmen)",
+        production: "30–55 Werktage",
         tariffNote:
-          'Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301; HS-Code und Zollbehandlung bitte mit Ihrem Zollbroker bestätigen.',
+          "Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301. Das lizenzierte Zolllager-Produktionswerk ermöglicht die zoll- und einfuhrumsatzsteuerfreie Einfuhr von Vormaterialien (Import Duty & VAT/PPh 22 Exemption) sowie eine beschleunigte Zollabfertigung (Fast-Track Customs Clearance). Bitte bestätigen Sie HS-Code und Zollbehandlung mit Ihrem Zollbroker.",
       },
-      {
-        code: 'BD',
-        label: 'Bangladesch · Standorte Dhaka & Sylhet',
-        badge: 'EU/UK 0 % Zoll (EBA)',
-        bestFor:
-          'Back-to-School-Handel und Uniformprogramme in der EU/UK mit 3.000+ Stk. dieses Schulrucksacks und 0 % Zoll im Rahmen von EU EBA.',
-        moq: '3.000+ Stk.',
-        sampling: '7–15 Werktage (Muster aus Jiangmen)',
-        production: '30–55 Werktage',
-        tariffNote:
-          'Die zollfreie Behandlung nach EU EBA gilt für Waren mit Ursprung in Bangladesch nach den anwendbaren Ursprungsregeln; Compliance- und Versanddokumente werden pro Auftrag erstellt.',
-      },
-    ],
+          ],
     customizationOptions: [
       {
         title: 'Logo-Applikation',
@@ -355,7 +329,7 @@ export const schoolProductOverlays: Record<string, GermanProductOverlay> = {
       {
         question: 'Welche Mindestbestellmenge (MOQ) gilt für Back-to-School-Bestellungen des BB26003?',
         answer:
-          'Die MOQ beträgt 200 Stk. pro Modell in Jiangmen, China, 500 Stk. pro Modell in Zentraljava, Indonesien, und 3.000+ Stk. pro Modell in Bangladesch. Muster entstehen in 7–15 Werktagen nach Mustergebühr und Artwork-Freigabe; die Serienfertigung aus Indonesien vermeidet den zusätzlichen 25 %-Zuschlag nach US Section 301, Bangladesch profitiert von 0 % EU/UK-Zoll im Rahmen von EU EBA. Die FOB-Referenz liegt bei 6,80–9,60 USD pro Stück.',
+          "Die MOQ beträgt 200 Stk. pro Modell in Jiangmen, China und 500 Stk. pro Modell in unserem lizenzierten Zolllager-Produktionswerk in Zentraljava, Indonesien. Muster entstehen in 7–15 Werktagen nach Mustergebühr und Artwork-Freigabe; die Serienfertigung in Indonesien vermeidet den zusätzlichen 25 %-Zuschlag nach US Section 301. Die FOB-Referenz liegt bei 6,80–9,60 USD pro Stück.",
       },
     ],
     quickSpecs: {
@@ -397,8 +371,7 @@ export const schoolProductOverlays: Record<string, GermanProductOverlay> = {
     samplingLeadTime: '7–15 Werktage',
     moqChina: '200 Stk.',
     moqId: '500 Stk.',
-    moqBd: '3.000+ Stk.',
-    originOptions: [
+        originOptions: [
       {
         code: 'CN',
         label: 'China · Jiangmen – eigene Entwicklung & schnelle Musterfertigung',
@@ -413,29 +386,17 @@ export const schoolProductOverlays: Record<string, GermanProductOverlay> = {
       },
       {
         code: 'ID',
-        label: 'Indonesien · Zentraljava – skalierbare OEM/ODM-Serienfertigung',
-        badge: 'Skalierbare OEM/ODM-Serienfertigung',
+        label: "Indonesien · Zentraljava – Zolllager-Serienfertigung",
+        badge: "Kawasan Berikat · US Section 301-befreit",
         bestFor:
-          'Back-to-School- und Campus-Handelsprogramme für den US-Markt mit 500 Stk. dieses Rolltop-Schulrucksacks ohne den zusätzlichen 25 %-Zuschlag nach US Section 301.',
-        moq: '500 Stk.',
-        sampling: '7–15 Werktage (Muster aus Jiangmen)',
-        production: '30–55 Werktage',
+          "Serienprogramme für den US-Markt und internationale Handelsaufträge. Die Fertigung in unserem lizenzierten Zolllager-Produktionswerk in Zentraljava hält diese Bestellung außerhalb des zusätzlichen 25 %-Zuschlags nach US Section 301; importierte Stoffe, Reißverschlüsse und Beschläge werden mit Befreiung von Importzoll und Einfuhrumsatzsteuer (VAT/PPh 22 Exemption) in das Zolllagerverfahren eingeführt.",
+        moq: "500 Stk.",
+        sampling: "7–15 Werktage (Muster aus Jiangmen)",
+        production: "30–55 Werktage",
         tariffNote:
-          'Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301; HS-Code und Zollbehandlung bitte mit Ihrem Zollbroker bestätigen.',
+          "Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301. Das lizenzierte Zolllager-Produktionswerk ermöglicht die zoll- und einfuhrumsatzsteuerfreie Einfuhr von Vormaterialien (Import Duty & VAT/PPh 22 Exemption) sowie eine beschleunigte Zollabfertigung (Fast-Track Customs Clearance). Bitte bestätigen Sie HS-Code und Zollbehandlung mit Ihrem Zollbroker.",
       },
-      {
-        code: 'BD',
-        label: 'Bangladesch · Standorte Dhaka & Sylhet',
-        badge: 'EU/UK 0 % Zoll (EBA)',
-        bestFor:
-          'Schulhandel und Back-to-School-Ausschreibungen in der EU/UK mit 3.000+ Stk. dieses minimalistischen Rolltop-Modells und zollfreier Einfuhr im Rahmen von EU EBA.',
-        moq: '3.000+ Stk.',
-        sampling: '7–15 Werktage (Muster aus Jiangmen)',
-        production: '30–55 Werktage',
-        tariffNote:
-          'Die zollfreie Behandlung nach EU EBA gilt für Waren mit Ursprung in Bangladesch nach den anwendbaren Ursprungsregeln; Versand- und Compliance-Dokumente werden pro Auftrag erstellt.',
-      },
-    ],
+          ],
     customizationOptions: [
       {
         title: 'Logo-Applikation',
@@ -537,7 +498,7 @@ export const schoolProductOverlays: Record<string, GermanProductOverlay> = {
       {
         question: 'Welche Compliance- und MOQ-Bedingungen gelten für diesen Rolltop-Schulrucksack?',
         answer:
-          'Die MOQ für Ihre Bestellung liegt bei 200 Stk. mit Mustern in 7–15 Werktagen aus Jiangmen. Prüfungen nach CPSIA, REACH und EN71 veranlassen wir für US-/EU-Schulaufträge; Mengen ab 3.000 Stk. fertigen wir in Indonesien (ohne US-Section-301-Zuschlag) oder in Bangladesch (0 % EU/UK-Zoll im Rahmen von EU EBA). Die FOB-Referenz für den BB26002 liegt bei 5,90–8,20 USD pro Stück.',
+          "Die MOQ für Ihre Bestellung liegt bei 200 Stk. mit Mustern in 7–15 Werktagen aus Jiangmen. Prüfungen nach CPSIA, REACH und EN71 veranlassen wir für US-/EU-Schulaufträge; Mengen ab 500 Stk. fertigen wir in unserem lizenzierten Zolllager-Produktionswerk in Zentraljava, Indonesien (ohne US-Section-301-Zuschlag). Die FOB-Referenz für den BB26002 liegt bei 5,90–8,20 USD pro Stück.",
       },
     ],
     quickSpecs: {
@@ -579,8 +540,7 @@ export const schoolProductOverlays: Record<string, GermanProductOverlay> = {
     samplingLeadTime: '7–15 Werktage',
     moqChina: '200 Stk.',
     moqId: '500 Stk.',
-    moqBd: '3.000+ Stk.',
-    originOptions: [
+        originOptions: [
       {
         code: 'CN',
         label: 'China · Jiangmen – eigene Entwicklung & schnelle Musterfertigung',
@@ -595,29 +555,17 @@ export const schoolProductOverlays: Record<string, GermanProductOverlay> = {
       },
       {
         code: 'ID',
-        label: 'Indonesien · Zentraljava – skalierbare OEM/ODM-Serienfertigung',
-        badge: 'Skalierbare OEM/ODM-Serienfertigung',
+        label: "Indonesien · Zentraljava – Zolllager-Serienfertigung",
+        badge: "Kawasan Berikat · US Section 301-befreit",
         bestFor:
-          'Back-to-School- und Campus-Handelsprogramme für den US-Markt, die diesen Damen-Rolltop-Rucksack auf 500 Stk. skalieren und den zusätzlichen 25 %-Zuschlag nach US Section 301 vermeiden.',
-        moq: '500 Stk.',
-        sampling: '7–15 Werktage (Muster aus Jiangmen)',
-        production: '30–55 Werktage',
+          "Serienprogramme für den US-Markt und internationale Handelsaufträge. Die Fertigung in unserem lizenzierten Zolllager-Produktionswerk in Zentraljava hält diese Bestellung außerhalb des zusätzlichen 25 %-Zuschlags nach US Section 301; importierte Stoffe, Reißverschlüsse und Beschläge werden mit Befreiung von Importzoll und Einfuhrumsatzsteuer (VAT/PPh 22 Exemption) in das Zolllagerverfahren eingeführt.",
+        moq: "500 Stk.",
+        sampling: "7–15 Werktage (Muster aus Jiangmen)",
+        production: "30–55 Werktage",
         tariffNote:
-          'Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301; HS-Code und Zollbehandlung bitte mit Ihrem Zollbroker bestätigen.',
+          "Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301. Das lizenzierte Zolllager-Produktionswerk ermöglicht die zoll- und einfuhrumsatzsteuerfreie Einfuhr von Vormaterialien (Import Duty & VAT/PPh 22 Exemption) sowie eine beschleunigte Zollabfertigung (Fast-Track Customs Clearance). Bitte bestätigen Sie HS-Code und Zollbehandlung mit Ihrem Zollbroker.",
       },
-      {
-        code: 'BD',
-        label: 'Bangladesch · Standorte Dhaka & Sylhet',
-        badge: 'EU/UK 0 % Zoll (EBA)',
-        bestFor:
-          'Schulhandel und Back-to-School-Einkäufer in der EU/UK mit 3.000+ Stk. dieses Damen-Rolltop-Rucksacks und 0 % Zoll im Rahmen von EU EBA.',
-        moq: '3.000+ Stk.',
-        sampling: '7–15 Werktage (Muster aus Jiangmen)',
-        production: '30–55 Werktage',
-        tariffNote:
-          'Die zollfreie Behandlung nach EU EBA gilt für Waren mit Ursprung in Bangladesch nach den anwendbaren Ursprungsregeln; Compliance- und Versanddokumente werden pro Auftrag erstellt.',
-      },
-    ],
+          ],
     customizationOptions: [
       {
         title: 'Logo-Applikation',
@@ -720,7 +668,7 @@ export const schoolProductOverlays: Record<string, GermanProductOverlay> = {
       {
         question: 'Welche Mindestbestellmenge (MOQ) und Compliance-Optionen gelten für diesen Rolltop-Rucksack?',
         answer:
-          'Die MOQ liegt bei 200 Stk., Muster liefern wir Ihnen in 7–15 Werktagen aus Jiangmen. Prüfungen nach CPSIA, REACH und EN71 veranlassen wir für US-/EU-Schulaufträge; Mengen ab 3.000 Stk. fertigen wir in Indonesien (ohne US-Section-301-Zuschlag) oder in Bangladesch (0 % EU/UK-Zoll im Rahmen von EU EBA). Die FOB-Referenz für den BP26006 liegt bei 6,40–9,20 USD pro Stück.',
+          "Die MOQ liegt bei 200 Stk., Muster liefern wir Ihnen in 7–15 Werktagen aus Jiangmen. Prüfungen nach CPSIA, REACH und EN71 veranlassen wir für US-/EU-Schulaufträge; Mengen ab 500 Stk. fertigen wir in unserem lizenzierten Zolllager-Produktionswerk in Zentraljava, Indonesien (ohne US-Section-301-Zuschlag). Die FOB-Referenz für den BP26006 liegt bei 6,40–9,20 USD pro Stück.",
       },
     ],
     quickSpecs: {
@@ -762,8 +710,7 @@ export const schoolProductOverlays: Record<string, GermanProductOverlay> = {
     samplingLeadTime: '7–15 Werktage',
     moqChina: '200 Stk.',
     moqId: '500 Stk.',
-    moqBd: '3.000+ Stk.',
-    originOptions: [
+        originOptions: [
       {
         code: 'CN',
         label: 'China · Jiangmen – eigene Entwicklung & schnelle Musterfertigung',
@@ -778,29 +725,17 @@ export const schoolProductOverlays: Record<string, GermanProductOverlay> = {
       },
       {
         code: 'ID',
-        label: 'Indonesien · Zentraljava – skalierbare OEM/ODM-Serienfertigung',
-        badge: 'Skalierbare OEM/ODM-Serienfertigung',
+        label: "Indonesien · Zentraljava – Zolllager-Serienfertigung",
+        badge: "Kawasan Berikat · US Section 301-befreit",
         bestFor:
-          'Back-to-School- und Campus-Handelsprogramme für den US-Markt, die diesen Schulrucksack mit mehreren Fächern auf 500 Stk. skalieren und den zusätzlichen 25 %-Zuschlag nach US Section 301 vermeiden.',
-        moq: '500 Stk.',
-        sampling: '7–15 Werktage (Muster aus Jiangmen)',
-        production: '30–55 Werktage',
+          "Serienprogramme für den US-Markt und internationale Handelsaufträge. Die Fertigung in unserem lizenzierten Zolllager-Produktionswerk in Zentraljava hält diese Bestellung außerhalb des zusätzlichen 25 %-Zuschlags nach US Section 301; importierte Stoffe, Reißverschlüsse und Beschläge werden mit Befreiung von Importzoll und Einfuhrumsatzsteuer (VAT/PPh 22 Exemption) in das Zolllagerverfahren eingeführt.",
+        moq: "500 Stk.",
+        sampling: "7–15 Werktage (Muster aus Jiangmen)",
+        production: "30–55 Werktage",
         tariffNote:
-          'Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301; HS-Code und Zollbehandlung bitte mit Ihrem Zollbroker bestätigen.',
+          "Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301. Das lizenzierte Zolllager-Produktionswerk ermöglicht die zoll- und einfuhrumsatzsteuerfreie Einfuhr von Vormaterialien (Import Duty & VAT/PPh 22 Exemption) sowie eine beschleunigte Zollabfertigung (Fast-Track Customs Clearance). Bitte bestätigen Sie HS-Code und Zollbehandlung mit Ihrem Zollbroker.",
       },
-      {
-        code: 'BD',
-        label: 'Bangladesch · Standorte Dhaka & Sylhet',
-        badge: 'EU/UK 0 % Zoll (EBA)',
-        bestFor:
-          'Schulhandel- und Ausschreibungsprogramme in der EU/UK mit 3.000+ Stk. dieses Schulrucksacks und 0 % Zoll im Rahmen von EU EBA.',
-        moq: '3.000+ Stk.',
-        sampling: '7–15 Werktage (Muster aus Jiangmen)',
-        production: '30–55 Werktage',
-        tariffNote:
-          'Die zollfreie Behandlung nach EU EBA gilt für Waren mit Ursprung in Bangladesch nach den anwendbaren Ursprungsregeln; Compliance- und Versanddokumente werden pro Auftrag erstellt.',
-      },
-    ],
+          ],
     customizationOptions: [
       {
         title: 'Logo-Applikation',
@@ -904,7 +839,7 @@ export const schoolProductOverlays: Record<string, GermanProductOverlay> = {
       {
         question: 'Welche Mindestbestellmenge (MOQ) und FOB-Referenz gelten für den BP26001?',
         answer:
-          'Die MOQ für Ihre Bestellung liegt bei 200 Stk. pro Farbe/Design, Muster liefern wir Ihnen in 7–15 Werktagen aus Jiangmen, die Serienfertigung dauert 30–55 Werktage nach Musterfreigabe & Anzahlung. Die FOB-Referenz für den BP26001 liegt bei 5,80–8,60 USD pro Stück; Schulmengen ab 3.000 Stk. fertigen wir in Indonesien (ohne US-Section-301-Zuschlag) oder in Bangladesch (0 % EU/UK-Zoll im Rahmen von EU EBA).',
+          "Die MOQ für Ihre Bestellung liegt bei 200 Stk. pro Farbe/Design, Muster liefern wir Ihnen in 7–15 Werktagen aus Jiangmen, die Serienfertigung dauert 30–55 Werktage nach Musterfreigabe & Anzahlung. Die FOB-Referenz für den BP26001 liegt bei 5,80–8,60 USD pro Stück; Schulmengen ab 500 Stk. fertigen wir in unserem lizenzierten Zolllager-Produktionswerk in Zentraljava, Indonesien (ohne US-Section-301-Zuschlag).",
       },
     ],
     quickSpecs: {

@@ -1,6 +1,7 @@
 ---
 import Layout from '../../../layouts/Layout.astro';
 import FinalCTA from '../../../components/FinalCTA.astro';
+import DualBaseDivision from '../../../components/DualBaseDivision.astro';
 import { sanityClient } from "sanity:client";
 import { createImageUrlBuilder } from "@sanity/image-url";
 
@@ -11,11 +12,11 @@ let pageData: any = null;
 try { pageData = await sanityClient.fetch(`*[_type == "indonesiaPage"][0]`); } catch { pageData = null; }
 
 const seo = {
-  title: 'Standort Indonesien – PT Playworks Industry Indonesia | Royalbudd',
+  title: 'Standort Indonesien – PT Playworks Industry Indonesia | Kawasan Berikat Zolllagerwerk | Royalbudd',
   description:
-    'Produktionsstandort Indonesien von Royalbudd (PT Playworks Industry Indonesia) in Zentraljava: 10.580 m² Betriebsfläche, 390+ Mitarbeitende, 100.000+ Stk. Monatskapazität, skalierbare OEM/ODM-Serienfertigung für Business-Rucksäcke, Schulrucksäcke, Outdoor-Taschen und Werkzeugtaschen sowie US Section 301-befreite Produktion.',
+    'Produktionsstandort Indonesien von Royalbudd (PT Playworks Industry Indonesia) in Zentraljava: 10.580 m² Betriebsfläche, 390+ Mitarbeitende, 100.000+ Stk. Monatskapazität, lizenziertes Zolllager-Produktionswerk mit Befreiung von Importzoll und Einfuhrumsatzsteuer (VAT/PPh 22 Exemption) sowie beschleunigter Zollabfertigung (Fast-Track Customs Clearance), skalierbare OEM/ODM-Serienfertigung ab 500 Stk. MOQ und US Section 301-befreite Produktion.',
   keywords:
-    'Taschenhersteller Indonesien, skalierbare OEM/ODM-Serienfertigung, PT Playworks Industry Indonesia, Rucksackfabrik Zentraljava, US Section 301-befreit, Business-Rucksäcke, Schulrucksäcke',
+    'Taschenhersteller Indonesien, Rucksackfabrik Zentraljava, lizenziertes Zolllager-Produktionswerk, Importzollbefreiung, VAT/PPh 22 Exemption, Fast-Track Customs Clearance, US Section 301-befreit, skalierbare OEM/ODM-Serienfertigung, PT Playworks Industry Indonesia',
 };
 ---
 
@@ -38,7 +39,7 @@ const seo = {
             <div class="absolute top-0 left-0 w-full h-[1px] bg-gradient-to-r from-transparent via-white/20 to-transparent"></div>
 
             <span class="inline-block py-1 px-3 border border-blue-500/40 bg-blue-500/10 text-blue-300 text-[9px] font-bold tracking-widest uppercase rounded-full mb-4">
-              Zentraljava, Indonesien
+              Zentraljava, Indonesien · Kawasan Berikat
             </span>
 
             <h1 class="text-2xl md:text-3xl font-black text-white mb-3 leading-tight tracking-tight drop-shadow-md">
@@ -46,7 +47,7 @@ const seo = {
             </h1>
 
             <p class="text-[13px] text-gray-300 leading-relaxed mb-5 font-light">
-              Unser Standort in Zentraljava, PT Playworks Industry Indonesia, umfasst 10.580 m², beschäftigt 390+ Mitarbeitende und hat eine Monatskapazität von 100.000+ Stk. Der Schwerpunkt liegt auf skalierbarer OEM/ODM-Serienfertigung für Business-Rucksäcke, Schulrucksäcke, Outdoor-Taschen und Werkzeugtaschen.
+              Unser Standort in Zentraljava, PT Playworks Industry Indonesia, umfasst 10.580 m², beschäftigt 390+ Mitarbeitende und hat eine Monatskapazität von 100.000+ Stk. Als lizenziertes Zolllager-Produktionswerk liegt der Schwerpunkt auf skalierbarer OEM/ODM-Serienfertigung ab 500 Stk. MOQ für Business-Rucksäcke, Schulrucksäcke, Outdoor-Taschen und Werkzeugtaschen.
             </p>
 
             <hr class="border-white/10 mb-5" />
@@ -156,6 +157,40 @@ const seo = {
         </div>
       </div>
     </section>
+
+    <!-- ===== KAWASAN BERIKAT SECTION ===== -->
+    <section class="py-24 bg-[#0d0d0d] border-t border-gray-900">
+      <div class="container mx-auto px-6">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
+          <div>
+            <span class="inline-block py-1 px-3 border border-green-500/40 bg-green-500/5 text-green-400 text-[10px] font-black tracking-[0.2em] uppercase rounded-full mb-5">Zolllager-Qualifikation</span>
+            <h2 class="text-3xl md:text-5xl font-bold text-white mb-6 leading-tight">Lizenziertes Zolllager-Produktionswerk (Kawasan Berikat).</h2>
+            <p class="text-gray-400 text-lg leading-relaxed mb-5">
+              Unser Werk in Zentraljava ist von der indonesischen Zollverwaltung in Zentraljava als Bonded Manufacturing Facility lizenziert. Stoffe, Reißverschlüsse und Beschläge, die aus China eingeführt und nach der Verarbeitung nach Europa oder in die USA re-exportiert werden, werden bei der Einfuhr in das Zolllagerverfahren vorübergehend von Importzoll und Einfuhrumsatzsteuer (VAT/PPh 22 Exemption) befreit und über eine beschleunigte Zollabfertigung (Fast-Track Customs Clearance) abgewickelt.
+            </p>
+            <p class="text-gray-500 text-sm leading-relaxed">
+              Dies senkt die Einstandskosten direkt und stützt die Import-Compliance: Die Vormaterialien verbleiben bis zum Re-Export der Fertigwaren unter zollamtlicher Überwachung; die Dokumentation wird pro Lieferung erstellt.
+            </p>
+          </div>
+          <div class="space-y-4">
+            <div class="bg-[#111111] border border-[#D4AF37]/30 rounded-2xl p-6">
+              <h3 class="text-white font-bold text-lg mb-2">Befreiung von Importzoll &amp; VAT/PPh 22</h3>
+              <p class="text-gray-400 text-sm leading-relaxed">Aus China importierte Stoffe, Reißverschlüsse und Beschläge werden bei der Einfuhr in das Zolllagerverfahren vorübergehend von Importzoll und Einfuhrumsatzsteuer (Import Duty &amp; VAT/PPh 22 Exemption) befreit, sofern sie verarbeitet und re-exportiert werden.</p>
+            </div>
+            <div class="bg-[#111111] border border-gray-800 rounded-2xl p-6">
+              <h3 class="text-white font-bold text-lg mb-2">Beschleunigte Zollabfertigung (Fast-Track Customs Clearance)</h3>
+              <p class="text-gray-400 text-sm leading-relaxed">Der Zolllagerstatus ermöglicht eine vereinfachte Zollabwicklung für importierte Vormaterialien und re-exportierte Fertigwaren.</p>
+            </div>
+            <div class="bg-[#111111] border border-gray-800 rounded-2xl p-6">
+              <h3 class="text-white font-bold text-lg mb-2">Einstandskosten &amp; Compliance</h3>
+              <p class="text-gray-400 text-sm leading-relaxed">Die Steuer- und Zollbefreiung sowie die vereinfachte Abfertigung verbessern die gesamten Einstandskosten und halten Einfuhrdokumentation und Zollaufzeichnungen transparent.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <DualBaseDivision locale="de" />
 
     <FinalCTA locale="de" />
   </main>

@@ -45,5 +45,15 @@
 # ===== 含大写/下划线的文章 slug → 全小写短横线 =====
 /post/2026_Bag_Sourcing_Trends /post/2026-bag-sourcing-trends/ 301
 /post/2026_Bag_Sourcing_Trends/ /post/2026-bag-sourcing-trends/ 301
-/post/Supply_Chain_Resilience /post/supply-chain-resilience/ 301
-/post/Supply_Chain_Resilience/ /post/supply-chain-resilience/ 301
+
+# ===== Phase 5A：旧孟加拉工厂页 → 印尼工厂页 =====
+/manufacturing/bangladesh /manufacturing/indonesia/ 301
+/manufacturing/bangladesh/ /manufacturing/indonesia/ 301
+/de/manufacturing/bangladesh /de/manufacturing/indonesia/ 301
+/de/manufacturing/bangladesh/ /de/manufacturing/indonesia/ 301
+
+# ===== Phase 5A：已下线的孟加拉新厂专稿（含旧大小写 slug）→ 印尼工厂页 =====
+/post/supply-chain-resilience /manufacturing/indonesia/ 301
+/post/supply-chain-resilience/ /manufacturing/indonesia/ 301
+/post/Supply_Chain_Resilience /manufacturing/indonesia/ 301
+/post/Supply_Chain_Resilience/ /manufacturing/indonesia/ 301

@@ -31,7 +31,7 @@ export const DE_GLOSSARY = {
     sideHandle: 'Seitengriff',
     container: '20GP / 40HQ',
     usSection301: 'US Section 301',
-    euEba: 'EU EBA',
+    kawasanBerikat: 'Kawasan Berikat',
     bsci: 'BSCI',
     sedex: 'SEDEX',
     iso9001: 'ISO 9001:2015',

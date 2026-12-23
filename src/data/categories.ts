@@ -29,7 +29,7 @@ export const CATEGORY_DEFS: CategoryDef[] = [
     cardDescription: 'Anti-theft laptop backpacks, executive business packs and commuter styles with shockproof laptop compartments.',
     cardTag: 'Core Pillar',
     group: 'core',
-    intro: 'OEM/ODM business backpacks engineered for corporate programs, retail labels and daily commuters — developed at our Jiangmen R&D hub and mass-produced across Indonesia and Bangladesh.',
+    intro: 'OEM/ODM business backpacks engineered for corporate programs, retail labels and daily commuters — developed at our Jiangmen R&D hub and mass-produced at our bonded manufacturing facility in Central Java, Indonesia.',
     metaTitle: 'Business Backpacks OEM/ODM Manufacturer | Royalbudd',
     metaDescription: 'OEM business backpacks in 1680D ballistic nylon or GRS RPET with shockproof laptop compartments. Original R&D in Jiangmen, 7–15 working day samples, 200-pc MOQ.',
     children: [],
@@ -91,7 +91,7 @@ export const CATEGORY_DEFS: CategoryDef[] = [
     group: 'secondary',
     intro: 'OEM/ODM dry bags, running belts, waist packs, yoga bags and sports ball bags for outdoor, fitness and active lifestyle brands.',
     metaTitle: 'Sports & Outdoor Bags OEM Manufacturer | Royalbudd',
-    metaDescription: 'OEM/ODM dry bags, running belts, waist packs, yoga bags and sports ball bags. Developed at our China R&D hub and produced in Indonesia and Bangladesh.',
+    metaDescription: 'OEM/ODM dry bags, running belts, waist packs, yoga bags and sports ball bags. Developed at our China R&D hub and produced in Central Java, Indonesia.',
     children: [
       { slug: 'dry-bag', title: 'Dry Bags' },
       { slug: 'running-belt-fanny-pack', title: 'Running Belts & Fanny Packs' },

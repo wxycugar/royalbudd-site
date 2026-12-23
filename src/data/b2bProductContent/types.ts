@@ -10,7 +10,7 @@ export interface ProductFobRange {
 }
 
 export interface OriginOption {
-  code: 'CN' | 'ID' | 'BD';
+  code: 'CN' | 'ID';
   label: string;
   badge: string;
   bestFor: string;
@@ -69,7 +69,6 @@ export interface PilotProductContent {
   samplingLeadTime: string;
   moqChina: string;
   moqId: string;
-  moqBd: string;
   originOptions: OriginOption[];
   customizationOptions: CustomizationOption[];
   b2bSpecs: ProductSpecRow[];

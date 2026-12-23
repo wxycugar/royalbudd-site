@@ -125,7 +125,6 @@ export interface CatalogProduct {
   samplingLeadTime?: string;
   moqChina?: string;
   moqId?: string;
-  moqBd?: string;
   originOptions?: OriginOption[];
   customizationOptions?: CustomizationOption[];
   b2bSpecs?: ProductSpecRow[];
@@ -253,7 +252,6 @@ function normalizeProduct(raw: any): CatalogProduct {
           samplingLeadTime: pilot.samplingLeadTime,
           moqChina: pilot.moqChina,
           moqId: pilot.moqId,
-          moqBd: pilot.moqBd,
           originOptions: pilot.originOptions,
           customizationOptions: pilot.customizationOptions,
           b2bSpecs: pilot.b2bSpecs,
@@ -296,17 +294,22 @@ export function getCatalog(): Promise<Catalog> {
 
 let postsPromise: Promise<NormalizedPost[]> | null = null;
 
+// Phase 5A: legacy Bangladesh facility announcement is excluded at query/build layer.
+const EXCLUDED_POST_SLUGS = new Set(['supply-chain-resilience']);
+
 async function loadPosts(): Promise<NormalizedPost[]> {
   const rawPosts: any[] = await sanityClient.fetch(
     `*[_type == "post"] | order(publishedAt desc)`
   );
-  return (rawPosts || []).map((post) => ({
-    ...post,
-    slug: normalizeSlug(post?.slug?.current),
-    title: normalizeLegacyText(post?.title),
-    excerpt: normalizeLegacyText(post?.excerpt),
-    body: normalizePortableText(post?.body),
-  }));
+  return (rawPosts || [])
+    .map((post) => ({
+      ...post,
+      slug: normalizeSlug(post?.slug?.current),
+      title: normalizeLegacyText(post?.title),
+      excerpt: normalizeLegacyText(post?.excerpt),
+      body: normalizePortableText(post?.body),
+    }))
+    .filter((post) => !EXCLUDED_POST_SLUGS.has(post.slug));
 }
 
 export function getPosts(): Promise<NormalizedPost[]> {

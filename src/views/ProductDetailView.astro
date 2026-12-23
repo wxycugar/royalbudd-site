@@ -240,10 +240,6 @@ const breadcrumbAria = isDe ? 'Brotkrümelnavigation' : 'Breadcrumb';
                     <span class="text-gray-400 text-xs font-semibold shrink-0">{t.indonesia}</span>
                     <span class="whitespace-nowrap text-right">{product.moqId || '500 pcs'}</span>
                   </div>
-                  <div class="flex items-baseline justify-between gap-3">
-                    <span class="text-gray-400 text-xs font-semibold shrink-0">{t.bangladesh}</span>
-                    <span class="whitespace-nowrap text-right">{product.moqBd || '3,000+ pcs'}</span>
-                  </div>
                 </div>
                 <span class="block text-gray-600 text-[10px] mt-1 break-words">{t.dualMoqSub}</span>
               </div>
@@ -390,7 +386,7 @@ const breadcrumbAria = isDe ? 'Brotkrümelnavigation' : 'Breadcrumb';
               {t.origin.intro}
             </p>
           </div>
-          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
             {product.originOptions.map((opt: any) => (
               <div class="bg-[#111111] border border-gray-800 rounded-2xl p-6 flex flex-col hover:border-[#D4AF37]/40 transition-colors min-w-0">
                 <div class="flex items-center justify-between gap-3 mb-4 flex-wrap">
