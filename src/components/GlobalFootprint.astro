@@ -25,109 +25,75 @@ const t = getUi(locale).home.footprint;
 
     <div class="hidden md:block relative w-full max-w-5xl mx-auto h-[600px] bg-[#141414] rounded-2xl border border-gray-800 shadow-2xl overflow-hidden">
 
-     <img
-  src="/images/world-map.svg"
-  alt={t.mapAlt}
-  class="w-full h-auto opacity-40"
-/>
+      <img
+        src="/images/world-map.svg"
+        alt={t.mapAlt}
+        class="w-full h-auto opacity-40"
+      />
 
       <svg class="absolute inset-0 w-full h-full pointer-events-none z-10" viewBox="0 0 1000 1000" preserveAspectRatio="none">
-        <path d="M 780 410 C 750 400, 730 420, 715 435" fill="none" stroke="#333" stroke-width="3" stroke-dasharray="10 10" />
         <path d="M 780 410 C 810 480, 760 520, 790 570" fill="none" stroke="#333" stroke-width="3" stroke-dasharray="10 10" />
-
-        <path d="M 780 410 C 750 400, 730 420, 715 435" fill="none" stroke="#D4AF37" stroke-width="4" stroke-dasharray="150 1500" class="animate-flow-BD" />
         <path d="M 780 410 C 810 480, 760 520, 790 570" fill="none" stroke="#D4AF37" stroke-width="4" stroke-dasharray="150 1500" class="animate-flow-ID" />
       </svg>
 
+      <!-- Hub card: expands upper-left, safe margin from map edge -->
       <div class="absolute top-[41%] left-[78%] z-30">
         <div class="relative flex items-center justify-center w-5 h-5 -translate-x-1/2 -translate-y-1/2">
           <span class="absolute inline-flex w-full h-full rounded-full bg-[#D4AF37] opacity-75 animate-ping"></span>
           <span class="relative inline-flex rounded-full w-2.5 h-2.5 bg-[#D4AF37]"></span>
         </div>
 
-        <div class="absolute bottom-full left-1/2 -translate-x-1/2 mb-4 w-[240px] bg-[#0a0a0a]/90 backdrop-blur-md border border-[#D4AF37]/40 rounded-lg p-3 shadow-lg pointer-events-none">
-          <div class="flex items-center gap-2 mb-1.5">
+        <div class="absolute bottom-full right-full mr-2 mb-3 w-[230px] bg-[#0a0a0a]/95 backdrop-blur-md border border-[#D4AF37]/40 rounded-lg p-3 shadow-lg pointer-events-none">
+          <div class="flex items-center gap-2 mb-1">
             <span class="bg-gray-800 text-[#D4AF37] text-[10px] font-bold px-1.5 py-0.5 rounded border border-gray-700 whitespace-nowrap">{t.hubLabel}</span>
-            <h4 class="text-white font-bold text-sm whitespace-nowrap">{t.hubTitle}</h4>
+            <h4 class="text-white font-bold text-sm leading-tight">{t.hubTitle}</h4>
           </div>
-          <p class="text-[#D4AF37] text-xs font-semibold whitespace-nowrap">{t.hubDesc}</p>
+          <p class="text-gray-300 text-[11px] font-semibold leading-snug mb-1.5">{t.hubDesc}</p>
+          <span class="inline-block px-2 py-0.5 bg-[#D4AF37]/10 border border-[#D4AF37]/30 rounded text-[10px] font-bold text-[#D4AF37]">{t.hubTag}</span>
         </div>
       </div>
 
-      <div class="absolute top-[43.5%] left-[71.5%] z-30">
-        <div class="relative flex items-center justify-center w-5 h-5 -translate-x-1/2 -translate-y-1/2">
-          <span class="absolute inline-flex w-full h-full rounded-full bg-blue-500 opacity-75 animate-ping"></span>
-          <span class="relative inline-flex rounded-full w-2.5 h-2.5 bg-blue-500"></span>
-        </div>
-
-        <div class="absolute right-full top-1/2 -translate-y-1/2 mr-4 w-[240px] bg-[#0a0a0a]/90 backdrop-blur-md border border-blue-500/30 rounded-lg p-3 shadow-lg pointer-events-none">
-          <div class="flex items-center gap-2 mb-1.5">
-            <span class="bg-gray-800 text-white text-[10px] font-bold px-1.5 py-0.5 rounded border border-gray-700 whitespace-nowrap">{t.plantBdLabel}</span>
-            <h4 class="text-white font-bold text-sm whitespace-nowrap">{t.plantBdTitle}</h4>
-          </div>
-          <p class="text-blue-400 text-xs font-semibold mb-2 whitespace-nowrap">{t.plantBdDesc}</p>
-          <div class="bg-[#D4AF37]/10 border border-[#D4AF37]/30 rounded p-1.5 text-center flex justify-between items-center px-3">
-            <span class="text-[10px] text-gray-300 whitespace-nowrap">{t.tradeBenefits}</span>
-            <span class="text-xs font-bold text-[#D4AF37] whitespace-nowrap">{t.bdRate}</span>
-          </div>
-        </div>
-      </div>
-
+      <!-- Indonesia card: expands lower-left, safe margin from map edge -->
       <div class="absolute top-[57%] left-[79%] z-30">
         <div class="relative flex items-center justify-center w-5 h-5 -translate-x-1/2 -translate-y-1/2">
           <span class="absolute inline-flex w-full h-full rounded-full bg-blue-500 opacity-75 animate-ping"></span>
           <span class="relative inline-flex rounded-full w-2.5 h-2.5 bg-blue-500"></span>
         </div>
 
-        <div class="absolute top-full left-1/2 -translate-x-1/2 mt-4 w-[240px] bg-[#0a0a0a]/90 backdrop-blur-md border border-blue-500/30 rounded-lg p-3 shadow-lg pointer-events-none">
-          <div class="flex items-center gap-2 mb-1.5">
+        <div class="absolute top-0 right-full mr-2 mt-4 w-[230px] bg-[#0a0a0a]/95 backdrop-blur-md border border-blue-500/30 rounded-lg p-3 shadow-lg pointer-events-none">
+          <div class="flex items-center gap-2 mb-1">
             <span class="bg-gray-800 text-white text-[10px] font-bold px-1.5 py-0.5 rounded border border-gray-700 whitespace-nowrap">{t.plantIdLabel}</span>
-            <h4 class="text-white font-bold text-sm whitespace-nowrap">{t.plantIdTitle}</h4>
+            <h4 class="text-white font-bold text-sm leading-tight">{t.plantIdTitle}</h4>
           </div>
-          <p class="text-blue-400 text-xs font-semibold mb-2 whitespace-nowrap">{t.plantIdDesc}</p>
-          <div class="bg-[#D4AF37]/10 border border-[#D4AF37]/30 rounded p-1.5 text-center flex justify-between items-center px-3">
-            <span class="text-[10px] text-gray-300 whitespace-nowrap">{t.tradeBenefits}</span>
-            <span class="text-xs font-bold text-[#D4AF37] whitespace-nowrap">{t.idRate}</span>
-          </div>
+          <p class="text-blue-400 text-[11px] font-semibold leading-snug mb-1.5">{t.plantIdDesc}</p>
+          <span class="inline-block px-2 py-0.5 bg-[#D4AF37]/10 border border-[#D4AF37]/30 rounded text-[10px] font-bold text-[#D4AF37]">{t.idTag}</span>
         </div>
       </div>
 
     </div>
   </div>
-  <div class="md:hidden flex flex-col gap-4 mt-8 relative z-10 px-6">
 
-      <div class="bg-[#111111]/90 backdrop-blur border border-gray-800 p-6 rounded-2xl">
-          <span class="text-[#D4AF37] text-[10px] font-black tracking-widest block mb-2">{t.hubLabel}</span>
-          <h4 class="text-white font-bold text-xl mb-1">{t.hubTitle}</h4>
-          <p class="text-gray-400 text-sm">{t.mobileHubDesc}</p>
-      </div>
+  <div class="md:hidden grid grid-cols-1 sm:grid-cols-2 gap-4 mt-8 relative z-10 px-6">
+    <div class="flex flex-col bg-[#111111]/90 backdrop-blur border border-gray-800 p-6 rounded-2xl">
+      <span class="text-[#D4AF37] text-[10px] font-black tracking-widest block mb-2">{t.hubLabel}</span>
+      <h4 class="text-white font-bold text-xl mb-1">{t.hubTitle}</h4>
+      <p class="text-gray-400 text-sm leading-relaxed mb-3">{t.hubDesc}</p>
+      <span class="inline-block self-start px-2 py-1 bg-[#D4AF37]/10 border border-[#D4AF37]/30 text-[#D4AF37] text-[10px] font-bold uppercase rounded mt-auto">{t.hubTag}</span>
+    </div>
 
-      <div class="bg-[#111111]/90 backdrop-blur border border-gray-800 p-6 rounded-2xl">
-          <span class="text-gray-500 text-[10px] font-black tracking-widest block mb-2">{t.plantIdLabel}</span>
-          <h4 class="text-white font-bold text-xl mb-1">{t.plantIdTitle}</h4>
-          <p class="text-gray-400 text-sm mb-3">{t.mobileIdDesc}</p>
-          <span class="inline-block px-2 py-1 border border-[#D4AF37] text-[#D4AF37] text-[10px] font-bold uppercase rounded">{t.mobileIdRate}</span>
-      </div>
-
-      <div class="bg-[#111111]/90 backdrop-blur border border-gray-800 p-6 rounded-2xl">
-          <span class="text-gray-500 text-[10px] font-black tracking-widest block mb-2">{t.plantBdLabel}</span>
-          <h4 class="text-white font-bold text-xl mb-1">{t.plantBdTitle}</h4>
-          <p class="text-gray-400 text-sm mb-3">{t.mobileBdDesc}</p>
-          <span class="inline-block px-2 py-1 border border-[#D4AF37] text-[#D4AF37] text-[10px] font-bold uppercase rounded">{t.mobileBdRate}</span>
-      </div>
-
+    <div class="flex flex-col bg-[#111111]/90 backdrop-blur border border-gray-800 p-6 rounded-2xl">
+      <span class="text-gray-500 text-[10px] font-black tracking-widest block mb-2">{t.plantIdLabel}</span>
+      <h4 class="text-white font-bold text-xl mb-1">{t.plantIdTitle}</h4>
+      <p class="text-gray-400 text-sm leading-relaxed mb-3">{t.plantIdDesc}</p>
+      <span class="inline-block self-start px-2 py-1 bg-[#D4AF37]/10 border border-[#D4AF37]/30 text-[#D4AF37] text-[10px] font-bold uppercase rounded mt-auto">{t.idTag}</span>
+    </div>
   </div>
 </section>
 
 <style>
-  @keyframes flow-BD {
-    0% { stroke-dashoffset: 1650; }
-    100% { stroke-dashoffset: 0; }
-  }
   @keyframes flow-ID {
     0% { stroke-dashoffset: 1650; }
     100% { stroke-dashoffset: 0; }
   }
-  .animate-flow-BD { animation: flow-BD 4s linear infinite; }
   .animate-flow-ID { animation: flow-ID 5s linear infinite; }
 </style>

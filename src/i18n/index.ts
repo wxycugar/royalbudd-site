@@ -153,7 +153,6 @@ export function localizeProduct<T extends Record<string, any>>(product: T, local
     samplingLeadTime: overlay.samplingLeadTime,
     moqChina: overlay.moqChina,
     moqId: overlay.moqId,
-    moqBd: overlay.moqBd,
     originOptions: overlay.originOptions,
     customizationOptions: overlay.customizationOptions,
     b2bSpecs: overlay.b2bSpecs,

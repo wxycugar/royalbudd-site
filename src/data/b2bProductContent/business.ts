@@ -29,8 +29,7 @@ export const businessProductContent: PilotProductContent[] = [
     samplingLeadTime: '7–15 working days',
     moqChina: '200 pcs',
     moqId: '500 pcs',
-    moqBd: '3,000+ pcs',
-    originOptions: [
+        originOptions: [
       {
         code: 'CN',
         label: 'China · Jiangmen Original R&D & Agile Sampling Hub',
@@ -45,29 +44,17 @@ export const businessProductContent: PilotProductContent[] = [
       },
       {
         code: 'ID',
-        label: 'Indonesia · Central Java Scalable OEM/ODM Mass Production',
-        badge: 'Scalable OEM/ODM Mass Production',
+        label: "Indonesia · Central Java Bonded Mass Production",
+        badge: "Kawasan Berikat · US Section 301-Exempt",
         bestFor:
-          'US-bound volume programs. Producing this style in Indonesia keeps it outside the additional 25% US Section 301 surcharge, protecting landed margin on large retail and corporate orders.',
-        moq: '500 pcs',
-        sampling: '7–15 working days (Jiangmen sample)',
-        production: '30–55 working days',
+          "Volume programs for US-bound and global retail orders. Production at our licensed bonded manufacturing facility in Central Java keeps this style outside the additional 25% US Section 301 surcharge; imported fabrics, zippers and hardware enter bonded production with import duty and VAT/PPh 22 exemption.",
+        moq: "500 pcs",
+        sampling: "7–15 working days (Jiangmen sample)",
+        production: "30–55 working days",
         tariffNote:
-          'Indonesian exports remain subject to standard MFN base duty but avoid the 25% Section 301 surcharge. Confirm HS code and current duty treatment with your customs broker.',
+          "Indonesian exports remain subject to standard MFN base duty but avoid the additional 25% US Section 301 surcharge. Our licensed bonded manufacturing facility provides import duty and VAT/PPh 22 exemption on imported materials and fast-track customs clearance; confirm HS code and current duty treatment with your customs broker.",
       },
-      {
-        code: 'BD',
-        label: 'Bangladesh · Dhaka & Sylhet Bases',
-        badge: 'EU / UK 0% Duty (EBA)',
-        bestFor:
-          'EU and UK-bound volume programs. Bangladesh production enters the EU and UK duty-free under EBA, removing roughly 9% standard duty from the landed cost of large business lines.',
-        moq: '3,000+ pcs',
-        sampling: '7–15 working days (Jiangmen sample)',
-        production: '30–55 working days',
-        tariffNote:
-          'EU/UK EBA duty-free treatment applies to Bangladesh-origin goods under the applicable rules of origin. Documentation is prepared per shipment.',
-      },
-    ],
+          ],
     customizationOptions: [
       {
         title: 'Logo Application',
@@ -131,7 +118,7 @@ export const businessProductContent: PilotProductContent[] = [
       },
       {
         label: 'MOQ & Lead Time',
-        value: 'China: 200 pcs, sample in 7–15 working days; Indonesia: 500 pcs, production in 30–55 working days after sample approval and deposit; Bangladesh: 3,000+ pcs, production in 30–55 working days after sample approval and deposit',
+        value: "China: 200 pcs, sample in 7–15 working days; Indonesia: 500 pcs at our bonded manufacturing facility, production in 30–55 working days after sample approval and deposit",
       },
     ],
     cartonInfo: {
@@ -157,7 +144,7 @@ export const businessProductContent: PilotProductContent[] = [
       {
         question: 'How does the dual-base MOQ work for this style?',
         answer:
-          'China small-lot production starts at 200 pcs per style for pilot or multi-color orders. For US-bound volume we produce from 500 pcs per style in Indonesia to avoid the 25% Section 301 surcharge; for EU/UK volume we produce 3,000+ pcs per style in Bangladesh with 0% duty under EBA.',
+          "China small-lot production starts at 200 pcs per style for pilot or multi-color orders. For volume we produce from 500 pcs per style at our bonded manufacturing facility in Central Java, Indonesia, keeping US-bound orders outside the additional 25% US Section 301 surcharge; imported materials enter bonded production with import duty and VAT/PPh 22 exemption.",
       },
       {
         question: 'What is included in the FOB reference price?',
@@ -207,8 +194,7 @@ export const businessProductContent: PilotProductContent[] = [
     samplingLeadTime: '7–15 working days',
     moqChina: '200 pcs',
     moqId: '500 pcs',
-    moqBd: '3,000+ pcs',
-    originOptions: [
+        originOptions: [
       {
         code: 'CN',
         label: 'China · Jiangmen Original R&D & Agile Sampling Hub',
@@ -222,27 +208,16 @@ export const businessProductContent: PilotProductContent[] = [
       },
       {
         code: 'ID',
-        label: 'Indonesia · Central Java Scalable OEM/ODM Mass Production',
-        badge: 'Scalable OEM/ODM Mass Production',
+        label: "Indonesia · Central Java Bonded Mass Production",
+        badge: "Kawasan Berikat · US Section 301-Exempt",
         bestFor:
-          'US boutique and department-store replenishment of this fashion style in 500 pc volumes, keeping the order outside the 25% US Section 301 surcharge.',
-        moq: '500 pcs',
-        sampling: '7–15 working days (Jiangmen sample)',
-        production: '30–55 working days',
-        tariffNote: 'Indonesian exports avoid the 25% Section 301 surcharge but remain subject to standard MFN base duty; verify HS code with your broker.',
+          "Volume programs for US-bound and global retail orders. Production at our licensed bonded manufacturing facility in Central Java keeps this style outside the additional 25% US Section 301 surcharge; imported fabrics, zippers and hardware enter bonded production with import duty and VAT/PPh 22 exemption.",
+        moq: "500 pcs",
+        sampling: "7–15 working days (Jiangmen sample)",
+        production: "30–55 working days",
+        tariffNote: "Indonesian exports remain subject to standard MFN base duty but avoid the additional 25% US Section 301 surcharge. Our licensed bonded manufacturing facility provides import duty and VAT/PPh 22 exemption on imported materials and fast-track customs clearance; confirm HS code and current duty treatment with your customs broker.",
       },
-      {
-        code: 'BD',
-        label: 'Bangladesh · Dhaka & Sylhet Bases',
-        badge: 'EU / UK 0% Duty (EBA)',
-        bestFor:
-          'EU/UK fashion accessory buyers planning 3,000+ pc seasonal programs who want duty-free entry under EBA.',
-        moq: '3,000+ pcs',
-        sampling: '7–15 working days (Jiangmen sample)',
-        production: '30–55 working days',
-        tariffNote: 'EU/UK EBA duty-free treatment applies to Bangladesh-origin goods under the applicable rules of origin; paperwork is prepared per shipment.',
-      },
-    ],
+          ],
     customizationOptions: [
       {
         title: 'Logo Application',
@@ -383,8 +358,7 @@ export const businessProductContent: PilotProductContent[] = [
     samplingLeadTime: '7–15 working days',
     moqChina: '200 pcs',
     moqId: '500 pcs',
-    moqBd: '3,000+ pcs',
-    originOptions: [
+        originOptions: [
       {
         code: 'CN',
         label: 'China · Jiangmen Original R&D & Agile Sampling Hub',
@@ -398,27 +372,16 @@ export const businessProductContent: PilotProductContent[] = [
       },
       {
         code: 'ID',
-        label: 'Indonesia · Central Java Scalable OEM/ODM Mass Production',
-        badge: 'Scalable OEM/ODM Mass Production',
+        label: "Indonesia · Central Java Bonded Mass Production",
+        badge: "Kawasan Berikat · US Section 301-Exempt",
         bestFor:
-          'US campus and electronics-retail programs that need 500 pc volumes of this 16-inch laptop pack without the added 25% Section 301 surcharge.',
-        moq: '500 pcs',
-        sampling: '7–15 working days (Jiangmen sample)',
-        production: '30–55 working days',
-        tariffNote: 'Indonesian exports remain subject to standard MFN base duty but avoid the 25% Section 301 surcharge; confirm HS code with your broker.',
+          "Volume programs for US-bound and global retail orders. Production at our licensed bonded manufacturing facility in Central Java keeps this style outside the additional 25% US Section 301 surcharge; imported fabrics, zippers and hardware enter bonded production with import duty and VAT/PPh 22 exemption.",
+        moq: "500 pcs",
+        sampling: "7–15 working days (Jiangmen sample)",
+        production: "30–55 working days",
+        tariffNote: "Indonesian exports remain subject to standard MFN base duty but avoid the additional 25% US Section 301 surcharge. Our licensed bonded manufacturing facility provides import duty and VAT/PPh 22 exemption on imported materials and fast-track customs clearance; confirm HS code and current duty treatment with your customs broker.",
       },
-      {
-        code: 'BD',
-        label: 'Bangladesh · Dhaka & Sylhet Bases',
-        badge: 'EU / UK 0% Duty (EBA)',
-        bestFor:
-          'EU/UK retail and corporate programs planning 3,000+ pc laptop-backpack runs with duty-free access under EBA.',
-        moq: '3,000+ pcs',
-        sampling: '7–15 working days (Jiangmen sample)',
-        production: '30–55 working days',
-        tariffNote: 'EU/UK EBA duty-free treatment applies to Bangladesh-origin goods under the applicable rules of origin; shipment documents are prepared per order.',
-      },
-    ],
+          ],
     customizationOptions: [
       {
         title: 'Logo Application',
@@ -559,8 +522,7 @@ export const businessProductContent: PilotProductContent[] = [
     samplingLeadTime: '7–15 working days',
     moqChina: '200 pcs',
     moqId: '500 pcs',
-    moqBd: '3,000+ pcs',
-    originOptions: [
+        originOptions: [
       {
         code: 'CN',
         label: 'China · Jiangmen Original R&D & Agile Sampling Hub',
@@ -574,27 +536,16 @@ export const businessProductContent: PilotProductContent[] = [
       },
       {
         code: 'ID',
-        label: 'Indonesia · Central Java Scalable OEM/ODM Mass Production',
-        badge: 'Scalable OEM/ODM Mass Production',
+        label: "Indonesia · Central Java Bonded Mass Production",
+        badge: "Kawasan Berikat · US Section 301-Exempt",
         bestFor:
-          'US travel-retail and unisex accessory programs scaling this quilted backpack to 500 pcs while steering clear of the 25% Section 301 surcharge.',
-        moq: '500 pcs',
-        sampling: '7–15 working days (Jiangmen sample)',
-        production: '30–55 working days',
-        tariffNote: 'Indonesian exports remain subject to standard MFN base duty but avoid the 25% Section 301 surcharge; confirm HS code and duty with your broker.',
+          "Volume programs for US-bound and global retail orders. Production at our licensed bonded manufacturing facility in Central Java keeps this style outside the additional 25% US Section 301 surcharge; imported fabrics, zippers and hardware enter bonded production with import duty and VAT/PPh 22 exemption.",
+        moq: "500 pcs",
+        sampling: "7–15 working days (Jiangmen sample)",
+        production: "30–55 working days",
+        tariffNote: "Indonesian exports remain subject to standard MFN base duty but avoid the additional 25% US Section 301 surcharge. Our licensed bonded manufacturing facility provides import duty and VAT/PPh 22 exemption on imported materials and fast-track customs clearance; confirm HS code and current duty treatment with your customs broker.",
       },
-      {
-        code: 'BD',
-        label: 'Bangladesh · Dhaka & Sylhet Bases',
-        badge: 'EU / UK 0% Duty (EBA)',
-        bestFor:
-          'EU/UK travel and lifestyle retailers ordering 3,000+ pc quilted backpack programs that benefit from 0% duty under EBA.',
-        moq: '3,000+ pcs',
-        sampling: '7–15 working days (Jiangmen sample)',
-        production: '30–55 working days',
-        tariffNote: 'EU/UK EBA duty-free treatment applies to Bangladesh-origin goods under the applicable rules of origin; documentation is prepared per shipment.',
-      },
-    ],
+          ],
     customizationOptions: [
       {
         title: 'Logo Application',
@@ -731,8 +682,7 @@ export const businessProductContent: PilotProductContent[] = [
     samplingLeadTime: '7–15 working days',
     moqChina: '200 pcs',
     moqId: '500 pcs',
-    moqBd: '3,000+ pcs',
-    originOptions: [
+        originOptions: [
       {
         code: 'CN',
         label: 'China · Jiangmen Original R&D & Agile Sampling Hub',
@@ -746,27 +696,16 @@ export const businessProductContent: PilotProductContent[] = [
       },
       {
         code: 'ID',
-        label: 'Indonesia · Central Java Scalable OEM/ODM Mass Production',
-        badge: 'Scalable OEM/ODM Mass Production',
+        label: "Indonesia · Central Java Bonded Mass Production",
+        badge: "Kawasan Berikat · US Section 301-Exempt",
         bestFor:
-          'US boutique chains scaling this minimalist women\\\'s backpack to 500 pcs for seasonal replenishment without the 25% Section 301 surcharge.',
-        moq: '500 pcs',
-        sampling: '7–15 working days (Jiangmen sample)',
-        production: '30–55 working days',
-        tariffNote: 'Indonesian exports remain subject to standard MFN base duty but avoid the 25% Section 301 surcharge; confirm HS code with your customs broker.',
+          "Volume programs for US-bound and global retail orders. Production at our licensed bonded manufacturing facility in Central Java keeps this style outside the additional 25% US Section 301 surcharge; imported fabrics, zippers and hardware enter bonded production with import duty and VAT/PPh 22 exemption.",
+        moq: "500 pcs",
+        sampling: "7–15 working days (Jiangmen sample)",
+        production: "30–55 working days",
+        tariffNote: "Indonesian exports remain subject to standard MFN base duty but avoid the additional 25% US Section 301 surcharge. Our licensed bonded manufacturing facility provides import duty and VAT/PPh 22 exemption on imported materials and fast-track customs clearance; confirm HS code and current duty treatment with your customs broker.",
       },
-      {
-        code: 'BD',
-        label: 'Bangladesh · Dhaka & Sylhet Bases',
-        badge: 'EU / UK 0% Duty (EBA)',
-        bestFor:
-          'EU/UK accessories collections placing 3,000+ pc orders of this small PU backpack with duty-free entry under EBA.',
-        moq: '3,000+ pcs',
-        sampling: '7–15 working days (Jiangmen sample)',
-        production: '30–55 working days',
-        tariffNote: 'EU/UK EBA duty-free treatment applies to Bangladesh-origin goods under the applicable rules of origin; shipping documents are prepared per order.',
-      },
-    ],
+          ],
     customizationOptions: [
       {
         title: 'Logo Application',
@@ -902,8 +841,7 @@ export const businessProductContent: PilotProductContent[] = [
     samplingLeadTime: '7–15 working days',
     moqChina: '200 pcs',
     moqId: '500 pcs',
-    moqBd: '3,000+ pcs',
-    originOptions: [
+        originOptions: [
       {
         code: 'CN',
         label: 'China · Jiangmen Original R&D & Agile Sampling Hub',
@@ -917,27 +855,16 @@ export const businessProductContent: PilotProductContent[] = [
       },
       {
         code: 'ID',
-        label: 'Indonesia · Central Java Scalable OEM/ODM Mass Production',
-        badge: 'Scalable OEM/ODM Mass Production',
+        label: "Indonesia · Central Java Bonded Mass Production",
+        badge: "Kawasan Berikat · US Section 301-Exempt",
         bestFor:
-          'US department-store and boutique tote programs ordering 500 pcs while avoiding the extra 25% Section 301 surcharge.',
-        moq: '500 pcs',
-        sampling: '7–15 working days (Jiangmen sample)',
-        production: '30–55 working days',
-        tariffNote: 'Indonesian exports remain subject to standard MFN base duty but avoid the 25% Section 301 surcharge; confirm HS code with your broker.',
+          "Volume programs for US-bound and global retail orders. Production at our licensed bonded manufacturing facility in Central Java keeps this style outside the additional 25% US Section 301 surcharge; imported fabrics, zippers and hardware enter bonded production with import duty and VAT/PPh 22 exemption.",
+        moq: "500 pcs",
+        sampling: "7–15 working days (Jiangmen sample)",
+        production: "30–55 working days",
+        tariffNote: "Indonesian exports remain subject to standard MFN base duty but avoid the additional 25% US Section 301 surcharge. Our licensed bonded manufacturing facility provides import duty and VAT/PPh 22 exemption on imported materials and fast-track customs clearance; confirm HS code and current duty treatment with your customs broker.",
       },
-      {
-        code: 'BD',
-        label: 'Bangladesh · Dhaka & Sylhet Bases',
-        badge: 'EU / UK 0% Duty (EBA)',
-        bestFor:
-          'EU/UK lifestyle retailers planning 3,000+ pc color-block tote orders that qualify for duty-free entry under EBA.',
-        moq: '3,000+ pcs',
-        sampling: '7–15 working days (Jiangmen sample)',
-        production: '30–55 working days',
-        tariffNote: 'EU/UK EBA duty-free treatment applies to Bangladesh-origin goods under the applicable rules of origin; documentation is prepared per shipment.',
-      },
-    ],
+          ],
     customizationOptions: [
       {
         title: 'Logo & Branding',
@@ -1073,8 +1000,7 @@ export const businessProductContent: PilotProductContent[] = [
     samplingLeadTime: '7–15 working days',
     moqChina: '200 pcs',
     moqId: '500 pcs',
-    moqBd: '3,000+ pcs',
-    originOptions: [
+        originOptions: [
       {
         code: 'CN',
         label: 'China · Jiangmen Original R&D & Agile Sampling Hub',
@@ -1088,27 +1014,16 @@ export const businessProductContent: PilotProductContent[] = [
       },
       {
         code: 'ID',
-        label: 'Indonesia · Central Java Scalable OEM/ODM Mass Production',
-        badge: 'Scalable OEM/ODM Mass Production',
+        label: "Indonesia · Central Java Bonded Mass Production",
+        badge: "Kawasan Berikat · US Section 301-Exempt",
         bestFor:
-          'US retail replenishment of this unisex PU flap backpack at 500 pcs; Indonesia assembly keeps the order outside the additional 25% US Section 301 surcharge.',
-        moq: '500 pcs',
-        sampling: '7–15 working days (Jiangmen sample)',
-        production: '30–55 working days',
-        tariffNote: 'Indonesian exports remain subject to standard MFN base duty but avoid the 25% Section 301 surcharge; confirm HS code and duty with your broker.',
+          "Volume programs for US-bound and global retail orders. Production at our licensed bonded manufacturing facility in Central Java keeps this style outside the additional 25% US Section 301 surcharge; imported fabrics, zippers and hardware enter bonded production with import duty and VAT/PPh 22 exemption.",
+        moq: "500 pcs",
+        sampling: "7–15 working days (Jiangmen sample)",
+        production: "30–55 working days",
+        tariffNote: "Indonesian exports remain subject to standard MFN base duty but avoid the additional 25% US Section 301 surcharge. Our licensed bonded manufacturing facility provides import duty and VAT/PPh 22 exemption on imported materials and fast-track customs clearance; confirm HS code and current duty treatment with your customs broker.",
       },
-      {
-        code: 'BD',
-        label: 'Bangladesh · Dhaka & Sylhet Bases',
-        badge: 'EU / UK 0% Duty (EBA)',
-        bestFor:
-          'EU/UK fashion-accessory programs needing 3,000+ pc runs of this PU flap backpack, with 0% duty entry under EBA.',
-        moq: '3,000+ pcs',
-        sampling: '7–15 working days (Jiangmen sample)',
-        production: '30–55 working days',
-        tariffNote: 'EU/UK EBA duty-free treatment applies to Bangladesh-origin goods under the applicable rules of origin; documents are prepared per shipment.',
-      },
-    ],
+          ],
     customizationOptions: [
       {
         title: 'Logo Application',
@@ -1245,8 +1160,7 @@ export const businessProductContent: PilotProductContent[] = [
     samplingLeadTime: '7–15 working days',
     moqChina: '200 pcs',
     moqId: '500 pcs',
-    moqBd: '3,000+ pcs',
-    originOptions: [
+        originOptions: [
       {
         code: 'CN',
         label: 'China · Jiangmen Original R&D & Agile Sampling Hub',
@@ -1260,27 +1174,16 @@ export const businessProductContent: PilotProductContent[] = [
       },
       {
         code: 'ID',
-        label: 'Indonesia · Central Java Scalable OEM/ODM Mass Production',
-        badge: 'Scalable OEM/ODM Mass Production',
+        label: "Indonesia · Central Java Bonded Mass Production",
+        badge: "Kawasan Berikat · US Section 301-Exempt",
         bestFor:
-          'US corporate-gifting and retail programs ordering 500 sets; Indonesia production avoids the extra 25% US Section 301 surcharge.',
-        moq: '500 pcs',
-        sampling: '7–15 working days (Jiangmen sample)',
-        production: '30–55 working days',
-        tariffNote: 'Indonesian exports remain subject to standard MFN base duty but avoid the 25% Section 301 surcharge; confirm HS code with your broker.',
+          "Volume programs for US-bound and global retail orders. Production at our licensed bonded manufacturing facility in Central Java keeps this style outside the additional 25% US Section 301 surcharge; imported fabrics, zippers and hardware enter bonded production with import duty and VAT/PPh 22 exemption.",
+        moq: "500 pcs",
+        sampling: "7–15 working days (Jiangmen sample)",
+        production: "30–55 working days",
+        tariffNote: "Indonesian exports remain subject to standard MFN base duty but avoid the additional 25% US Section 301 surcharge. Our licensed bonded manufacturing facility provides import duty and VAT/PPh 22 exemption on imported materials and fast-track customs clearance; confirm HS code and current duty treatment with your customs broker.",
       },
-      {
-        code: 'BD',
-        label: 'Bangladesh · Dhaka & Sylhet Bases',
-        badge: 'EU / UK 0% Duty (EBA)',
-        bestFor:
-          'EU/UK corporate gift and travel-retail buyers planning 3,000+ set programs that qualify for duty-free entry under EBA.',
-        moq: '3,000+ pcs',
-        sampling: '7–15 working days (Jiangmen sample)',
-        production: '30–55 working days',
-        tariffNote: 'EU/UK EBA duty-free treatment applies to Bangladesh-origin goods under the applicable rules of origin; documents are prepared per shipment.',
-      },
-    ],
+          ],
     customizationOptions: [
       {
         title: 'Logo Application',
@@ -1411,8 +1314,7 @@ export const businessProductContent: PilotProductContent[] = [
     samplingLeadTime: '7–15 working days',
     moqChina: '200 pcs',
     moqId: '500 pcs',
-    moqBd: '3,000+ pcs',
-    originOptions: [
+        originOptions: [
       {
         code: 'CN',
         label: 'China · Jiangmen Original R&D & Agile Sampling Hub',
@@ -1426,27 +1328,16 @@ export const businessProductContent: PilotProductContent[] = [
       },
       {
         code: 'ID',
-        label: 'Indonesia · Central Java Scalable OEM/ODM Mass Production',
-        badge: 'Scalable OEM/ODM Mass Production',
+        label: "Indonesia · Central Java Bonded Mass Production",
+        badge: "Kawasan Berikat · US Section 301-Exempt",
         bestFor:
-          'US business-gift and travel-retail programs ordering 500 sets of this water-resistant three-piece collection; Indonesia avoids the 25% Section 301 surcharge.',
-        moq: '500 pcs',
-        sampling: '7–15 working days (Jiangmen sample)',
-        production: '30–55 working days',
-        tariffNote: 'Indonesian exports remain subject to standard MFN base duty but avoid the 25% Section 301 surcharge; confirm HS code and duty with your broker.',
+          "Volume programs for US-bound and global retail orders. Production at our licensed bonded manufacturing facility in Central Java keeps this style outside the additional 25% US Section 301 surcharge; imported fabrics, zippers and hardware enter bonded production with import duty and VAT/PPh 22 exemption.",
+        moq: "500 pcs",
+        sampling: "7–15 working days (Jiangmen sample)",
+        production: "30–55 working days",
+        tariffNote: "Indonesian exports remain subject to standard MFN base duty but avoid the additional 25% US Section 301 surcharge. Our licensed bonded manufacturing facility provides import duty and VAT/PPh 22 exemption on imported materials and fast-track customs clearance; confirm HS code and current duty treatment with your customs broker.",
       },
-      {
-        code: 'BD',
-        label: 'Bangladesh · Dhaka & Sylhet Bases',
-        badge: 'EU / UK 0% Duty (EBA)',
-        bestFor:
-          'EU/UK corporate and travel-retail buyers placing 3,000+ set orders that qualify for 0% duty under EBA.',
-        moq: '3,000+ pcs',
-        sampling: '7–15 working days (Jiangmen sample)',
-        production: '30–55 working days',
-        tariffNote: 'EU/UK EBA duty-free treatment applies to Bangladesh-origin goods under the applicable rules of origin; shipping documents are prepared per order.',
-      },
-    ],
+          ],
     customizationOptions: [
       {
         title: 'Logo Application',
@@ -1538,7 +1429,7 @@ export const businessProductContent: PilotProductContent[] = [
       {
         question: 'What is the MOQ and FOB reference for this three-piece set?',
         answer:
-          'MOQ is 200 sets per style in Jiangmen, China; Indonesia starts at 500 sets and Bangladesh at 3,000+ sets. Samples take 7–15 working days at Jiangmen, and bulk production is 30–55 working days after sample approval and deposit. The reference FOB is $11.80–$16.50 per set for the standard water-resistant polyester build.',
+          "MOQ is 200 sets per style in Jiangmen, China; Indonesia mass production starts at 500 sets at our bonded manufacturing facility. Samples take 7–15 working days at Jiangmen, and bulk production is 30–55 working days after sample approval and deposit. The reference FOB is $11.80–$16.50 per set for the standard water-resistant polyester build.",
       },
     ],
     quickSpecs: {
@@ -1578,8 +1469,7 @@ export const businessProductContent: PilotProductContent[] = [
     samplingLeadTime: '7–15 working days',
     moqChina: '200 pcs',
     moqId: '500 pcs',
-    moqBd: '3,000+ pcs',
-    originOptions: [
+        originOptions: [
       {
         code: 'CN',
         label: 'China · Jiangmen Original R&D & Agile Sampling Hub',
@@ -1593,27 +1483,16 @@ export const businessProductContent: PilotProductContent[] = [
       },
       {
         code: 'ID',
-        label: 'Indonesia · Central Java Scalable OEM/ODM Mass Production',
-        badge: 'Scalable OEM/ODM Mass Production',
+        label: "Indonesia · Central Java Bonded Mass Production",
+        badge: "Kawasan Berikat · US Section 301-Exempt",
         bestFor:
-          'US distributor and retail replenishment of this minimalist daypack at 500 pcs, steering clear of the 25% US Section 301 surcharge.',
-        moq: '500 pcs',
-        sampling: '7–15 working days (Jiangmen sample)',
-        production: '30–55 working days',
-        tariffNote: 'Indonesian exports remain subject to standard MFN base duty but avoid the 25% Section 301 surcharge; confirm HS code with your broker.',
+          "Volume programs for US-bound and global retail orders. Production at our licensed bonded manufacturing facility in Central Java keeps this style outside the additional 25% US Section 301 surcharge; imported fabrics, zippers and hardware enter bonded production with import duty and VAT/PPh 22 exemption.",
+        moq: "500 pcs",
+        sampling: "7–15 working days (Jiangmen sample)",
+        production: "30–55 working days",
+        tariffNote: "Indonesian exports remain subject to standard MFN base duty but avoid the additional 25% US Section 301 surcharge. Our licensed bonded manufacturing facility provides import duty and VAT/PPh 22 exemption on imported materials and fast-track customs clearance; confirm HS code and current duty treatment with your customs broker.",
       },
-      {
-        code: 'BD',
-        label: 'Bangladesh · Dhaka & Sylhet Bases',
-        badge: 'EU / UK 0% Duty (EBA)',
-        bestFor:
-          'EU/UK wholesale and travel-retail programs ordering 3,000+ pc daypack runs that qualify for duty-free entry under EBA.',
-        moq: '3,000+ pcs',
-        sampling: '7–15 working days (Jiangmen sample)',
-        production: '30–55 working days',
-        tariffNote: 'EU/UK EBA duty-free treatment applies to Bangladesh-origin goods under the applicable rules of origin; documents are prepared per shipment.',
-      },
-    ],
+          ],
     customizationOptions: [
       {
         title: 'Logo Application',
@@ -1756,8 +1635,7 @@ export const businessProductContent: PilotProductContent[] = [
     samplingLeadTime: '7–15 working days',
     moqChina: '200 pcs',
     moqId: '500 pcs',
-    moqBd: '3,000+ pcs',
-    originOptions: [
+        originOptions: [
       {
         code: 'CN',
         label: 'China · Jiangmen Original R&D & Agile Sampling Hub',
@@ -1771,27 +1649,16 @@ export const businessProductContent: PilotProductContent[] = [
       },
       {
         code: 'ID',
-        label: 'Indonesia · Central Java Scalable OEM/ODM Mass Production',
-        badge: 'Scalable OEM/ODM Mass Production',
+        label: "Indonesia · Central Java Bonded Mass Production",
+        badge: "Kawasan Berikat · US Section 301-Exempt",
         bestFor:
-          'US travel and electronics-retail programs ordering 500 pcs of this 15.6-inch laptop backpack without the added 25% US Section 301 surcharge.',
-        moq: '500 pcs',
-        sampling: '7–15 working days (Jiangmen sample)',
-        production: '30–55 working days',
-        tariffNote: 'Indonesian exports remain subject to standard MFN base duty but avoid the 25% Section 301 surcharge; confirm HS code and duty with your broker.',
+          "Volume programs for US-bound and global retail orders. Production at our licensed bonded manufacturing facility in Central Java keeps this style outside the additional 25% US Section 301 surcharge; imported fabrics, zippers and hardware enter bonded production with import duty and VAT/PPh 22 exemption.",
+        moq: "500 pcs",
+        sampling: "7–15 working days (Jiangmen sample)",
+        production: "30–55 working days",
+        tariffNote: "Indonesian exports remain subject to standard MFN base duty but avoid the additional 25% US Section 301 surcharge. Our licensed bonded manufacturing facility provides import duty and VAT/PPh 22 exemption on imported materials and fast-track customs clearance; confirm HS code and current duty treatment with your customs broker.",
       },
-      {
-        code: 'BD',
-        label: 'Bangladesh · Dhaka & Sylhet Bases',
-        badge: 'EU / UK 0% Duty (EBA)',
-        bestFor:
-          'EU/UK retail and corporate programs placing 3,000+ pc orders for this three-compartment pack with 0% duty under EBA.',
-        moq: '3,000+ pcs',
-        sampling: '7–15 working days (Jiangmen sample)',
-        production: '30–55 working days',
-        tariffNote: 'EU/UK EBA duty-free treatment applies to Bangladesh-origin goods under the applicable rules of origin; paperwork is prepared per shipment.',
-      },
-    ],
+          ],
     customizationOptions: [
       {
         title: 'Logo Application',
@@ -1918,8 +1785,7 @@ export const businessProductContent: PilotProductContent[] = [
     "samplingLeadTime": "7–15 working days",
     "moqChina": "200 pcs",
     "moqId": "500 pcs",
-    "moqBd": "3,000+ pcs",
-    "originOptions": [
+        "originOptions": [
       {
         "code": "CN",
         "label": "China · Jiangmen Original R&D & Agile Sampling Hub",
@@ -1932,23 +1798,13 @@ export const businessProductContent: PilotProductContent[] = [
       },
       {
         "code": "ID",
-        "label": "Indonesia · Central Java Scalable OEM/ODM Mass Production",
-        "badge": "Scalable OEM/ODM Mass Production",
-        "bestFor": "US-bound volume programs for RB-BP-001, keeping 500 pcs orders outside the additional 25% US Section 301 surcharge.",
+        "label": "Indonesia · Central Java Bonded Mass Production",
+        "badge": "Kawasan Berikat · US Section 301-Exempt",
+        "bestFor": "Volume programs for US-bound and global retail orders. Production at our licensed bonded manufacturing facility in Central Java keeps this style outside the additional 25% US Section 301 surcharge; imported fabrics, zippers and hardware enter bonded production with import duty and VAT/PPh 22 exemption.",
         "moq": "500 pcs",
         "sampling": "7–15 working days (Jiangmen sample)",
         "production": "30–55 working days",
-        "tariffNote": "Indonesian exports remain subject to standard MFN base duty but avoid the 25% Section 301 surcharge; confirm HS code and duty with your broker."
-      },
-      {
-        "code": "BD",
-        "label": "Bangladesh · Dhaka & Sylhet Bases",
-        "badge": "EU / UK 0% Duty (EBA)",
-        "bestFor": "EU/UK volume programs for RB-BP-001, with 0% duty entry under EBA on 3,000+ pcs orders.",
-        "moq": "3,000+ pcs",
-        "sampling": "7–15 working days (Jiangmen sample)",
-        "production": "30–55 working days",
-        "tariffNote": "EU/UK EBA duty-free treatment applies to Bangladesh-origin goods under applicable rules of origin; shipping documents are prepared per shipment."
+        "tariffNote": "Indonesian exports remain subject to standard MFN base duty but avoid the additional 25% US Section 301 surcharge. Our licensed bonded manufacturing facility provides import duty and VAT/PPh 22 exemption on imported materials and fast-track customs clearance; confirm HS code and current duty treatment with your customs broker."
       }
     ],
     "customizationOptions": [
@@ -2049,7 +1905,7 @@ export const businessProductContent: PilotProductContent[] = [
       },
       {
         "label": "MOQ & Lead Time",
-        "value": "China: 200 pcs, sample in 7–15 working days; Indonesia: 500 pcs, production in 30–55 working days after sample approval and deposit; Bangladesh: 3,000+ pcs, production in 30–55 working days after sample approval and deposit"
+        "value": "China: 200 pcs, sample in 7–15 working days; Indonesia: 500 pcs at our bonded manufacturing facility, production in 30–55 working days after sample approval and deposit"
       }
     ],
     "cartonInfo": {
@@ -2107,8 +1963,7 @@ export const businessProductContent: PilotProductContent[] = [
     "samplingLeadTime": "7–15 working days",
     "moqChina": "200 pcs",
     "moqId": "500 pcs",
-    "moqBd": "3,000+ pcs",
-    "originOptions": [
+        "originOptions": [
       {
         "code": "CN",
         "label": "China · Jiangmen Original R&D & Agile Sampling Hub",
@@ -2121,23 +1976,13 @@ export const businessProductContent: PilotProductContent[] = [
       },
       {
         "code": "ID",
-        "label": "Indonesia · Central Java Scalable OEM/ODM Mass Production",
-        "badge": "Scalable OEM/ODM Mass Production",
-        "bestFor": "US-bound volume programs for RB-BP-002, keeping 500 pcs orders outside the additional 25% US Section 301 surcharge.",
+        "label": "Indonesia · Central Java Bonded Mass Production",
+        "badge": "Kawasan Berikat · US Section 301-Exempt",
+        "bestFor": "Volume programs for US-bound and global retail orders. Production at our licensed bonded manufacturing facility in Central Java keeps this style outside the additional 25% US Section 301 surcharge; imported fabrics, zippers and hardware enter bonded production with import duty and VAT/PPh 22 exemption.",
         "moq": "500 pcs",
         "sampling": "7–15 working days (Jiangmen sample)",
         "production": "30–55 working days",
-        "tariffNote": "Indonesian exports remain subject to standard MFN base duty but avoid the 25% Section 301 surcharge; confirm HS code and duty with your broker."
-      },
-      {
-        "code": "BD",
-        "label": "Bangladesh · Dhaka & Sylhet Bases",
-        "badge": "EU / UK 0% Duty (EBA)",
-        "bestFor": "EU/UK volume programs for RB-BP-002, with 0% duty entry under EBA on 3,000+ pcs orders.",
-        "moq": "3,000+ pcs",
-        "sampling": "7–15 working days (Jiangmen sample)",
-        "production": "30–55 working days",
-        "tariffNote": "EU/UK EBA duty-free treatment applies to Bangladesh-origin goods under applicable rules of origin; shipping documents are prepared per shipment."
+        "tariffNote": "Indonesian exports remain subject to standard MFN base duty but avoid the additional 25% US Section 301 surcharge. Our licensed bonded manufacturing facility provides import duty and VAT/PPh 22 exemption on imported materials and fast-track customs clearance; confirm HS code and current duty treatment with your customs broker."
       }
     ],
     "customizationOptions": [
@@ -2230,7 +2075,7 @@ export const businessProductContent: PilotProductContent[] = [
       },
       {
         "label": "MOQ & Lead Time",
-        "value": "China: 200 pcs, sample in 7–15 working days; Indonesia: 500 pcs, production in 30–55 working days after sample approval and deposit; Bangladesh: 3,000+ pcs, production in 30–55 working days after sample approval and deposit"
+        "value": "China: 200 pcs, sample in 7–15 working days; Indonesia: 500 pcs at our bonded manufacturing facility, production in 30–55 working days after sample approval and deposit"
       }
     ],
     "cartonInfo": {
@@ -2288,8 +2133,7 @@ export const businessProductContent: PilotProductContent[] = [
     "samplingLeadTime": "7–15 working days",
     "moqChina": "200 pcs",
     "moqId": "500 pcs",
-    "moqBd": "3,000+ pcs",
-    "originOptions": [
+        "originOptions": [
       {
         "code": "CN",
         "label": "China · Jiangmen Original R&D & Agile Sampling Hub",
@@ -2302,23 +2146,13 @@ export const businessProductContent: PilotProductContent[] = [
       },
       {
         "code": "ID",
-        "label": "Indonesia · Central Java Scalable OEM/ODM Mass Production",
-        "badge": "Scalable OEM/ODM Mass Production",
-        "bestFor": "US-bound volume programs for RB-BP-003, keeping 500 pcs orders outside the additional 25% US Section 301 surcharge.",
+        "label": "Indonesia · Central Java Bonded Mass Production",
+        "badge": "Kawasan Berikat · US Section 301-Exempt",
+        "bestFor": "Volume programs for US-bound and global retail orders. Production at our licensed bonded manufacturing facility in Central Java keeps this style outside the additional 25% US Section 301 surcharge; imported fabrics, zippers and hardware enter bonded production with import duty and VAT/PPh 22 exemption.",
         "moq": "500 pcs",
         "sampling": "7–15 working days (Jiangmen sample)",
         "production": "30–55 working days",
-        "tariffNote": "Indonesian exports remain subject to standard MFN base duty but avoid the 25% Section 301 surcharge; confirm HS code and duty with your broker."
-      },
-      {
-        "code": "BD",
-        "label": "Bangladesh · Dhaka & Sylhet Bases",
-        "badge": "EU / UK 0% Duty (EBA)",
-        "bestFor": "EU/UK volume programs for RB-BP-003, with 0% duty entry under EBA on 3,000+ pcs orders.",
-        "moq": "3,000+ pcs",
-        "sampling": "7–15 working days (Jiangmen sample)",
-        "production": "30–55 working days",
-        "tariffNote": "EU/UK EBA duty-free treatment applies to Bangladesh-origin goods under applicable rules of origin; shipping documents are prepared per shipment."
+        "tariffNote": "Indonesian exports remain subject to standard MFN base duty but avoid the additional 25% US Section 301 surcharge. Our licensed bonded manufacturing facility provides import duty and VAT/PPh 22 exemption on imported materials and fast-track customs clearance; confirm HS code and current duty treatment with your customs broker."
       }
     ],
     "customizationOptions": [
@@ -2422,7 +2256,7 @@ export const businessProductContent: PilotProductContent[] = [
       },
       {
         "label": "MOQ & Lead Time",
-        "value": "China: 200 pcs, sample in 7–15 working days; Indonesia: 500 pcs, production in 30–55 working days after sample approval and deposit; Bangladesh: 3,000+ pcs, production in 30–55 working days after sample approval and deposit"
+        "value": "China: 200 pcs, sample in 7–15 working days; Indonesia: 500 pcs at our bonded manufacturing facility, production in 30–55 working days after sample approval and deposit"
       }
     ],
     "cartonInfo": {
@@ -2480,8 +2314,7 @@ export const businessProductContent: PilotProductContent[] = [
     "samplingLeadTime": "7–15 working days",
     "moqChina": "200 pcs",
     "moqId": "500 pcs",
-    "moqBd": "3,000+ pcs",
-    "originOptions": [
+        "originOptions": [
       {
         "code": "CN",
         "label": "China · Jiangmen Original R&D & Agile Sampling Hub",
@@ -2494,23 +2327,13 @@ export const businessProductContent: PilotProductContent[] = [
       },
       {
         "code": "ID",
-        "label": "Indonesia · Central Java Scalable OEM/ODM Mass Production",
-        "badge": "Scalable OEM/ODM Mass Production",
-        "bestFor": "US-bound volume programs for RB-BP-004, keeping 500 pcs orders outside the additional 25% US Section 301 surcharge.",
+        "label": "Indonesia · Central Java Bonded Mass Production",
+        "badge": "Kawasan Berikat · US Section 301-Exempt",
+        "bestFor": "Volume programs for US-bound and global retail orders. Production at our licensed bonded manufacturing facility in Central Java keeps this style outside the additional 25% US Section 301 surcharge; imported fabrics, zippers and hardware enter bonded production with import duty and VAT/PPh 22 exemption.",
         "moq": "500 pcs",
         "sampling": "7–15 working days (Jiangmen sample)",
         "production": "30–55 working days",
-        "tariffNote": "Indonesian exports remain subject to standard MFN base duty but avoid the 25% Section 301 surcharge; confirm HS code and duty with your broker."
-      },
-      {
-        "code": "BD",
-        "label": "Bangladesh · Dhaka & Sylhet Bases",
-        "badge": "EU / UK 0% Duty (EBA)",
-        "bestFor": "EU/UK volume programs for RB-BP-004, with 0% duty entry under EBA on 3,000+ pcs orders.",
-        "moq": "3,000+ pcs",
-        "sampling": "7–15 working days (Jiangmen sample)",
-        "production": "30–55 working days",
-        "tariffNote": "EU/UK EBA duty-free treatment applies to Bangladesh-origin goods under applicable rules of origin; shipping documents are prepared per shipment."
+        "tariffNote": "Indonesian exports remain subject to standard MFN base duty but avoid the additional 25% US Section 301 surcharge. Our licensed bonded manufacturing facility provides import duty and VAT/PPh 22 exemption on imported materials and fast-track customs clearance; confirm HS code and current duty treatment with your customs broker."
       }
     ],
     "customizationOptions": [
@@ -2614,7 +2437,7 @@ export const businessProductContent: PilotProductContent[] = [
       },
       {
         "label": "MOQ & Lead Time",
-        "value": "China: 200 pcs, sample in 7–15 working days; Indonesia: 500 pcs, production in 30–55 working days after sample approval and deposit; Bangladesh: 3,000+ pcs, production in 30–55 working days after sample approval and deposit"
+        "value": "China: 200 pcs, sample in 7–15 working days; Indonesia: 500 pcs at our bonded manufacturing facility, production in 30–55 working days after sample approval and deposit"
       }
     ],
     "cartonInfo": {
@@ -2672,8 +2495,7 @@ export const businessProductContent: PilotProductContent[] = [
     "samplingLeadTime": "7–15 working days",
     "moqChina": "200 pcs",
     "moqId": "500 pcs",
-    "moqBd": "3,000+ pcs",
-    "originOptions": [
+        "originOptions": [
       {
         "code": "CN",
         "label": "China · Jiangmen Original R&D & Agile Sampling Hub",
@@ -2686,23 +2508,13 @@ export const businessProductContent: PilotProductContent[] = [
       },
       {
         "code": "ID",
-        "label": "Indonesia · Central Java Scalable OEM/ODM Mass Production",
-        "badge": "Scalable OEM/ODM Mass Production",
-        "bestFor": "US-bound volume programs for RB-BP-005, keeping 500 pcs orders outside the additional 25% US Section 301 surcharge.",
+        "label": "Indonesia · Central Java Bonded Mass Production",
+        "badge": "Kawasan Berikat · US Section 301-Exempt",
+        "bestFor": "Volume programs for US-bound and global retail orders. Production at our licensed bonded manufacturing facility in Central Java keeps this style outside the additional 25% US Section 301 surcharge; imported fabrics, zippers and hardware enter bonded production with import duty and VAT/PPh 22 exemption.",
         "moq": "500 pcs",
         "sampling": "7–15 working days (Jiangmen sample)",
         "production": "30–55 working days",
-        "tariffNote": "Indonesian exports remain subject to standard MFN base duty but avoid the 25% Section 301 surcharge; confirm HS code and duty with your broker."
-      },
-      {
-        "code": "BD",
-        "label": "Bangladesh · Dhaka & Sylhet Bases",
-        "badge": "EU / UK 0% Duty (EBA)",
-        "bestFor": "EU/UK volume programs for RB-BP-005, with 0% duty entry under EBA on 3,000+ pcs orders.",
-        "moq": "3,000+ pcs",
-        "sampling": "7–15 working days (Jiangmen sample)",
-        "production": "30–55 working days",
-        "tariffNote": "EU/UK EBA duty-free treatment applies to Bangladesh-origin goods under applicable rules of origin; shipping documents are prepared per shipment."
+        "tariffNote": "Indonesian exports remain subject to standard MFN base duty but avoid the additional 25% US Section 301 surcharge. Our licensed bonded manufacturing facility provides import duty and VAT/PPh 22 exemption on imported materials and fast-track customs clearance; confirm HS code and current duty treatment with your customs broker."
       }
     ],
     "customizationOptions": [
@@ -2805,7 +2617,7 @@ export const businessProductContent: PilotProductContent[] = [
       },
       {
         "label": "MOQ & Lead Time",
-        "value": "China: 200 pcs, sample in 7–15 working days; Indonesia: 500 pcs, production in 30–55 working days after sample approval and deposit; Bangladesh: 3,000+ pcs, production in 30–55 working days after sample approval and deposit"
+        "value": "China: 200 pcs, sample in 7–15 working days; Indonesia: 500 pcs at our bonded manufacturing facility, production in 30–55 working days after sample approval and deposit"
       }
     ],
     "cartonInfo": {
@@ -2863,8 +2675,7 @@ export const businessProductContent: PilotProductContent[] = [
     "samplingLeadTime": "7–15 working days",
     "moqChina": "200 pcs",
     "moqId": "500 pcs",
-    "moqBd": "3,000+ pcs",
-    "originOptions": [
+        "originOptions": [
       {
         "code": "CN",
         "label": "China · Jiangmen Original R&D & Agile Sampling Hub",
@@ -2877,23 +2688,13 @@ export const businessProductContent: PilotProductContent[] = [
       },
       {
         "code": "ID",
-        "label": "Indonesia · Central Java Scalable OEM/ODM Mass Production",
-        "badge": "Scalable OEM/ODM Mass Production",
-        "bestFor": "US-bound volume programs for RB-BP-006, keeping 500 pcs orders outside the additional 25% US Section 301 surcharge.",
+        "label": "Indonesia · Central Java Bonded Mass Production",
+        "badge": "Kawasan Berikat · US Section 301-Exempt",
+        "bestFor": "Volume programs for US-bound and global retail orders. Production at our licensed bonded manufacturing facility in Central Java keeps this style outside the additional 25% US Section 301 surcharge; imported fabrics, zippers and hardware enter bonded production with import duty and VAT/PPh 22 exemption.",
         "moq": "500 pcs",
         "sampling": "7–15 working days (Jiangmen sample)",
         "production": "30–55 working days",
-        "tariffNote": "Indonesian exports remain subject to standard MFN base duty but avoid the 25% Section 301 surcharge; confirm HS code and duty with your broker."
-      },
-      {
-        "code": "BD",
-        "label": "Bangladesh · Dhaka & Sylhet Bases",
-        "badge": "EU / UK 0% Duty (EBA)",
-        "bestFor": "EU/UK volume programs for RB-BP-006, with 0% duty entry under EBA on 3,000+ pcs orders.",
-        "moq": "3,000+ pcs",
-        "sampling": "7–15 working days (Jiangmen sample)",
-        "production": "30–55 working days",
-        "tariffNote": "EU/UK EBA duty-free treatment applies to Bangladesh-origin goods under applicable rules of origin; shipping documents are prepared per shipment."
+        "tariffNote": "Indonesian exports remain subject to standard MFN base duty but avoid the additional 25% US Section 301 surcharge. Our licensed bonded manufacturing facility provides import duty and VAT/PPh 22 exemption on imported materials and fast-track customs clearance; confirm HS code and current duty treatment with your customs broker."
       }
     ],
     "customizationOptions": [
@@ -2995,7 +2796,7 @@ export const businessProductContent: PilotProductContent[] = [
       },
       {
         "label": "MOQ & Lead Time",
-        "value": "China: 200 pcs, sample in 7–15 working days; Indonesia: 500 pcs, production in 30–55 working days after sample approval and deposit; Bangladesh: 3,000+ pcs, production in 30–55 working days after sample approval and deposit"
+        "value": "China: 200 pcs, sample in 7–15 working days; Indonesia: 500 pcs at our bonded manufacturing facility, production in 30–55 working days after sample approval and deposit"
       }
     ],
     "cartonInfo": {
@@ -3052,8 +2853,7 @@ export const businessProductContent: PilotProductContent[] = [
     "samplingLeadTime": "7–15 working days",
     "moqChina": "200 pcs",
     "moqId": "500 pcs",
-    "moqBd": "3,000+ pcs",
-    "originOptions": [
+        "originOptions": [
       {
         "code": "CN",
         "label": "China · Jiangmen Original R&D & Agile Sampling Hub",
@@ -3066,23 +2866,13 @@ export const businessProductContent: PilotProductContent[] = [
       },
       {
         "code": "ID",
-        "label": "Indonesia · Central Java Scalable OEM/ODM Mass Production",
-        "badge": "Scalable OEM/ODM Mass Production",
-        "bestFor": "US-bound volume programs for RB-WM-001, keeping 500 pcs orders outside the additional 25% US Section 301 surcharge.",
+        "label": "Indonesia · Central Java Bonded Mass Production",
+        "badge": "Kawasan Berikat · US Section 301-Exempt",
+        "bestFor": "Volume programs for US-bound and global retail orders. Production at our licensed bonded manufacturing facility in Central Java keeps this style outside the additional 25% US Section 301 surcharge; imported fabrics, zippers and hardware enter bonded production with import duty and VAT/PPh 22 exemption.",
         "moq": "500 pcs",
         "sampling": "7–15 working days (Jiangmen sample)",
         "production": "30–55 working days",
-        "tariffNote": "Indonesian exports remain subject to standard MFN base duty but avoid the 25% Section 301 surcharge; confirm HS code and duty with your broker."
-      },
-      {
-        "code": "BD",
-        "label": "Bangladesh · Dhaka & Sylhet Bases",
-        "badge": "EU / UK 0% Duty (EBA)",
-        "bestFor": "EU/UK volume programs for RB-WM-001, with 0% duty entry under EBA on 3,000+ pcs orders.",
-        "moq": "3,000+ pcs",
-        "sampling": "7–15 working days (Jiangmen sample)",
-        "production": "30–55 working days",
-        "tariffNote": "EU/UK EBA duty-free treatment applies to Bangladesh-origin goods under applicable rules of origin; shipping documents are prepared per shipment."
+        "tariffNote": "Indonesian exports remain subject to standard MFN base duty but avoid the additional 25% US Section 301 surcharge. Our licensed bonded manufacturing facility provides import duty and VAT/PPh 22 exemption on imported materials and fast-track customs clearance; confirm HS code and current duty treatment with your customs broker."
       }
     ],
     "customizationOptions": [
@@ -3186,7 +2976,7 @@ export const businessProductContent: PilotProductContent[] = [
       },
       {
         "label": "MOQ & Lead Time",
-        "value": "China: 200 pcs, sample in 7–15 working days; Indonesia: 500 pcs, production in 30–55 working days after sample approval and deposit; Bangladesh: 3,000+ pcs, production in 30–55 working days after sample approval and deposit"
+        "value": "China: 200 pcs, sample in 7–15 working days; Indonesia: 500 pcs at our bonded manufacturing facility, production in 30–55 working days after sample approval and deposit"
       }
     ],
     "cartonInfo": {

@@ -6,6 +6,10 @@ import sanity from '@sanity/astro';
 import sitemap from '@astrojs/sitemap';
 import { B2B_PRODUCT_CONTENT } from './src/data/b2bProductContent/index.ts';
 
+// Windows：Git Bash 等环境以小写盘符（c:\...）作为 cwd 时，Astro/Vite 的 CSS 模块路径
+// 大小写不一致，构建出的 CSS 会被误判为 orphan 而丢失；这里统一规范为绝对路径 + 大写盘符。
+const ROOT_DIR = process.cwd().replace(/^([a-z]):/, (_, drive) => `${drive.toUpperCase()}:`);
+
 // 仅 29 款核心 B2B 产品保留在站点地图中；40 款英文遗留老品保留页面但不索引、不进入 sitemap
 const INDEXABLE_PRODUCT_PATHS = new Set(
   B2B_PRODUCT_CONTENT.map((item) => `/products/p/${item.slug}/`)
@@ -13,6 +17,7 @@ const INDEXABLE_PRODUCT_PATHS = new Set(
 
 // https://astro.build/config
 export default defineConfig({
+  root: ROOT_DIR,
   site: 'https://www.royalbudd.com',
   vite: {
     plugins: [tailwindcss()]

@@ -28,8 +28,7 @@ export const schoolProductContent: PilotProductContent[] = [
     samplingLeadTime: '7–15 working days',
     moqChina: '200 pcs',
     moqId: '500 pcs',
-    moqBd: '3,000+ pcs',
-    originOptions: [
+        originOptions: [
       {
         code: 'CN',
         label: 'China · Jiangmen Original R&D & Agile Sampling Hub',
@@ -44,29 +43,17 @@ export const schoolProductContent: PilotProductContent[] = [
       },
       {
         code: 'ID',
-        label: 'Indonesia · Central Java Scalable OEM/ODM Mass Production',
-        badge: 'Scalable OEM/ODM Mass Production',
+        label: "Indonesia · Central Java Bonded Mass Production",
+        badge: "Kawasan Berikat · US Section 301-Exempt",
         bestFor:
-          'US-bound back-to-school and campus retail volume. Indonesia production avoids the additional 25% US Section 301 surcharge on large orders.',
-        moq: '500 pcs',
-        sampling: '7–15 working days (Jiangmen sample)',
-        production: '30–55 working days',
+          "Volume programs for US-bound and global retail orders. Production at our licensed bonded manufacturing facility in Central Java keeps this style outside the additional 25% US Section 301 surcharge; imported fabrics, zippers and hardware enter bonded production with import duty and VAT/PPh 22 exemption.",
+        moq: "500 pcs",
+        sampling: "7–15 working days (Jiangmen sample)",
+        production: "30–55 working days",
         tariffNote:
-          'Indonesian exports remain subject to standard MFN base duty but avoid the 25% Section 301 surcharge. Confirm HS code and current duty treatment with your customs broker.',
+          "Indonesian exports remain subject to standard MFN base duty but avoid the additional 25% US Section 301 surcharge. Our licensed bonded manufacturing facility provides import duty and VAT/PPh 22 exemption on imported materials and fast-track customs clearance; confirm HS code and current duty treatment with your customs broker.",
       },
-      {
-        code: 'BD',
-        label: 'Bangladesh · Dhaka & Sylhet Bases',
-        badge: 'EU / UK 0% Duty (EBA)',
-        bestFor:
-          'EU/UK school retail, uniform programs and tenders. Bangladesh production enters the EU and UK duty-free under EBA.',
-        moq: '3,000+ pcs',
-        sampling: '7–15 working days (Jiangmen sample)',
-        production: '30–55 working days',
-        tariffNote:
-          'EU/UK EBA duty-free treatment applies to Bangladesh-origin goods under the applicable rules of origin. Documentation is prepared per shipment.',
-      },
-    ],
+          ],
     customizationOptions: [
       {
         title: 'Logo Application',
@@ -140,7 +127,7 @@ export const schoolProductContent: PilotProductContent[] = [
       },
       {
         label: 'MOQ & Lead Time',
-        value: 'China: 200 pcs, sample in 7–15 working days; Indonesia: 500 pcs, production in 30–55 working days after sample approval and deposit; Bangladesh: 3,000+ pcs, production in 30–55 working days after sample approval and deposit',
+        value: "China: 200 pcs, sample in 7–15 working days; Indonesia: 500 pcs at our bonded manufacturing facility, production in 30–55 working days after sample approval and deposit",
       },
     ],
     cartonInfo: {
@@ -172,7 +159,7 @@ export const schoolProductContent: PilotProductContent[] = [
       {
         question: 'What is the MOQ and how does dual-base production work?',
         answer:
-          'China production starts at 200 pcs per style with samples in 7–15 working days from Jiangmen. For volume, Indonesia produces from 500 pcs per style and Bangladesh from 3,000+ pcs per style in 30–55 working days after sample approval and deposit: Indonesia avoids the 25% US Section 301 surcharge, while Bangladesh enjoys 0% EU/UK duty under EBA.',
+          "China production starts at 200 pcs per style with samples in 7–15 working days from Jiangmen. For volume, our bonded manufacturing facility in Central Java, Indonesia produces from 500 pcs per style in 30–55 working days after sample approval and deposit, avoiding the 25% US Section 301 surcharge.",
       },
       {
         question: 'What does the FOB reference cover for BP26004?',
@@ -217,8 +204,7 @@ export const schoolProductContent: PilotProductContent[] = [
     samplingLeadTime: '7–15 working days',
     moqChina: '200 pcs',
     moqId: '500 pcs',
-    moqBd: '3,000+ pcs',
-    originOptions: [
+        originOptions: [
       {
         code: 'CN',
         label: 'China · Jiangmen Original R&D & Agile Sampling Hub',
@@ -233,29 +219,17 @@ export const schoolProductContent: PilotProductContent[] = [
       },
       {
         code: 'ID',
-        label: 'Indonesia · Central Java Scalable OEM/ODM Mass Production',
-        badge: 'Scalable OEM/ODM Mass Production',
+        label: "Indonesia · Central Java Bonded Mass Production",
+        badge: "Kawasan Berikat · US Section 301-Exempt",
         bestFor:
-          'US back-to-school and campus retail programs scaling this 15-inch school backpack to 500 pcs while avoiding the extra 25% US Section 301 surcharge.',
-        moq: '500 pcs',
-        sampling: '7–15 working days (Jiangmen sample)',
-        production: '30–55 working days',
+          "Volume programs for US-bound and global retail orders. Production at our licensed bonded manufacturing facility in Central Java keeps this style outside the additional 25% US Section 301 surcharge; imported fabrics, zippers and hardware enter bonded production with import duty and VAT/PPh 22 exemption.",
+        moq: "500 pcs",
+        sampling: "7–15 working days (Jiangmen sample)",
+        production: "30–55 working days",
         tariffNote:
-          'Indonesian exports remain subject to standard MFN base duty but avoid the 25% Section 301 surcharge; confirm HS code and duty treatment with your broker.',
+          "Indonesian exports remain subject to standard MFN base duty but avoid the additional 25% US Section 301 surcharge. Our licensed bonded manufacturing facility provides import duty and VAT/PPh 22 exemption on imported materials and fast-track customs clearance; confirm HS code and current duty treatment with your customs broker.",
       },
-      {
-        code: 'BD',
-        label: 'Bangladesh · Dhaka & Sylhet Bases',
-        badge: 'EU / UK 0% Duty (EBA)',
-        bestFor:
-          'EU/UK back-to-school retail and uniform programs ordering 3,000+ pcs of this student backpack with 0% duty under EBA.',
-        moq: '3,000+ pcs',
-        sampling: '7–15 working days (Jiangmen sample)',
-        production: '30–55 working days',
-        tariffNote:
-          'EU/UK EBA duty-free treatment applies to Bangladesh-origin goods under applicable rules of origin; compliance documents and shipping paperwork are prepared per order.',
-      },
-    ],
+          ],
     customizationOptions: [
       {
         title: 'Logo Application',
@@ -350,7 +324,7 @@ export const schoolProductContent: PilotProductContent[] = [
       {
         question: 'What is the MOQ for back-to-school orders of BB26003?',
         answer:
-          'MOQ is 200 pcs per style in Jiangmen, China, with samples in 7–15 working days after sample fee and artwork confirmation. For back-to-school volumes, Indonesia starts at 500 pcs per style without the 25% US Section 301 surcharge, while Bangladesh starts at 3,000+ pcs per style with 0% EU/UK duty under EBA. Reference FOB is $6.80–$9.60 per pc.',
+          "MOQ is 200 pcs per style in Jiangmen, China, with samples in 7–15 working days after sample fee and artwork confirmation. For back-to-school volumes, our bonded manufacturing facility in Central Java, Indonesia starts at 500 pcs per style without the 25% US Section 301 surcharge. Reference FOB is $6.80–$9.60 per pc.",
       },
     ],
     quickSpecs: {
@@ -390,8 +364,7 @@ export const schoolProductContent: PilotProductContent[] = [
     samplingLeadTime: '7–15 working days',
     moqChina: '200 pcs',
     moqId: '500 pcs',
-    moqBd: '3,000+ pcs',
-    originOptions: [
+        originOptions: [
       {
         code: 'CN',
         label: 'China · Jiangmen Original R&D & Agile Sampling Hub',
@@ -406,29 +379,17 @@ export const schoolProductContent: PilotProductContent[] = [
       },
       {
         code: 'ID',
-        label: 'Indonesia · Central Java Scalable OEM/ODM Mass Production',
-        badge: 'Scalable OEM/ODM Mass Production',
+        label: "Indonesia · Central Java Bonded Mass Production",
+        badge: "Kawasan Berikat · US Section 301-Exempt",
         bestFor:
-          'US back-to-school and campus retail programs ordering 500 pcs of this roll-top student backpack without the extra 25% US Section 301 surcharge.',
-        moq: '500 pcs',
-        sampling: '7–15 working days (Jiangmen sample)',
-        production: '30–55 working days',
+          "Volume programs for US-bound and global retail orders. Production at our licensed bonded manufacturing facility in Central Java keeps this style outside the additional 25% US Section 301 surcharge; imported fabrics, zippers and hardware enter bonded production with import duty and VAT/PPh 22 exemption.",
+        moq: "500 pcs",
+        sampling: "7–15 working days (Jiangmen sample)",
+        production: "30–55 working days",
         tariffNote:
-          'Indonesian exports remain subject to standard MFN base duty but avoid the 25% Section 301 surcharge; confirm HS code and duty treatment with your broker.',
+          "Indonesian exports remain subject to standard MFN base duty but avoid the additional 25% US Section 301 surcharge. Our licensed bonded manufacturing facility provides import duty and VAT/PPh 22 exemption on imported materials and fast-track customs clearance; confirm HS code and current duty treatment with your customs broker.",
       },
-      {
-        code: 'BD',
-        label: 'Bangladesh · Dhaka & Sylhet Bases',
-        badge: 'EU / UK 0% Duty (EBA)',
-        bestFor:
-          'EU/UK school retail and back-to-school tenders ordering 3,000+ pcs of this minimalist roll-top with duty-free entry under EBA.',
-        moq: '3,000+ pcs',
-        sampling: '7–15 working days (Jiangmen sample)',
-        production: '30–55 working days',
-        tariffNote:
-          'EU/UK EBA duty-free treatment applies to Bangladesh-origin goods under applicable rules of origin; shipment documents and compliance files are prepared per order.',
-      },
-    ],
+          ],
     customizationOptions: [
       {
         title: 'Logo Application',
@@ -527,7 +488,7 @@ export const schoolProductContent: PilotProductContent[] = [
       {
         question: 'What compliance and MOQ terms apply to this roll-top student backpack?',
         answer:
-          'MOQ is 200 pcs per style in Jiangmen, China, with samples in 7–15 working days after sample fee and artwork confirmation. CPSIA, REACH and EN71 testing can be arranged for US/EU school orders; Indonesia starts at 500 pcs (US Section 301-exempt) and Bangladesh at 3,000+ pcs (0% EU/UK duty under EBA). Reference FOB is $5.90–$8.20 per pc.',
+          "MOQ is 200 pcs per style in Jiangmen, China, with samples in 7–15 working days after sample fee and artwork confirmation. CPSIA, REACH and EN71 testing can be arranged for US/EU school orders; Indonesia mass production starts at 500 pcs at our bonded manufacturing facility (US Section 301-exempt). Reference FOB is $5.90–$8.20 per pc.",
       },
     ],
     quickSpecs: {
@@ -567,8 +528,7 @@ export const schoolProductContent: PilotProductContent[] = [
     samplingLeadTime: '7–15 working days',
     moqChina: '200 pcs',
     moqId: '500 pcs',
-    moqBd: '3,000+ pcs',
-    originOptions: [
+        originOptions: [
       {
         code: 'CN',
         label: 'China · Jiangmen Original R&D & Agile Sampling Hub',
@@ -583,29 +543,17 @@ export const schoolProductContent: PilotProductContent[] = [
       },
       {
         code: 'ID',
-        label: 'Indonesia · Central Java Scalable OEM/ODM Mass Production',
-        badge: 'Scalable OEM/ODM Mass Production',
+        label: "Indonesia · Central Java Bonded Mass Production",
+        badge: "Kawasan Berikat · US Section 301-Exempt",
         bestFor:
-          'US back-to-school and campus retail programs scaling this women\\\'s roll-top backpack to 500 pcs without the extra 25% US Section 301 surcharge.',
-        moq: '500 pcs',
-        sampling: '7–15 working days (Jiangmen sample)',
-        production: '30–55 working days',
+          "Volume programs for US-bound and global retail orders. Production at our licensed bonded manufacturing facility in Central Java keeps this style outside the additional 25% US Section 301 surcharge; imported fabrics, zippers and hardware enter bonded production with import duty and VAT/PPh 22 exemption.",
+        moq: "500 pcs",
+        sampling: "7–15 working days (Jiangmen sample)",
+        production: "30–55 working days",
         tariffNote:
-          'Indonesian exports remain subject to standard MFN base duty but avoid the 25% Section 301 surcharge; confirm HS code and duty with your customs broker.',
+          "Indonesian exports remain subject to standard MFN base duty but avoid the additional 25% US Section 301 surcharge. Our licensed bonded manufacturing facility provides import duty and VAT/PPh 22 exemption on imported materials and fast-track customs clearance; confirm HS code and current duty treatment with your customs broker.",
       },
-      {
-        code: 'BD',
-        label: 'Bangladesh · Dhaka & Sylhet Bases',
-        badge: 'EU / UK 0% Duty (EBA)',
-        bestFor:
-          'EU/UK school retail and back-to-school buyers ordering 3,000+ pcs of this student roll-top with 0% duty under EBA.',
-        moq: '3,000+ pcs',
-        sampling: '7–15 working days (Jiangmen sample)',
-        production: '30–55 working days',
-        tariffNote:
-          'EU/UK EBA duty-free treatment applies to Bangladesh-origin goods under applicable rules of origin; compliance and shipping documents are prepared per order.',
-      },
-    ],
+          ],
     customizationOptions: [
       {
         title: 'Logo Application',
@@ -703,7 +651,7 @@ export const schoolProductContent: PilotProductContent[] = [
       {
         question: 'What are the MOQ and compliance options for this roll-top backpack?',
         answer:
-          'MOQ is 200 pcs per style, with samples in 7–15 working days from Jiangmen after sample fee and artwork confirmation. CPSIA, REACH and EN71 testing can be arranged for US/EU school orders; Indonesia starts at 500 pcs (US Section 301-exempt) and Bangladesh at 3,000+ pcs (0% EU/UK duty under EBA). Reference FOB is $6.40–$9.20 per pc.',
+          "MOQ is 200 pcs per style, with samples in 7–15 working days from Jiangmen after sample fee and artwork confirmation. CPSIA, REACH and EN71 testing can be arranged for US/EU school orders; Indonesia mass production starts at 500 pcs at our bonded manufacturing facility (US Section 301-exempt). Reference FOB is $6.40–$9.20 per pc.",
       },
     ],
     quickSpecs: {
@@ -743,8 +691,7 @@ export const schoolProductContent: PilotProductContent[] = [
     samplingLeadTime: '7–15 working days',
     moqChina: '200 pcs',
     moqId: '500 pcs',
-    moqBd: '3,000+ pcs',
-    originOptions: [
+        originOptions: [
       {
         code: 'CN',
         label: 'China · Jiangmen Original R&D & Agile Sampling Hub',
@@ -759,29 +706,17 @@ export const schoolProductContent: PilotProductContent[] = [
       },
       {
         code: 'ID',
-        label: 'Indonesia · Central Java Scalable OEM/ODM Mass Production',
-        badge: 'Scalable OEM/ODM Mass Production',
+        label: "Indonesia · Central Java Bonded Mass Production",
+        badge: "Kawasan Berikat · US Section 301-Exempt",
         bestFor:
-          'US back-to-school and campus retail programs scaling this multi-pocket student backpack to 500 pcs while avoiding the 25% US Section 301 surcharge.',
-        moq: '500 pcs',
-        sampling: '7–15 working days (Jiangmen sample)',
-        production: '30–55 working days',
+          "Volume programs for US-bound and global retail orders. Production at our licensed bonded manufacturing facility in Central Java keeps this style outside the additional 25% US Section 301 surcharge; imported fabrics, zippers and hardware enter bonded production with import duty and VAT/PPh 22 exemption.",
+        moq: "500 pcs",
+        sampling: "7–15 working days (Jiangmen sample)",
+        production: "30–55 working days",
         tariffNote:
-          'Indonesian exports remain subject to standard MFN base duty but avoid the 25% Section 301 surcharge; confirm HS code and duty with your customs broker.',
+          "Indonesian exports remain subject to standard MFN base duty but avoid the additional 25% US Section 301 surcharge. Our licensed bonded manufacturing facility provides import duty and VAT/PPh 22 exemption on imported materials and fast-track customs clearance; confirm HS code and current duty treatment with your customs broker.",
       },
-      {
-        code: 'BD',
-        label: 'Bangladesh · Dhaka & Sylhet Bases',
-        badge: 'EU / UK 0% Duty (EBA)',
-        bestFor:
-          'EU/UK school retail and tender programs ordering 3,000+ pcs of this student backpack with 0% duty under EBA.',
-        moq: '3,000+ pcs',
-        sampling: '7–15 working days (Jiangmen sample)',
-        production: '30–55 working days',
-        tariffNote:
-          'EU/UK EBA duty-free treatment applies to Bangladesh-origin goods under applicable rules of origin; compliance and shipping documents are prepared per order.',
-      },
-    ],
+          ],
     customizationOptions: [
       {
         title: 'Logo Application',
@@ -879,7 +814,7 @@ export const schoolProductContent: PilotProductContent[] = [
       {
         question: 'What is the MOQ and FOB reference for BP26001?',
         answer:
-          'MOQ is 200 pcs per color/design, samples take 7–15 working days from Jiangmen, and bulk production is 30–55 working days after sample approval and deposit. Reference FOB is $5.80–$8.60 per pc; Indonesia starts at 500 pcs (US Section 301-exempt) and Bangladesh at 3,000+ pcs (0% EU/UK duty under EBA).',
+          "MOQ is 200 pcs per color/design, samples take 7–15 working days from Jiangmen, and bulk production is 30–55 working days after sample approval and deposit. Reference FOB is $5.80–$8.60 per pc; Indonesia mass production starts at 500 pcs at our bonded manufacturing facility (US Section 301-exempt).",
       },
     ],
     quickSpecs: {

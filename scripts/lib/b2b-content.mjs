@@ -110,7 +110,6 @@ function defaultOriginOptions(meta) {
   const feature = cleanText(meta.feature || meta.rawTitle || meta.title) || 'this style';
   const moqChina = cleanText(meta.moqChina) || '200 pcs';
   const moqId = cleanText(meta.moqId) || '500 pcs';
-  const moqBd = cleanText(meta.moqBd) || '3,000+ pcs';
   const sampling = cleanText(meta.samplingLeadTime) || '7–15 working days';
   const production = cleanText(meta.leadTime) || '30–55 working days';
   return [
@@ -127,25 +126,14 @@ function defaultOriginOptions(meta) {
     },
     {
       code: 'ID',
-      label: 'Indonesia · Central Java Scalable OEM/ODM Mass Production',
-      badge: 'Scalable OEM/ODM Mass Production',
-      bestFor: `US-bound volume programs for ${sku}, with scalable OEM/ODM mass production from ${moqId} per style and orders kept outside the additional 25% US Section 301 surcharge.`,
+      label: 'Indonesia · Central Java Kawasan Berikat Mass Production',
+      badge: 'Kawasan Berikat · US Section 301-Exempt',
+      bestFor: `US-bound and global retail volume programs for ${sku}, produced at our licensed Kawasan Berikat bonded facility from ${moqId} per style and kept outside the additional 25% US Section 301 surcharge; imported materials enter with import duty and VAT/PPh 22 exemption.`,
       moq: moqId,
       sampling: `${sampling} (Jiangmen sample)`,
       production,
       tariffNote:
-        'Indonesian exports remain subject to standard MFN base duty but avoid the 25% Section 301 surcharge; confirm HS code and duty with your broker.',
-    },
-    {
-      code: 'BD',
-      label: 'Bangladesh · Dhaka & Sylhet Bases',
-      badge: 'EU / UK 0% Duty (EBA)',
-      bestFor: `EU/UK volume programs for ${sku}, with 0% duty entry under EBA on ${moqBd} orders.`,
-      moq: moqBd,
-      sampling: `${sampling} (Jiangmen sample)`,
-      production,
-      tariffNote:
-        'EU/UK EBA duty-free treatment applies to Bangladesh-origin goods under applicable rules of origin; shipping documents are prepared per shipment.',
+        'Indonesian exports remain subject to standard MFN base duty but avoid the 25% Section 301 surcharge. Our licensed Kawasan Berikat bonded facility provides import duty and VAT/PPh 22 exemption on imported materials and fast-track customs clearance; confirm HS code and duty with your broker.',
     },
   ];
 }
@@ -207,7 +195,6 @@ function defaultSpecs(meta) {
   const sku = cleanText(meta.sku) || 'SKU';
   const moqChina = cleanText(meta.moqChina) || '200 pcs';
   const moqId = cleanText(meta.moqId) || '500 pcs';
-  const moqBd = cleanText(meta.moqBd) || '3,000+ pcs';
   const sampling = cleanText(meta.samplingLeadTime) || '7–15 working days';
   const leadTime = cleanText(meta.leadTime) || '30–55 working days';
   const material = cleanText(meta.material || meta.fabric);
@@ -235,7 +222,7 @@ function defaultSpecs(meta) {
     { label: 'Compliance & Testing', value: compliance },
     {
       label: 'MOQ & Lead Time',
-      value: `China: ${moqChina}, sample in ${sampling}; Indonesia: ${moqId}, production in ${leadTime} after sample approval & deposit; Bangladesh: ${moqBd}, production in ${leadTime} after sample approval & deposit`,
+      value: `China: ${moqChina}, sample in ${sampling}; Indonesia: ${moqId} at our Kawasan Berikat bonded facility, production in ${leadTime} after sample approval & deposit`,
     },
   ];
 
@@ -282,7 +269,6 @@ function defaultFaqs(meta, title) {
   const sku = cleanText(meta.sku) || 'this product';
   const moqChina = cleanText(meta.moqChina) || '200 pcs';
   const moqId = cleanText(meta.moqId) || '500 pcs';
-  const moqBd = cleanText(meta.moqBd) || '3,000+ pcs';
   const sampling = cleanText(meta.samplingLeadTime) || '7–15 working days';
   const leadTime = cleanText(meta.leadTime) || '30–55 working days';
   const material = cleanText(meta.material || meta.fabric) || 'the specified shell material';
@@ -296,7 +282,7 @@ function defaultFaqs(meta, title) {
   const faqs = [
     {
       question: `What is the MOQ and sample lead time for ${sku}?`,
-      answer: `MOQ for ${sku} is ${moqChina} per style in Jiangmen, China, ${moqId} per style in Central Java, Indonesia, and ${moqBd} per style in Bangladesh, with samples in ${sampling} from Jiangmen after sample fee and artwork confirmation. Volume production runs in ${leadTime} after sample approval and deposit. ${fobSentence}`,
+      answer: `MOQ for ${sku} is ${moqChina} per style in Jiangmen, China, and ${moqId} per style at our licensed Kawasan Berikat bonded facility in Central Java, Indonesia, with samples in ${sampling} from Jiangmen after sample fee and artwork confirmation. Volume production runs in ${leadTime} after sample approval and deposit. ${fobSentence}`,
     },
     {
       question: `Which materials and specifications are available for ${sku}?`,
@@ -312,7 +298,7 @@ function defaultFaqs(meta, title) {
     },
     {
       question: `Where is ${sku} produced and what tariff advantages are available?`,
-      answer: `Original R&D and sampling for ${sku} take place in Jiangmen, China. Scalable OEM/ODM mass production can run in Indonesia (${moqId} MOQ), avoiding the additional 25% US Section 301 surcharge, or in Bangladesh (${moqBd} MOQ), with 0% EU/UK duty under EBA. Production lead time is ${leadTime} after sample approval and deposit.`,
+      answer: `Original R&D, design and sampling for ${sku} take place in Jiangmen, China. Scaled OEM/ODM mass production runs at our licensed Kawasan Berikat bonded facility in Central Java, Indonesia (${moqId} MOQ), avoiding the additional 25% US Section 301 surcharge and providing import duty and VAT/PPh 22 exemption on imported materials with fast-track customs clearance. Production lead time is ${leadTime} after sample approval and deposit.`,
     },
   ];
   return faqs;
@@ -370,11 +356,10 @@ export function buildB2BEntry(meta) {
   const samplingLeadTime = cleanText(meta.samplingLeadTime) || '7–15 working days';
   const moqChina = cleanText(meta.moqChina) || '200 pcs';
   const moqId = cleanText(meta.moqId) || '500 pcs';
-  const moqBd = cleanText(meta.moqBd) || '3,000+ pcs';
   const originOptions =
     Array.isArray(meta.originOptions) && meta.originOptions.length > 0
       ? meta.originOptions
-      : defaultOriginOptions({ ...meta, samplingLeadTime, moqChina, moqId, moqBd });
+      : defaultOriginOptions({ ...meta, samplingLeadTime, moqChina, moqId });
   const customizationOptions =
     Array.isArray(meta.customizationOptions) && meta.customizationOptions.length > 0
       ? meta.customizationOptions
@@ -415,7 +400,6 @@ export function buildB2BEntry(meta) {
     samplingLeadTime,
     moqChina,
     moqId,
-    moqBd,
     originOptions,
     customizationOptions,
     b2bSpecs,
@@ -479,7 +463,7 @@ export function buildPortableTextBody(meta) {
   }
 
   paragraphs.push(
-    `OEM/ODM customization for ${sku} covers logo application, colorway matching, lining and packaging options, with GRS-certified RPET available on request. Sampling is handled in Jiangmen, and volume production can run in Indonesia or Bangladesh for tariff-optimized programs.`
+    `OEM/ODM customization for ${sku} covers logo application, colorway matching, lining and packaging options, with GRS-certified RPET available on request. Sampling is handled in Jiangmen, and volume production runs at our licensed Kawasan Berikat bonded facility in Central Java, Indonesia for tariff-optimized programs.`
   );
 
   return paragraphs.map(block);

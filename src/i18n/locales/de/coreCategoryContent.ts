@@ -5,12 +5,12 @@ export const DE_CORE_CATEGORY_CONTENT: Record<string, CoreCategoryContent> = {
   'business-backpacks': {
     slug: 'business-backpacks',
     bluf:
-      'Royalbudd fertigt OEM/ODM-Business-Rucksäcke für Marken, Firmengeschenk-Programme und Handelsunternehmen. Eigene F&E und schnelle Musterfertigung erfolgen in Jiangmen, China: Physische Muster entstehen in 7–15 Werktagen nach Mustergebühr und Artwork-Freigabe. Die skalierbare OEM/ODM-Serienfertigung läuft in Indonesien (500 Stk. MOQ; befreit von den zusätzlichen 25 % US Section 301-Zöllen) und Bangladesch (3.000+ Stk. MOQ; 0 % EU/UK-Zoll im Rahmen von EU EBA) in 30–55 Werktagen nach Musterfreigabe und Anzahlung. Die MOQ in Jiangmen, China, beträgt 200 Stk. pro Modell; 1680D Ballistic Nylon, GRS-zertifiziertes Recycling-RPET und stoßdämpfende Laptopfächer sind verfügbar.',
+      'Royalbudd fertigt OEM/ODM-Business-Rucksäcke für Marken, Firmengeschenk-Programme und Handelsunternehmen. Eigene F&E, Design und schnelle Musterfertigung erfolgen in Jiangmen, China: Die 3D- und technische Bewertung erhalten Sie innerhalb von 48 Stunden; physische Muster entstehen in 7–15 Werktagen nach Mustergebühr und Artwork-Freigabe. Die skalierbare OEM/ODM-Serienfertigung läuft in unserem lizenzierten Zolllager-Produktionswerk in Zentraljava, Indonesien (500 Stk. MOQ; US Section 301-befreite Produktion; Befreiung von Importzoll und Einfuhrumsatzsteuer (VAT/PPh 22 Exemption) für importierte Vormaterialien sowie beschleunigte Zollabfertigung (Fast-Track Customs Clearance)) in 30–55 Werktagen nach Musterfreigabe und Anzahlung. Die MOQ in Jiangmen, China, beträgt 200 Stk. pro Modell; 1680D Ballistic Nylon, GRS-zertifiziertes Recycling-RPET und stoßdämpfende Laptopfächer sind verfügbar.',
     stats: [
       { label: 'Musterfertigung · Jiangmen eigene F&E', value: '7–15 Werktage' },
       { label: 'Serienfertigung', value: '30–55 Werktage' },
-      { label: 'MOQ nach Standort', value: 'China 200 · Indonesien 500 · Bangladesch 3.000+ Stk.' },
-      { label: 'Zollvorteil', value: 'Indonesien US Section 301-befreit · Bangladesch 0 % EU/UK-Zoll' },
+      { label: 'MOQ nach Standort', value: 'China 200 · Indonesien 500 Stk.' },
+      { label: 'Zollvorteil', value: 'Indonesien US Section 301-befreit · Zolllager-Produktionswerk' },
     ],
     tableTitle: 'Vergleich von Material und Konstruktion bei Business-Rucksäcken',
     tableSubtitle:
@@ -44,18 +44,18 @@ export const DE_CORE_CATEGORY_CONTENT: Record<string, CoreCategoryContent> = {
       },
       {
         dimension: 'Musterfertigung & Produktionsstandorte',
-        spec: 'Eigene F&E und schnelle Musterfertigung in Jiangmen, China, in 7–15 Werktagen nach Mustergebühr und Artwork-Freigabe; Serienfertigung in 30–55 Werktagen nach Musterfreigabe und Anzahlung; MOQ 200 Stk. (China) / 500 Stk. (Indonesien) / 3.000+ Stk. (Bangladesch) pro Modell',
-        benefit: 'Eigene Entwicklung, skalierbare OEM/ODM-Serienfertigung und optimierte Einstandskosten: keine zusätzlichen 25 % US Section 301-Zölle über Indonesien, 0 % EU/UK-Zoll über Bangladesch',
+        spec: 'Eigene F&E, Design und schnelle Musterfertigung in Jiangmen, China, in 7–15 Werktagen nach Mustergebühr und Artwork-Freigabe; Serienfertigung in 30–55 Werktagen nach Musterfreigabe und Anzahlung in unserem lizenzierten Zolllager-Produktionswerk in Zentraljava, Indonesien; MOQ 200 Stk. (China) / 500 Stk. (Indonesien) pro Modell',
+        benefit: 'Eigene Entwicklung, skalierbare OEM/ODM-Serienfertigung und optimierte Einstandskosten: US Section 301-befreite Produktion in Indonesien sowie Befreiung von Importzoll und Einfuhrumsatzsteuer (Import Duty & VAT/PPh 22 Exemption) für importierte Vormaterialien im Zolllager-Produktionswerk',
       },
     ],
     tableNote:
-      '* Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, sind jedoch von den zusätzlichen 25 % US Section 301-Zöllen befreit. Ausfuhren aus Bangladesch sind im Rahmen von EU EBA in die EU/UK zollfrei. Bitte bestätigen Sie die Zollbehandlung stets mit Ihrem Zollbroker.',
+      '* Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, sind jedoch von den zusätzlichen 25 % US Section 301-Zöllen befreit. Unser lizenziertes Zolllager-Produktionswerk in Zentraljava ermöglicht die Befreiung von Importzoll und Einfuhrumsatzsteuer (VAT/PPh 22 Exemption) für importierte Vormaterialien sowie eine beschleunigte Zollabfertigung (Fast-Track Customs Clearance). Bitte bestätigen Sie die Zollbehandlung stets mit Ihrem Zollbroker.',
     faqTitle: 'FAQ zu OEM/ODM-Business-Rucksäcken',
     faqs: [
       {
         question: 'Wie hoch ist die Mindestbestellmenge (MOQ) für individuelle Business-Rucksäcke?',
         answer:
-          'Die MOQ beträgt 200 Stk. pro Modell in Jiangmen, China, 500 Stk. pro Modell in Zentraljava, Indonesien, und 3.000+ Stk. pro Modell in Bangladesch. Pilotchargen oder gemischte Farbaufteilungen können vor der Serienfertigung mit unserem F&E-Team in Jiangmen abgestimmt werden.',
+          'Die MOQ beträgt 200 Stk. pro Modell in Jiangmen, China und 500 Stk. pro Modell in unserem lizenzierten Zolllager-Produktionswerk in Zentraljava, Indonesien. Pilotchargen oder gemischte Farbaufteilungen können vor der Serienfertigung mit unserem F&E-Team in Jiangmen abgestimmt werden.',
       },
       {
         question: 'Wie schnell kann ein Muster für einen Business-Rucksack entwickelt werden?',
@@ -65,7 +65,7 @@ export const DE_CORE_CATEGORY_CONTENT: Record<string, CoreCategoryContent> = {
       {
         question: 'Wo werden die Business-Rucksäcke gefertigt und wie lange dauert die Serienfertigung?',
         answer:
-          'Die Serienfertigung dauert in der Regel 30–55 Werktage nach Musterfreigabe und Anzahlung. Produziert wird in Indonesien (500 Stk. MOQ; befreit von den zusätzlichen 25 % US Section 301-Zöllen) und Bangladesch (3.000+ Stk. MOQ; 0 % EU/UK-Zoll im Rahmen von EU EBA); Materialbeschaffung und Export-Endkontrolle werden von Jiangmen, China, koordiniert.',
+          'Die Serienfertigung dauert in der Regel 30–55 Werktage nach Musterfreigabe und Anzahlung. Produziert wird in unserem lizenzierten Zolllager-Produktionswerk in Zentraljava, Indonesien (500 Stk. MOQ; US Section 301-befreit; Befreiung von Importzoll und Einfuhrumsatzsteuer (VAT/PPh 22 Exemption) für importierte Vormaterialien sowie beschleunigte Zollabfertigung (Fast-Track Customs Clearance)); Materialbeschaffung und Export-Endkontrolle werden von Jiangmen, China, koordiniert.',
       },
       {
         question: 'Können 1680D Ballistic Nylon oder GRS-zertifizierte Recycling-RPET-Stoffe beschafft werden?',
@@ -88,11 +88,11 @@ export const DE_CORE_CATEGORY_CONTENT: Record<string, CoreCategoryContent> = {
   'school-backpacks': {
     slug: 'school-backpacks',
     bluf:
-      'Royalbudd liefert OEM/ODM-Schul- und Studentenrucksäcke mit ergonomischer Rückenunterstützung, Reflektorsicherheit und globalen Compliance-Anforderungen. Eigene F&E und schnelle Musterfertigung erfolgen in Jiangmen, China: Physische Muster entstehen in 7–15 Werktagen nach Mustergebühr und Artwork-Freigabe. Die skalierbare OEM/ODM-Serienfertigung läuft in Indonesien (500 Stk. MOQ; befreit von den zusätzlichen 25 % US Section 301-Zöllen) und Bangladesch (3.000+ Stk. MOQ; 0 % EU/UK-Zoll im Rahmen von EU EBA) in 30–55 Werktagen nach Musterfreigabe und Anzahlung; die MOQ in Jiangmen, China, beträgt 200 Stk. pro Modell. Die Konstruktionen werden für CPSIA-, REACH- und EN71-Anforderungen ausgelegt.',
+      'Royalbudd liefert OEM/ODM-Schul- und Studentenrucksäcke mit ergonomischer Rückenunterstützung, Reflektorsicherheit und globalen Compliance-Anforderungen. Eigene F&E, Design und schnelle Musterfertigung erfolgen in Jiangmen, China: Die 3D- und technische Bewertung erhalten Sie innerhalb von 48 Stunden; physische Muster entstehen in 7–15 Werktagen nach Mustergebühr und Artwork-Freigabe. Die skalierbare OEM/ODM-Serienfertigung läuft in unserem lizenzierten Zolllager-Produktionswerk in Zentraljava, Indonesien (500 Stk. MOQ; US Section 301-befreite Produktion; Befreiung von Importzoll und Einfuhrumsatzsteuer (VAT/PPh 22 Exemption) für importierte Vormaterialien sowie beschleunigte Zollabfertigung (Fast-Track Customs Clearance)) in 30–55 Werktagen nach Musterfreigabe und Anzahlung; die MOQ in Jiangmen, China, beträgt 200 Stk. pro Modell. Die Konstruktionen werden für CPSIA-, REACH- und EN71-Anforderungen ausgelegt.',
     stats: [
       { label: 'Musterfertigung · Jiangmen eigene F&E', value: '7–15 Werktage' },
       { label: 'Serienfertigung', value: '30–55 Werktage' },
-      { label: 'MOQ nach Standort', value: 'China 200 · Indonesien 500 · Bangladesch 3.000+ Stk.' },
+      { label: 'MOQ nach Standort', value: 'China 200 · Indonesien 500 Stk.' },
       { label: 'Compliance-Schwerpunkt', value: 'CPSIA · REACH · EN71' },
     ],
     tableTitle: 'Material, Ergonomie und Compliance bei Schul- & Studentenrucksäcken',
@@ -127,18 +127,18 @@ export const DE_CORE_CATEGORY_CONTENT: Record<string, CoreCategoryContent> = {
       },
       {
         dimension: 'Musterfertigung & Produktionsstandorte',
-        spec: 'Eigene F&E und schnelle Musterfertigung in Jiangmen, China, in 7–15 Werktagen nach Mustergebühr und Artwork-Freigabe; Serienfertigung in 30–55 Werktagen nach Musterfreigabe und Anzahlung; MOQ 200 Stk. (China) / 500 Stk. (Indonesien) / 3.000+ Stk. (Bangladesch) pro Modell',
-        benefit: 'Eigene Entwicklung, skalierbare OEM/ODM-Serienfertigung und zolloptimierte Einstandskosten: keine zusätzlichen 25 % US Section 301-Zölle über Indonesien, 0 % EU/UK-Zoll über Bangladesch',
+        spec: 'Eigene F&E, Design und schnelle Musterfertigung in Jiangmen, China, in 7–15 Werktagen nach Mustergebühr und Artwork-Freigabe; Serienfertigung in 30–55 Werktagen nach Musterfreigabe und Anzahlung in unserem lizenzierten Zolllager-Produktionswerk in Zentraljava, Indonesien; MOQ 200 Stk. (China) / 500 Stk. (Indonesien) pro Modell',
+        benefit: 'Eigene Entwicklung, skalierbare OEM/ODM-Serienfertigung und zolloptimierte Einstandskosten: US Section 301-befreite Produktion in Indonesien sowie Befreiung von Importzoll und Einfuhrumsatzsteuer (Import Duty & VAT/PPh 22 Exemption) für importierte Vormaterialien im Zolllager-Produktionswerk',
       },
     ],
     tableNote:
-      '* Produktsicherheitsprüfungen und Dokumentationen (CPSIA, REACH, EN71 oder andere Zielmarktstandards) werden auftragsspezifisch mit akkreditierten Drittlaboratorien organisiert. Bitte bestätigen Sie die Zollbehandlung mit Ihrem Zollbroker.',
+      '* Produktsicherheitsprüfungen und Dokumentationen (CPSIA, REACH, EN71 oder andere Zielmarktstandards) werden auftragsspezifisch mit akkreditierten Drittlaboratorien organisiert. Die Produktion in unserem lizenzierten Zolllager-Produktionswerk in Zentraljava, Indonesien ist US Section 301-befreit und ermöglicht die Befreiung von Importzoll und Einfuhrumsatzsteuer (VAT/PPh 22 Exemption) für importierte Vormaterialien. Bitte bestätigen Sie die Zollbehandlung mit Ihrem Zollbroker.',
     faqTitle: 'FAQ zu OEM/ODM-Schul- & Studentenrucksäcken',
     faqs: [
       {
         question: 'Wie hoch ist die Mindestbestellmenge (MOQ) für individuelle Schulrucksäcke?',
         answer:
-          'Die MOQ beträgt 200 Stk. pro Modell in Jiangmen, China, 500 Stk. pro Modell in Zentraljava, Indonesien, und 3.000+ Stk. pro Modell in Bangladesch. Pilotchargen und Farbaufteilungen können vor der Serienfertigung mit Ihrem Ansprechpartner abgestimmt werden.',
+          'Die MOQ beträgt 200 Stk. pro Modell in Jiangmen, China und 500 Stk. pro Modell in unserem lizenzierten Zolllager-Produktionswerk in Zentraljava, Indonesien. Pilotchargen und Farbaufteilungen können vor der Serienfertigung mit Ihrem Ansprechpartner abgestimmt werden.',
       },
       {
         question: 'Wie schnell kann ein Muster für einen Schulrucksack erstellt werden?',
@@ -158,7 +158,7 @@ export const DE_CORE_CATEGORY_CONTENT: Record<string, CoreCategoryContent> = {
       {
         question: 'Wo werden Schulrucksäcke gefertigt und welche Zollvorteile bestehen?',
         answer:
-          'Musterfertigung und Materialbeschaffung erfolgen an unserem F&E-Standort in Jiangmen, China. Die Serienfertigung dauert 30–55 Werktage nach Musterfreigabe und Anzahlung und läuft in Indonesien (500 Stk. MOQ; befreit von den zusätzlichen 25 % US Section 301-Zöllen) oder in Bangladesch (3.000+ Stk. MOQ; 0 % EU/UK-Zoll im Rahmen von EU EBA).',
+          'Musterfertigung, Design und Materialbeschaffung erfolgen an unserem F&E-Standort in Jiangmen, China. Die Serienfertigung dauert 30–55 Werktage nach Musterfreigabe und Anzahlung und läuft in unserem lizenzierten Zolllager-Produktionswerk in Zentraljava, Indonesien (500 Stk. MOQ; US Section 301-befreit; Befreiung von Importzoll und Einfuhrumsatzsteuer (VAT/PPh 22 Exemption) für importierte Vormaterialien sowie beschleunigte Zollabfertigung (Fast-Track Customs Clearance)).',
       },
       {
         question: 'Können Logos, Namensschilder und Verpackungen für Schulrucksack-Programme angepasst werden?',
@@ -171,12 +171,12 @@ export const DE_CORE_CATEGORY_CONTENT: Record<string, CoreCategoryContent> = {
   'everyday-travel-backpacks': {
     slug: 'everyday-travel-backpacks',
     bluf:
-      'Royalbudd entwickelt OEM/ODM-Alltags- und Reiserucksäcke – Freizeitrucksäcke, Rolltop-Rucksäcke, kabinentaugliche Trolley-Rucksäcke und Reisetaschen. Eigene F&E und schnelle Musterfertigung erfolgen in Jiangmen, China: Physische Muster entstehen in 7–15 Werktagen nach Mustergebühr und Artwork-Freigabe. Die skalierbare OEM/ODM-Serienfertigung läuft in Indonesien (500 Stk. MOQ; befreit von den zusätzlichen 25 % US Section 301-Zöllen) und Bangladesch (3.000+ Stk. MOQ; 0 % EU/UK-Zoll im Rahmen von EU EBA) in 30–55 Werktagen nach Musterfreigabe und Anzahlung; die MOQ in Jiangmen, China, beträgt 200 Stk. pro Modell. Verwendbar sind wasserabweisendes Polyester, Nylon und GRS-zertifiziertes Recycling-RPET.',
+      'Royalbudd entwickelt OEM/ODM-Alltags- und Reiserucksäcke – Freizeitrucksäcke, Rolltop-Rucksäcke, kabinentaugliche Trolley-Rucksäcke und Reisetaschen. Eigene F&E, Design und schnelle Musterfertigung erfolgen in Jiangmen, China: Die 3D- und technische Bewertung erhalten Sie innerhalb von 48 Stunden; physische Muster entstehen in 7–15 Werktagen nach Mustergebühr und Artwork-Freigabe. Die skalierbare OEM/ODM-Serienfertigung läuft in unserem lizenzierten Zolllager-Produktionswerk in Zentraljava, Indonesien (500 Stk. MOQ; US Section 301-befreite Produktion; Befreiung von Importzoll und Einfuhrumsatzsteuer (VAT/PPh 22 Exemption) für importierte Vormaterialien sowie beschleunigte Zollabfertigung (Fast-Track Customs Clearance)) in 30–55 Werktagen nach Musterfreigabe und Anzahlung; die MOQ in Jiangmen, China, beträgt 200 Stk. pro Modell. Verwendbar sind wasserabweisendes Polyester, Nylon und GRS-zertifiziertes Recycling-RPET.',
     stats: [
       { label: 'Musterfertigung · Jiangmen eigene F&E', value: '7–15 Werktage' },
       { label: 'Serienfertigung', value: '30–55 Werktage' },
-      { label: 'MOQ nach Standort', value: 'China 200 · Indonesien 500 · Bangladesch 3.000+ Stk.' },
-      { label: 'Zollvorteil', value: 'Indonesien US Section 301-befreit · Bangladesch 0 % EU/UK-Zoll' },
+      { label: 'MOQ nach Standort', value: 'China 200 · Indonesien 500 Stk.' },
+      { label: 'Zollvorteil', value: 'Indonesien US Section 301-befreit · Zolllager-Produktionswerk' },
     ],
     tableTitle: 'Vergleich von Material und Konstruktion bei Alltags- & Reiserucksäcken',
     tableSubtitle:
@@ -210,18 +210,18 @@ export const DE_CORE_CATEGORY_CONTENT: Record<string, CoreCategoryContent> = {
       },
       {
         dimension: 'Musterfertigung & Produktionsstandorte',
-        spec: 'Eigene F&E und schnelle Musterfertigung in Jiangmen, China, in 7–15 Werktagen nach Mustergebühr und Artwork-Freigabe; Serienfertigung in 30–55 Werktagen nach Musterfreigabe und Anzahlung; MOQ 200 Stk. (China) / 500 Stk. (Indonesien) / 3.000+ Stk. (Bangladesch) pro Modell',
-        benefit: 'Eigene Entwicklung, skalierbare OEM/ODM-Serienfertigung und zolloptimierte Einstandskosten: keine zusätzlichen 25 % US Section 301-Zölle über Indonesien, 0 % EU/UK-Zoll über Bangladesch',
+        spec: 'Eigene F&E, Design und schnelle Musterfertigung in Jiangmen, China, in 7–15 Werktagen nach Mustergebühr und Artwork-Freigabe; Serienfertigung in 30–55 Werktagen nach Musterfreigabe und Anzahlung in unserem lizenzierten Zolllager-Produktionswerk in Zentraljava, Indonesien; MOQ 200 Stk. (China) / 500 Stk. (Indonesien) pro Modell',
+        benefit: 'Eigene Entwicklung, skalierbare OEM/ODM-Serienfertigung und zolloptimierte Einstandskosten: US Section 301-befreite Produktion in Indonesien sowie Befreiung von Importzoll und Einfuhrumsatzsteuer (Import Duty & VAT/PPh 22 Exemption) für importierte Vormaterialien im Zolllager-Produktionswerk',
       },
     ],
     tableNote:
-      '* Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, sind jedoch von den zusätzlichen 25 % US Section 301-Zöllen befreit. Ausfuhren aus Bangladesch sind im Rahmen von EU EBA in die EU/UK zollfrei. Bitte bestätigen Sie die Zollbehandlung mit Ihrem Zollbroker.',
+      '* Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, sind jedoch von den zusätzlichen 25 % US Section 301-Zöllen befreit. Unser lizenziertes Zolllager-Produktionswerk in Zentraljava ermöglicht die Befreiung von Importzoll und Einfuhrumsatzsteuer (VAT/PPh 22 Exemption) für importierte Vormaterialien sowie eine beschleunigte Zollabfertigung (Fast-Track Customs Clearance). Bitte bestätigen Sie die Zollbehandlung mit Ihrem Zollbroker.',
     faqTitle: 'FAQ zu OEM/ODM-Alltags- & Reiserucksäcken',
     faqs: [
       {
         question: 'Wie hoch ist die Mindestbestellmenge (MOQ) für individuelle Alltags- und Reiserucksäcke?',
         answer:
-          'Die MOQ beträgt 200 Stk. pro Modell in Jiangmen, China, 500 Stk. pro Modell in Zentraljava, Indonesien, und 3.000+ Stk. pro Modell in Bangladesch, einschließlich des Gym-Duffel-Modells. Programme mit mehreren Modellen für Containerlieferungen können mit unserem Vertriebsteam geplant werden.',
+          'Die MOQ beträgt 200 Stk. pro Modell in Jiangmen, China und 500 Stk. pro Modell in unserem lizenzierten Zolllager-Produktionswerk in Zentraljava, Indonesien, einschließlich des Gym-Duffel-Modells. Programme mit mehreren Modellen für Containerlieferungen können mit unserem Vertriebsteam geplant werden.',
       },
       {
         question: 'Wie schnell kann ein Muster für einen Reise- oder Freizeitrucksack entwickelt werden?',
@@ -241,12 +241,12 @@ export const DE_CORE_CATEGORY_CONTENT: Record<string, CoreCategoryContent> = {
       {
         question: 'Wo werden Alltags- und Reiserucksäcke gefertigt und wie wirken sich Zölle aus?',
         answer:
-          'Eigene F&E, schnelle Musterfertigung und Materialbeschaffung finden in Jiangmen, China, statt. Die skalierbare OEM/ODM-Serienfertigung läuft in Indonesien (500 Stk. MOQ; befreit von den zusätzlichen 25 % US Section 301-Zöllen) oder in Bangladesch (3.000+ Stk. MOQ; 0 % EU/UK-Zoll im Rahmen von EU EBA). Die Serienfertigung dauert in der Regel 30–55 Werktage nach Musterfreigabe und Anzahlung.',
+          'Eigene F&E, Design, schnelle Musterfertigung und Materialbeschaffung finden in Jiangmen, China, statt. Die skalierbare OEM/ODM-Serienfertigung läuft in unserem lizenzierten Zolllager-Produktionswerk in Zentraljava, Indonesien (500 Stk. MOQ; US Section 301-befreit; Befreiung von Importzoll und Einfuhrumsatzsteuer (VAT/PPh 22 Exemption) für importierte Vormaterialien sowie beschleunigte Zollabfertigung (Fast-Track Customs Clearance)). Die Serienfertigung dauert in der Regel 30–55 Werktage nach Musterfreigabe und Anzahlung.',
       },
       {
         question: 'Bestehen Kapazitäten für Saison- oder Eilaufträge bei Reiserucksäcken?',
         answer:
-          'Ja. Unser Werk in Zentraljava, Indonesien (PT Playworks Industry Indonesia), umfasst 10.580 m², beschäftigt 390+ Mitarbeitende und hat eine Monatskapazität von 100.000+ Stk.; Hauptkategorien sind Business-Rucksäcke, Schulrucksäcke, Outdoor-Taschen und Werkzeugtaschen. Unsere Werke in Bangladesch sind für Großserien ausgelegt. Saisonaufträge planen wir regelmäßig über unseren Standort in China.',
+          'Ja. Unser lizenziertes Zolllager-Produktionswerk, PT Playworks Industry Indonesia in Zentraljava, umfasst 10.580 m², beschäftigt 390+ Mitarbeitende und hat eine Monatskapazität von 100.000+ Stk.; Hauptkategorien sind Business-Rucksäcke, Schulrucksäcke, Outdoor-Taschen und Werkzeugtaschen. Saisonaufträge planen wir regelmäßig über unseren Standort in China.',
       },
     ],
   },

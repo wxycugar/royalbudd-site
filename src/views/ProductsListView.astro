@@ -115,13 +115,13 @@ if (locale === 'de') {
   seoKeywords = t.seo.allKeywords;
   if (currentSubCategory && currentCategory) {
     seoTitle = `${currentSubCategory.title} - ${currentCategory.title} | Royalbudd`;
-    seoDescription = `OEM/ODM ${currentSubCategory.title} im Bereich ${currentCategory.title}. Eigene F&E und Musterfertigung in Jiangmen, China (7–15 Werktage), MOQ 200 Stk. in China, 500 Stk. in Indonesien und Serienfertigung in Indonesien und Bangladesch.`;
+    seoDescription = `OEM/ODM ${currentSubCategory.title} im Bereich ${currentCategory.title}. Eigene F&E und Musterfertigung in Jiangmen, China (7–15 Werktage), MOQ 200 Stk. in China und 500 Stk. in Indonesien; Serienfertigung in unserem lizenzierten Zolllager-Produktionswerk (Kawasan Berikat) in Zentraljava.`;
     seoKeywords = `${currentSubCategory.title}, ${currentCategory.title}, OEM Taschenhersteller, individuelle Taschen China`;
     if (pageNum > 1) seoTitle += ` - Seite ${pageNum}`;
   } else if (currentCategory) {
     seoTitle = currentCategory.metaTitle;
     seoDescription = currentCategory.metaDescription;
-    seoKeywords = `${currentCategory.title}, OEM Taschenhersteller, individuelle Taschen China, Taschenfabrik Jiangmen, Taschenfabrik Indonesien, Taschenfabrik Bangladesch`;
+    seoKeywords = `${currentCategory.title}, OEM Taschenhersteller, individuelle Taschen China, Taschenfabrik Jiangmen, Taschenfabrik Indonesien, Kawasan Berikat Zolllagerwerk`;
     if (pageNum > 1) seoTitle += ` - Seite ${pageNum}`;
   } else if (pageNum > 1) {
     seoTitle = `Alle Taschenprodukte - Seite ${pageNum} | Royalbudd`;
@@ -134,13 +134,13 @@ if (locale === 'de') {
     'OEM bag manufacturer, custom backpack manufacturer, business backpack factory, bag supplier China';
   if (currentSubCategory && currentCategory) {
     seoTitle = `${currentSubCategory.title} - ${currentCategory.title} | Royalbudd`;
-    seoDescription = `OEM/ODM ${currentSubCategory.title.toLowerCase()} within our ${currentCategory.title} range. Jiangmen, China original R&D and agile sampling in 7–15 working days, 200-pc China MOQ, 500-pc Indonesia MOQ and scalable production in Indonesia and Bangladesh.`;
+    seoDescription = `OEM/ODM ${currentSubCategory.title.toLowerCase()} within our ${currentCategory.title} range. Jiangmen, China original R&D and agile sampling in 7–15 working days, 200-pc China MOQ, 500-pc Indonesia MOQ at our licensed Kawasan Berikat bonded facility and scaled mass production in Central Java, Indonesia.`;
     seoKeywords = `${currentSubCategory.title}, ${currentCategory.title}, OEM bag manufacturer, custom bags China`;
     if (pageNum > 1) seoTitle += ` - Page ${pageNum}`;
   } else if (currentCategory) {
     seoTitle = currentCategory.metaTitle;
     seoDescription = currentCategory.metaDescription;
-    seoKeywords = `${currentCategory.title}, OEM bag manufacturer, custom bags China, Jiangmen bag factory, Indonesia bag factory, Bangladesh bag factory`;
+    seoKeywords = `${currentCategory.title}, OEM bag manufacturer, custom bags China, Jiangmen bag factory, Indonesia bag factory, Kawasan Berikat bonded facility`;
     if (pageNum > 1) seoTitle += ` - Page ${pageNum}`;
   } else if (!catSlug && pageNum > 1) {
     seoTitle = `All Bag Products - Page ${pageNum} | Royalbudd`;

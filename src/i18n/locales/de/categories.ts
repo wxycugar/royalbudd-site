@@ -11,7 +11,7 @@ export const DE_CATEGORY_DEFS: CategoryDef[] = [
     cardTag: 'Kernkategorie',
     group: 'core',
     intro:
-      'OEM/ODM-Business-Rucksäcke für Firmenprogramme, Handelsmarken und Pendler. Eigene F&E und schnelle Musterfertigung erfolgen am Standort Jiangmen, die skalierbare Serienfertigung läuft in Indonesien und Bangladesch.',
+      'OEM/ODM-Business-Rucksäcke für Firmenprogramme, Handelsmarken und Pendler. Eigene F&E und schnelle Musterfertigung erfolgen am Standort Jiangmen, die skalierbare Serienfertigung läuft in unserem lizenzierten Zolllager-Produktionswerk in Zentraljava, Indonesien.',
     metaTitle: 'Business-Rucksäcke OEM/ODM-Hersteller | Royalbudd',
     metaDescription:
       'OEM-Business-Rucksäcke aus 1680D Ballistic Nylon oder GRS-zertifiziertem RPET mit stoßdämpfendem Laptopfach. Eigene F&E in Jiangmen, Muster in 7–15 Werktagen, MOQ 200 Stk.',

@@ -30,8 +30,7 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
     samplingLeadTime: '7–15 Werktage',
     moqChina: '200 Stk.',
     moqId: '500 Stk.',
-    moqBd: '3.000+ Stk.',
-    originOptions: [
+        originOptions: [
       {
         code: 'CN',
         label: 'China · Jiangmen – eigene Entwicklung & schnelle Musterfertigung',
@@ -46,29 +45,17 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
       },
       {
         code: 'ID',
-        label: 'Indonesien · Zentraljava – skalierbare OEM/ODM-Serienfertigung',
-        badge: 'Skalierbare OEM/ODM-Serienfertigung',
+        label: "Indonesien · Zentraljava – Zolllager-Serienfertigung",
+        badge: "Kawasan Berikat · US Section 301-befreit",
         bestFor:
-          'US-Programme im Pendler- und Elektronikhandel, die diesen 25-L-Rucksack ab 3.000 Stk. nachbestellen und dabei den zusätzlichen 25 %-Zuschlag nach US Section 301 vermeiden.',
-        moq: '500 Stk.',
-        sampling: '7–15 Werktage (Muster aus Jiangmen)',
-        production: '30–55 Werktage',
+          "Serienprogramme für den US-Markt und internationale Handelsaufträge. Die Fertigung in unserem lizenzierten Zolllager-Produktionswerk in Zentraljava hält diese Bestellung außerhalb des zusätzlichen 25 %-Zuschlags nach US Section 301; importierte Stoffe, Reißverschlüsse und Beschläge werden mit Befreiung von Importzoll und Einfuhrumsatzsteuer (VAT/PPh 22 Exemption) in das Zolllagerverfahren eingeführt.",
+        moq: "500 Stk.",
+        sampling: "7–15 Werktage (Muster aus Jiangmen)",
+        production: "30–55 Werktage",
         tariffNote:
-          'Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301; HS-Code und Zollbehandlung bitte mit Ihrem Zollbroker bestätigen.',
+          "Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301. Das lizenzierte Zolllager-Produktionswerk ermöglicht die zoll- und einfuhrumsatzsteuerfreie Einfuhr von Vormaterialien (Import Duty & VAT/PPh 22 Exemption) sowie eine beschleunigte Zollabfertigung (Fast-Track Customs Clearance). Bitte bestätigen Sie HS-Code und Zollbehandlung mit Ihrem Zollbroker.",
       },
-      {
-        code: 'BD',
-        label: 'Bangladesch · Standorte Dhaka & Sylhet',
-        badge: 'EU/UK 0 % Zoll (EBA)',
-        bestFor:
-          'EU/UK-Programme für Firmenkunden und Handel, die 3.000+ Stk. dieses wasserabweisenden Rucksacks mit 0 % Zoll im Rahmen von EU EBA beziehen.',
-        moq: '3.000+ Stk.',
-        sampling: '7–15 Werktage (Muster aus Jiangmen)',
-        production: '30–55 Werktage',
-        tariffNote:
-          'Die zollfreie Behandlung nach EU EBA gilt für Waren mit Ursprung in Bangladesch nach den anwendbaren Ursprungsregeln; die Dokumentation wird pro Lieferung erstellt.',
-      },
-    ],
+          ],
     customizationOptions: [
       {
         title: 'Logo-Applikation',
@@ -217,8 +204,7 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
     samplingLeadTime: '7–15 Werktage',
     moqChina: '200 Stk.',
     moqId: '500 Stk.',
-    moqBd: '3.000+ Stk.',
-    originOptions: [
+        originOptions: [
       {
         code: 'CN',
         label: 'China · Jiangmen – eigene Entwicklung & schnelle Musterfertigung',
@@ -233,29 +219,17 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
       },
       {
         code: 'ID',
-        label: 'Indonesien · Zentraljava – skalierbare OEM/ODM-Serienfertigung',
-        badge: 'Skalierbare OEM/ODM-Serienfertigung',
+        label: "Indonesien · Zentraljava – Zolllager-Serienfertigung",
+        badge: "Kawasan Berikat · US Section 301-befreit",
         bestFor:
-          'US-Programme im Reisehandel und E-Commerce, die 500 Stk. dieses Handgepäck-Rollrucksacks bestellen und dabei den zusätzlichen 25 %-Zuschlag nach US Section 301 vermeiden.',
-        moq: '500 Stk.',
-        sampling: '7–15 Werktage (Muster aus Jiangmen)',
-        production: '30–55 Werktage',
+          "Serienprogramme für den US-Markt und internationale Handelsaufträge. Die Fertigung in unserem lizenzierten Zolllager-Produktionswerk in Zentraljava hält diese Bestellung außerhalb des zusätzlichen 25 %-Zuschlags nach US Section 301; importierte Stoffe, Reißverschlüsse und Beschläge werden mit Befreiung von Importzoll und Einfuhrumsatzsteuer (VAT/PPh 22 Exemption) in das Zolllagerverfahren eingeführt.",
+        moq: "500 Stk.",
+        sampling: "7–15 Werktage (Muster aus Jiangmen)",
+        production: "30–55 Werktage",
         tariffNote:
-          'Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301; HS-Code und Zollbehandlung bitte mit Ihrem Zollbroker bestätigen.',
+          "Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301. Das lizenzierte Zolllager-Produktionswerk ermöglicht die zoll- und einfuhrumsatzsteuerfreie Einfuhr von Vormaterialien (Import Duty & VAT/PPh 22 Exemption) sowie eine beschleunigte Zollabfertigung (Fast-Track Customs Clearance). Bitte bestätigen Sie HS-Code und Zollbehandlung mit Ihrem Zollbroker.",
       },
-      {
-        code: 'BD',
-        label: 'Bangladesch · Standorte Dhaka & Sylhet',
-        badge: 'EU/UK 0 % Zoll (EBA)',
-        bestFor:
-          'EU/UK-Einkäufer von Reiseartikeln, die Rollrucksack-Programme ab 3.000 Stk. mit zollfreier Einfuhr im Rahmen von EU EBA planen.',
-        moq: '3.000+ Stk.',
-        sampling: '7–15 Werktage (Muster aus Jiangmen)',
-        production: '30–55 Werktage',
-        tariffNote:
-          'Die zollfreie Behandlung nach EU EBA gilt für Waren mit Ursprung in Bangladesch nach den anwendbaren Ursprungsregeln; die Dokumentation wird pro Lieferung erstellt.',
-      },
-    ],
+          ],
     customizationOptions: [
       {
         title: 'Logo-Applikation',
@@ -351,7 +325,7 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
       {
         question: 'Wie lauten MOQ, Musterzeit und FOB-Referenz für den RB26008?',
         answer:
-          'Die MOQ liegt bei 200 Stk., die Musterfertigung in Jiangmen dauert 7–15 Werktage, und die Serienfertigung läuft 30–55 Werktage nach Musterfreigabe & Anzahlung. Die FOB-Referenz beträgt 13,50–19,80 USD pro Stk.; Mengen ab 3.000 Stk. können in Indonesien (US Section 301-befreit) oder Bangladesch (0 % EU/UK-Zoll im Rahmen von EU EBA) gefertigt werden.',
+          "Die MOQ liegt bei 200 Stk., die Musterfertigung in Jiangmen dauert 7–15 Werktage, und die Serienfertigung läuft 30–55 Werktage nach Musterfreigabe & Anzahlung. Die FOB-Referenz beträgt 13,50–19,80 USD pro Stk.; Mengen ab 500 Stk. werden in unserem lizenzierten Zolllager-Produktionswerk in Zentraljava, Indonesien gefertigt (US Section 301-befreit).",
       },
     ],
     quickSpecs: {
@@ -393,8 +367,7 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
     samplingLeadTime: '7–15 Werktage',
     moqChina: '200 Stk.',
     moqId: '500 Stk.',
-    moqBd: '3.000+ Stk.',
-    originOptions: [
+        originOptions: [
       {
         code: 'CN',
         label: 'China · Jiangmen – eigene Entwicklung & schnelle Musterfertigung',
@@ -409,29 +382,17 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
       },
       {
         code: 'ID',
-        label: 'Indonesien · Zentraljava – skalierbare OEM/ODM-Serienfertigung',
-        badge: 'Skalierbare OEM/ODM-Serienfertigung',
+        label: "Indonesien · Zentraljava – Zolllager-Serienfertigung",
+        badge: "Kawasan Berikat · US Section 301-befreit",
         bestFor:
-          'US-Programme im Reisehandel und E-Commerce, die 500 Stk. dieses Reise-Duffelbags mit Rollen ohne den zusätzlichen 25 %-Zuschlag nach US Section 301 bestellen.',
-        moq: '500 Stk.',
-        sampling: '7–15 Werktage (Muster aus Jiangmen)',
-        production: '30–55 Werktage',
+          "Serienprogramme für den US-Markt und internationale Handelsaufträge. Die Fertigung in unserem lizenzierten Zolllager-Produktionswerk in Zentraljava hält diese Bestellung außerhalb des zusätzlichen 25 %-Zuschlags nach US Section 301; importierte Stoffe, Reißverschlüsse und Beschläge werden mit Befreiung von Importzoll und Einfuhrumsatzsteuer (VAT/PPh 22 Exemption) in das Zolllagerverfahren eingeführt.",
+        moq: "500 Stk.",
+        sampling: "7–15 Werktage (Muster aus Jiangmen)",
+        production: "30–55 Werktage",
         tariffNote:
-          'Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301; HS-Code und Zollbehandlung bitte mit Ihrem Zollbroker bestätigen.',
+          "Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301. Das lizenzierte Zolllager-Produktionswerk ermöglicht die zoll- und einfuhrumsatzsteuerfreie Einfuhr von Vormaterialien (Import Duty & VAT/PPh 22 Exemption) sowie eine beschleunigte Zollabfertigung (Fast-Track Customs Clearance). Bitte bestätigen Sie HS-Code und Zollbehandlung mit Ihrem Zollbroker.",
       },
-      {
-        code: 'BD',
-        label: 'Bangladesch · Standorte Dhaka & Sylhet',
-        badge: 'EU/UK 0 % Zoll (EBA)',
-        bestFor:
-          'EU/UK-Importeure von Gepäck und Reiseartikeln, die Duffelbag-Programme ab 3.000 Stk. planen und für zollfreie Einfuhr im Rahmen von EU EBA in Frage kommen.',
-        moq: '3.000+ Stk.',
-        sampling: '7–15 Werktage (Muster aus Jiangmen)',
-        production: '30–55 Werktage',
-        tariffNote:
-          'Die zollfreie Behandlung nach EU EBA gilt für Waren mit Ursprung in Bangladesch nach den anwendbaren Ursprungsregeln; die Dokumentation wird pro Lieferung erstellt.',
-      },
-    ],
+          ],
     customizationOptions: [
       {
         title: 'Logo-Applikation',
@@ -526,7 +487,7 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
       {
         question: 'Wie lauten MOQ und FOB-Referenz für diesen Roll-Duffelbag?',
         answer:
-          'Die MOQ liegt bei 200 Stk., Muster sind in 7–15 Werktagen aus Jiangmen verfügbar, und die Serienfertigung läuft 30–55 Werktage nach Musterfreigabe & Anzahlung. Die FOB-Referenz beträgt 16,50–24,00 USD pro Stk.; Mengen ab 3.000 Stk. können in Indonesien (US Section 301-befreit) oder Bangladesch (0 % EU/UK-Zoll im Rahmen von EU EBA) gefertigt werden.',
+          "Die MOQ liegt bei 200 Stk., Muster sind in 7–15 Werktagen aus Jiangmen verfügbar, und die Serienfertigung läuft 30–55 Werktage nach Musterfreigabe & Anzahlung. Die FOB-Referenz beträgt 16,50–24,00 USD pro Stk.; Mengen ab 500 Stk. werden in unserem lizenzierten Zolllager-Produktionswerk in Zentraljava, Indonesien gefertigt (US Section 301-befreit).",
       },
     ],
     quickSpecs: {
@@ -568,8 +529,7 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
     samplingLeadTime: '7–15 Werktage',
     moqChina: '200 Stk.',
     moqId: '500 Stk.',
-    moqBd: '3.000+ Stk.',
-    originOptions: [
+        originOptions: [
       {
         code: 'CN',
         label: 'China · Jiangmen – eigene Entwicklung & schnelle Musterfertigung',
@@ -584,29 +544,17 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
       },
       {
         code: 'ID',
-        label: 'Indonesien · Zentraljava – skalierbare OEM/ODM-Serienfertigung',
-        badge: 'Skalierbare OEM/ODM-Serienfertigung',
+        label: "Indonesien · Zentraljava – Zolllager-Serienfertigung",
+        badge: "Kawasan Berikat · US Section 301-befreit",
         bestFor:
-          'US-Reise- und Werbeprogramme, die diesen 40-L-Duffelbag auf 500 Stk. skalieren und dabei den zusätzlichen 25 %-Zuschlag nach US Section 301 vermeiden.',
-        moq: '500 Stk.',
-        sampling: '7–15 Werktage (Muster aus Jiangmen)',
-        production: '30–55 Werktage',
+          "Serienprogramme für den US-Markt und internationale Handelsaufträge. Die Fertigung in unserem lizenzierten Zolllager-Produktionswerk in Zentraljava hält diese Bestellung außerhalb des zusätzlichen 25 %-Zuschlags nach US Section 301; importierte Stoffe, Reißverschlüsse und Beschläge werden mit Befreiung von Importzoll und Einfuhrumsatzsteuer (VAT/PPh 22 Exemption) in das Zolllagerverfahren eingeführt.",
+        moq: "500 Stk.",
+        sampling: "7–15 Werktage (Muster aus Jiangmen)",
+        production: "30–55 Werktage",
         tariffNote:
-          'Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301; HS-Code und Zollbehandlung bitte mit Ihrem Zollbroker bestätigen.',
+          "Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301. Das lizenzierte Zolllager-Produktionswerk ermöglicht die zoll- und einfuhrumsatzsteuerfreie Einfuhr von Vormaterialien (Import Duty & VAT/PPh 22 Exemption) sowie eine beschleunigte Zollabfertigung (Fast-Track Customs Clearance). Bitte bestätigen Sie HS-Code und Zollbehandlung mit Ihrem Zollbroker.",
       },
-      {
-        code: 'BD',
-        label: 'Bangladesch · Standorte Dhaka & Sylhet',
-        badge: 'EU/UK 0 % Zoll (EBA)',
-        bestFor:
-          'EU/UK-Einkäufer im Reise- und Einzelhandel, die Bestellungen über 3.000 Stk. dieses 40-L-Duffelbags mit zollfreier Einfuhr im Rahmen von EU EBA aufgeben.',
-        moq: '3.000+ Stk.',
-        sampling: '7–15 Werktage (Muster aus Jiangmen)',
-        production: '30–55 Werktage',
-        tariffNote:
-          'Die zollfreie Behandlung nach EU EBA gilt für Waren mit Ursprung in Bangladesch nach den anwendbaren Ursprungsregeln; Versanddokumente werden pro Bestellung erstellt.',
-      },
-    ],
+          ],
     customizationOptions: [
       {
         title: 'Logo-Applikation',
@@ -701,7 +649,7 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
       {
         question: 'Wie lauten MOQ und FOB-Referenz für diesen 40-L-Duffelbag?',
         answer:
-          'Die MOQ liegt bei 200 Stk., die Musterfertigung in Jiangmen dauert 7–15 Werktage, und die Serienfertigung läuft 30–55 Werktage nach Musterfreigabe & Anzahlung. Die FOB-Referenz beträgt 5,80–8,90 USD pro Stk.; Mengen ab 3.000 Stk. können in Indonesien (US Section 301-befreit) oder Bangladesch (0 % EU/UK-Zoll im Rahmen von EU EBA) gefertigt werden.',
+          "Die MOQ liegt bei 200 Stk., die Musterfertigung in Jiangmen dauert 7–15 Werktage, und die Serienfertigung läuft 30–55 Werktage nach Musterfreigabe & Anzahlung. Die FOB-Referenz beträgt 5,80–8,90 USD pro Stk.; Mengen ab 500 Stk. werden in unserem lizenzierten Zolllager-Produktionswerk in Zentraljava, Indonesien gefertigt (US Section 301-befreit).",
       },
     ],
     quickSpecs: {
@@ -730,7 +678,7 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
       'D26001 ist ein Fitness-Duffelbag mit 28 L Fassungsvermögen aus Polyester mit 210D-Polyesterfutter, erhältlich in den Farben Orange, Himmelblau und Hellrosa. Mit einer MOQ von 200 Stk. pro Modell in Jiangmen und einer Referenzpreisspanne von 3,00–5,00 USD ist er für Fitnessketten, Werbeprogramme und mittlere Stückzahlen im Sporteinzelhandel positioniert; Logo, Farbe und Verpackung werden über unser F&E-Zentrum in Jiangmen individualisiert, eine GRS-RPET-Futteroption ist verfügbar.',
     bodyParagraphs: [
       'D26001 ist ein Fitness-Duffelbag mit 28 L Fassungsvermögen für den Sportbereich, Werbeaktionen und den mittleren Sporteinzelhandel. Der Polyester-Oberstoff und das 210D-Polyesterfutter sind in Orange, Himmelblau und Hellrosa erhältlich und lassen sich mit Logo, Farbvarianten und Verpackung an Ihr Programm anpassen.',
-      'Die MOQ beträgt 200 Stk. pro Modell in Jiangmen, China, 500 Stk. pro Modell in Zentraljava, Indonesien, und 3.000+ Stk. pro Modell in Bangladesch; die Referenzpreisspanne von 3,00–5,00 USD pro Stk. gilt für Pilotchargen im F&E-Zentrum Jiangmen. Oberstoff und Futter können optional auf GRS-zertifiziertes Recycling-RPET umgestellt werden; alle Details werden am Vorserienmuster (PPS) bestätigt.',
+      "Die MOQ beträgt 200 Stk. pro Modell in Jiangmen, China und 500 Stk. pro Modell in unserem lizenzierten Zolllager-Produktionswerk in Zentraljava, Indonesien; die Referenzpreisspanne von 3,00–5,00 USD pro Stk. gilt für Pilotchargen im F&E-Zentrum Jiangmen. Oberstoff und Futter können optional auf GRS-zertifiziertes Recycling-RPET umgestellt werden; alle Details werden am Vorserienmuster (PPS) bestätigt.",
     ],
     fobRange: {
       min: 3.0,
@@ -743,8 +691,7 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
     samplingLeadTime: '7–15 Werktage',
     moqChina: '200 Stk.',
     moqId: '500 Stk.',
-    moqBd: '3.000+ Stk.',
-    originOptions: [
+        originOptions: [
       {
         code: 'CN',
         label: 'China · Jiangmen – eigene Entwicklung & schnelle Musterfertigung',
@@ -759,29 +706,17 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
       },
       {
         code: 'ID',
-        label: 'Indonesien · Zentraljava – skalierbare OEM/ODM-Serienfertigung',
-        badge: 'Skalierbare OEM/ODM-Serienfertigung',
+        label: "Indonesien · Zentraljava – Zolllager-Serienfertigung",
+        badge: "Kawasan Berikat · US Section 301-befreit",
         bestFor:
-          'US-Fitnessketten und Werbeeinkäufer, die diesen 28-L-Fitness-Duffelbag auf 500 Stk. skalieren und dabei den zusätzlichen 25 %-Zuschlag nach US Section 301 vermeiden.',
-        moq: '500 Stk.',
-        sampling: '7–15 Werktage (Muster aus Jiangmen)',
-        production: '30–55 Werktage',
+          "Serienprogramme für den US-Markt und internationale Handelsaufträge. Die Fertigung in unserem lizenzierten Zolllager-Produktionswerk in Zentraljava hält diese Bestellung außerhalb des zusätzlichen 25 %-Zuschlags nach US Section 301; importierte Stoffe, Reißverschlüsse und Beschläge werden mit Befreiung von Importzoll und Einfuhrumsatzsteuer (VAT/PPh 22 Exemption) in das Zolllagerverfahren eingeführt.",
+        moq: "500 Stk.",
+        sampling: "7–15 Werktage (Muster aus Jiangmen)",
+        production: "30–55 Werktage",
         tariffNote:
-          'Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301; HS-Code und Zollbehandlung bitte mit Ihrem Zollbroker bestätigen.',
+          "Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301. Das lizenzierte Zolllager-Produktionswerk ermöglicht die zoll- und einfuhrumsatzsteuerfreie Einfuhr von Vormaterialien (Import Duty & VAT/PPh 22 Exemption) sowie eine beschleunigte Zollabfertigung (Fast-Track Customs Clearance). Bitte bestätigen Sie HS-Code und Zollbehandlung mit Ihrem Zollbroker.",
       },
-      {
-        code: 'BD',
-        label: 'Bangladesch · Standorte Dhaka & Sylhet',
-        badge: 'EU/UK 0 % Zoll (EBA)',
-        bestFor:
-          'EU/UK-Fitnessketten und Werbeprogramme, die 3.000+ Stk. dieses Fitness-Duffelbags mit 0 % Zoll im Rahmen von EU EBA bestellen.',
-        moq: '3.000+ Stk.',
-        sampling: '7–15 Werktage (Muster aus Jiangmen)',
-        production: '30–55 Werktage',
-        tariffNote:
-          'Die zollfreie Behandlung nach EU EBA gilt für Waren mit Ursprung in Bangladesch nach den anwendbaren Ursprungsregeln; die Dokumentation wird pro Lieferung erstellt.',
-      },
-    ],
+          ],
     customizationOptions: [
       {
         title: 'Logo-Applikation',
@@ -819,7 +754,7 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
       { label: 'Oberstoff', value: 'Polyester' },
       { label: 'Futter', value: '210D Polyester' },
       { label: 'Fassungsvermögen', value: '28 L' },
-      { label: 'MOQ', value: '200 Stk. (China) / 500 Stk. (Indonesien) / 3.000+ Stk. (Bangladesch)' },
+      { label: 'MOQ', value: "200 Stk. (China) / 500 Stk. (Indonesien)" },
       {
         label: 'Abmessungen & Gewicht',
         value: 'Messung und Bestätigung am PPS-Muster',
@@ -842,7 +777,7 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
       {
         label: 'MOQ & Lieferzeit',
         value:
-          'China: 200 Stk. MOQ; Indonesien: 500 Stk. MOQ; Bangladesch: 3.000+ Stk. MOQ; Muster in 7–15 Werktagen (Jiangmen); Serienfertigung 30–55 Werktage nach Musterfreigabe & Anzahlung',
+          "China: 200 Stk., Muster in 7–15 Werktagen; Indonesien: 500 Stk. im lizenzierten Zolllager-Produktionswerk, Serienfertigung in 30–55 Werktagen nach Musterfreigabe & Anzahlung",
       },
     ],
     cartonInfo: {
@@ -863,7 +798,7 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
       {
         question: 'Über welches Fassungsvermögen und welche MOQ verfügt der Fitness-Duffelbag D26001?',
         answer:
-          'Der Duffelbag hat ein Fassungsvermögen von 28 L und eine China-MOQ von 200 Stück pro Modell (Indonesien 500 Stück; Bangladesch 3.000+ Stück). Muster sind in 7–15 Werktagen aus unserem Standort Jiangmen verfügbar, die Serienfertigung läuft 30–55 Werktage nach Musterfreigabe & Anzahlung.',
+          "Der Duffelbag hat ein Fassungsvermögen von 28 L und eine China-MOQ von 200 Stück pro Modell (Indonesien: 500 Stück im lizenzierten Zolllager-Produktionswerk). Muster sind in 7–15 Werktagen aus unserem Standort Jiangmen verfügbar, die Serienfertigung läuft 30–55 Werktage nach Musterfreigabe & Anzahlung.",
       },
       {
         question: 'Welche Preisspanne und Farben sind für den D26001 verfügbar?',
@@ -913,8 +848,7 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
     samplingLeadTime: '7–15 Werktage',
     moqChina: '200 Stk.',
     moqId: '500 Stk.',
-    moqBd: '3.000+ Stk.',
-    originOptions: [
+        originOptions: [
       {
         code: 'CN',
         label: 'China · Jiangmen – eigene Entwicklung & schnelle Musterfertigung',
@@ -929,29 +863,17 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
       },
       {
         code: 'ID',
-        label: 'Indonesien · Zentraljava – skalierbare OEM/ODM-Serienfertigung',
-        badge: 'Skalierbare OEM/ODM-Serienfertigung',
+        label: "Indonesien · Zentraljava – Zolllager-Serienfertigung",
+        badge: "Kawasan Berikat · US Section 301-befreit",
         bestFor:
-          'Volumenprogramme für den US-Markt mit RB-RP-001, bei denen Bestellungen ab 3.000 Stk. nicht dem zusätzlichen 25 %-Zuschlag nach US Section 301 unterliegen.',
-        moq: '500 Stk.',
-        sampling: '7–15 Werktage (Muster aus Jiangmen)',
-        production: '30–55 Werktage',
+          "Serienprogramme für den US-Markt und internationale Handelsaufträge. Die Fertigung in unserem lizenzierten Zolllager-Produktionswerk in Zentraljava hält diese Bestellung außerhalb des zusätzlichen 25 %-Zuschlags nach US Section 301; importierte Stoffe, Reißverschlüsse und Beschläge werden mit Befreiung von Importzoll und Einfuhrumsatzsteuer (VAT/PPh 22 Exemption) in das Zolllagerverfahren eingeführt.",
+        moq: "500 Stk.",
+        sampling: "7–15 Werktage (Muster aus Jiangmen)",
+        production: "30–55 Werktage",
         tariffNote:
-          'Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301; HS-Code und Zollbehandlung bitte mit Ihrem Zollbroker bestätigen.',
+          "Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, vermeiden jedoch den zusätzlichen 25 %-Zuschlag nach US Section 301. Das lizenzierte Zolllager-Produktionswerk ermöglicht die zoll- und einfuhrumsatzsteuerfreie Einfuhr von Vormaterialien (Import Duty & VAT/PPh 22 Exemption) sowie eine beschleunigte Zollabfertigung (Fast-Track Customs Clearance). Bitte bestätigen Sie HS-Code und Zollbehandlung mit Ihrem Zollbroker.",
       },
-      {
-        code: 'BD',
-        label: 'Bangladesch · Standorte Dhaka & Sylhet',
-        badge: 'EU/UK 0 % Zoll (EBA)',
-        bestFor:
-          'Volumenprogramme für EU/UK mit RB-RP-001 und zollfreier Einfuhr im Rahmen von EU EBA bei Bestellungen ab 3.000 Stk.',
-        moq: '3.000+ Stk.',
-        sampling: '7–15 Werktage (Muster aus Jiangmen)',
-        production: '30–55 Werktage',
-        tariffNote:
-          'Die zollfreie Behandlung nach EU EBA gilt für Waren mit Ursprung in Bangladesch nach den anwendbaren Ursprungsregeln; Versanddokumente werden pro Lieferung erstellt.',
-      },
-    ],
+          ],
     customizationOptions: [
       {
         title: 'GRS-RPET-Stoffe & Farbvarianten',
@@ -1029,7 +951,7 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
       {
         label: 'MOQ & Lieferzeit',
         value:
-          'China: 200 Stk., Muster in 7–15 Werktagen; Indonesien: 500 Stk., Serienfertigung in 30–55 Werktagen nach Musterfreigabe & Anzahlung; Bangladesch: 3.000+ Stk., Serienfertigung in 30–55 Werktagen nach Musterfreigabe & Anzahlung',
+          "China: 200 Stk., Muster in 7–15 Werktagen; Indonesien: 500 Stk. im lizenzierten Zolllager-Produktionswerk, Serienfertigung in 30–55 Werktagen nach Musterfreigabe & Anzahlung",
       },
     ],
     cartonInfo: {
