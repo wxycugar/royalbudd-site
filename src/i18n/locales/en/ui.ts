@@ -41,8 +41,9 @@ const enUi = {
       faq: 'FAQ & Support',
     },
     chinaHubTitle: 'China R&D Hub',
-    chinaHubLine1: 'Jiangmen, Guangdong, China',
-    chinaHubLine2: 'The Center of Material Sourcing & Bag Innovation.',
+    chinaHubLine1: 'Jiangmen Royalbudd Luggage Co., Ltd.',
+    chinaHubLine2: 'No. 21-2, Haitanwei, Zhoujun, Pengjiang District, Jiangmen, Guangdong, China',
+    chinaHubLine3: 'The Center of Material Sourcing & Bag Innovation.',
     seaTitle: 'Indonesia Production Base',
     seaLine1: 'Central Java, Indonesia',
     seaLine2: 'PT Playworks Industry Indonesia',
@@ -59,7 +60,7 @@ const enUi = {
       description:
         'China + Indonesia dual-base bag manufacturer: Jiangmen drives original R&D, design, 48-hour 3D and technical review, 7–15 working day sampling and 200-pc high-end small-batch runs; our licensed Kawasan Berikat bonded facility in Central Java, Indonesia handles 500-pc MOQ scaled mass production with US Section 301-exempt output.',
       keywords:
-        'OEM backpack manufacturer, China R&D bag manufacturer, Jiangmen bag factory, Indonesia Central Java bag factory, bonded manufacturing facility, small-batch backpack OEM, scaled mass production bags, US Section 301-exempt, BSCI, GRS',
+        'OEM backpack manufacturer, China R&D bag manufacturer, Jiangmen bag factory, Indonesia Central Java bag factory, bonded manufacturing facility, small-batch backpack OEM, scaled mass production bags, US Section 301-exempt, 3rd-party audit ready, REACH-compliant materials',
     },
     hero: {
       eyebrow: 'China + Indonesia Dual-Base OEM/ODM Manufacturing',
@@ -73,10 +74,10 @@ const enUi = {
       title: 'Trusted by Global Retailers',
       subtitle: 'China R&D & Indonesia Bonded Production',
       certs: [
-        { name: 'BSCI Certified', description: 'Social Compliance' },
-        { name: 'ISO 9001:2015', description: 'Quality Management' },
-        { name: 'SEDEX Members', description: 'Ethical Trade' },
-        { name: 'GRS Certified', description: 'Sustainable Materials' },
+        { name: 'Kawasan Berikat Bonded', description: 'Indonesia Bonded Facility' },
+        { name: 'AQL 2.5 Quality Control', description: 'Multi-Stage Inspection' },
+        { name: '3rd-Party Audit Ready', description: 'Buyer-Designated Audits' },
+        { name: 'REACH / GRS Material Sourcing', description: 'Compliant Materials on Request' },
       ],
     },
     footprint: {

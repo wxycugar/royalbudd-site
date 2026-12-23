@@ -17,7 +17,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       'Ein pendlertauglicher Anti-Diebstahl-Business-Rucksack für Firmengeschenke, Business-Handelslinien und den täglichen Arbeitsweg. Ein gepolstertes 15-Zoll-Laptopfach, Reflektorbesatz und ein seitlicher USB-Ladedurchlass gehören zur Standardausstattung; Logo, Reißverschlusszieher und Futterdetails werden über unser F&E-Zentrum in Jiangmen individualisiert.',
     bodyParagraphs: [
       'ATSB26001 ist für den täglichen Arbeitsweg und Firmengeschenk-Programme konzipiert. Das gepolsterte Laptopfach mit EVA-Schaumstoffboden nimmt Geräte bis 15 Zoll auf; eine Anti-Diebstahl-Rückentasche, Reflektorstreifen und ein seitlicher USB-Ladedurchlass ergänzen die Ausstattung. Gepolstertes Rückenpanel und Trolley-Schlaufe erleichtern den Transport auf Dienstreisen.',
-      'Der Oberstoff aus 600D wasserabweisendem Polyester mit PU-Beschichtung kann optional auf 1680D Ballistic-Nylon oder GRS-zertifiziertes RPET umgestellt werden; auch das 210D-Polyesterfutter ist in Recycling-RPET oder als bedrucktes Markenfutter lieferbar. Logo-Platzierung, Reißverschlüsse von YKK oder SBS sowie das Futter werden am Vorserienmuster (PPS) bestätigt.',
+      'Der Oberstoff aus 600D wasserabweisendem Polyester mit PU-Beschichtung kann optional auf 1680D Ballistic-Nylon oder GRS-konformes RPET umgestellt werden; auch das 210D-Polyesterfutter ist in Recycling-RPET oder als bedrucktes Markenfutter lieferbar. Logo-Platzierung, Reißverschlüsse von YKK oder SBS sowie das Futter werden am Vorserienmuster (PPS) bestätigt.',
     ],
     fobRange: {
       min: 7.8,
@@ -78,7 +78,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       {
         title: 'GRS-RPET-Stoffwechsel',
         description:
-          'Tauschen Sie den Standard-Oberstoff aus wasserabweisendem Polyester gegen GRS-zertifiziertes Recycling-RPET mit vergleichbarer Haptik, Beschichtung und Farbstandards.',
+          'Tauschen Sie den Standard-Oberstoff aus wasserabweisendem Polyester gegen GRS-konformes Recycling-RPET mit vergleichbarer Haptik, Beschichtung und Farbstandards.',
         options: ['GRS RPET 600D', 'GRS RPET 1680D'],
       },
       {
@@ -117,7 +117,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       {
         label: 'Compliance & Prüfung',
         value:
-          'REACH-konforme Materialien, GRS-zertifiziertes RPET als Option; CPSIA- und EN71-Prüfung für US-/EU-Geschenk- und Jugendprogramme verfügbar; nach BSCI, SEDEX und ISO 9001:2015 audierte Werke',
+          'REACH-konforme Materialien, GRS-konformes RPET als Option; CPSIA- und EN71-Prüfung für US-/EU-Geschenk- und Jugendprogramme verfügbar; Drittaudits auf Anfrage möglich',
       },
       {
         label: 'MOQ & Lieferzeit',
@@ -135,9 +135,9 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
     },
     compliance: [
       'REACH (EU)',
-      'GRS-zertifiziertes RPET als Option',
+      'GRS-konformes RPET als Option',
       'CPSIA-/EN71-Prüfung auf Anfrage',
-      'Nach BSCI und ISO 9001:2015 auditiertes Werk',
+      'REACH- / GRS-konforme Stoffe und Drittprüfungen auf Anfrage verfügbar',
     ],
     faqs: [
       {
@@ -158,7 +158,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       {
         question: 'Welche Compliance-Dokumente sind für diesen Rucksack verfügbar?',
         answer:
-          'Die Materialien sind REACH-konform, GRS-zertifiziertes RPET ist als Option erhältlich, und CPSIA- oder EN71-Prüfungen können für US-/EU-Geschenk- und Jugendprogramme organisiert werden. Unsere Werke sind nach BSCI, SEDEX und ISO 9001:2015 auditiert; Prüfberichte werden gemäß Bestellvorgabe ausgestellt.',
+          'Die Materialien sind REACH-konform, GRS-konformes RPET ist als Option erhältlich, und CPSIA- oder EN71-Prüfungen können für US-/EU-Geschenk- und Jugendprogramme organisiert werden. Drittaudits und Prüfberichte können auf Anfrage gemäß Bestellvorgabe organisiert werden.',
       },
     ],
     quickSpecs: {
@@ -291,7 +291,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       {
         label: 'Compliance & Prüfung',
         value:
-          'REACH-Prüfung von PU-Akzenten und Futter beim PPS; GRS-zertifiziertes RPET-Futter als Option; CPSIA-/EN71-Prüfung auf Anfrage; nach BSCI, SEDEX und ISO 9001:2015 audierte Werke',
+          'REACH-Prüfung von PU-Akzenten und Futter beim PPS; GRS-konformes RPET-Futter als Option; CPSIA-/EN71-Prüfung auf Anfrage; Drittaudits auf Anfrage möglich',
       },
       {
         label: 'MOQ & Lieferzeit',
@@ -308,9 +308,9 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
     },
     compliance: [
       'REACH-Prüfung von PU-Akzenten und Futter beim PPS',
-      'GRS-zertifiziertes RPET-Futter als Option',
+      'GRS-konformes RPET-Futter als Option',
       'CPSIA-/EN71-Prüfung auf Anfrage',
-      'Nach BSCI, SEDEX und ISO 9001:2015 audierte Werke',
+      'REACH- / GRS-konforme Stoffe und Drittprüfungen auf Anfrage verfügbar',
     ],
     faqs: [
       {
@@ -360,7 +360,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       'Ein lässiger Unisex-Laptop-Rucksack für Geräte bis 16 Zoll, gefertigt aus hochdichtem wasserabweisendem Polyester mit Reflektorstreifen für bessere Sichtbarkeit, einem großen Hauptfach mit Reißverschluss, einer Fronttasche und seitlichen Mesh-Taschen. Eine praktische Alltagsbasis für Marken, die ODM-Geschwindigkeit sowie individuelle Optionen bei Material, Futter und Branding benötigen.',
     bodyParagraphs: [
       'ATSB26003 ist ein schlichter Unisex-Tagesrucksack für Pendler, Campus und Freizeit. Das Hauptfach mit Reißverschluss, eine Fronttasche und zwei seitliche Mesh-Taschen schaffen eine übersichtliche Aufteilung; der Reflektorstreifen verbessert die Sichtbarkeit bei schlechten Lichtverhältnissen.',
-      'Der Oberstoff aus hochdichtem wasserabweisendem Polyester kann gegen GRS-zertifiziertes RPET getauscht werden; das Laptopfach für Geräte bis 16 Zoll lässt sich mit Schaumstoff oder Fleece neu auskleiden. Aktuelle Musterfarben sind Schwarz, Grün, Grau und Blau, Sonderfarben sind nach Abgleich möglich.',
+      'Der Oberstoff aus hochdichtem wasserabweisendem Polyester kann gegen GRS-konformes RPET getauscht werden; das Laptopfach für Geräte bis 16 Zoll lässt sich mit Schaumstoff oder Fleece neu auskleiden. Aktuelle Musterfarben sind Schwarz, Grün, Grau und Blau, Sonderfarben sind nach Abgleich möglich.',
     ],
     fobRange: {
       min: 6.9,
@@ -421,7 +421,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       {
         title: 'Material & Farbvarianten',
         description:
-          'Wählen Sie hochdichtes Polyester oder wechseln Sie zu GRS-zertifiziertem RPET; aktuelle Musterfarben sind Schwarz, Grün, Grau und Blau, Sonderfarben können abgeglichen werden.',
+          'Wählen Sie hochdichtes Polyester oder wechseln Sie zu GRS-konformem RPET; aktuelle Musterfarben sind Schwarz, Grün, Grau und Blau, Sonderfarben können abgeglichen werden.',
         options: ['Hochdichtes Polyester', 'GRS-RPET-Option', 'Sonderfarbe'],
       },
       {
@@ -464,7 +464,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       {
         label: 'Compliance & Prüfung',
         value:
-          'REACH-konforme Materialoptionen beim PPS; GRS-zertifiziertes RPET als Option; CPSIA-/EN71-Prüfung auf Anfrage; nach BSCI, SEDEX und ISO 9001:2015 audierte Werke',
+          'REACH-konforme Materialoptionen beim PPS; GRS-konformes RPET als Option; CPSIA-/EN71-Prüfung auf Anfrage; Drittaudits auf Anfrage möglich',
       },
       {
         label: 'MOQ & Lieferzeit',
@@ -481,9 +481,9 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
     },
     compliance: [
       'REACH-konforme Materialprüfung beim PPS',
-      'GRS-zertifiziertes RPET als Option',
+      'GRS-konformes RPET als Option',
       'CPSIA-/EN71-Prüfung auf Anfrage',
-      'Nach BSCI, SEDEX und ISO 9001:2015 audierte Werke',
+      'REACH- / GRS-konforme Stoffe und Drittprüfungen auf Anfrage verfügbar',
     ],
     faqs: [
       {
@@ -633,7 +633,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       {
         label: 'Compliance & Prüfung',
         value:
-          'REACH-Prüfung von PU und Futter beim PPS; GRS-zertifiziertes RPET-Futter als Option; CPSIA-/EN71-Prüfung auf Anfrage; nach BSCI, SEDEX und ISO 9001:2015 audierte Werke',
+          'REACH-Prüfung von PU und Futter beim PPS; GRS-konformes RPET-Futter als Option; CPSIA-/EN71-Prüfung auf Anfrage; Drittaudits auf Anfrage möglich',
       },
       {
         label: 'MOQ & Lieferzeit',
@@ -650,9 +650,9 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
     },
     compliance: [
       'REACH-Prüfung von gestepptem PU und Futter beim PPS',
-      'GRS-zertifiziertes RPET-Futter als Option',
+      'GRS-konformes RPET-Futter als Option',
       'CPSIA-/EN71-Prüfung auf Anfrage',
-      'Nach BSCI, SEDEX und ISO 9001:2015 audierte Werke',
+      'REACH- / GRS-konforme Stoffe und Drittprüfungen auf Anfrage verfügbar',
     ],
     faqs: [
       {
@@ -800,7 +800,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       {
         label: 'Compliance & Prüfung',
         value:
-          'REACH-Prüfung von glattem PU und Futter beim PPS; GRS-zertifiziertes RPET-Futter als Option; CPSIA-/EN71-Prüfung auf Anfrage; nach BSCI, SEDEX und ISO 9001:2015 audierte Werke',
+          'REACH-Prüfung von glattem PU und Futter beim PPS; GRS-konformes RPET-Futter als Option; CPSIA-/EN71-Prüfung auf Anfrage; Drittaudits auf Anfrage möglich',
       },
       {
         label: 'MOQ & Lieferzeit',
@@ -817,9 +817,9 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
     },
     compliance: [
       'REACH-Prüfung von glattem PU und Futter beim PPS',
-      'GRS-zertifiziertes RPET-Futter als Option',
+      'GRS-konformes RPET-Futter als Option',
       'CPSIA-/EN71-Prüfung auf Anfrage',
-      'Nach BSCI, SEDEX und ISO 9001:2015 audierte Werke',
+      'REACH- / GRS-konforme Stoffe und Drittprüfungen auf Anfrage verfügbar',
     ],
     faqs: [
       {
@@ -971,7 +971,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       {
         label: 'Compliance & Prüfung',
         value:
-          'REACH-Prüfung von PU-Panels und Futter beim PPS; GRS-zertifiziertes RPET-Futter als Option; CPSIA-/EN71-Prüfung auf Anfrage; nach BSCI, SEDEX und ISO 9001:2015 audierte Werke',
+          'REACH-Prüfung von PU-Panels und Futter beim PPS; GRS-konformes RPET-Futter als Option; CPSIA-/EN71-Prüfung auf Anfrage; Drittaudits auf Anfrage möglich',
       },
       {
         label: 'MOQ & Lieferzeit',
@@ -988,9 +988,9 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
     },
     compliance: [
       'REACH-Prüfung von PU-Panels und Futter beim PPS',
-      'GRS-zertifiziertes RPET-Futter als Option',
+      'GRS-konformes RPET-Futter als Option',
       'CPSIA-/EN71-Prüfung auf Anfrage',
-      'Nach BSCI, SEDEX und ISO 9001:2015 audierte Werke',
+      'REACH- / GRS-konforme Stoffe und Drittprüfungen auf Anfrage verfügbar',
     ],
     faqs: [
       {
@@ -1138,7 +1138,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       {
         label: 'Compliance & Prüfung',
         value:
-          'REACH-Prüfung von Craquelé-PU und Futter beim PPS; GRS-zertifiziertes RPET-Futter als Option; CPSIA-/EN71-Prüfung auf Anfrage; nach BSCI, SEDEX und ISO 9001:2015 audierte Werke',
+          'REACH-Prüfung von Craquelé-PU und Futter beim PPS; GRS-konformes RPET-Futter als Option; CPSIA-/EN71-Prüfung auf Anfrage; Drittaudits auf Anfrage möglich',
       },
       {
         label: 'MOQ & Lieferzeit',
@@ -1155,9 +1155,9 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
     },
     compliance: [
       'REACH-Prüfung von Craquelé-PU und Futter beim PPS',
-      'GRS-zertifiziertes RPET-Futter als Option',
+      'GRS-konformes RPET-Futter als Option',
       'CPSIA-/EN71-Prüfung auf Anfrage',
-      'Nach BSCI, SEDEX und ISO 9001:2015 audierte Werke',
+      'REACH- / GRS-konforme Stoffe und Drittprüfungen auf Anfrage verfügbar',
     ],
     faqs: [
       {
@@ -1302,7 +1302,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       {
         label: 'Compliance & Prüfung',
         value:
-          'REACH-konforme Materialprüfung beim PPS; GRS-zertifiziertes RPET als Option; CPSIA-/EN71-Prüfung auf Anfrage; nach BSCI, SEDEX und ISO 9001:2015 audierte Werke',
+          'REACH-konforme Materialprüfung beim PPS; GRS-konformes RPET als Option; CPSIA-/EN71-Prüfung auf Anfrage; Drittaudits auf Anfrage möglich',
       },
       {
         label: 'MOQ & Lieferzeit',
@@ -1319,9 +1319,9 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
     },
     compliance: [
       'REACH-konforme Materialprüfung beim PPS',
-      'GRS-zertifiziertes RPET als Option',
+      'GRS-konformes RPET als Option',
       'CPSIA-/EN71-Prüfung auf Anfrage',
-      'Nach BSCI, SEDEX und ISO 9001:2015 audierte Werke',
+      'REACH- / GRS-konforme Stoffe und Drittprüfungen auf Anfrage verfügbar',
     ],
     faqs: [
       {
@@ -1371,7 +1371,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       'Ein modulares dreiteiliges Business-Set rund um einen Hauptrucksack im Format 30 × 15 × 45 cm mit geometrischem Spliced-Panel-Design, dazu eine passende Umhängetasche und ein kleines Beutelchen. Hochdichtes wasserabweisendes Polyester, ein gepolstertes Rückenpanel und mehrere Reißverschlussfächer geben Firmen- und Travel-Retail-Einkäufern ein abgestimmtes Set mit stärkerer visueller Identität als ein schlichter Einzelrucksack.',
     bodyParagraphs: [
       'BB26004 verbindet einen Hauptrucksack mit geometrisch gesplicten Panels, eine passende Umhängetasche und ein kleines Beutelchen zu einem modularen Set. Mehrere Reißverschlussfächer und das gepolsterte Rückenpanel unterstützen den täglichen Arbeitsweg ebenso wie Geschäftsreisen.',
-      'Der Oberstoff aus hochdichtem wasserabweisendem Polyester kann gegen GRS-zertifiziertes RPET oder einen schwereren Denier aufgewertet werden. Die Farbteilung der Panels, das Logo auf der gesplicten Fläche und die Proportionen des Beutelchens werden vor dem Muster in Jiangmen auf einem 3D-Proof abgestimmt.',
+      'Der Oberstoff aus hochdichtem wasserabweisendem Polyester kann gegen GRS-konformes RPET oder einen schwereren Denier aufgewertet werden. Die Farbteilung der Panels, das Logo auf der gesplicten Fläche und die Proportionen des Beutelchens werden vor dem Muster in Jiangmen auf einem 3D-Proof abgestimmt.',
     ],
     fobRange: {
       min: 11.8,
@@ -1426,7 +1426,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       {
         title: 'Material & Wasserabweisung',
         description:
-          'Hochdichtes wasserabweisendes Polyester ist Standard; für Premium-Programme kann auf GRS-zertifiziertes RPET oder einen schwereren Denier aufgewertet werden.',
+          'Hochdichtes wasserabweisendes Polyester ist Standard; für Premium-Programme kann auf GRS-konformes RPET oder einen schwereren Denier aufgewertet werden.',
         options: ['Hochdichtes Polyester', 'GRS-RPET-Oberstoff', 'Schwererer Denier'],
       },
       {
@@ -1465,7 +1465,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       {
         label: 'Compliance & Prüfung',
         value:
-          'REACH-konforme Materialprüfung beim PPS; GRS-zertifiziertes RPET als Option; CPSIA-/EN71-Prüfung auf Anfrage; nach BSCI, SEDEX und ISO 9001:2015 audierte Werke',
+          'REACH-konforme Materialprüfung beim PPS; GRS-konformes RPET als Option; CPSIA-/EN71-Prüfung auf Anfrage; Drittaudits auf Anfrage möglich',
       },
       {
         label: 'MOQ & Lieferzeit',
@@ -1482,9 +1482,9 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
     },
     compliance: [
       'REACH-konforme Materialprüfung beim PPS',
-      'GRS-zertifiziertes RPET als Option',
+      'GRS-konformes RPET als Option',
       'CPSIA-/EN71-Prüfung auf Anfrage',
-      'Nach BSCI, SEDEX und ISO 9001:2015 audierte Werke',
+      'REACH- / GRS-konforme Stoffe und Drittprüfungen auf Anfrage verfügbar',
     ],
     faqs: [
       {
@@ -1595,7 +1595,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       {
         title: 'Materialbestätigung & RPET',
         description:
-          'Wechseln Sie Oberstoff oder Futter auf GRS-zertifiziertes RPET für nachhaltige Kollektionen; Polyester und Nylon stehen zur Wahl, die endgültige Faser wird im Tech Pack vereinbart.',
+          'Wechseln Sie Oberstoff oder Futter auf GRS-konformes RPET für nachhaltige Kollektionen; Polyester und Nylon stehen zur Wahl, die endgültige Faser wird im Tech Pack vereinbart.',
         options: ['GRS-RPET-Oberstoff', 'RPET-Futter', 'Materialbestätigung'],
       },
       {
@@ -1640,7 +1640,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       {
         label: 'Compliance & Prüfung',
         value:
-          'REACH-konforme Materialoptionen beim PPS; GRS-zertifiziertes RPET als Option; CPSIA-/EN71-Prüfung auf Anfrage; nach BSCI, SEDEX und ISO 9001:2015 audierte Werke',
+          'REACH-konforme Materialoptionen beim PPS; GRS-konformes RPET als Option; CPSIA-/EN71-Prüfung auf Anfrage; Drittaudits auf Anfrage möglich',
       },
       {
         label: 'MOQ & Lieferzeit',
@@ -1657,9 +1657,9 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
     },
     compliance: [
       'REACH-konforme Materialprüfung beim PPS',
-      'GRS-zertifiziertes RPET als Option',
+      'GRS-konformes RPET als Option',
       'CPSIA-/EN71-Prüfung auf Anfrage',
-      'Nach BSCI, SEDEX und ISO 9001:2015 audierte Werke',
+      'REACH- / GRS-konforme Stoffe und Drittprüfungen auf Anfrage verfügbar',
     ],
     faqs: [
       {
@@ -1770,7 +1770,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       {
         title: 'Nylon & Farb-Upgrade',
         description:
-          'Wechseln Sie zu GRS-zertifiziertem RPET oder einem schwereren Denier; aktuelle Muster sind Grau, Creme, Rosa und Schwarz, Sonderfarben sind nach Abgleich möglich.',
+          'Wechseln Sie zu GRS-konformem RPET oder einem schwereren Denier; aktuelle Muster sind Grau, Creme, Rosa und Schwarz, Sonderfarben sind nach Abgleich möglich.',
         options: ['GRS-RPET-Option', 'Sonderfarbe', 'Wasserabweisendes Finish'],
       },
       {
@@ -1808,7 +1808,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       {
         label: 'Compliance & Prüfung',
         value:
-          'REACH-konforme Materialoptionen beim PPS; GRS-zertifiziertes RPET als Option; CPSIA-/EN71-Prüfung auf Anfrage; nach BSCI, SEDEX und ISO 9001:2015 audierte Werke',
+          'REACH-konforme Materialoptionen beim PPS; GRS-konformes RPET als Option; CPSIA-/EN71-Prüfung auf Anfrage; Drittaudits auf Anfrage möglich',
       },
       {
         label: 'MOQ & Lieferzeit',
@@ -1825,9 +1825,9 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
     },
     compliance: [
       'REACH-konforme Materialprüfung beim PPS',
-      'GRS-zertifiziertes RPET als Option',
+      'GRS-konformes RPET als Option',
       'CPSIA-/EN71-Prüfung auf Anfrage',
-      'Nach BSCI, SEDEX und ISO 9001:2015 audierte Werke',
+      'REACH- / GRS-konforme Stoffe und Drittprüfungen auf Anfrage verfügbar',
     ],
     faqs: [
       {
@@ -1874,10 +1874,10 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
     metaKeywords:
       'wasserabweisender Business-Laptop-Rucksack OEM, minimalistischer Business-Rucksack Hersteller, Laptop-Rucksack Größe nach Kundenspezifikation, Rucksack mit Seitengriff, Rucksack mit Trolley-Schlaufe',
     b2bDescription:
-      'RB-BP-001 ist ein minimalistischer schwarzer, wasserabweisender Business-Laptop-Rucksack für den täglichen Arbeitsweg und Geschäftsreisen. Er kombiniert einen Seitengriff für den horizontalen Transport oder die Nutzung als Rucksack, eine Trolley-Schlaufe zum Aufschieben auf einen Rollkoffer sowie ein weit öffnendes Hauptfach mit Laptopfach und mehreren Organisationsfächern. Wasserabweisendes Polyester ist der Standard-Oberstoff; ein optionales Nylon-Upgrade und GRS-zertifiziertes Recycling-RPET sind als Individualisierung verfügbar. Größe und Laptop-Passform werden nach Ihren Vorgaben und den Abmessungen Ihres Ziel-Laptops angepasst.',
+      'RB-BP-001 ist ein minimalistischer schwarzer, wasserabweisender Business-Laptop-Rucksack für den täglichen Arbeitsweg und Geschäftsreisen. Er kombiniert einen Seitengriff für den horizontalen Transport oder die Nutzung als Rucksack, eine Trolley-Schlaufe zum Aufschieben auf einen Rollkoffer sowie ein weit öffnendes Hauptfach mit Laptopfach und mehreren Organisationsfächern. Wasserabweisendes Polyester ist der Standard-Oberstoff; ein optionales Nylon-Upgrade und GRS-konformes Recycling-RPET sind als Individualisierung verfügbar. Größe und Laptop-Passform werden nach Ihren Vorgaben und den Abmessungen Ihres Ziel-Laptops angepasst.',
     bodyParagraphs: [
       'RB-BP-001 ist ein reduzierter schwarzer Business-Laptop-Rucksack aus wasserabweisendem Polyester für den Arbeitsweg und Geschäftsreisen. Der Seitengriff ermöglicht den horizontalen Transport, die Trolley-Schlaufe befestigt den Rucksack am Rollkoffergriff, und das weit öffnende Hauptfach bietet ein Laptopfach sowie mehrere Organisationsfächer.',
-      'Der Standard-Oberstoff ist wasserabweisendes Polyester; optional sind ein Nylon-Upgrade und GRS-zertifiziertes Recycling-RPET verfügbar. Größe und Laptopfach werden nach Kundenspezifikation und Ziel-Laptop angepasst und mit einem Materialmuster sowie am Vorserienmuster (PPS) bestätigt.',
+      'Der Standard-Oberstoff ist wasserabweisendes Polyester; optional sind ein Nylon-Upgrade und GRS-konformes Recycling-RPET verfügbar. Größe und Laptopfach werden nach Kundenspezifikation und Ziel-Laptop angepasst und mit einem Materialmuster sowie am Vorserienmuster (PPS) bestätigt.',
     ],
     fobRange: null,
     samplingLeadTime: '7–15 Werktage',
@@ -1919,7 +1919,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       {
         title: 'GRS-RPET-Stoffoption',
         description:
-          'Wechsel von Oberstoff oder Futter auf GRS-zertifiziertes Recycling-RPET bei gleichbleibender Business-Silhouette; die GRS-Dokumentation wird für den Umfang Ihrer Bestellung ausgestellt.',
+          'Wechsel von Oberstoff oder Futter auf GRS-konformes Recycling-RPET bei gleichbleibender Business-Silhouette; die GRS-Dokumentation wird für den Umfang Ihrer Bestellung ausgestellt.',
         options: ['GRS-RPET-Oberstoff', 'GRS-RPET-Futter'],
       },
       {
@@ -1952,7 +1952,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       {
         label: 'Oberstoff',
         value:
-          'Wasserabweisendes Polyester (Standard); Optionales Nylon-Upgrade oder GRS-zertifiziertes Recycling-RPET über die Individualisierungsoptionen verfügbar',
+          'Wasserabweisendes Polyester (Standard); Optionales Nylon-Upgrade oder GRS-konformes Recycling-RPET über die Individualisierungsoptionen verfügbar',
       },
       { label: 'Futter', value: 'Bestätigung mit PPS' },
       { label: 'Reißverschlüsse', value: 'Bestätigung mit PPS (YKK / SBS auf Anfrage angeboten)' },
@@ -1976,7 +1976,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       {
         label: 'Compliance & Prüfung',
         value:
-          'REACH-konforme Materialprüfung beim PPS; GRS-zertifiziertes Recycling-RPET als Option; CPSIA-/EN71-Prüfung auf Anfrage; nach BSCI, SEDEX und ISO 9001:2015 audierte Werke',
+          'REACH-konforme Materialprüfung beim PPS; GRS-konformes Recycling-RPET als Option; CPSIA-/EN71-Prüfung auf Anfrage; Drittaudits auf Anfrage möglich',
       },
       {
         label: 'MOQ & Lieferzeit',
@@ -1994,15 +1994,15 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
     },
     compliance: [
       'REACH-konforme Materialprüfung beim PPS',
-      'GRS-zertifiziertes Recycling-RPET als Option',
+      'GRS-konformes Recycling-RPET als Option',
       'CPSIA-/EN71-Prüfung auf Anfrage',
-      'Nach BSCI, SEDEX und ISO 9001:2015 audierte Werke',
+      'REACH- / GRS-konforme Stoffe und Drittprüfungen auf Anfrage verfügbar',
     ],
     faqs: [
       {
         question: 'Aus welchem Material besteht der RB-BP-001?',
         answer:
-          'Der Standard-Oberstoff ist wasserabweisendes Polyester. Für OEM/ODM-Aufträge kann der Oberstoff auf individuelles Nylon (Optionales Nylon-Upgrade) oder auf GRS-zertifiziertes Recycling-RPET umgestellt werden. Stoffgewicht, Beschichtung und Farbe werden mit einem Materialmuster beim PPS bestätigt.',
+          'Der Standard-Oberstoff ist wasserabweisendes Polyester. Für OEM/ODM-Aufträge kann der Oberstoff auf individuelles Nylon (Optionales Nylon-Upgrade) oder auf GRS-konformes Recycling-RPET umgestellt werden. Stoffgewicht, Beschichtung und Farbe werden mit einem Materialmuster beim PPS bestätigt.',
       },
       {
         question: 'Kann RB-BP-001 auf unseren Ziel-Laptop abgestimmt werden?',
@@ -2043,10 +2043,10 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
     metaKeywords:
       'minimalistischer wasserabweisender Laptop-Rucksack OEM, Business-Rucksack Hersteller Größe nach Kundenspezifikation, Business-Rucksack in 3 Farben Private Label, Laptop-Rucksack mit Fronttasche Lieferant',
     b2bDescription:
-      'RB-BP-002 ist ein klar geschnittener, wasserabweisender Business-Laptop-Rucksack in Schwarz, Grau und Marineblau. Die vordere Tasche mit Reißverschluss, zwei seitliche Einschubtaschen und gepolsterte Schultergurte nehmen die täglichen Pendler-Utensilien auf, während die minimalistische Hülle die Branding-Flächen für Private-Label-Logos offen lässt. Konzipiert als OEM/ODM-Basis mit anpassbarer Größe, Optionalem Nylon-Upgrade und GRS-zertifizierten RPET-Optionen für den Oberstoff.',
+      'RB-BP-002 ist ein klar geschnittener, wasserabweisender Business-Laptop-Rucksack in Schwarz, Grau und Marineblau. Die vordere Tasche mit Reißverschluss, zwei seitliche Einschubtaschen und gepolsterte Schultergurte nehmen die täglichen Pendler-Utensilien auf, während die minimalistische Hülle die Branding-Flächen für Private-Label-Logos offen lässt. Konzipiert als OEM/ODM-Basis mit anpassbarer Größe, Optionalem Nylon-Upgrade und GRS-konformen RPET-Optionen für den Oberstoff.',
     bodyParagraphs: [
       'RB-BP-002 richtet sich an Pendler und Business-Programme, die einen aufgeräumten Rucksack mit klarer Front wünschen. Eine vordere Reißverschlusstasche und zwei seitliche Einschubtaschen für Flaschen oder kleines Zubehör ergänzen das Hauptfach; der obere Tragegriff und gepolsterte Schultergurte erleichtern den Alltag.',
-      'Serienmäßig besteht der Oberstoff aus wasserabweisendem Polyester; alternativ stehen ein Optionales Nylon-Upgrade sowie GRS-zertifiziertes Recycling-RPET für Oberstoff oder Futter bereit. Größe und Laptopfach werden nach Kundenspezifikation angepasst und mit einem Materialmuster sowie am Vorserienmuster (PPS) bestätigt.',
+      'Serienmäßig besteht der Oberstoff aus wasserabweisendem Polyester; alternativ stehen ein Optionales Nylon-Upgrade sowie GRS-konformes Recycling-RPET für Oberstoff oder Futter bereit. Größe und Laptopfach werden nach Kundenspezifikation angepasst und mit einem Materialmuster sowie am Vorserienmuster (PPS) bestätigt.',
     ],
     fobRange: null,
     samplingLeadTime: '7–15 Werktage',
@@ -2088,7 +2088,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       {
         title: 'GRS-RPET-Stoffoption',
         description:
-          'Wechseln Sie Oberstoff oder Futter von RB-BP-002 auf GRS-zertifiziertes Recycling-RPET, während der minimalistische Schnitt und die wasserabweisende Konstruktion erhalten bleiben; die GRS-Dokumentation folgt dem Umfang Ihrer Bestellung.',
+          'Wechseln Sie Oberstoff oder Futter von RB-BP-002 auf GRS-konformes Recycling-RPET, während der minimalistische Schnitt und die wasserabweisende Konstruktion erhalten bleiben; die GRS-Dokumentation folgt dem Umfang Ihrer Bestellung.',
         options: ['GRS-RPET-Oberstoff', 'GRS-RPET-Futter'],
       },
       {
@@ -2115,7 +2115,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       {
         label: 'Oberstoff',
         value:
-          'Wasserabweisendes Polyester (Standard); Optionales Nylon-Upgrade oder GRS-zertifiziertes Recycling-RPET verfügbar',
+          'Wasserabweisendes Polyester (Standard); Optionales Nylon-Upgrade oder GRS-konformes Recycling-RPET verfügbar',
       },
       { label: 'Futter', value: 'Bestätigung mit PPS' },
       { label: 'Reißverschlüsse', value: 'Bestätigung mit PPS (YKK / SBS auf Anfrage angeboten)' },
@@ -2139,7 +2139,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       {
         label: 'Compliance & Prüfung',
         value:
-          'REACH-Prüfung beim PPS; GRS-zertifiziertes Recycling-RPET als Option; CPSIA-/EN71-Prüfung auf Anfrage; nach BSCI, SEDEX und ISO 9001:2015 audierte Werke',
+          'REACH-Prüfung beim PPS; GRS-konformes Recycling-RPET als Option; CPSIA-/EN71-Prüfung auf Anfrage; Drittaudits auf Anfrage möglich',
       },
       {
         label: 'MOQ & Lieferzeit',
@@ -2157,9 +2157,9 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
     },
     compliance: [
       'REACH-konforme Materialprüfung beim PPS',
-      'GRS-zertifiziertes Recycling-RPET als Option',
+      'GRS-konformes Recycling-RPET als Option',
       'CPSIA-/EN71-Prüfung auf Anfrage',
-      'Nach BSCI, SEDEX und ISO 9001:2015 audierte Werke',
+      'REACH- / GRS-konforme Stoffe und Drittprüfungen auf Anfrage verfügbar',
     ],
     faqs: [
       {
@@ -2180,7 +2180,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       {
         question: 'Kann der RB-BP-002 statt Polyester auch Nylon oder GRS-RPET verwenden?',
         answer:
-          'Ja. Wasserabweisendes Polyester ist Standard; Optionales Nylon-Upgrade und GRS-zertifiziertes Recycling-RPET sind für Oberstoff oder Futter verfügbar. Stoffgewicht, Beschichtung und Farbe werden am PPS mit einer Musterkarte bestätigt; die Kalkulation erfolgt als Individuelles Angebot nach BOM.',
+          'Ja. Wasserabweisendes Polyester ist Standard; Optionales Nylon-Upgrade und GRS-konformes Recycling-RPET sind für Oberstoff oder Futter verfügbar. Stoffgewicht, Beschichtung und Farbe werden am PPS mit einer Musterkarte bestätigt; die Kalkulation erfolgt als Individuelles Angebot nach BOM.',
       },
     ],
     quickSpecs: {
@@ -2206,10 +2206,10 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
     metaKeywords:
       'Business-Laptop-Rucksack mit Klappe OEM, wasserabweisender Rucksack Hersteller, Rucksack mit Trolley-Schlaufe Private Label, Laptop-Rucksack mit Druckknopfklappe Lieferant, minimalistischer Business-Rucksack individuell',
     b2bDescription:
-      'RB-BP-003 ist ein minimalistischer Business-Laptop-Rucksack mit Klappe, strukturierter Frontklappe, vertikalem Frontreißverschluss und zwei Seitentaschen. Eine Trolley-Schlaufe auf der Rückseite ermöglicht das Aufschieben auf einen Rollkoffer, während das weit öffnende Hauptfach mit Mehrfach-Organisation Laptop und Büroausrüstung aufnimmt. Standard-Oberstoff ist wasserabweisendes Polyester; ein Optionales Nylon-Upgrade und GRS-zertifiziertes Recycling-RPET sind verfügbar, die Größe wird nach Kundenspezifikation angepasst.',
+      'RB-BP-003 ist ein minimalistischer Business-Laptop-Rucksack mit Klappe, strukturierter Frontklappe, vertikalem Frontreißverschluss und zwei Seitentaschen. Eine Trolley-Schlaufe auf der Rückseite ermöglicht das Aufschieben auf einen Rollkoffer, während das weit öffnende Hauptfach mit Mehrfach-Organisation Laptop und Büroausrüstung aufnimmt. Standard-Oberstoff ist wasserabweisendes Polyester; ein Optionales Nylon-Upgrade und GRS-konformes Recycling-RPET sind verfügbar, die Größe wird nach Kundenspezifikation angepasst.',
     bodyParagraphs: [
       'RB-BP-003 prägt eine Klappenoptik mit Druckknöpfen über einem weit öffnenden Hauptfach. Ein vertikaler Frontreißverschluss und zwei Seitentaschen halten die Front aufgeräumt, während die Trolley-Schlaufe auf der Rückseite den Rucksack auf einem Rollkoffergriff fixiert.',
-      'Die Standardausführung nutzt wasserabweisendes Polyester; optional sind ein Nylon-Upgrade oder GRS-zertifiziertes Recycling-RPET für Oberstoff oder Futter möglich. Klappenfarbe, Druckknopf-Finish, Reißverschlusszieher und Gurtpolsterung lassen sich anpassen und werden am Vorserienmuster (PPS) bestätigt.',
+      'Die Standardausführung nutzt wasserabweisendes Polyester; optional sind ein Nylon-Upgrade oder GRS-konformes Recycling-RPET für Oberstoff oder Futter möglich. Klappenfarbe, Druckknopf-Finish, Reißverschlusszieher und Gurtpolsterung lassen sich anpassen und werden am Vorserienmuster (PPS) bestätigt.',
     ],
     fobRange: null,
     samplingLeadTime: '7–15 Werktage',
@@ -2251,7 +2251,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       {
         title: 'GRS-RPET-Stoffoption',
         description:
-          'Fertigen Sie Oberstoff oder Futter von RB-BP-003 aus GRS-zertifiziertem Recycling-RPET, während Klappenschnitt und wasserabweisende Konstruktion erhalten bleiben; Zertifikate werden für den Auftragsumfang ausgestellt.',
+          'Fertigen Sie Oberstoff oder Futter von RB-BP-003 aus GRS-konformem Recycling-RPET, während Klappenschnitt und wasserabweisende Konstruktion erhalten bleiben; Die GRS-Dokumentation wird für den Auftragsumfang bereitgestellt.',
         options: ['GRS-RPET-Oberstoff', 'GRS-RPET-Futter'],
       },
       {
@@ -2284,7 +2284,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       {
         label: 'Oberstoff',
         value:
-          'Wasserabweisendes Polyester (Standard); Optionales Nylon-Upgrade oder GRS-zertifiziertes Recycling-RPET verfügbar',
+          'Wasserabweisendes Polyester (Standard); Optionales Nylon-Upgrade oder GRS-konformes Recycling-RPET verfügbar',
       },
       { label: 'Futter', value: 'Bestätigung mit PPS' },
       { label: 'Reißverschlüsse', value: 'Bestätigung mit PPS (YKK / SBS auf Anfrage angeboten)' },
@@ -2309,7 +2309,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       {
         label: 'Compliance & Prüfung',
         value:
-          'REACH-Prüfung beim PPS; GRS-zertifiziertes Recycling-RPET als Option; CPSIA-/EN71-Prüfung auf Anfrage; nach BSCI, SEDEX und ISO 9001:2015 audierte Werke',
+          'REACH-Prüfung beim PPS; GRS-konformes Recycling-RPET als Option; CPSIA-/EN71-Prüfung auf Anfrage; Drittaudits auf Anfrage möglich',
       },
       {
         label: 'MOQ & Lieferzeit',
@@ -2327,9 +2327,9 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
     },
     compliance: [
       'REACH-konforme Materialprüfung beim PPS',
-      'GRS-zertifiziertes Recycling-RPET als Option',
+      'GRS-konformes Recycling-RPET als Option',
       'CPSIA-/EN71-Prüfung auf Anfrage',
-      'Nach BSCI, SEDEX und ISO 9001:2015 audierte Werke',
+      'REACH- / GRS-konforme Stoffe und Drittprüfungen auf Anfrage verfügbar',
     ],
     faqs: [
       {
@@ -2345,7 +2345,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       {
         question: 'Welche Farben und Materialien werden für den RB-BP-003 angeboten?',
         answer:
-          'Standardfarben sind Schwarz und Grau, Standard-Oberstoff ist wasserabweisendes Polyester. Ein Optionales Nylon-Upgrade und GRS-zertifiziertes Recycling-RPET sind verfügbar; genaues Stoffgewicht, Beschichtung und Farbe werden am PPS mit einem Materialmuster bestätigt.',
+          'Standardfarben sind Schwarz und Grau, Standard-Oberstoff ist wasserabweisendes Polyester. Ein Optionales Nylon-Upgrade und GRS-konformes Recycling-RPET sind verfügbar; genaues Stoffgewicht, Beschichtung und Farbe werden am PPS mit einem Materialmuster bestätigt.',
       },
       {
         question: 'Ist die Größe des RB-BP-003 anpassbar?',
@@ -2376,7 +2376,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
     metaKeywords:
       'Pendler-Rucksack mit mehreren Fächern OEM, Business-Laptop-Rucksack Hersteller, Pendler-Rucksack in 5 Farben Private Label, Rucksack mit vorderer 3D-Reißverschlusstasche Lieferant, wasserabweisender Pendler-Rucksack individuell',
     b2bDescription:
-      'RB-BP-004 ist ein Pendler-Laptop-Rucksack mit mehreren Fächern für eine organisierte tägliche Mitnahme: vordere erhabene 3D-Reißverschlusstasche, zusätzliche Organizer-Taschen an der Front, zwei Seitentaschen und ein weit öffnendes Hauptfach. Die Farbpalette mit fünf Tönen (Schwarz, Rosa, Grau, Off-White und Khaki) deckt Firmen-, Campus- und Lifestyle-Programme ab; der Standard-Oberstoff aus wasserabweisendem Polyester kann auf Nylon oder GRS-zertifiziertes Recycling-RPET aufgewertet werden, die Größe wird nach Kundenspezifikation angepasst.',
+      'RB-BP-004 ist ein Pendler-Laptop-Rucksack mit mehreren Fächern für eine organisierte tägliche Mitnahme: vordere erhabene 3D-Reißverschlusstasche, zusätzliche Organizer-Taschen an der Front, zwei Seitentaschen und ein weit öffnendes Hauptfach. Die Farbpalette mit fünf Tönen (Schwarz, Rosa, Grau, Off-White und Khaki) deckt Firmen-, Campus- und Lifestyle-Programme ab; der Standard-Oberstoff aus wasserabweisendem Polyester kann auf Nylon oder GRS-konformes Recycling-RPET aufgewertet werden, die Größe wird nach Kundenspezifikation angepasst.',
     bodyParagraphs: [
       'RB-BP-004 ist für Pendler und Campus-Programme gedacht, die viele kleine Gegenstände geordnet verstauen möchten. Die erhabene 3D-Fronttasche mit Reißverschluss, weitere Fronttaschen mit Reißverschluss, zwei Seitentaschen und das weit öffnende Hauptfach mit Mehrfach-Organizer schaffen klare Zonen; ein oberer Tragegriff ergänzt die Trageoptionen.',
       'Die fünf Standardfarben Schwarz, Rosa, Grau, Off-White und Khaki werden aus der Musterbibliothek gewählt und lassen sich mit Reißverschlussziehern, Paspelierung und Futter abstimmen. Tiefe der 3D-Tasche, Innenunterteilungen und Logoplatzierung werden auf einem 3D-Mock-up und am Vorserienmuster (PPS) bestätigt.',
@@ -2421,7 +2421,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       {
         title: 'GRS-RPET-Stoffoption',
         description:
-          'Fertigen Sie Oberstoff oder Futter von RB-BP-004 aus GRS-zertifiziertem Recycling-RPET, während das Mehrfach-Fachlayout erhalten bleibt; die GRS-Dokumentation folgt dem Umfang Ihrer Bestellung.',
+          'Fertigen Sie Oberstoff oder Futter von RB-BP-004 aus GRS-konformem Recycling-RPET, während das Mehrfach-Fachlayout erhalten bleibt; die GRS-Dokumentation folgt dem Umfang Ihrer Bestellung.',
         options: ['GRS-RPET-Oberstoff', 'GRS-RPET-Futter'],
       },
       {
@@ -2454,7 +2454,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       {
         label: 'Oberstoff',
         value:
-          'Wasserabweisendes Polyester (Standard); Optionales Nylon-Upgrade oder GRS-zertifiziertes Recycling-RPET verfügbar',
+          'Wasserabweisendes Polyester (Standard); Optionales Nylon-Upgrade oder GRS-konformes Recycling-RPET verfügbar',
       },
       { label: 'Futter', value: 'Bestätigung mit PPS' },
       { label: 'Reißverschlüsse', value: 'Bestätigung mit PPS (YKK / SBS auf Anfrage angeboten)' },
@@ -2478,7 +2478,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       {
         label: 'Compliance & Prüfung',
         value:
-          'REACH-Prüfung beim PPS; GRS-zertifiziertes Recycling-RPET als Option; CPSIA-/EN71-Prüfung auf Anfrage; nach BSCI, SEDEX und ISO 9001:2015 audierte Werke',
+          'REACH-Prüfung beim PPS; GRS-konformes Recycling-RPET als Option; CPSIA-/EN71-Prüfung auf Anfrage; Drittaudits auf Anfrage möglich',
       },
       {
         label: 'MOQ & Lieferzeit',
@@ -2496,9 +2496,9 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
     },
     compliance: [
       'REACH-konforme Materialprüfung beim PPS',
-      'GRS-zertifiziertes Recycling-RPET als Option',
+      'GRS-konformes Recycling-RPET als Option',
       'CPSIA-/EN71-Prüfung auf Anfrage',
-      'Nach BSCI, SEDEX und ISO 9001:2015 audierte Werke',
+      'REACH- / GRS-konforme Stoffe und Drittprüfungen auf Anfrage verfügbar',
     ],
     faqs: [
       {
@@ -2519,7 +2519,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       {
         question: 'Kann der RB-BP-004 aus Recycling- oder Nylonstoff gefertigt werden?',
         answer:
-          'Wasserabweisendes Polyester ist Standard; Optionales Nylon-Upgrade und GRS-zertifiziertes Recycling-RPET sind für Oberstoff oder Futter verfügbar. Stoffgewicht und Beschichtung werden am PPS mit einem Muster bestätigt und pro Auftrag dokumentiert.',
+          'Wasserabweisendes Polyester ist Standard; Optionales Nylon-Upgrade und GRS-konformes Recycling-RPET sind für Oberstoff oder Futter verfügbar. Stoffgewicht und Beschichtung werden am PPS mit einem Muster bestätigt und pro Auftrag dokumentiert.',
       },
     ],
     quickSpecs: {
@@ -2545,7 +2545,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
     metaKeywords:
       'Rolltop-Business-Rucksack OEM, wasserabweisender Laptop-Rucksack Hersteller, Rolltop-Rucksack mit Schnalle Private Label, Rucksack mit vertikaler Reißverschlusstasche Lieferant, minimalistischer Pendler-Rucksack individuell',
     b2bDescription:
-      'RB-BP-005 ist ein aufgeräumter Rolltop-Business-Laptop-Rucksack mit verstellbarem Gurtband-Schnallenverschluss für Regenschutz, vertikalen Reißverschlusstaschen für den Schnellzugriff an der Front und einer stromlinienförmigen Pendler-Silhouette. Erhältlich in Marineblau, Olivgrün, Grau, Beige und Altrosa; der Standard-Oberstoff aus wasserabweisendem Polyester kann auf Nylon oder GRS-zertifiziertes Recycling-RPET aufgewertet werden, die Größe wird nach Kundenspezifikation angepasst.',
+      'RB-BP-005 ist ein aufgeräumter Rolltop-Business-Laptop-Rucksack mit verstellbarem Gurtband-Schnallenverschluss für Regenschutz, vertikalen Reißverschlusstaschen für den Schnellzugriff an der Front und einer stromlinienförmigen Pendler-Silhouette. Erhältlich in Marineblau, Olivgrün, Grau, Beige und Altrosa; der Standard-Oberstoff aus wasserabweisendem Polyester kann auf Nylon oder GRS-konformes Recycling-RPET aufgewertet werden, die Größe wird nach Kundenspezifikation angepasst.',
     bodyParagraphs: [
       'RB-BP-005 verbindet die erweiterbare Rolltop-Öffnung mit einem verstellbaren Gurtband und einer Seitenschnalle, die den Inhalt vor Regen schützt. Zwei vertikale Reißverschlusstaschen an der Front bieten schnellen Zugriff auf Smartphone, Notizbuch oder Reisedokumente; gepolsterte Schultergurte tragen den Rucksack im Pendleralltag.',
       'Die fünf Standardfarben Marineblau, Olivgrün, Grau, Beige und Altrosa lassen sich mit Paspelierung, Schnalle und Futter abstimmen. Rolltop-Höhe, Gurtbandfarbe, Taschentiefe und Logoplatzierung werden auf einem 3D-Mock-up geprüft und am Vorserienmuster (PPS) bestätigt.',
@@ -2590,7 +2590,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       {
         title: 'GRS-RPET-Stoffoption',
         description:
-          'Fertigen Sie Oberstoff oder Futter von RB-BP-005 aus GRS-zertifiziertem Recycling-RPET, während Rolltop-Schnitt und Schnallenverschluss erhalten bleiben; Zertifikate folgen dem Auftragsumfang.',
+          'Fertigen Sie Oberstoff oder Futter von RB-BP-005 aus GRS-konformem Recycling-RPET, während Rolltop-Schnitt und Schnallenverschluss erhalten bleiben; Die GRS-Dokumentation folgt dem Auftragsumfang.',
         options: ['GRS-RPET-Oberstoff', 'GRS-RPET-Futter'],
       },
       {
@@ -2623,7 +2623,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       {
         label: 'Oberstoff',
         value:
-          'Wasserabweisendes Polyester (Standard); Optionales Nylon-Upgrade oder GRS-zertifiziertes Recycling-RPET verfügbar',
+          'Wasserabweisendes Polyester (Standard); Optionales Nylon-Upgrade oder GRS-konformes Recycling-RPET verfügbar',
       },
       { label: 'Futter', value: 'Bestätigung mit PPS' },
       { label: 'Reißverschlüsse', value: 'Bestätigung mit PPS (YKK / SBS auf Anfrage angeboten)' },
@@ -2647,7 +2647,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       {
         label: 'Compliance & Prüfung',
         value:
-          'REACH-Prüfung beim PPS; GRS-zertifiziertes Recycling-RPET als Option; CPSIA-/EN71-Prüfung auf Anfrage; nach BSCI, SEDEX und ISO 9001:2015 audierte Werke',
+          'REACH-Prüfung beim PPS; GRS-konformes Recycling-RPET als Option; CPSIA-/EN71-Prüfung auf Anfrage; Drittaudits auf Anfrage möglich',
       },
       {
         label: 'MOQ & Lieferzeit',
@@ -2665,9 +2665,9 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
     },
     compliance: [
       'REACH-konforme Materialprüfung beim PPS',
-      'GRS-zertifiziertes Recycling-RPET als Option',
+      'GRS-konformes Recycling-RPET als Option',
       'CPSIA-/EN71-Prüfung auf Anfrage',
-      'Nach BSCI, SEDEX und ISO 9001:2015 audierte Werke',
+      'REACH- / GRS-konforme Stoffe und Drittprüfungen auf Anfrage verfügbar',
     ],
     faqs: [
       {
@@ -2688,7 +2688,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       {
         question: 'Kann der RB-BP-005 mit Nylon oder Recyclingstoff und in Sondergröße gefertigt werden?',
         answer:
-          'Ja. Wasserabweisendes Polyester ist Standard, Optionales Nylon-Upgrade und GRS-zertifiziertes Recycling-RPET sind verfügbar; Größe und Abmessungen des Laptopfachs werden nach Kundenspezifikation angepasst. Die Kalkulation erfolgt als Individuelles Angebot nach BOM.',
+          'Ja. Wasserabweisendes Polyester ist Standard, Optionales Nylon-Upgrade und GRS-konformes Recycling-RPET sind verfügbar; Größe und Abmessungen des Laptopfachs werden nach Kundenspezifikation angepasst. Die Kalkulation erfolgt als Individuelles Angebot nach BOM.',
       },
     ],
     quickSpecs: {
@@ -2817,7 +2817,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       {
         label: 'Compliance & Prüfung',
         value:
-          'REACH-Prüfung beim PPS; CPSIA-/EN71-Prüfung auf Anfrage; nach BSCI, SEDEX und ISO 9001:2015 audierte Werke',
+          'REACH-Prüfung beim PPS; CPSIA-/EN71-Prüfung auf Anfrage; Drittaudits auf Anfrage möglich',
       },
       {
         label: 'MOQ & Lieferzeit',
@@ -2836,7 +2836,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
     compliance: [
       'REACH-konforme Materialprüfung beim PPS',
       'CPSIA-/EN71-Prüfung auf Anfrage',
-      'Nach BSCI, SEDEX und ISO 9001:2015 audierte Werke',
+      'REACH- / GRS-konforme Stoffe und Drittprüfungen auf Anfrage verfügbar',
     ],
     faqs: [
       {
@@ -2886,7 +2886,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       'RB-WM-001 ist ein hochwertiger Damen-Business-Laptop-Rucksack mit Klappe, Metallverschluss an der Klappe, ausgewogenen Pendler-Proportionen und glattem veganem PU-Leder als Standard. Die Farbpalette mit vier Tönen (Dunkelbraun, Grau, Schwarz und Karamell) eignet sich für modeorientierte Firmen- und Handelskollektionen; Einkäufer können Mikrofaserleder, ein Optionales Nylon-Upgrade oder GRS-RPET für Futter bzw. Oberstoff festlegen, die Größe wird nach Kundenspezifikation angepasst.',
     bodyParagraphs: [
       'RB-WM-001 richtet sich an Berufstätige, die einen schlanken Pendler-Rucksack mit Klappenoptik suchen. Der Frontverschluss aus Metall und die Kontrast-Ziernähte setzen zurückhaltende Akzente; oberer Tragegriff und verstellbare Schultergurte sind auf den täglichen Transport abgestimmt.',
-      'Standardmäßig wird glattes veganes PU-Leder verarbeitet; Mikrofaserleder, ein Optionales Nylon-Upgrade sowie GRS-zertifiziertes Recycling-RPET für Futter oder Oberstoff sind verfügbar. Klappenkurve, Verschlussposition und Trageproportionen werden auf einem 3D-Mock-up geprüft und am Vorserienmuster (PPS) bestätigt.',
+      'Standardmäßig wird glattes veganes PU-Leder verarbeitet; Mikrofaserleder, ein Optionales Nylon-Upgrade sowie GRS-konformes Recycling-RPET für Futter oder Oberstoff sind verfügbar. Klappenkurve, Verschlussposition und Trageproportionen werden auf einem 3D-Mock-up geprüft und am Vorserienmuster (PPS) bestätigt.',
     ],
     fobRange: null,
     samplingLeadTime: '7–15 Werktage',
@@ -2934,7 +2934,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       {
         title: 'GRS-RPET-Futter / Stoffwechsel',
         description:
-          'Legen Sie GRS-zertifiziertes Recycling-RPET für Futter oder Oberstoff fest, um Nachhaltigkeitsaussagen zu unterstützen; der Zertifikatsumfang folgt der bestätigten Bestellung.',
+          'Legen Sie GRS-konformes Recycling-RPET für Futter oder Oberstoff fest, um Nachhaltigkeitsaussagen zu unterstützen; der Umfang der GRS-Dokumentation folgt der bestätigten Bestellung.',
         options: ['GRS-RPET-Futter', 'GRS-RPET-Oberstoff'],
       },
       {
@@ -2961,11 +2961,11 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       {
         label: 'Oberstoff',
         value:
-          'Glattes veganes PU-Leder (Standard); Mikrofaserleder, Optionales Nylon-Upgrade oder GRS-zertifiziertes Recycling-RPET für Futter/Oberstoff verfügbar',
+          'Glattes veganes PU-Leder (Standard); Mikrofaserleder, Optionales Nylon-Upgrade oder GRS-konformes Recycling-RPET für Futter/Oberstoff verfügbar',
       },
       {
         label: 'Futter',
-        value: 'Bestätigung mit PPS (GRS-zertifiziertes Recycling-RPET-Futter als Option verfügbar)',
+        value: 'Bestätigung mit PPS (GRS-konformes Recycling-RPET-Futter als Option verfügbar)',
       },
       { label: 'Reißverschlüsse', value: 'Bestätigung mit PPS (YKK / SBS auf Anfrage angeboten)' },
       {
@@ -2992,7 +2992,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       {
         label: 'Compliance & Prüfung',
         value:
-          'REACH-Prüfung beim PPS; GRS-zertifiziertes Recycling-RPET als Option; CPSIA-/EN71-Prüfung auf Anfrage; nach BSCI, SEDEX und ISO 9001:2015 audierte Werke',
+          'REACH-Prüfung beim PPS; GRS-konformes Recycling-RPET als Option; CPSIA-/EN71-Prüfung auf Anfrage; Drittaudits auf Anfrage möglich',
       },
       {
         label: 'MOQ & Lieferzeit',
@@ -3010,9 +3010,9 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
     },
     compliance: [
       'REACH-konforme Materialprüfung beim PPS',
-      'GRS-zertifiziertes Recycling-RPET als Option',
+      'GRS-konformes Recycling-RPET als Option',
       'CPSIA-/EN71-Prüfung auf Anfrage',
-      'Nach BSCI, SEDEX und ISO 9001:2015 audierte Werke',
+      'REACH- / GRS-konforme Stoffe und Drittprüfungen auf Anfrage verfügbar',
     ],
     faqs: [
       {
@@ -3023,7 +3023,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       {
         question: 'Aus welchem Material besteht der RB-WM-001?',
         answer:
-          'Der Standard-Oberstoff ist glattes veganes PU-Leder. Mikrofaserleder, ein Optionales Nylon-Upgrade sowie GRS-zertifiziertes Recycling-RPET für Futter oder Oberstoff sind verfügbar; genaues Material und Farbe werden am PPS anhand von Mustern bestätigt.',
+          'Der Standard-Oberstoff ist glattes veganes PU-Leder. Mikrofaserleder, ein Optionales Nylon-Upgrade sowie GRS-konformes Recycling-RPET für Futter oder Oberstoff sind verfügbar; genaues Material und Farbe werden am PPS anhand von Mustern bestätigt.',
       },
       {
         question: 'Welche Farben sind für den Damen-Klappenrucksack erhältlich?',
@@ -3033,7 +3033,7 @@ export const businessProductOverlays: Record<string, GermanProductOverlay> = {
       {
         question: 'Kann der RB-WM-001 in Größe und Futter angepasst werden?',
         answer:
-          'Ja. Größe und Abmessungen des Laptopfachs werden nach Kundenspezifikation angepasst, und das Futter kann in GRS-zertifiziertem Recycling-RPET ausgeführt werden. Endgültige Maße und Materialien werden am PPS-Muster fixiert; die Kalkulation erfolgt als Individuelles Angebot nach BOM.',
+          'Ja. Größe und Abmessungen des Laptopfachs werden nach Kundenspezifikation angepasst, und das Futter kann in GRS-konformem Recycling-RPET ausgeführt werden. Endgültige Maße und Materialien werden am PPS-Muster fixiert; die Kalkulation erfolgt als Individuelles Angebot nach BOM.',
       },
     ],
     quickSpecs: {

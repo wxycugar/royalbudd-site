@@ -65,7 +65,7 @@ export const everydayProductContent: PilotProductContent[] = [
       {
         title: 'Coating & GRS RPET Switch',
         description:
-          'PU-coated polyester shell can be swapped to GRS-certified RPET with a matching water-resistant finish; lock coating weight and color with a PPS swatch.',
+          'PU-coated polyester shell can be swapped to GRS-compliant RPET with a matching water-resistant finish; lock coating weight and color with a PPS swatch.',
         options: ['PU-coated polyester', 'GRS RPET shell', 'GRS RPET lining'],
       },
       {
@@ -115,7 +115,7 @@ export const everydayProductContent: PilotProductContent[] = [
       },
       {
         label: 'Compliance & Testing',
-        value: 'REACH-compliant material review at PPS; GRS-certified RPET option; CPSIA / EN71 testing on request; BSCI, SEDEX & ISO 9001:2015 audited factories',
+        value: 'REACH-compliant material review at PPS; GRS-compliant RPET option; CPSIA / EN71 testing on request; third-party audit support available on request',
       },
       {
         label: 'MOQ & Lead Time',
@@ -132,9 +132,9 @@ export const everydayProductContent: PilotProductContent[] = [
     },
     compliance: [
       'REACH-compliant material review at PPS',
-      'GRS-certified RPET option',
+      'GRS-compliant RPET option',
       'CPSIA / EN71 testing on request',
-      'BSCI, SEDEX & ISO 9001:2015 audited factories',
+      'REACH / GRS compliant fabrics and third-party testing available on request',
     ],
     faqs: [
       {
@@ -150,7 +150,7 @@ export const everydayProductContent: PilotProductContent[] = [
       {
         question: 'Can BP26005 be made from recycled materials?',
         answer:
-          'Yes. The PU-coated polyester shell or the polyester lining can be switched to GRS-certified RPET while keeping the water-resistant finish and pattern; GRS documentation is issued to the scope of your order.',
+          'Yes. The PU-coated polyester shell or the polyester lining can be switched to GRS-compliant RPET while keeping the water-resistant finish and pattern; GRS documentation is issued to the scope of your order.',
       },
       {
         question: 'What makes BP26005 suitable for lightweight commuting?',
@@ -237,7 +237,7 @@ export const everydayProductContent: PilotProductContent[] = [
       {
         title: 'Fabric & RPET Switch',
         description:
-          'Source material field reads polyester with 210D polyester lining, while legacy copy calls it nylon. Choose polyester, nylon or GRS-certified RPET and lock with a swatch at PPS.',
+          'Source material field reads polyester with 210D polyester lining, while legacy copy calls it nylon. Choose polyester, nylon or GRS-compliant RPET and lock with a swatch at PPS.',
         options: ['Polyester shell', 'Nylon shell', 'GRS RPET shell'],
       },
       {
@@ -272,7 +272,7 @@ export const everydayProductContent: PilotProductContent[] = [
       },
       {
         label: 'Compliance & Testing',
-        value: 'REACH-compliant material review at PPS; GRS-certified RPET option; CPSIA / EN71 testing on request; BSCI, SEDEX & ISO 9001:2015 audited factories',
+        value: 'REACH-compliant material review at PPS; GRS-compliant RPET option; CPSIA / EN71 testing on request; third-party audit support available on request',
       },
       {
         label: 'MOQ & Lead Time',
@@ -289,9 +289,9 @@ export const everydayProductContent: PilotProductContent[] = [
     },
     compliance: [
       'REACH-compliant material review at PPS',
-      'GRS-certified RPET option',
+      'GRS-compliant RPET option',
       'CPSIA / EN71 testing on request',
-      'BSCI, SEDEX & ISO 9001:2015 audited factories',
+      'REACH / GRS compliant fabrics and third-party testing available on request',
     ],
     faqs: [
       {
@@ -302,7 +302,7 @@ export const everydayProductContent: PilotProductContent[] = [
       {
         question: 'Is the RB26008 shell nylon or polyester?',
         answer:
-          'The material field records polyester and the lining is 210D polyester, while legacy copy describes it as a nylon rolling backpack. We confirm polyester, nylon or GRS-certified RPET with a swatch at PPS.',
+          'The material field records polyester and the lining is 210D polyester, while legacy copy describes it as a nylon rolling backpack. We confirm polyester, nylon or GRS-compliant RPET with a swatch at PPS.',
       },
       {
         question: 'Which wheels and trolley system does this rolling backpack use?',
@@ -429,7 +429,7 @@ export const everydayProductContent: PilotProductContent[] = [
       },
       {
         label: 'Compliance & Testing',
-        value: 'REACH-compliant material review at PPS; GRS-certified RPET option; CPSIA / EN71 testing on request; BSCI, SEDEX & ISO 9001:2015 audited factories',
+        value: 'REACH-compliant material review at PPS; GRS-compliant RPET option; CPSIA / EN71 testing on request; third-party audit support available on request',
       },
       {
         label: 'MOQ & Lead Time',
@@ -446,9 +446,9 @@ export const everydayProductContent: PilotProductContent[] = [
     },
     compliance: [
       'REACH-compliant material review at PPS',
-      'GRS-certified RPET option',
+      'GRS-compliant RPET option',
       'CPSIA / EN71 testing on request',
-      'BSCI, SEDEX & ISO 9001:2015 audited factories',
+      'REACH / GRS compliant fabrics and third-party testing available on request',
     ],
     faqs: [
       {
@@ -464,7 +464,7 @@ export const everydayProductContent: PilotProductContent[] = [
       {
         question: 'Is the RB26004 shell nylon or polyester?',
         answer:
-          'The structured material field records polyester, while legacy copy calls it a nylon rolling duffel. We confirm the final shell fiber and coating with a swatch card at PPS; GRS-certified RPET is also available as an option.',
+          'The structured material field records polyester, while legacy copy calls it a nylon rolling duffel. We confirm the final shell fiber and coating with a swatch card at PPS; GRS-compliant RPET is also available as an option.',
       },
       {
         question: 'What are the MOQ and FOB reference for this rolling duffel?',
@@ -497,7 +497,7 @@ export const everydayProductContent: PilotProductContent[] = [
     metaKeywords:
       '40L travel duffel bag OEM, lightweight travel duffel manufacturer, nylon duffel bag private label, polyester travel bag supplier, custom travel duffel China factory',
     b2bDescription:
-      'A 40-liter travel duffel in a polyester shell with 210D polyester lining, sized for compact travel packing and weekend carry. The 40L capacity gives travel and sports-style brands a practical mid-size duffel; the shell fiber can be confirmed as polyester or nylon and switched to GRS-certified RPET at PPS.',
+      'A 40-liter travel duffel in a polyester shell with 210D polyester lining, sized for compact travel packing and weekend carry. The 40L capacity gives travel and sports-style brands a practical mid-size duffel; the shell fiber can be confirmed as polyester or nylon and switched to GRS-compliant RPET at PPS.',
     fobRange: {
       min: 5.8,
       max: 8.9,
@@ -551,7 +551,7 @@ export const everydayProductContent: PilotProductContent[] = [
       {
         title: 'Fabric & RPET Switch',
         description:
-          'Polyester shell and 210D polyester lining are the source basis; legacy copy calls it nylon. Choose polyester, nylon or GRS-certified RPET and confirm with a swatch at PPS.',
+          'Polyester shell and 210D polyester lining are the source basis; legacy copy calls it nylon. Choose polyester, nylon or GRS-compliant RPET and confirm with a swatch at PPS.',
         options: ['Polyester shell', 'Nylon shell', 'GRS RPET shell/lining'],
       },
       {
@@ -586,7 +586,7 @@ export const everydayProductContent: PilotProductContent[] = [
       },
       {
         label: 'Compliance & Testing',
-        value: 'REACH-compliant material review at PPS; GRS-certified RPET option; CPSIA / EN71 testing on request; BSCI, SEDEX & ISO 9001:2015 audited factories',
+        value: 'REACH-compliant material review at PPS; GRS-compliant RPET option; CPSIA / EN71 testing on request; third-party audit support available on request',
       },
       {
         label: 'MOQ & Lead Time',
@@ -603,9 +603,9 @@ export const everydayProductContent: PilotProductContent[] = [
     },
     compliance: [
       'REACH-compliant material review at PPS',
-      'GRS-certified RPET option',
+      'GRS-compliant RPET option',
       'CPSIA / EN71 testing on request',
-      'BSCI, SEDEX & ISO 9001:2015 audited factories',
+      'REACH / GRS compliant fabrics and third-party testing available on request',
     ],
     faqs: [
       {
@@ -616,7 +616,7 @@ export const everydayProductContent: PilotProductContent[] = [
       {
         question: 'Is the RB26003 made from nylon or polyester?',
         answer:
-          'The material field records polyester and the lining is 210D polyester, while the product title and SEO copy describe a nylon travel duffel. We treat the shell fiber as a PPS confirmation item and offer GRS-certified RPET as a sustainable option.',
+          'The material field records polyester and the lining is 210D polyester, while the product title and SEO copy describe a nylon travel duffel. We treat the shell fiber as a PPS confirmation item and offer GRS-compliant RPET as a sustainable option.',
       },
       {
         question: 'Which carry straps or handles come on RB26003?',
@@ -714,7 +714,7 @@ export const everydayProductContent: PilotProductContent[] = [
       {
         title: 'Lining & GRS RPET Switch',
         description:
-          '210D polyester lining is standard; switch shell or lining to GRS-certified RPET for sustainable fitness and promotional programs.',
+          '210D polyester lining is standard; switch shell or lining to GRS-compliant RPET for sustainable fitness and promotional programs.',
         options: ['210D polyester lining', 'GRS RPET shell', 'GRS RPET lining'],
       },
       {
@@ -742,7 +742,7 @@ export const everydayProductContent: PilotProductContent[] = [
       { label: 'Target Price Reference', value: '$3–$5 / pc (source Target Price field; used as FOB reference)' },
       {
         label: 'Compliance & Testing',
-        value: 'REACH-compliant material review at PPS; GRS-certified RPET option; CPSIA / EN71 testing on request; BSCI, SEDEX & ISO 9001:2015 audited factories',
+        value: 'REACH-compliant material review at PPS; GRS-compliant RPET option; CPSIA / EN71 testing on request; third-party audit support available on request',
       },
       {
         label: 'MOQ & Lead Time',
@@ -759,9 +759,9 @@ export const everydayProductContent: PilotProductContent[] = [
     },
     compliance: [
       'REACH-compliant material review at PPS',
-      'GRS-certified RPET option',
+      'GRS-compliant RPET option',
       'CPSIA / EN71 testing on request',
-      'BSCI, SEDEX & ISO 9001:2015 audited factories',
+      'REACH / GRS compliant fabrics and third-party testing available on request',
     ],
     faqs: [
       {
@@ -775,9 +775,9 @@ export const everydayProductContent: PilotProductContent[] = [
           'The source Target Price is $3–$5 per piece for the standard build, and current swatches are orange, sky blue and light pink. Custom colors and trim can be matched, with final pricing confirmed against the BOM.',
       },
       {
-        question: 'Can the D26001 be made with GRS-certified recycled fabric?',
+        question: 'Can the D26001 be made with GRS-compliant recycled fabric?',
         answer:
-          'Yes. The standard polyester shell and 210D polyester lining can be switched to GRS-certified RPET while keeping the 28L pattern and color options; GRS documentation follows the order scope.',
+          'Yes. The standard polyester shell and 210D polyester lining can be switched to GRS-compliant RPET while keeping the 28L pattern and color options; GRS documentation follows the order scope.',
       },
       {
         question: 'What customization options are available for this gym duffel?',
@@ -798,16 +798,16 @@ export const everydayProductContent: PilotProductContent[] = [
   },
 
   // ─────────────────────────────────────────────────────────────────────────────
-  // RB-RP-001 — RB-RP-001 Large-Capacity Roll-Top RPET Backpack Custom Size — GRS Certified Recycled RPET
+  // RB-RP-001 — RB-RP-001 Large-Capacity Roll-Top RPET Backpack Custom Size — GRS-Compliant Recycled RPET
   // ─────────────────────────────────────────────────────────────────────────────
   {
     "sku": "RB-RP-001",
     "slug": "large-capacity-rpet-backpack-rb-rp-001",
-    "title": "RB-RP-001 Large-Capacity Roll-Top RPET Backpack Custom Size — GRS Certified Recycled RPET",
+    "title": "RB-RP-001 Large-Capacity Roll-Top RPET Backpack Custom Size — GRS-Compliant Recycled RPET",
     "metaTitle": "RB-RP-001 GRS RPET Roll-Top Commuter Backpack | Royalbudd",
-    "metaDescription": "RB-RP-001 large-capacity roll-top backpack in GRS-certified recycled RPET with front elastic bungee drawcord storage. Custom size; 4 colors; OEM/ODM.",
+    "metaDescription": "RB-RP-001 large-capacity roll-top backpack in GRS-compliant recycled RPET with front elastic bungee drawcord storage. Custom size; 4 colors; OEM/ODM.",
     "metaKeywords": "GRS RPET roll top backpack OEM, recycled eco backpack manufacturer, large capacity commuter backpack private label, elastic bungee drawcord backpack supplier, waterproof recycled RPET backpack custom",
-    "b2bDescription": "RB-RP-001 is a large-capacity roll-top backpack made from GRS-certified recycled RPET for eco-conscious urban commuters and short-trip carry. A front elastic bungee drawcord system adds quick external storage, while the roll-top closure expands for larger loads; available in Charcoal Grey, Teal, Olive Green and Blue, with high-density waterproof nylon (Optional Nylon Upgrade) and eco waterproof coating options, plus customizable size.",
+    "b2bDescription": "RB-RP-001 is a large-capacity roll-top backpack made from GRS-compliant recycled RPET for eco-conscious urban commuters and short-trip carry. A front elastic bungee drawcord system adds quick external storage, while the roll-top closure expands for larger loads; available in Charcoal Grey, Teal, Olive Green and Blue, with high-density waterproof nylon (Optional Nylon Upgrade) and eco waterproof coating options, plus customizable size.",
     "fobRange": null,
     "samplingLeadTime": "7–15 working days",
     "moqChina": "200 pcs",
@@ -837,7 +837,7 @@ export const everydayProductContent: PilotProductContent[] = [
     "customizationOptions": [
       {
         "title": "GRS RPET Fabric & Colorways",
-        "description": "RB-RP-001 is made from GRS-certified recycled RPET as standard; colorways Charcoal Grey, Teal, Olive Green and Blue are available, with GRS transaction certificates issued to the confirmed order scope.",
+        "description": "RB-RP-001 is made from GRS-compliant recycled RPET as standard; colorways Charcoal Grey, Teal, Olive Green and Blue are available, with GRS transaction documentation available for the confirmed order scope.",
         "options": [
           "Charcoal Grey",
           "Teal",
@@ -850,7 +850,7 @@ export const everydayProductContent: PilotProductContent[] = [
         "title": "Optional Nylon Upgrade",
         "description": "Upgrade the shell to high-density waterproof nylon for elevated water resistance and abrasion performance while retaining the roll-top pattern and bungee system.",
         "options": [
-          "GRS Certified Recycled RPET (standard)",
+          "GRS-Compliant Recycled RPET (standard)",
           "High-density waterproof nylon (Optional Nylon Upgrade)"
         ]
       },
@@ -898,11 +898,11 @@ export const everydayProductContent: PilotProductContent[] = [
       },
       {
         "label": "Shell Fabric",
-        "value": "GRS Certified Recycled RPET (standard); Optional Nylon Upgrade (high-density waterproof nylon) available; eco waterproof coating option"
+        "value": "GRS-Compliant Recycled RPET (standard); Optional Nylon Upgrade (high-density waterproof nylon) available; eco waterproof coating option"
       },
       {
         "label": "Recycled Content Claim",
-        "value": "GRS-certified recycled RPET per source material; recycled content percentage and GRS transaction certificate scope confirmed per order"
+        "value": "GRS-compliant recycled RPET per source material; recycled content percentage and GRS transaction documentation scope confirmed per order"
       },
       {
         "label": "Lining",
@@ -934,7 +934,7 @@ export const everydayProductContent: PilotProductContent[] = [
       },
       {
         "label": "Compliance & Testing",
-        "value": "GRS certification document per order scope; REACH review at PPS; CPSIA / EN71 testing on request; BSCI, SEDEX & ISO 9001:2015 audited factories"
+        "value": "GRS documentation per order scope; REACH review at PPS; CPSIA / EN71 testing on request; third-party audit support available on request"
       },
       {
         "label": "MOQ & Lead Time",
@@ -951,14 +951,14 @@ export const everydayProductContent: PilotProductContent[] = [
     },
     "compliance": [
       "REACH-compliant material review at PPS",
-      "GRS-certified RPET option",
+      "GRS-compliant RPET option",
       "CPSIA / EN71 testing on request",
-      "BSCI, SEDEX & ISO 9001:2015 audited factories"
+      "REACH / GRS compliant fabrics and third-party testing available on request"
     ],
     "faqs": [
       {
         "question": "Is RB-RP-001 made from recycled material?",
-        "answer": "Yes. RB-RP-001 is made from GRS-certified recycled RPET as its standard shell fabric, not virgin polyester. Recycled content percentage and GRS transaction certificate scope are confirmed per order at PPS."
+        "answer": "Yes. RB-RP-001 is made from GRS-compliant recycled RPET as its standard shell fabric, not virgin polyester. Recycled content percentage and GRS transaction documentation scope are confirmed per order at PPS."
       },
       {
         "question": "What is the function of the front bungee drawcord on RB-RP-001?",
@@ -974,7 +974,7 @@ export const everydayProductContent: PilotProductContent[] = [
       }
     ],
     "quickSpecs": {
-      "fabric": "GRS Certified Recycled RPET",
+      "fabric": "GRS-Compliant Recycled RPET",
       "size": "Customizable per buyer specifications",
       "sampleTime": "7–15 working days",
       "leadTime": "30–55 working days"

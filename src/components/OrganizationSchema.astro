@@ -1,0 +1,53 @@
+---
+// Site-wide dual-entity Organization JSON-LD.
+// Royalbudd (Jiangmen, China) is the parent brand entity; PT Playworks Industry Indonesia
+// is nested as a subOrganization without its own URL or email.
+import type { Locale } from '../i18n/config';
+
+interface Props {
+  locale?: Locale;
+}
+
+const { locale = 'en' } = Astro.props;
+
+const subOrganizationDescription =
+  locale === 'de'
+    ? 'Royalbudds indonesische Serienfertigungsbasis in Zentraljava – lizenziertes Zolllager-Produktionswerk (Kawasan Berikat) für skalierbare OEM/ODM-Serienfertigung.'
+    : "Royalbudd's Indonesia Central Java Kawasan Berikat bonded mass-production base for scalable OEM/ODM production.";
+
+const organizationSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Organization',
+  '@id': 'https://www.royalbudd.com/#organization',
+  name: 'Royalbudd',
+  legalName: 'Jiangmen Royalbudd Luggage Co., Ltd.',
+  url: 'https://www.royalbudd.com',
+  logo: 'https://www.royalbudd.com/images/RB.png',
+  email: 'bert@royalbudd.com',
+  address: {
+    '@type': 'PostalAddress',
+    streetAddress: 'No. 21-2, Haitanwei, Zhoujun, Pengjiang District',
+    addressLocality: 'Jiangmen',
+    addressRegion: 'Guangdong',
+    addressCountry: 'CN',
+  },
+  sameAs: ['https://www.youtube.com/@RoyalbuddBags'],
+  subOrganization: {
+    '@type': 'Organization',
+    '@id': 'https://www.royalbudd.com/#indonesia-factory',
+    name: 'PT Playworks Industry Indonesia',
+    description: subOrganizationDescription,
+    telephone: '+62-812-1674-5764',
+    address: {
+      '@type': 'PostalAddress',
+      streetAddress: 'JL. RAYA TEGAL-PEMALANG KM10, DESA/KELURAHAN MARIBAYA, KEC. KRAMAT, KAB. TEGAL',
+      addressRegion: 'Central Java',
+      addressCountry: 'ID',
+    },
+  },
+};
+
+const jsonLd = JSON.stringify(organizationSchema).replace(/</g, '\\u003c');
+---
+
+<script type="application/ld+json" is:inline set:html={jsonLd} />

@@ -67,7 +67,7 @@ export const CATEGORY_DEFS: CategoryDef[] = [
     group: 'supporting',
     intro: 'OEM/ODM laptop briefcases, sleeves and business totes with padded device protection and private-label finishing.',
     metaTitle: 'Laptop Briefcases & Sleeves OEM Manufacturer | Royalbudd',
-    metaDescription: 'OEM/ODM laptop briefcases, sleeves and totes with padded laptop protection. Jiangmen, China original R&D, 7–15 working day sampling, 200-pc MOQ, BSCI & ISO 9001 factories.',
+    metaDescription: 'OEM/ODM laptop briefcases, sleeves and totes with padded laptop protection. Jiangmen, China original R&D, 7–15 working day sampling, 200-pc MOQ, REACH / GRS compliant fabrics and third-party testing on request.',
     children: [],
   },
   {

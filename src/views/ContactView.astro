@@ -47,6 +47,8 @@ const copy = locale === 'de'
         phoneLocal: 'Lokal: 0812-1674-5764',
         indonesiaNote: 'Skalierbare OEM/ODM-Serienfertigung in einem lizenzierten Zolllager-Produktionswerk (Kawasan Berikat) — MOQ 500 Stk. pro Modell.',
         jiangmenLabel: 'F&E und Musterfertigung Jiangmen',
+        jiangmenName: 'Jiangmen Royalbudd Luggage Co., Ltd.',
+        jiangmenAddress: 'No. 21-2, Haitanwei, Zhoujun, Pengjiang District, Jiangmen, Guangdong, China',
         jiangmenText:
           'Eigene F&E und schnelle Musterfertigung in Jiangmen, Guangdong, China. Physische Muster in 7–15 Werktagen nach Mustergebühr und Artwork-Freigabe; MOQ China 200 Stk. pro Modell.',
       },
@@ -116,6 +118,8 @@ const copy = locale === 'de'
         phoneLocal: 'Local: 0812-1674-5764',
         indonesiaNote: 'Scalable OEM/ODM mass production at a licensed Kawasan Berikat bonded facility — MOQ 500 pcs per style.',
         jiangmenLabel: 'Jiangmen R&D & Sampling Hub',
+        jiangmenName: 'Jiangmen Royalbudd Luggage Co., Ltd.',
+        jiangmenAddress: 'No. 21-2, Haitanwei, Zhoujun, Pengjiang District, Jiangmen, Guangdong, China',
         jiangmenText:
           'Original R&D and agile sampling in Jiangmen, Guangdong, China. Physical samples in 7–15 working days after sample fee and artwork confirmation; China MOQ 200 pcs per style.',
       },
@@ -228,8 +232,10 @@ const copy = locale === 'de'
 
           <!-- Jiangmen R&D -->
           <div class="bg-[#111111] border border-gray-800 rounded-2xl p-6">
-            <span class="block text-[10px] uppercase tracking-widest text-gray-500 font-bold mb-2">{copy.contact.jiangmenLabel}</span>
-            <p class="text-gray-300 text-sm leading-relaxed">{copy.contact.jiangmenText}</p>
+            <span class="block text-[10px] uppercase tracking-widest text-gray-500 font-bold mb-3">{copy.contact.jiangmenLabel}</span>
+            <h3 class="text-white font-bold text-lg mb-3">{copy.contact.jiangmenName}</h3>
+            <p class="text-gray-300 text-sm leading-relaxed">{copy.contact.jiangmenAddress}</p>
+            <p class="text-gray-500 text-sm leading-relaxed mt-3">{copy.contact.jiangmenText}</p>
           </div>
         </aside>
 

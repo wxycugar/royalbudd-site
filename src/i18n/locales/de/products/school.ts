@@ -17,7 +17,7 @@ export const schoolProductOverlays: Record<string, GermanProductOverlay> = {
       'Ein leichter Schulrucksack für Back-to-School-Programme, Campus-Handel und Werbeaktionen. Er kombiniert ein gepolstertes 15,6-Zoll-Laptopfach, einen USB-Ladeanschluss, einen Mehrfach-Organizer und optionale Reflektordetails; ergonomische Rückenpanel-Upgrades sind für Schulvorgaben verfügbar.',
     bodyParagraphs: [
       'BP26004 ist ein leichter Schulrucksack für Back-to-School-Programme, den Campus-Handel und Werbeaktionen. Er kombiniert ein gepolstertes Laptopfach für 15,6-Zoll-Geräte, einen seitlichen USB-Ladeanschluss, einen Mehrfach-Organizer und optionale Reflektorstreifen.',
-      'Der Oberstoff besteht aus wasserabweisendem Nylon mit PU-Beschichtung; optional sind GRS-zertifiziertes Recycling-RPET, ergonomische Rückenpolster, Brustgurt und 360°-Reflektoren verfügbar. Alle Spezifikationen werden am Vorserienmuster (PPS) bestätigt.',
+      'Der Oberstoff besteht aus wasserabweisendem Nylon mit PU-Beschichtung; optional sind GRS-konformes Recycling-RPET, ergonomische Rückenpolster, Brustgurt und 360°-Reflektoren verfügbar. Alle Spezifikationen werden am Vorserienmuster (PPS) bestätigt.',
     ],
     fobRange: {
       min: 5.6,
@@ -78,7 +78,7 @@ export const schoolProductOverlays: Record<string, GermanProductOverlay> = {
       {
         title: 'GRS-RPET-Stoffwechsel',
         description:
-          'Umstellung von Oberstoff und Futter aus wasserabweisendem Nylon auf GRS-zertifiziertes Recycling-RPET bei gleichem Schnitt und gleicher Ausstattung.',
+          'Umstellung von Oberstoff und Futter aus wasserabweisendem Nylon auf GRS-konformes Recycling-RPET bei gleichem Schnitt und gleicher Ausstattung.',
         options: ['GRS-RPET-Oberstoff', 'GRS-RPET-Futter'],
       },
       {
@@ -96,7 +96,7 @@ export const schoolProductOverlays: Record<string, GermanProductOverlay> = {
     ],
     b2bSpecs: [
       { label: 'Modell / SKU', value: 'BP26004' },
-      { label: 'Oberstoff', value: 'Wasserabweisendes Nylon mit PU-Beschichtung; GRS-zertifiziertes Recycling-RPET als Option' },
+      { label: 'Oberstoff', value: 'Wasserabweisendes Nylon mit PU-Beschichtung; GRS-konformes Recycling-RPET als Option' },
       { label: 'Futter', value: '210D Polyester (Recycling-RPET oder bedrucktes Schulfutter optional)' },
       { label: 'Reißverschlüsse', value: 'SBS Standard; YKK-Upgrade optional' },
       {
@@ -120,7 +120,7 @@ export const schoolProductOverlays: Record<string, GermanProductOverlay> = {
       {
         label: 'Compliance & Prüfung',
         value:
-          'Materialien ausgelegt auf CPSIA (US), REACH (EU) und EN71; GRS-zertifiziertes Recycling-RPET als Option; nach BSCI, SEDEX und ISO 9001:2015 audierte Werke',
+          'Materialien ausgelegt auf CPSIA (US), REACH (EU) und EN71; GRS-konformes Recycling-RPET als Option; Drittaudits auf Anfrage möglich',
       },
       {
         label: 'MOQ & Lieferzeit',
@@ -140,8 +140,8 @@ export const schoolProductOverlays: Record<string, GermanProductOverlay> = {
       'CPSIA (US)',
       'REACH (EU)',
       'Materialien ausgelegt auf EN71',
-      'GRS-zertifiziertes Recycling-RPET als Option',
-      'Nach BSCI und ISO 9001:2015 audiertes Werk',
+      'GRS-konformes Recycling-RPET als Option',
+      'REACH- / GRS-konforme Stoffe und Drittprüfungen auf Anfrage verfügbar',
     ],
     faqs: [
       {
@@ -150,9 +150,9 @@ export const schoolProductOverlays: Record<string, GermanProductOverlay> = {
           'Ja. Dieser Schülerrucksack ist für die Anforderungen von CPSIA (US), REACH (EU) und EN71 ausgelegt. Drittprüfungen und Compliance-Dokumentationen können für Ihren Zielmarkt gemäß Bestellvorgabe organisiert werden.',
       },
       {
-        question: 'Kann dieses Modell mit GRS-zertifiziertem Recyclingstoff gefertigt werden?',
+        question: 'Kann dieses Modell mit GRS-konformem Recyclingstoff gefertigt werden?',
         answer:
-          'Ja. Oberstoff und Futter können mit demselben Schnitt und derselben Ausstattung auf GRS-zertifiziertes RPET umgestellt werden. Das GRS-Transaktionszertifikat wird für den Umfang Ihrer Bestellung ausgestellt.',
+          'Ja. Oberstoff und Futter können mit demselben Schnitt und derselben Ausstattung auf GRS-konformes RPET umgestellt werden. Die GRS-Transaktionsdokumentation wird für den Umfang Ihrer Bestellung bereitgestellt.',
       },
       {
         question: 'Wie hoch ist die MOQ und wie funktioniert die Produktion an zwei Standorten?',
@@ -191,7 +191,7 @@ export const schoolProductOverlays: Record<string, GermanProductOverlay> = {
       'BB26003 ist ein lässiger Damen-Schulrucksack mit mehreren Fächern für den Campus-Alltag, der Oxford-Gewebe mit PU-Leder-Akzenten kombiniert und für tägliche Utensilien sowie Laptops bis 15 Zoll ausgelegt ist. Das gepolsterte, atmungsaktive Rückenpanel, das vordere Reißverschlussfach und die Seitenfächer mit Kontrastkanten geben Einkäufern im Back-to-School- und Campus-Handel eine praxisnahe Private-Label-Option. Prüfungen nach CPSIA, REACH und EN71 können Sie für US- und EU-Programme über uns veranlassen.',
     bodyParagraphs: [
       'BB26003 ist ein lässiger Damen-Schulrucksack aus Oxford-Gewebe mit PU-Besatz für Schule und Campus. Das mittlere Fassungsvermögen reicht für den täglichen Bedarf und Laptops bis 15 Zoll; ein vorderes Reißverschlussfach und Seitenfächer mit Kontrastkanten halten Flasche, Etui und Kleinigkeiten geordnet.',
-      'Das gepolsterte, atmungsaktive Rückenpanel ist Standard; für Schulvorgaben können Sie Air-Mesh-Polsterung, Reflektorstreifen oder einen Brustgurt ergänzen. Der Oxford-Oberstoff ist in Beige, Blau und Schwarz verfügbar, das Futter aus Polyester optional als GRS-zertifiziertes Recycling-RPET. Faserzusammensetzung und PU-Anteil werden mit einer Stoffkarte beim Vorserienmuster (PPS) bestätigt.',
+      'Das gepolsterte, atmungsaktive Rückenpanel ist Standard; für Schulvorgaben können Sie Air-Mesh-Polsterung, Reflektorstreifen oder einen Brustgurt ergänzen. Der Oxford-Oberstoff ist in Beige, Blau und Schwarz verfügbar, das Futter aus Polyester optional als GRS-konformes Recycling-RPET. Faserzusammensetzung und PU-Anteil werden mit einer Stoffkarte beim Vorserienmuster (PPS) bestätigt.',
     ],
     fobRange: {
       min: 6.8,
@@ -258,7 +258,7 @@ export const schoolProductOverlays: Record<string, GermanProductOverlay> = {
       {
         title: 'Compliance & RPET-Option',
         description:
-          'Veranlassen Sie Prüfungen nach CPSIA, REACH und EN71 für Ihren Zielmarkt und stellen Sie das Polyesterfutter ohne Schnittänderung auf GRS-zertifiziertes Recycling-RPET um.',
+          'Veranlassen Sie Prüfungen nach CPSIA, REACH und EN71 für Ihren Zielmarkt und stellen Sie das Polyesterfutter ohne Schnittänderung auf GRS-konformes Recycling-RPET um.',
         options: ['CPSIA-Prüfung', 'REACH-Prüfung', 'EN71-Prüfung', 'GRS-RPET-Futter'],
       },
     ],
@@ -287,7 +287,7 @@ export const schoolProductOverlays: Record<string, GermanProductOverlay> = {
       {
         label: 'Compliance & Prüfung',
         value:
-          'Prüfungen nach CPSIA (US), REACH (EU) und EN71 je Auftrag verfügbar; GRS-zertifiziertes RPET-Futter als Option; nach BSCI, SEDEX und ISO 9001:2015 auditierte Werke',
+          'Prüfungen nach CPSIA (US), REACH (EU) und EN71 je Auftrag verfügbar; GRS-konformes RPET-Futter als Option; Drittaudits auf Anfrage möglich',
       },
       {
         label: 'MOQ & Lieferzeit',
@@ -307,8 +307,8 @@ export const schoolProductOverlays: Record<string, GermanProductOverlay> = {
       'Prüfung nach CPSIA (US) verfügbar',
       'Prüfung nach REACH (EU) verfügbar',
       'Prüfung nach EN71 verfügbar',
-      'GRS-zertifiziertes RPET-Futter als Option',
-      'Nach BSCI, SEDEX und ISO 9001:2015 auditierte Werke',
+      'GRS-konformes RPET-Futter als Option',
+      'REACH- / GRS-konforme Stoffe und Drittprüfungen auf Anfrage verfügbar',
     ],
     faqs: [
       {
@@ -324,7 +324,7 @@ export const schoolProductOverlays: Record<string, GermanProductOverlay> = {
       {
         question: 'Kann der BB26003 nach CPSIA, REACH und EN71 geprüft werden?',
         answer:
-          'Ja. Prüfungen nach CPSIA (US), REACH (EU) und EN71 lassen wir für Schulprodukte in akkreditierten Laboren durchführen und stellen Ihnen die Berichte gemäß Bestellvorgabe aus. Ein GRS-zertifiziertes RPET-Futter ist als Option verfügbar.',
+          'Ja. Prüfungen nach CPSIA (US), REACH (EU) und EN71 lassen wir für Schulprodukte in akkreditierten Laboren durchführen und stellen Ihnen die Berichte gemäß Bestellvorgabe aus. Ein GRS-konformes RPET-Futter ist als Option verfügbar.',
       },
       {
         question: 'Welche Mindestbestellmenge (MOQ) gilt für Back-to-School-Bestellungen des BB26003?',
@@ -358,7 +358,7 @@ export const schoolProductOverlays: Record<string, GermanProductOverlay> = {
       'BB26002 ist ein reduzierter Rolltop-Schulrucksack aus hochdichtem Polyester mit schwarzem, atmungsaktivem Meshfutter und einer klaren Silhouette ohne Außentaschen. Der Rolltop-Verschluss sichert Bücher und den täglichen Campus-Bedarf, während die aufgeräumte Frontfläche Marken im Schul- und Lifestyle-Segment Raum für großflächige Logodrucke oder Webetiketten bietet. Sicherheits- und Compliance-Upgrades können Sie für Back-to-School-Programme ergänzen.',
     bodyParagraphs: [
       'BB26002 ist ein bewusst reduzierter Rolltop-Schulrucksack aus hochdichtem Polyester mit schwarzem, atmungsaktivem Meshfutter. Die Silhouette kommt ohne Außentaschen aus; der Rolltop-Verschluss hält Bücher, Ordner und Campus-Zubehör sicher und lässt die Frontfläche für Logodrucke, Webetiketten oder einen geprägten Patch frei.',
-      'Das aktuelle Muster ist Grau; weitere Farbtöne einschließlich Schwarz sind auf Anfrage möglich. Für Schulprogramme können Sie ein gepolstertes Laptopfach, ein Namensschild-Panel, Reflektorstreifen und eine Air-Mesh-Rückenpolsterung ergänzen; das Futter ist optional als GRS-zertifiziertes Recycling-RPET erhältlich und wird beim Vorserienmuster (PPS) bestätigt.',
+      'Das aktuelle Muster ist Grau; weitere Farbtöne einschließlich Schwarz sind auf Anfrage möglich. Für Schulprogramme können Sie ein gepolstertes Laptopfach, ein Namensschild-Panel, Reflektorstreifen und eine Air-Mesh-Rückenpolsterung ergänzen; das Futter ist optional als GRS-konformes Recycling-RPET erhältlich und wird beim Vorserienmuster (PPS) bestätigt.',
     ],
     fobRange: {
       min: 5.9,
@@ -419,7 +419,7 @@ export const schoolProductOverlays: Record<string, GermanProductOverlay> = {
       {
         title: 'Stoff & RPET-Umstellung',
         description:
-          'Behalten Sie hochdichtes Polyester bei oder stellen Sie Oberstoff oder Meshfutter auf GRS-zertifiziertes Recycling-RPET um; Sonderfarben sind über den aktuellen grauen Farbton hinaus verfügbar.',
+          'Behalten Sie hochdichtes Polyester bei oder stellen Sie Oberstoff oder Meshfutter auf GRS-konformes Recycling-RPET um; Sonderfarben sind über den aktuellen grauen Farbton hinaus verfügbar.',
         options: ['Hochdichtes Polyester', 'GRS-RPET-Oberstoff', 'GRS-RPET-Futter'],
       },
       {
@@ -456,7 +456,7 @@ export const schoolProductOverlays: Record<string, GermanProductOverlay> = {
       {
         label: 'Compliance & Prüfung',
         value:
-          'Prüfungen nach CPSIA (US), REACH (EU) und EN71 je Auftrag verfügbar; GRS-zertifiziertes RPET als Option; nach BSCI, SEDEX und ISO 9001:2015 auditierte Werke',
+          'Prüfungen nach CPSIA (US), REACH (EU) und EN71 je Auftrag verfügbar; GRS-konformes RPET als Option; Drittaudits auf Anfrage möglich',
       },
       {
         label: 'MOQ & Lieferzeit',
@@ -476,8 +476,8 @@ export const schoolProductOverlays: Record<string, GermanProductOverlay> = {
       'Prüfung nach CPSIA (US) verfügbar',
       'Prüfung nach REACH (EU) verfügbar',
       'Prüfung nach EN71 verfügbar',
-      'GRS-zertifiziertes RPET als Option',
-      'Nach BSCI, SEDEX und ISO 9001:2015 auditierte Werke',
+      'GRS-konformes RPET als Option',
+      'REACH- / GRS-konforme Stoffe und Drittprüfungen auf Anfrage verfügbar',
     ],
     faqs: [
       {
@@ -527,7 +527,7 @@ export const schoolProductOverlays: Record<string, GermanProductOverlay> = {
       'BP26006 ist ein leichter Damen-Rolltop-Schulrucksack aus wasserabweisendem, hochdichtem Polyester mit verstellbarem Rolltop-Verschlussgurt, zwei seitlichen Reißverschlussfächern und gepolsterten Schultergurten. Mit rund 45 × 30 × 15 cm bietet er Einkäufern im Back-to-School- und Campus-Handel eine geräumige und dennoch leichte Silhouette, die Sie mit GRS-RPET, individuellem Futter und Schulsicherheitsdetails anpassen können.',
     bodyParagraphs: [
       'BP26006 ist ein minimalistischer Damen-Rolltop-Schulrucksack aus wasserabweisendem, hochdichtem Polyester für Schule, Campus und den täglichen Arbeitsweg. Der verstellbare Rolltop-Verschlussgurt passt das Volumen an, zwei seitliche Reißverschlussfächer nehmen Flasche, Etui oder Kleinigkeiten auf, und gepolsterte Schultergurte entlasten den Rücken.',
-      'Die Abmessungen liegen bei rund 45 × 30 × 15 cm; das genaue Maß bestätigen wir am Vorserienmuster (PPS). Aktuelle Stoffmuster sind in Apricot, Rosa, Blau und Schwarz verfügbar; das 210D-Polyesterfutter ist Standard, und der Oberstoff kann optional auf GRS-zertifiziertes Recycling-RPET umgestellt werden. Für Schulprogramme ergänzen Sie ein gepolstertes Laptopfach, Reflektorstreifen und ein Namensschild-Panel.',
+      'Die Abmessungen liegen bei rund 45 × 30 × 15 cm; das genaue Maß bestätigen wir am Vorserienmuster (PPS). Aktuelle Stoffmuster sind in Apricot, Rosa, Blau und Schwarz verfügbar; das 210D-Polyesterfutter ist Standard, und der Oberstoff kann optional auf GRS-konformes Recycling-RPET umgestellt werden. Für Schulprogramme ergänzen Sie ein gepolstertes Laptopfach, Reflektorstreifen und ein Namensschild-Panel.',
     ],
     fobRange: {
       min: 6.4,
@@ -582,7 +582,7 @@ export const schoolProductOverlays: Record<string, GermanProductOverlay> = {
       {
         title: 'Wasserabweisender Stoff & RPET',
         description:
-          'Behalten Sie hochdichtes, wasserabweisendes Polyester bei oder wechseln Sie ohne Schnittänderung auf GRS-zertifiziertes Recycling-RPET; Sonderfarben sind auf Basis der Muster Apricot, Rosa, Blau und Schwarz möglich.',
+          'Behalten Sie hochdichtes, wasserabweisendes Polyester bei oder wechseln Sie ohne Schnittänderung auf GRS-konformes Recycling-RPET; Sonderfarben sind auf Basis der Muster Apricot, Rosa, Blau und Schwarz möglich.',
         options: ['Hochdichtes Polyester', 'GRS-RPET-Oberstoff', 'GRS-RPET-Futter'],
       },
       {
@@ -626,7 +626,7 @@ export const schoolProductOverlays: Record<string, GermanProductOverlay> = {
       {
         label: 'Compliance & Prüfung',
         value:
-          'Prüfungen nach CPSIA (US), REACH (EU) und EN71 je Auftrag verfügbar; GRS-zertifiziertes RPET als Option; nach BSCI, SEDEX und ISO 9001:2015 auditierte Werke',
+          'Prüfungen nach CPSIA (US), REACH (EU) und EN71 je Auftrag verfügbar; GRS-konformes RPET als Option; Drittaudits auf Anfrage möglich',
       },
       {
         label: 'MOQ & Lieferzeit',
@@ -646,8 +646,8 @@ export const schoolProductOverlays: Record<string, GermanProductOverlay> = {
       'Prüfung nach CPSIA (US) verfügbar',
       'Prüfung nach REACH (EU) verfügbar',
       'Prüfung nach EN71 verfügbar',
-      'GRS-zertifiziertes RPET als Option für Oberstoff oder Futter',
-      'Nach BSCI, SEDEX und ISO 9001:2015 auditierte Werke',
+      'GRS-konformes RPET als Option für Oberstoff oder Futter',
+      'REACH- / GRS-konforme Stoffe und Drittprüfungen auf Anfrage verfügbar',
     ],
     faqs: [
       {
@@ -663,7 +663,7 @@ export const schoolProductOverlays: Record<string, GermanProductOverlay> = {
       {
         question: 'Verwendet der BP26006 wasserabweisendes Material?',
         answer:
-          'Er verwendet hochdichtes Polyester mit wasserabweisender Ausrüstung und ein Futter aus 210D Polyester. Für nachhaltige Sortimente können Sie Oberstoff oder Futter auf GRS-zertifiziertes Recycling-RPET umstellen; das Stoffmuster bestätigen wir beim PPS.',
+          'Er verwendet hochdichtes Polyester mit wasserabweisender Ausrüstung und ein Futter aus 210D Polyester. Für nachhaltige Sortimente können Sie Oberstoff oder Futter auf GRS-konformes Recycling-RPET umstellen; das Stoffmuster bestätigen wir beim PPS.',
       },
       {
         question: 'Welche Mindestbestellmenge (MOQ) und Compliance-Optionen gelten für diesen Rolltop-Rucksack?',
@@ -697,7 +697,7 @@ export const schoolProductOverlays: Record<string, GermanProductOverlay> = {
       'BP26001 ist ein Damen-Schulrucksack mit mehreren Fächern aus wasserabweisendem, hochdichtem Polyester, rund 18 × 12 × 7 Zoll groß, mit vorderem Reißverschlussfach, seitlichen Meshfächern, dreieckigen Reißverschlussziehern, gepolsterten Schultergurten und Tragegriff oben. Die praxisnahe Fächeranordnung macht ihn zu einem starken Private-Label-Kandidaten für Back-to-School-Kollektionen und Campus-Handelsprogramme, die Sie mit Logo, Farben und Schulsicherheitsdetails individualisieren können.',
     bodyParagraphs: [
       'BP26001 ist ein Damen-Schulrucksack mit mehreren Fächern aus wasserabweisendem, hochdichtem Polyester und einem Format von rund 18 × 12 × 7 Zoll (ca. 45,7 × 30,5 × 17,8 cm). Ein vorderes Reißverschlussfach und seitliche Meshfächer bieten Platz für Trinkflasche, Etui und den täglichen Bedarf; dreieckige Reißverschlusszieher, gepolsterte Schultergurte und ein Tragegriff oben erleichtern die Handhabung.',
-      'Aktuelle Stoffmuster sind in Apricot, Grau, Creme und Schwarz verfügbar; Sonderfarben einschließlich Zartrosa sind möglich. Der Oberstoff behält seine wasserabweisende Ausrüstung auch bei individuellen Farben; für nachhaltige Schulprogramme stellen Sie Oberstoff oder Futter optional auf GRS-zertifiziertes Recycling-RPET um. Endgültige Maße und Futterstoff werden am Vorserienmuster (PPS) bestätigt.',
+      'Aktuelle Stoffmuster sind in Apricot, Grau, Creme und Schwarz verfügbar; Sonderfarben einschließlich Zartrosa sind möglich. Der Oberstoff behält seine wasserabweisende Ausrüstung auch bei individuellen Farben; für nachhaltige Schulprogramme stellen Sie Oberstoff oder Futter optional auf GRS-konformes Recycling-RPET um. Endgültige Maße und Futterstoff werden am Vorserienmuster (PPS) bestätigt.',
     ],
     fobRange: {
       min: 5.8,
@@ -758,7 +758,7 @@ export const schoolProductOverlays: Record<string, GermanProductOverlay> = {
       {
         title: 'Stoff, Farben & RPET',
         description:
-          'Hochdichtes, wasserabweisendes Polyester in Sonderfarben; für nachhaltige Schulprogramme stellen Sie Oberstoff oder Futter auf GRS-zertifiziertes Recycling-RPET um.',
+          'Hochdichtes, wasserabweisendes Polyester in Sonderfarben; für nachhaltige Schulprogramme stellen Sie Oberstoff oder Futter auf GRS-konformes Recycling-RPET um.',
         options: ['Hochdichtes Polyester', 'GRS-RPET-Oberstoff', 'GRS-RPET-Futter'],
       },
       {
@@ -797,7 +797,7 @@ export const schoolProductOverlays: Record<string, GermanProductOverlay> = {
       {
         label: 'Compliance & Prüfung',
         value:
-          'Prüfungen nach CPSIA (US), REACH (EU) und EN71 je Auftrag verfügbar; GRS-zertifiziertes RPET als Option; nach BSCI, SEDEX und ISO 9001:2015 auditierte Werke',
+          'Prüfungen nach CPSIA (US), REACH (EU) und EN71 je Auftrag verfügbar; GRS-konformes RPET als Option; Drittaudits auf Anfrage möglich',
       },
       {
         label: 'MOQ & Lieferzeit',
@@ -817,8 +817,8 @@ export const schoolProductOverlays: Record<string, GermanProductOverlay> = {
       'Prüfung nach CPSIA (US) verfügbar',
       'Prüfung nach REACH (EU) verfügbar',
       'Prüfung nach EN71 verfügbar',
-      'GRS-zertifiziertes RPET als Option',
-      'Nach BSCI, SEDEX und ISO 9001:2015 auditierte Werke',
+      'GRS-konformes RPET als Option',
+      'REACH- / GRS-konforme Stoffe und Drittprüfungen auf Anfrage verfügbar',
     ],
     faqs: [
       {

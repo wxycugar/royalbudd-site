@@ -82,6 +82,7 @@ if (hasB2B) {
     sku: product.sku,
     mpn: product.sku,
     brand: { '@type': 'Brand', name: 'Royalbudd' },
+    manufacturer: { '@id': 'https://www.royalbudd.com/#organization' },
     description: product.b2bDescription || seo.metaDescription || product.title,
     category: product.category?.title,
     url: canonicalURL,
