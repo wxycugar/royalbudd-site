@@ -66,9 +66,9 @@ const enUi = {
       eyebrow: 'China + Indonesia Dual-Base OEM/ODM Manufacturing',
       titleFallback: 'China R&D Precision. Indonesia Scaled Production.',
       subtitle: 'China R&D, Design & High-End Small-Batch + Indonesia Central Java Scaled Mass Production',
-      body: 'Royalbudd pairs original R&D, design and high-end small-batch production in Jiangmen, China with scaled OEM/ODM mass production at our licensed bonded manufacturing facility in Central Java, Indonesia. 3D and technical reviews are returned within 48 hours, physical samples in 7–15 working days, and bulk production in 30–55 working days after sample approval and deposit.',
+      body: 'Full-service OEM & ODM manufacturer of business, school, outdoor, and tool bags—uniting agile China R&D with scalable Indonesia bonded-zone production.',
       cta: 'Request Factory Audit',
-      imageAlt: 'Royalbudd dual-base manufacturing in Jiangmen, China and Central Java, Indonesia',
+      imageAlt: 'Royalbudd bag manufacturing workshop with production lines and finished backpacks',
     },
     trust: {
       title: 'Trusted by Global Retailers',
