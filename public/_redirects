@@ -35,8 +35,8 @@
 /products/p/Multifunctional-multi-compartment/ /products/p/multifunctional-multi-compartment/ 301
 /products/p/business-unisex-multi-pocket-Backpack /products/p/business-unisex-multi-pocket-backpack/ 301
 /products/p/business-unisex-multi-pocket-Backpack/ /products/p/business-unisex-multi-pocket-backpack/ 301
-/products/p/classic-unisex-pu-Anti-theft-backpack /products/p/classic-unisex-pu-anti-theft-backpack/ 301
-/products/p/classic-unisex-pu-Anti-theft-backpack/ /products/p/classic-unisex-pu-anti-theft-backpack/ 301
+/products/p/classic-unisex-pu-Anti-theft-backpack /products/business-backpacks/ 301
+/products/p/classic-unisex-pu-Anti-theft-backpack/ /products/business-backpacks/ 301
 
 # ===== 重名重复产品（LS260607）→ 保留条目 LS260606 =====
 /products/p/professional-women-s-laptop-tote-bag-private-label /products/p/professional-womens-laptop-tote-bag/ 301
@@ -57,3 +57,35 @@
 /post/supply-chain-resilience/ /manufacturing/indonesia/ 301
 /post/Supply_Chain_Resilience /manufacturing/indonesia/ 301
 /post/Supply_Chain_Resilience/ /manufacturing/indonesia/ 301
+
+# ===== Phase 5C：7 款下架产品旧详情页 → 对应类目页 =====
+/products/p/business-womens-multi-pocket /products/messenger-bags/ 301
+/products/p/business-womens-multi-pocket/ /products/messenger-bags/ 301
+/products/p/classic-unisex-leather /products/messenger-bags/ 301
+/products/p/classic-unisex-leather/ /products/messenger-bags/ 301
+
+/products/p/wholesale-nylon-rolling /products/everyday-travel-backpacks/ 301
+/products/p/wholesale-nylon-rolling/ /products/everyday-travel-backpacks/ 301
+/de/products/p/wholesale-nylon-rolling /de/products/everyday-travel-backpacks/ 301
+/de/products/p/wholesale-nylon-rolling/ /de/products/everyday-travel-backpacks/ 301
+/products/p/wholesale-nylon-rolling-travel-duffel-bag-custom /products/everyday-travel-backpacks/ 301
+/products/p/wholesale-nylon-rolling-travel-duffel-bag-custom/ /products/everyday-travel-backpacks/ 301
+/de/products/p/wholesale-nylon-rolling-travel-duffel-bag-custom /de/products/everyday-travel-backpacks/ 301
+/de/products/p/wholesale-nylon-rolling-travel-duffel-bag-custom/ /de/products/everyday-travel-backpacks/ 301
+
+/products/p/classic-unisex-pu-anti-theft-backpack /products/business-backpacks/ 301
+/products/p/classic-unisex-pu-anti-theft-backpack/ /products/business-backpacks/ 301
+/de/products/p/classic-unisex-pu-anti-theft-backpack /de/products/business-backpacks/ 301
+/de/products/p/classic-unisex-pu-anti-theft-backpack/ /de/products/business-backpacks/ 301
+/products/p/casual-unisex-multi-pocket /products/business-backpacks/ 301
+/products/p/casual-unisex-multi-pocket/ /products/business-backpacks/ 301
+/de/products/p/casual-unisex-multi-pocket /de/products/business-backpacks/ 301
+/de/products/p/casual-unisex-multi-pocket/ /de/products/business-backpacks/ 301
+/products/p/business-mens-laptop /products/business-backpacks/ 301
+/products/p/business-mens-laptop/ /products/business-backpacks/ 301
+/de/products/p/business-mens-laptop /de/products/business-backpacks/ 301
+/de/products/p/business-mens-laptop/ /de/products/business-backpacks/ 301
+
+# ===== Phase 5C：因产品减少消失的末尾分页 → 对应列表首页 =====
+/de/products/3 /de/products/ 301
+/de/products/3/ /de/products/ 301

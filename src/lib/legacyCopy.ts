@@ -21,6 +21,10 @@ const LEGACY_REPLACEMENTS: Array<[RegExp, Replacement]> = [
   [/PT\s+PLAYWORKS\s+INDONESIA/gi, 'PT Playworks Industry Indonesia'],
   [/PT\s+PLAYWORKS\b/gi, 'PT Playworks Industry Indonesia'],
   [/(\+62)\s*812\s*1674(?![\d-])/g, '$1 812-1674-5764'],
+  // Phase 5C: unify legal entity names and registered addresses in legacy CMS copy
+  [/Jiangmen Royalbudd Luggage Co\.,?\s*Ltd\.?/gi, 'Royalbudd Bags (Jiangmen) Co., Ltd.'],
+  [/No\. 21-2, Haitanwei, Zhoujun, Pengjiang District, Jiangmen, Guangdong, China/gi, 'No. 21-2, Haitanwei, Zhoujun, Pengjiang District, Jiangmen, Guangdong 529000, China'],
+  [/JL\.?\s*RAYA\s+TEGAL-PEMALANG\s+KM\s*10,?\s*DESA\/KELURAHAN\s+MARIBAYA,?\s*KEC\.?\s*KRAMAT,?\s*KAB\.?\s*TEGAL,?\s*(?:(?:Central Java|Indonesia),?\s*)*/gi, 'Jl. Raya Tegal-Pemalang KM 10, Maribaya, Kramat, Tegal, Central Java 52181, Indonesia'],
   // Legacy capacity & trade wording
   [/\b1[,.]?000\+\s*(?:workers?|employees?)\b/gi, '390+ employees'],
   [/\b500[,.]000\s*(?:pieces|pcs)?\s*(?:per month|\/\s*month)\b/gi, '100,000+ pcs per month'],

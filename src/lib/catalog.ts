@@ -35,6 +35,17 @@ const REMOVED_PRODUCT_SLUGS = new Set([
   'professional-women-s-laptop-tote-bag-private-label', // LS260607 → 301 到 /products/p/professional-womens-laptop-tote-bag/
 ]);
 
+// Phase 5C：7 款指定下架产品（按 SKU 大小写不敏感过滤，列表/类目/详情/推荐/分页统一不返回）
+export const EXCLUDED_PRODUCT_SKUS = new Set([
+  'MB26004',
+  'MB26002',
+  'RB26008',
+  'RB26004',
+  'ATSB26007',
+  'ATSB26004',
+  'ATSB26001',
+]);
+
 // 2) 字段录入错误修正（按 SKU）
 const SKU_OVERRIDES: Record<string, { price?: string; subCategory?: string }> = {
   BP26006: {
@@ -49,8 +60,6 @@ const SEO_TITLE_OVERRIDES: Record<string, (title: string) => string> = {
   D26001: (title) => title.replace(/\bDufful\b/g, 'Duffel'),
   SBB26002: (title) => title.replace(/baksketball/gi, 'Basketball'),
   TKT260602: (title) => title.replace(/\s*—\s*52\s*$/, ''),
-  ATSB26004: (title) => title.replace('PU Leather l Anti-theft', 'PU Leather Anti-theft'),
-  MB26004: (title) => title.replace('Genuine Leather Tote', 'PU Leather Tote'),
 };
 
 // 校园学生包：从 casual backpack 中按 SKU 明确归属
@@ -277,7 +286,11 @@ async function loadCatalog(): Promise<Catalog> {
 
   const products = (rawProducts || [])
     .map(normalizeProduct)
-    .filter((product) => !REMOVED_PRODUCT_SLUGS.has(product.slug));
+    .filter((product) => {
+      if (REMOVED_PRODUCT_SLUGS.has(product.slug)) return false;
+      const skuKey = String(product.sku || '').trim().toUpperCase();
+      return !EXCLUDED_PRODUCT_SKUS.has(skuKey);
+    });
 
   return { products };
 }
