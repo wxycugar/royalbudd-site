@@ -68,9 +68,9 @@ const deUi: UiDictionary = {
       eyebrow: 'OEM/ODM-Fertigung mit zwei Standorten: China und Indonesien',
       titleFallback: 'F&E in China. Serienproduktion in Indonesien.',
       subtitle: 'F&E, Design & hochwertige Kleinserien in China + skalierbare Serienproduktion in Zentraljava, Indonesien',
-      body: 'Royalbudd verbindet eigene F&E, Design und hochwertige Kleinserienfertigung in Jiangmen, China mit skalierbarer OEM/ODM-Serienproduktion in unserem lizenzierten Zolllager-Produktionswerk in Zentraljava, Indonesien. Die 3D- und technische Bewertung erhalten Sie innerhalb von 48 Stunden, physische Muster in 7–15 Werktagen und die Serienfertigung in 30–55 Werktagen nach Musterfreigabe und Anzahlung.',
+      body: 'Full-Service-OEM- und ODM-Hersteller für Business-, Schul-, Outdoor- und Werkzeugtaschen – agile F&E in China kombiniert mit skalierbarer Zolllager-Produktion in Indonesien.',
       cta: 'Fabrikaudit anfragen',
-      imageAlt: 'Zwei Produktionsstandorte von Royalbudd: Jiangmen, China, und Zentraljava, Indonesien',
+      imageAlt: 'Produktionswerkstatt von Royalbudd mit Fertigungslinien und fertiggestellten Rucksäcken',
     },
     trust: {
       title: 'Vertrauen internationaler Handelsunternehmen',
