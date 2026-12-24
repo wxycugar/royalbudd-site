@@ -33,9 +33,20 @@ const copy = locale === 'de'
         heading: 'Direkte Kontaktaufnahme',
         emailLabel: 'E-Mail',
         emailNote: 'Offizielle Anfrageadresse für OEM/ODM- und Musteranfragen.',
+        hqPhoneLabel: 'TELEFON / VERTRIEB & KUNDENBETREUUNG',
+        hqPhone: '+86 15018899230',
+        hqPhoneContact: 'Ansprechpartnerin: Annie',
+        hqPhoneNote: 'Hauptsitz China – F&E, Betrieb, Vertrieb und Kundenbetreuung.',
         whatsappLabel: 'WhatsApp',
         whatsappButton: 'WhatsApp öffnen',
         whatsappNote: 'Direkter Kontakt für kurze Rückfragen.',
+        jiangmenLabel: 'CHINA-HAUPTSITZ · F&E, BETRIEB & VERTRIEB',
+        jiangmenName: 'Royalbudd Bags (Jiangmen) Co., Ltd.',
+        jiangmenAddress: 'No. 21-2, Haitanwei, Zhoujun, Pengjiang District, Jiangmen, Guangdong 529000, China',
+        jiangmenContact: 'Annie',
+        jiangmenPhone: '+86 15018899230',
+        jiangmenText:
+          'Der Hauptsitz in Jiangmen verantwortet F&E, Betrieb, Vertrieb sowie Kundenbetreuung und -empfang. Physische Muster in 7–15 Werktagen nach Mustergebühr und Artwork-Freigabe; MOQ 200 Stk. pro Modell.',
         indonesiaLabel: 'Werk Indonesien',
         indonesiaName: 'PT Playworks Industry Indonesia',
         addressLabel: 'Adresse',
@@ -46,11 +57,6 @@ const copy = locale === 'de'
         phone: '+62 812-1674-5764',
         phoneLocal: 'Lokal: 0812-1674-5764',
         indonesiaNote: 'Skalierbare OEM/ODM-Serienfertigung in einem lizenzierten Zolllager-Produktionswerk (Kawasan Berikat) — MOQ 500 Stk. pro Modell.',
-        jiangmenLabel: 'F&E und Musterfertigung Jiangmen',
-        jiangmenName: 'Royalbudd Bags (Jiangmen) Co., Ltd.',
-        jiangmenAddress: 'No. 21-2, Haitanwei, Zhoujun, Pengjiang District, Jiangmen, Guangdong 529000, China',
-        jiangmenText:
-          'Eigene F&E und schnelle Musterfertigung in Jiangmen, Guangdong, China. Physische Muster in 7–15 Werktagen nach Mustergebühr und Artwork-Freigabe; MOQ China 200 Stk. pro Modell.',
       },
       form: {
         title: 'Anfrage senden',
@@ -104,9 +110,20 @@ const copy = locale === 'de'
         heading: 'Direct Contact',
         emailLabel: 'Email',
         emailNote: 'Official inquiry inbox for OEM/ODM and sample requests.',
+        hqPhoneLabel: 'PHONE / SALES & RECEPTION',
+        hqPhone: '+86 15018899230',
+        hqPhoneContact: 'Contact: Annie',
+        hqPhoneNote: 'China HQ R&D, operations, sales & client reception.',
         whatsappLabel: 'WhatsApp',
         whatsappButton: 'Open WhatsApp',
         whatsappNote: 'Direct channel for short questions.',
+        jiangmenLabel: 'CHINA HQ · R&D, OPERATIONS & SALES',
+        jiangmenName: 'Royalbudd Bags (Jiangmen) Co., Ltd.',
+        jiangmenAddress: 'No. 21-2, Haitanwei, Zhoujun, Pengjiang District, Jiangmen, Guangdong 529000, China',
+        jiangmenContact: 'Annie',
+        jiangmenPhone: '+86 15018899230',
+        jiangmenText:
+          'Jiangmen HQ handles R&D, operations, sales and client reception. Physical samples in 7–15 working days after sample fee and artwork confirmation; MOQ 200 pcs per style.',
         indonesiaLabel: 'Indonesia Factory',
         indonesiaName: 'PT Playworks Industry Indonesia',
         addressLabel: 'Address',
@@ -117,11 +134,6 @@ const copy = locale === 'de'
         phone: '+62 812-1674-5764',
         phoneLocal: 'Local: 0812-1674-5764',
         indonesiaNote: 'Scalable OEM/ODM mass production at a licensed Kawasan Berikat bonded facility — MOQ 500 pcs per style.',
-        jiangmenLabel: 'Jiangmen R&D & Sampling Hub',
-        jiangmenName: 'Royalbudd Bags (Jiangmen) Co., Ltd.',
-        jiangmenAddress: 'No. 21-2, Haitanwei, Zhoujun, Pengjiang District, Jiangmen, Guangdong 529000, China',
-        jiangmenText:
-          'Original R&D and agile sampling in Jiangmen, Guangdong, China. Physical samples in 7–15 working days after sample fee and artwork confirmation; China MOQ 200 pcs per style.',
       },
       form: {
         title: 'Send an Inquiry',
@@ -185,7 +197,7 @@ const copy = locale === 'de'
 
       <div class="grid grid-cols-1 lg:grid-cols-5 gap-10 lg:gap-12 items-start">
 
-        <!-- Direct contact cards -->
+        <!-- Direct contact cards: Email → Phone → WhatsApp → China HQ → Indonesia Factory -->
         <aside class="lg:col-span-2 space-y-5">
           <h2 class="text-[#D4AF37] text-xs font-black tracking-[0.25em] uppercase">{copy.contact.heading}</h2>
 
@@ -194,6 +206,14 @@ const copy = locale === 'de'
             <span class="block text-[10px] uppercase tracking-widest text-gray-500 font-bold mb-2">{copy.contact.emailLabel}</span>
             <a href="mailto:bert@royalbudd.com" class="text-white text-lg font-bold hover:text-[#D4AF37] transition-colors break-all">bert@royalbudd.com</a>
             <p class="text-gray-500 text-sm leading-relaxed mt-2">{copy.contact.emailNote}</p>
+          </div>
+
+          <!-- Phone / Sales & Reception -->
+          <div class="bg-[#111111] border border-gray-800 rounded-2xl p-6">
+            <span class="block text-[10px] uppercase tracking-widest text-gray-500 font-bold mb-2">{copy.contact.hqPhoneLabel}</span>
+            <a href="tel:+8615018899230" class="text-white text-lg font-bold hover:text-[#D4AF37] transition-colors">{copy.contact.hqPhone}</a>
+            <p class="text-gray-300 text-sm mt-2">{copy.contact.hqPhoneContact}</p>
+            <p class="text-gray-500 text-sm leading-relaxed mt-2">{copy.contact.hqPhoneNote}</p>
           </div>
 
           <!-- WhatsApp -->
@@ -206,36 +226,52 @@ const copy = locale === 'de'
             <p class="text-gray-500 text-sm leading-relaxed mt-3">{copy.contact.whatsappNote}</p>
           </div>
 
-          <!-- Indonesia factory -->
-          <div class="bg-[#111111] border border-gray-800 rounded-2xl p-6">
-            <span class="block text-[10px] uppercase tracking-widest text-gray-500 font-bold mb-2">{copy.contact.indonesiaLabel}</span>
-            <h3 class="text-white font-bold text-lg mb-4">{copy.contact.indonesiaName}</h3>
+          <!-- China HQ (primary card) -->
+          <div class="relative overflow-hidden bg-gradient-to-br from-[#17140c] via-[#111111] to-[#111111] border border-[#D4AF37]/45 rounded-2xl p-6 shadow-[0_0_28px_rgba(212,175,55,0.08)]">
+            <span class="absolute inset-y-0 left-0 w-1 bg-[#D4AF37]" aria-hidden="true"></span>
+            <span class="block text-[10px] uppercase tracking-widest text-[#D4AF37] font-bold mb-2">{copy.contact.jiangmenLabel}</span>
+            <h3 class="text-white font-bold text-lg mb-4">{copy.contact.jiangmenName}</h3>
             <dl class="space-y-3 text-sm">
               <div>
                 <dt class="text-gray-500 text-[10px] uppercase tracking-widest font-semibold">{copy.contact.addressLabel}</dt>
-                <dd class="text-gray-300 leading-relaxed mt-1">{copy.contact.address}</dd>
+                <dd class="text-gray-300 leading-relaxed mt-1">{copy.contact.jiangmenAddress}</dd>
               </div>
               <div>
                 <dt class="text-gray-500 text-[10px] uppercase tracking-widest font-semibold">{copy.contact.contactLabel}</dt>
-                <dd class="text-gray-300 mt-1">{copy.contact.contactPerson}</dd>
+                <dd class="text-gray-300 mt-1">{copy.contact.jiangmenContact}</dd>
               </div>
               <div>
                 <dt class="text-gray-500 text-[10px] uppercase tracking-widest font-semibold">{copy.contact.phoneLabel}</dt>
                 <dd class="text-gray-300 mt-1">
+                  <a href="tel:+8615018899230" class="hover:text-[#D4AF37] transition-colors">{copy.contact.jiangmenPhone}</a>
+                </dd>
+              </div>
+            </dl>
+            <p class="text-gray-400 text-sm leading-relaxed mt-4">{copy.contact.jiangmenText}</p>
+          </div>
+
+          <!-- Indonesia Factory (secondary card) -->
+          <div class="bg-[#0d0d0d] border border-gray-800/60 rounded-2xl p-6">
+            <span class="block text-[10px] uppercase tracking-widest text-gray-600 font-bold mb-2">{copy.contact.indonesiaLabel}</span>
+            <h3 class="text-gray-300 font-bold text-lg mb-4">{copy.contact.indonesiaName}</h3>
+            <dl class="space-y-3 text-sm">
+              <div>
+                <dt class="text-gray-600 text-[10px] uppercase tracking-widest font-semibold">{copy.contact.addressLabel}</dt>
+                <dd class="text-gray-400 leading-relaxed mt-1">{copy.contact.address}</dd>
+              </div>
+              <div>
+                <dt class="text-gray-600 text-[10px] uppercase tracking-widest font-semibold">{copy.contact.contactLabel}</dt>
+                <dd class="text-gray-400 mt-1">{copy.contact.contactPerson}</dd>
+              </div>
+              <div>
+                <dt class="text-gray-600 text-[10px] uppercase tracking-widest font-semibold">{copy.contact.phoneLabel}</dt>
+                <dd class="text-gray-400 mt-1">
                   <a href="tel:+6281216745764" class="hover:text-[#D4AF37] transition-colors">{copy.contact.phone}</a>
                   <span class="block text-gray-500 text-xs mt-0.5">{copy.contact.phoneLocal}</span>
                 </dd>
               </div>
             </dl>
             <p class="text-gray-500 text-sm leading-relaxed mt-4">{copy.contact.indonesiaNote}</p>
-          </div>
-
-          <!-- Jiangmen R&D -->
-          <div class="bg-[#111111] border border-gray-800 rounded-2xl p-6">
-            <span class="block text-[10px] uppercase tracking-widest text-gray-500 font-bold mb-3">{copy.contact.jiangmenLabel}</span>
-            <h3 class="text-white font-bold text-lg mb-3">{copy.contact.jiangmenName}</h3>
-            <p class="text-gray-300 text-sm leading-relaxed">{copy.contact.jiangmenAddress}</p>
-            <p class="text-gray-500 text-sm leading-relaxed mt-3">{copy.contact.jiangmenText}</p>
           </div>
         </aside>
 
