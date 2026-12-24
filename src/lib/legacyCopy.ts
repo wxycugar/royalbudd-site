@@ -70,7 +70,7 @@ const LEGACY_REPLACEMENTS: Array<[RegExp, Replacement]> = [
   // Phase 5B: replace legacy unverified held-certificate FAQ answers from Sanity
   [
     /We have passed BSCI certification./g,
-    'We do not claim a held BSCI, SEDEX or SA8000 certificate. Our facilities support buyer-designated third-party audits, such as BSCI, SEDEX, SGS or Intertek, and we can share facility licences and audit documentation on request.',
+    'Our Indonesia facility, PT Playworks Industry Indonesia, has completed an amfori BSCI Full Monitoring audit (Fully Unannounced), Overall Rating B, valid until June 3, 2028 (Site ID 360-000493-001). We do not claim SEDEX or SA8000 certification; buyer-designated third-party audits such as SEDEX, SGS or Intertek can be scheduled on request.',
   ],
   [
     /Yes, we have passed ISO 9001 quality management system certification./g,

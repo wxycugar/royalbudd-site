@@ -60,7 +60,7 @@ const enUi = {
       description:
         'China + Indonesia dual-base bag manufacturer: Jiangmen drives original R&D, design, 48-hour 3D and technical review, 7–15 working day sampling and 200-pc high-end small-batch runs; our licensed Kawasan Berikat bonded facility in Central Java, Indonesia handles 500-pc MOQ scaled mass production with US Section 301-exempt output.',
       keywords:
-        'OEM backpack manufacturer, China R&D bag manufacturer, Jiangmen bag factory, Indonesia Central Java bag factory, bonded manufacturing facility, small-batch backpack OEM, scaled mass production bags, US Section 301-exempt, 3rd-party audit ready, REACH-compliant materials',
+        'OEM backpack manufacturer, China R&D bag manufacturer, Jiangmen bag factory, Indonesia Central Java bag factory, bonded manufacturing facility, small-batch backpack OEM, scaled mass production bags, US Section 301-exempt, amfori BSCI audited Indonesia, REACH-compliant materials',
     },
     hero: {
       eyebrow: 'China + Indonesia Dual-Base OEM/ODM Manufacturing',
@@ -76,7 +76,7 @@ const enUi = {
       certs: [
         { name: 'Kawasan Berikat Bonded', description: 'Indonesia Bonded Facility' },
         { name: 'AQL 2.5 Quality Control', description: 'Multi-Stage Inspection' },
-        { name: '3rd-Party Audit Ready', description: 'Buyer-Designated Audits' },
+        { name: 'amfori BSCI Audited (Indonesia)', description: 'Fully Unannounced · Overall Rating B' },
         { name: 'REACH / GRS Material Sourcing', description: 'Compliant Materials on Request' },
       ],
     },
