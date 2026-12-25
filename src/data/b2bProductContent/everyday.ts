@@ -666,4 +666,178 @@ export const everydayProductContent: PilotProductContent[] = [
       "leadTime": "30–55 working days"
     }
   },
+
+  // ─────────────────────────────────────────────────────────────────────────────
+  // RB26010 — Waterproof Vacuum Compression Storage Bag — Heavy-Duty Ripstop Nylon TPU
+  // ─────────────────────────────────────────────────────────────────────────────
+  {
+    "sku": "RB26010",
+    "slug": "waterproof-vacuum-compression-storage-bag-tpu",
+    "title": "Waterproof Vacuum Compression Storage Bag — Heavy-Duty Ripstop Nylon TPU",
+    "metaTitle": "Waterproof Vacuum Compression Storage Bag OEM | Royalbudd",
+    "metaDescription": "Waterproof vacuum compression storage bag in heavy-duty ripstop nylon, dual-sided TPU lamination and airtight waterproof zipper. Optional mini pump; OEM/ODM.",
+    "metaKeywords": "vacuum compression storage bag OEM, waterproof TPU compression bag manufacturer, ripstop nylon compression storage bag private label, vacuum storage bag with mini electric pump supplier, waterproof vacuum bag custom logo",
+    "b2bDescription": "Engineered with heavy-duty ripstop nylon, dual-sided TPU lamination, and an airtight waterproof zipper for vacuum-seal compression and all-around waterproof protection—compatible with an optional mini electric pump.",
+    "fobRange": null,
+    "samplingLeadTime": "7–15 working days",
+    "moqChina": "200 pcs",
+    "moqId": "500 pcs",
+    "originOptions": [
+      {
+        "code": "CN",
+        "label": "China · Jiangmen — Royalbudd Bags (Jiangmen) Co., Ltd.",
+        "badge": "Original R&D & Agile Sampling",
+        "bestFor": "Sampling and small-batch launches of RB26010 from our Jiangmen R&D hub, operated by Royalbudd Bags (Jiangmen) Co., Ltd.: MOQ 200 pcs / style, 48-hour 3D and technical review, and physical samples in 7–15 working days.",
+        "moq": "200 pcs / style",
+        "sampling": "7–15 working days (Jiangmen R&D)",
+        "production": "30–55 working days",
+        "tariffNote": "China-origin goods enter the US and EU at standard MFN rates; Jiangmen covers original R&D, 48-hour 3D and technical review, physical sampling and high-end small-batch production."
+      },
+      {
+        "code": "ID",
+        "label": "Indonesia · Central Java — PT Playworks Industry Indonesia",
+        "badge": "Kawasan Berikat · US Section 301-Exempt",
+        "bestFor": "Scaled OEM/ODM mass production for US-bound and global retail programs at PT Playworks Industry Indonesia, our licensed Kawasan Berikat bonded facility in Central Java. The facility holds an amfori BSCI fully unannounced audit (Overall Rating B); MOQ is 500 pcs / style with a 30–55 working day production lead time.",
+        "moq": "500 pcs / style",
+        "sampling": "7–15 working days (Jiangmen sample)",
+        "production": "30–55 working days",
+        "tariffNote": "Indonesian exports remain subject to standard MFN base duty but are US Section 301-Exempt, avoiding the additional 25% US Section 301 surcharge. Our licensed Kawasan Berikat bonded facility provides import duty and VAT/PPh 22 exemption on imported materials and fast-track customs clearance; confirm HS code and current duty treatment with your customs broker."
+      }
+    ],
+    "customizationOptions": [
+      {
+        "title": "Dimensions & Capacity (OEM/ODM)",
+        "description": "Bag dimensions and storage capacity are customizable to your product range and target packing volume; final measurements are confirmed on the PPS sample.",
+        "options": [
+          "Custom dimensions",
+          "Custom capacity"
+        ]
+      },
+      {
+        "title": "Optional Mini Electric Pump",
+        "description": "The bag is compatible with an optional mini electric pump for faster vacuum evacuation; pump specification, plug type and packaging bundling are confirmed at PPS.",
+        "options": [
+          "Bag only",
+          "Optional mini electric pump bundle"
+        ]
+      },
+      {
+        "title": "Fabric & TPU Lamination Colorways",
+        "description": "The standard build is heavy-duty ripstop nylon with dual-sided TPU lamination; Black and Grey are standard swatches, and custom Pantone colors are available for OEM, matched against physical swatches at PPS.",
+        "options": [
+          "Black",
+          "Grey",
+          "Custom Pantone color"
+        ]
+      },
+      {
+        "title": "Heavy-Duty Airtight Waterproof Zipper",
+        "description": "A heavy-duty airtight, waterproof zipper is standard; zipper tape color, puller and end-stop details are confirmed at PPS.",
+        "options": [
+          "Standard airtight waterproof zipper",
+          "Custom zipper tape color",
+          "Custom puller"
+        ]
+      },
+      {
+        "title": "Logo & Virtual Sampling Confirmation",
+        "description": "Logo print, heat transfer or woven label on the front panel; RB26010 artwork, colorway and dimensions are approved digitally before the physical Jiangmen sample.",
+        "options": [
+          "Logo print",
+          "Heat transfer",
+          "Woven label",
+          "3D mock-up",
+          "PPS approval"
+        ]
+      }
+    ],
+    "b2bSpecs": [
+      {
+        "label": "Model / SKU",
+        "value": "RB26010"
+      },
+      {
+        "label": "Shell Fabric",
+        "value": "Heavy-duty ripstop nylon with dual-sided TPU lamination"
+      },
+      {
+        "label": "Zipper",
+        "value": "Heavy-duty airtight, waterproof zipper"
+      },
+      {
+        "label": "Core Function",
+        "value": "Vacuum-seal compression · Fully waterproof construction · Optional mini electric pump"
+      },
+      {
+        "label": "Water Resistance",
+        "value": "Airtight waterproof construction (third-party lab testing available upon request)"
+      },
+      {
+        "label": "Lining",
+        "value": "Unlined (smooth dual-sided TPU interior)"
+      },
+      {
+        "label": "Dimensions / Capacity",
+        "value": "Customizable dimensions & capacity (OEM/ODM); final measurements confirmed on the PPS sample"
+      },
+      {
+        "label": "Colors",
+        "value": "Black, Grey (Custom Pantone colors available for OEM)"
+      },
+      {
+        "label": "Compliance & Testing",
+        "value": "REACH-compliant material review at PPS; third-party lab testing available on request; CPSIA / EN71 testing on request"
+      },
+      {
+        "label": "MOQ & Lead Time",
+        "value": "China: 200 pcs / style at Royalbudd Bags (Jiangmen) Co., Ltd., 48-hour 3D and technical review, samples in 7–15 working days; Indonesia: 500 pcs / style at PT Playworks Industry Indonesia (Kawasan Berikat bonded facility, US Section 301-Exempt), production in 30–55 working days after sample approval & deposit"
+      }
+    ],
+    "cartonInfo": {
+      "unitsPerCarton": "Flat-packed / Export carton specification finalized per OEM order",
+      "cartonSize": "Finalized per OEM order",
+      "grossWeight": "Finalized per OEM order",
+      "netWeight": "Finalized per OEM order",
+      "cartonsPer20GP": "Finalized per OEM order",
+      "note": "Bags are flat-packed; export carton specification, weights and 20GP loading are finalized per OEM order after PPS and packaging approval."
+    },
+    "compliance": [
+      "REACH-compliant material review at PPS",
+      "Third-party lab testing available upon request",
+      "amfori BSCI audited Indonesia facility (Fully Unannounced · Overall Rating B)",
+      "CPSIA / EN71 testing on request"
+    ],
+    "faqs": [
+      {
+        "question": "What materials is the RB26010 vacuum compression storage bag made from?",
+        "answer": "RB26010 is built with heavy-duty ripstop nylon with dual-sided TPU lamination and a heavy-duty airtight, waterproof zipper. Fabric weight, TPU thickness and color are confirmed against a swatch card at PPS."
+      },
+      {
+        "question": "How does the vacuum-seal compression work?",
+        "answer": "The airtight, waterproof zipper seals the bag for vacuum-seal compression, and RB26010 is compatible with an optional mini electric pump for rapid air evacuation. Pump specification and packaging bundling are confirmed at PPS."
+      },
+      {
+        "question": "Is the RB26010 fully waterproof?",
+        "answer": "Yes. The dual-sided TPU lamination and airtight waterproof zipper form a fully waterproof construction for all-around protection. Third-party lab testing is available upon request, with the test scope confirmed per order."
+      },
+      {
+        "question": "What are the MOQ and lead times for RB26010?",
+        "answer": "MOQ is 200 pcs / style at Royalbudd Bags (Jiangmen) Co., Ltd. in Jiangmen, China, with 48-hour 3D and technical review and samples in 7–15 working days. Scaled production runs at PT Playworks Industry Indonesia in Central Java (Kawasan Berikat bonded facility, US Section 301-Exempt) from 500 pcs / style in 30–55 working days after sample approval and deposit; pricing is Custom Quote per BOM."
+      },
+      {
+        "question": "Can dimensions, capacity and colors be customized?",
+        "answer": "Yes. Dimensions and capacity are customizable for OEM/ODM programs; standard colors are Black and Grey, and custom Pantone colors are available for OEM. Logo, colorways and packaging are confirmed on a virtual proof before sampling."
+      }
+    ],
+    "quickSpecs": {
+      "moq": "200 pcs / style",
+      "fabric": "Heavy-duty ripstop nylon with dual-sided TPU lamination",
+      "lining": "Unlined (smooth dual-sided TPU interior)",
+      "capacity": "Customizable (OEM/ODM)",
+      "size": "Customizable dimensions (OEM/ODM)",
+      "weight": "–",
+      "sampleTime": "7–15 working days",
+      "leadTime": "30–55 working days"
+    }
+  },
 ];

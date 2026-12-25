@@ -1,7 +1,7 @@
 import type { GermanProductOverlay } from '../../../types';
 
-// C 组：Everyday & Travel Backpacks（通用/旅行包）德语覆盖层，共 4 款
-// 含 Step 2 试点 RB-RP-001（原样复用）与 3 款 Step 3 新增本地化产品
+// C 组：Everyday & Travel Backpacks（通用/旅行包）德语覆盖层，共 5 款
+// 含 Step 2 试点 RB-RP-001（原样复用）、3 款 Step 3 新增本地化产品与 RB26010 新品
 export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
   BP26005: {
     sku: 'BP26005',
@@ -671,6 +671,167 @@ export const everydayProductOverlays: Record<string, GermanProductOverlay> = {
       lining: '–',
       capacity: '–',
       size: 'Größe nach Kundenspezifikation',
+      weight: '–',
+      sampleTime: '7–15 Werktage',
+      leadTime: '30–55 Werktage',
+    },
+  },
+
+  RB26010: {
+    sku: 'RB26010',
+    slug: 'waterproof-vacuum-compression-storage-bag-tpu',
+    title: 'Wasserdichte Vakuum-Kompressions-Aufbewahrungstasche — Ripstop-Nylon TPU',
+    cardTitle: 'Wasserdichte Vakuum-Kompressions-Aufbewahrungstasche — Ripstop-Nylon TPU',
+    metaTitle: 'Wasserdichte Vakuum-Kompressions-Aufbewahrungstasche | Royalbudd',
+    metaDescription:
+      'Wasserdichte Vakuum-Kompressions-Aufbewahrungstasche aus Ripstop-Nylon mit beidseitiger TPU-Laminierung und luft- und wasserdichtem Reißverschluss. OEM/ODM.',
+    metaKeywords:
+      'Vakuum-Kompressions-Aufbewahrungstasche OEM, wasserdichte Aufbewahrungstasche Hersteller, Ripstop-Nylon Tasche Private Label, Vakuumtasche mit Mini-Elektropumpe Lieferant, wasserdichte Vakuumtasche individuelles Logo',
+    b2bDescription:
+      'Gefertigt aus hochfestem Ripstop-Nylon mit beidseitiger TPU-Laminierung sowie einem luft- und wasserdichten Reißverschluss für platzsparende Vakuum-Kompression und zuverlässigen Nässeschutz – optional mit kompakter Mini-Elektropumpe.',
+    bodyParagraphs: [
+      'RB26010 ist eine wasserdichte Vakuum-Kompressions-Aufbewahrungstasche aus hochfestem Ripstop-Nylon mit beidseitiger TPU-Laminierung und einem hochfesten, luft- und wasserdichten Reißverschluss. Die Vakuum-Kompression schafft Platz im Gepäck, während die vollständig wasserdichte Konstruktion den Inhalt allseitig vor Nässe schützt; eine optionale Mini-Elektropumpe unterstützt das Absaugen der Luft.',
+      'Abmessungen und Fassungsvermögen lassen sich für OEM/ODM-Programme nach Ihren Vorgaben anpassen. Standardfarben sind Schwarz und Grau; individuelle Pantone-Farben sind für OEM-Aufträge verfügbar. Stoffgewicht, TPU-Stärke, Reißverschluss und endgültige Maße bestätigen Sie bitte anhand von Stoffmustern und am Vorserienmuster (PPS).',
+    ],
+    fobRange: null,
+    samplingLeadTime: '7–15 Werktage',
+    moqChina: '200 Stk. / Modell',
+    moqId: '500 Stk. / Modell',
+    originOptions: [
+      {
+        code: 'CN',
+        label: 'China · Jiangmen — Royalbudd Bags (Jiangmen) Co., Ltd.',
+        badge: 'Eigene F&E & schnelle Musterfertigung',
+        bestFor:
+          'Musterfertigung und Kleinserien für RB26010 bei Royalbudd Bags (Jiangmen) Co., Ltd. in Jiangmen: MOQ 200 Stk. / Modell, 3D- und technische Bewertung innerhalb von 48 Stunden sowie physische Muster in 7–15 Werktagen.',
+        moq: '200 Stk. / Modell',
+        sampling: '7–15 Werktage (F&E Jiangmen)',
+        production: '30–55 Werktage',
+        tariffNote:
+          'Ursprungsgüter aus China unterliegen in den USA und der EU den regulären MFN-Zollsätzen; Jiangmen verantwortet eigene F&E, die 3D- und technische Bewertung innerhalb von 48 Stunden, die Musterfertigung und hochwertige Kleinserien.',
+      },
+      {
+        code: 'ID',
+        label: 'Indonesien · Zentraljava — PT Playworks Industry Indonesia',
+        badge: 'Kawasan Berikat · US Section 301-befreit',
+        bestFor:
+          'Serienfertigung für den US-Markt und internationale Handelsaufträge bei PT Playworks Industry Indonesia, unserem lizenzierten Zolllager-Produktionswerk (Kawasan Berikat) in Zentraljava. Das Werk ist unangekündigt nach amfori BSCI geprüft (Gesamtbewertung B); MOQ 500 Stk. / Modell, Serienfertigung in 30–55 Werktagen.',
+        moq: '500 Stk. / Modell',
+        sampling: '7–15 Werktage (Muster aus Jiangmen)',
+        production: '30–55 Werktage',
+        tariffNote:
+          'Ausfuhren aus Indonesien unterliegen weiterhin dem regulären MFN-Grundzollsatz, sind jedoch US Section 301-befreit und vermeiden den zusätzlichen 25 %-Zuschlag. Das lizenzierte Zolllager-Produktionswerk (Kawasan Berikat) ermöglicht die zoll- und einfuhrumsatzsteuerfreie Einfuhr von Vormaterialien (Import Duty & VAT/PPh 22 Exemption) sowie eine beschleunigte Zollabfertigung (Fast-Track Customs Clearance). Bitte bestätigen Sie HS-Code und Zollbehandlung mit Ihrem Zollbroker.',
+      },
+    ],
+    customizationOptions: [
+      {
+        title: 'Abmessungen & Fassungsvermögen (OEM/ODM)',
+        description:
+          'Abmessungen und Fassungsvermögen lassen sich an Ihr Sortiment und das vorgesehene Packvolumen anpassen; die endgültigen Maße werden am PPS-Muster bestätigt.',
+        options: ['Individuelle Abmessungen', 'Individuelles Fassungsvermögen'],
+      },
+      {
+        title: 'Optionale Mini-Elektropumpe',
+        description:
+          'RB26010 ist mit einer optionalen Mini-Elektropumpe für schnelleres Absaugen der Luft kompatibel; Spezifikation, Steckertyp und Verpackungsoption werden beim PPS bestätigt.',
+        options: ['Tasche ohne Pumpe', 'Optional mit Mini-Elektropumpe'],
+      },
+      {
+        title: 'Stoff & TPU-Laminierung – Farbvarianten',
+        description:
+          'Standardausführung ist hochfestes Ripstop-Nylon mit beidseitiger TPU-Laminierung; Schwarz und Grau sind Standardfarben, individuelle Pantone-Farben sind für OEM-Aufträge verfügbar und werden anhand physischer Muster beim PPS abgeglichen.',
+        options: ['Schwarz', 'Grau', 'Individuelle Pantone-Farbe'],
+      },
+      {
+        title: 'Hochfester, luft- und wasserdichter Reißverschluss',
+        description:
+          'Ein hochfester, luft- und wasserdichter Reißverschluss gehört zur Standardausführung; Farbe des Reißverschlussbands, Zieher und Endstopps werden beim PPS bestätigt.',
+        options: ['Standard-Reißverschluss (luft- und wasserdicht)', 'Individuelle Bandfarbe', 'Individueller Zieher'],
+      },
+      {
+        title: 'Logo & Bestätigung im virtuellen Sampling',
+        description:
+          'Logodruck, Thermotransfer oder Webetikett am Frontpanel; Artwork, Farbvariante und Abmessungen für RB26010 werden vor dem physischen Muster in Jiangmen auf einem virtuellen Proof freigegeben.',
+        options: ['Logodruck', 'Thermotransfer', 'Webetikett', '3D-Mock-up', 'PPS-Freigabe'],
+      },
+    ],
+    b2bSpecs: [
+      { label: 'Modell / SKU', value: 'RB26010' },
+      { label: 'Oberstoff', value: 'Hochfestes Ripstop-Nylon mit beidseitiger TPU-Laminierung' },
+      { label: 'Reißverschluss', value: 'Hochfester, luft- und wasserdichter Reißverschluss' },
+      {
+        label: 'Kernfunktionen',
+        value: 'Vakuum-Kompression · Vollständig wasserdichte Konstruktion · Optionale Mini-Elektropumpe',
+      },
+      {
+        label: 'Wasserbeständigkeit',
+        value: 'Luft- und wasserdichte Konstruktion (Drittlaborprüfung auf Anfrage verfügbar)',
+      },
+      { label: 'Futter', value: 'Ungefüttert (glatte, beidseitige TPU-Innenseite)' },
+      {
+        label: 'Abmessungen / Fassungsvermögen',
+        value:
+          'Abmessungen und Fassungsvermögen nach OEM/ODM-Vorgabe anpassbar; endgültige Maße werden am PPS-Muster bestätigt',
+      },
+      { label: 'Farben', value: 'Schwarz, Grau (individuelle Pantone-Farben für OEM verfügbar)' },
+      {
+        label: 'Compliance & Prüfung',
+        value:
+          'REACH-konforme Materialprüfung beim PPS; Drittlaborprüfung auf Anfrage verfügbar; CPSIA-/EN71-Prüfung auf Anfrage',
+      },
+      {
+        label: 'MOQ & Lieferzeit',
+        value:
+          'China: 200 Stk. / Modell bei Royalbudd Bags (Jiangmen) Co., Ltd., 3D- und technische Bewertung innerhalb von 48 Stunden, Muster in 7–15 Werktagen; Indonesien: 500 Stk. / Modell bei PT Playworks Industry Indonesia (Zolllager-Produktionswerk Kawasan Berikat, US Section 301-befreit), Serienfertigung in 30–55 Werktagen nach Musterfreigabe & Anzahlung',
+      },
+    ],
+    cartonInfo: {
+      unitsPerCarton: 'Flach verpackt / Exportkartonspezifikation nach OEM-Auftrag finalisiert',
+      cartonSize: 'Nach OEM-Auftrag finalisiert',
+      grossWeight: 'Nach OEM-Auftrag finalisiert',
+      netWeight: 'Nach OEM-Auftrag finalisiert',
+      cartonsPer20GP: 'Nach OEM-Auftrag finalisiert',
+      note: 'Die Taschen werden flach verpackt; Exportkartonspezifikation, Gewichte und 20GP-Beladung werden nach PPS- und Verpackungsfreigabe je OEM-Auftrag finalisiert.',
+    },
+    compliance: [
+      'REACH-konforme Materialprüfung beim PPS',
+      'Drittlaborprüfung auf Anfrage verfügbar',
+      'amfori BSCI geprüftes Werk in Indonesien (unangekündigt · Gesamtbewertung B)',
+      'CPSIA-/EN71-Prüfung auf Anfrage',
+    ],
+    faqs: [
+      {
+        question: 'Aus welchen Materialien wird die RB26010 Vakuum-Kompressions-Aufbewahrungstasche gefertigt?',
+        answer:
+          'RB26010 wird aus hochfestem Ripstop-Nylon mit beidseitiger TPU-Laminierung und einem hochfesten, luft- und wasserdichten Reißverschluss gefertigt. Stoffgewicht, TPU-Stärke und Farbe werden anhand einer Stoffmusterkarte beim PPS bestätigt.',
+      },
+      {
+        question: 'Wie funktioniert die Vakuum-Kompression bei RB26010?',
+        answer:
+          'Der luft- und wasserdichte Reißverschluss verschließt die Tasche für die Vakuum-Kompression; RB26010 ist mit einer optionalen Mini-Elektropumpe kompatibel, die die Luft absaugt. Spezifikation und Verpackungsumfang der Pumpe werden beim PPS bestätigt.',
+      },
+      {
+        question: 'Ist die RB26010 vollständig wasserdicht?',
+        answer:
+          'Ja. Die beidseitige TPU-Laminierung und der luft- und wasserdichte Reißverschluss bilden eine vollständig wasserdichte Konstruktion für allseitigen Nässeschutz. Eine Drittlaborprüfung ist auf Anfrage verfügbar; der Prüfumfang wird je Auftrag bestätigt.',
+      },
+      {
+        question: 'Welche MOQ und Lieferzeiten gelten für RB26010?',
+        answer:
+          'Die MOQ beträgt 200 Stk. / Modell bei Royalbudd Bags (Jiangmen) Co., Ltd. in Jiangmen, China; die 3D- und technische Bewertung erfolgt innerhalb von 48 Stunden, Muster entstehen in 7–15 Werktagen. Die Serienfertigung läuft bei PT Playworks Industry Indonesia in Zentraljava (Zolllager-Produktionswerk Kawasan Berikat, US Section 301-befreit) ab 500 Stk. / Modell in 30–55 Werktagen nach Musterfreigabe und Anzahlung. Die Kalkulation erfolgt als individuelles Angebot nach BOM.',
+      },
+      {
+        question: 'Lassen sich Abmessungen, Fassungsvermögen und Farben individualisieren?',
+        answer:
+          'Ja. Abmessungen und Fassungsvermögen lassen sich für OEM/ODM-Programme anpassen; Standardfarben sind Schwarz und Grau, individuelle Pantone-Farben sind für OEM verfügbar. Logo, Farbvarianten und Verpackung werden vor der Musterfertigung auf einem virtuellen Proof bestätigt.',
+      },
+    ],
+    quickSpecs: {
+      moq: '200 Stk. / Modell',
+      fabric: 'Hochfestes Ripstop-Nylon mit beidseitiger TPU-Laminierung',
+      lining: 'Ungefüttert (glatte, beidseitige TPU-Innenseite)',
+      capacity: 'Anpassbar (OEM/ODM)',
+      size: 'Abmessungen anpassbar (OEM/ODM)',
       weight: '–',
       sampleTime: '7–15 Werktage',
       leadTime: '30–55 Werktage',
