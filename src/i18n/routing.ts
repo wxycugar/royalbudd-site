@@ -24,23 +24,24 @@ const CORE_STATIC_PAIRS: Array<[string, string]> = [
   ['/contact/', '/de/contact/'],
 ];
 
-// 德语产品列表/类目及分页（全部 6 页：总览 2 页 + Business 2 页 + School 1 页 + Everyday 1 页）
+// 德语产品列表/类目及分页（全部 7 页：总览 3 页 + Business 2 页 + School 1 页 + Everyday 1 页）
 const LISTING_PAIRS: Array<[string, string]> = [
   ['/products/', '/de/products/'],
   ['/products/2/', '/de/products/2/'],
+  ['/products/3/', '/de/products/3/'],
   ['/products/business-backpacks/', '/de/products/business-backpacks/'],
   ['/products/business-backpacks/2/', '/de/products/business-backpacks/2/'],
   ['/products/school-backpacks/', '/de/products/school-backpacks/'],
   ['/products/everyday-travel-backpacks/', '/de/products/everyday-travel-backpacks/'],
 ];
 
-// 全部 24 款 B2B 产品页
+// 全部 25 款 B2B 产品页
 const PRODUCT_PAIRS: Array<[string, string]> = Object.values(DE_PRODUCT_OVERLAYS).map((item) => [
   `/products/p/${item.slug}/`,
   `/de/products/p/${item.slug}/`,
 ]);
 
-// 仅登记实际已生成的德语页面（英文路径 → 德语路径），共 37 对
+// 仅登记实际已生成的德语页面（英文路径 → 德语路径），共 39 对
 export const ROUTE_PAIRS: Array<[string, string]> = [
   ...CORE_STATIC_PAIRS,
   ...LISTING_PAIRS,
