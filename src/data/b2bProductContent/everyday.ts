@@ -10,12 +10,12 @@ export const everydayProductContent: PilotProductContent[] = [
   {
     sku: 'BP26005',
     slug: 'professional-unisex-water-resistant',
-    title: 'BP26005 Professional Unisex Water-Resistant Backpack 25L — PU-Coated Polyester',
-    metaTitle: 'BP26005 Professional Water-Resistant Backpack 25L | Royalbudd',
+    title: 'BP26005 Professional Backpack 25L — Water-Resistant PU-Coated Polyester',
+    metaTitle: 'Professional Backpack OEM/ODM 25L | Royalbudd',
     metaDescription:
-      'BP26005 professional unisex commuter backpack, approx. 25L, PU-coated water-resistant polyester, padded back panel. OEM sample in 7–15 working days; FOB $6.60–$9.40.',
+      'Professional water-resistant backpack 25L in PU-coated polyester with padded back panel and commuter layout. OEM/ODM; 200 pcs MOQ, 7–15-day samples.',
     metaKeywords:
-      'water resistant commuter backpack OEM, 25L laptop backpack manufacturer, professional unisex backpack private label, PU coated polyester backpack supplier, lightweight commuter bag custom logo',
+      'professional backpack OEM, water resistant work backpack manufacturer, backpack for travel and work private label, versatile backpack supplier, water resistant commuter backpack custom logo',
     b2bDescription:
       'A lightweight commuter backpack with roughly 25 liters of capacity for a laptop and daily essentials, built from water-resistant PU-coated polyester. A front zippered pocket, side storage compartments, padded back panel and silver-tone metal rivets and zippers make it a practical OEM base for everyday carry and business-casual lines.',
     fobRange: {
@@ -176,12 +176,12 @@ export const everydayProductContent: PilotProductContent[] = [
   {
     sku: 'RB26003',
     slug: 'custom-nylon-travel',
-    title: 'RB26003 Travel Duffel Bag 40L — Polyester',
-    metaTitle: 'RB26003 40L Travel Duffel Bag OEM Manufacturer | Royalbudd',
+    title: 'RB26003 40L Duffel Bag — Lightweight Travel Duffel in Polyester',
+    metaTitle: '40L Duffel Bag Custom OEM Factory | Royalbudd',
     metaDescription:
-      'RB26003 40L travel duffel bag in polyester with 210D lining, black and red swatches. OEM sample in 7–15 working days; FOB $5.80–$8.90.',
+      '40L travel duffel bag in polyester with 210D lining, lightweight body and black or red swatches. Custom logo and private label; 200 pcs MOQ, 7–15-day samples.',
     metaKeywords:
-      '40L travel duffel bag OEM, lightweight travel duffel manufacturer, nylon duffel bag private label, polyester travel bag supplier, custom travel duffel China factory',
+      '40L duffel bag OEM, wholesale duffle bags manufacturer, custom duffel bag private label, duffle bag custom supplier, private label duffle bag factory',
     b2bDescription:
       'A 40-liter travel duffel in a polyester shell with 210D polyester lining, sized for compact travel packing and weekend carry. The 40L capacity gives travel and sports-style brands a practical mid-size duffel; the shell fiber can be confirmed as polyester or nylon and switched to GRS-compliant RPET at PPS.',
     fobRange: {

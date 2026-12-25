@@ -10,9 +10,9 @@ const { node } = Astro.props;
 const url = builder.image(node).auto('format').width(1200).url();
 ---
 
-<img 
-  src={url} 
-  alt="Product Detail" 
+<img
+  src={url}
+  alt={node?.alt || 'Product Detail'}
   class="w-full block m-0 p-0 border-none rounded-none outline-none" 
   style="display: block; margin: 0 !important; padding: 0 !important;" 
 />

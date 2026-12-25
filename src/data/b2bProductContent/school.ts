@@ -672,12 +672,12 @@ export const schoolProductContent: PilotProductContent[] = [
   {
     sku: 'BP26001',
     slug: 'minimalist-womens-multi-pocket',
-    title: "BP26001 Women's Multi-Pocket School Backpack 18×12×7\" — Water-Resistant Polyester",
-    metaTitle: "BP26001 Women's Multi-Pocket School Backpack | Royalbudd",
+    title: "BP26001 Women's Multi Pocket Backpack for School — Water-Resistant Polyester",
+    metaTitle: "Multi Pocket Backpack for School | Royalbudd",
     metaDescription:
-      "BP26001 women's multi-pocket school backpack, approx. 18×12×7\", water-resistant polyester, front zip and mesh pockets. OEM sample in 7–15 working days; FOB $5.80–$8.60.",
+      "Multi pocket backpack for school with front zip, mesh side pockets and water-resistant polyester build. Bulk school program; 200 pcs MOQ, 7–15-day samples.",
     metaKeywords:
-      'women multi pocket school backpack OEM, water resistant polyester backpack manufacturer, back to school backpack private label, mesh side pocket backpack supplier, student backpack custom logo',
+      'multi pocket backpack OEM, middle school backpack manufacturer, school bag for girls private label, cool backpacks for school supplier, backpacks for high school girls custom logo',
     b2bDescription:
       "A women's multi-pocket student backpack in water-resistant high-density polyester, sized at approximately 18 × 12 × 7 inches with a front zippered compartment, side mesh pockets, triangular zipper pulls, padded shoulder straps and a top carry handle. Its practical pocket layout makes it a strong private-label candidate for back-to-school collections and campus retail programs.",
     fobRange: {

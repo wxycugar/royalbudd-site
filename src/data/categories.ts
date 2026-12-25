@@ -11,6 +11,8 @@ export interface CategoryChild {
 export interface CategoryDef {
   slug: string;
   title: string;
+  /** 可选：分类页 H1；未设置时回退到 title（导航仍使用 title） */
+  h1?: string;
   subtitle: string;
   cardDescription: string;
   cardTag: string;
@@ -25,37 +27,40 @@ export const CATEGORY_DEFS: CategoryDef[] = [
   {
     slug: 'business-backpacks',
     title: 'Business Backpacks',
+    h1: 'Business Backpacks',
     subtitle: 'Anti-Theft & Laptop Business Packs',
     cardDescription: 'Anti-theft laptop backpacks, executive business packs and commuter styles with shockproof laptop compartments.',
     cardTag: 'Core Pillar',
     group: 'core',
     intro: 'OEM/ODM business backpacks engineered for corporate programs, retail labels and daily commuters — developed at our Jiangmen R&D hub and mass-produced at our bonded manufacturing facility in Central Java, Indonesia.',
-    metaTitle: 'Business Backpacks OEM/ODM Manufacturer | Royalbudd',
-    metaDescription: 'OEM business backpacks in 1680D ballistic nylon or GRS RPET with shockproof laptop compartments. Original R&D in Jiangmen, 7–15 working day samples, 200-pc MOQ.',
+    metaTitle: 'Business Backpacks OEM/ODM Factory | Royalbudd',
+    metaDescription: 'Custom logo business backpacks with padded laptop compartments and anti-theft pockets. 1680D ballistic nylon or GRS RPET; 200 pcs MOQ, 7–15-day samples.',
     children: [],
   },
   {
     slug: 'school-backpacks',
     title: 'School & Student Backpacks',
+    h1: 'Backpacks for School & Students',
     subtitle: 'Ergonomic & Compliance-Ready Student Bags',
     cardDescription: 'Ergonomic school backpacks with reflective strips, padded back systems and CPSIA, REACH & EN71-ready materials.',
     cardTag: 'Core Pillar',
     group: 'core',
     intro: 'OEM/ODM school and student backpacks built around ergonomic back support, reflective safety and CPSIA, REACH and EN71 compliance requirements for global school and retail buyers.',
-    metaTitle: 'School & Student Backpacks OEM Manufacturer | Royalbudd',
-    metaDescription: 'OEM school backpacks with ergonomic back support, reflective strips and CPSIA, REACH & EN71-ready materials. Original R&D in Jiangmen, 7–15 working day samples, 200-pc MOQ.',
+    metaTitle: 'Backpacks for School OEM Manufacturer | Royalbudd',
+    metaDescription: 'Wholesale school backpacks with ergonomic back support, reflective strips and compliance-ready materials for EU and US schools. 200 pcs MOQ; 7–15-day samples.',
     children: [],
   },
   {
     slug: 'everyday-travel-backpacks',
     title: 'Everyday & Travel Backpacks',
+    h1: 'Waterproof Backpacks for Everyday & Travel',
     subtitle: 'Casual, Roll-Top, Rolling & Travel Packs',
     cardDescription: 'Casual daypacks, roll-top commuters, rolling backpacks and travel duffels for daily carry and short-haul travel.',
     cardTag: 'Core Pillar',
     group: 'core',
     intro: 'OEM/ODM everyday and travel backpacks — from minimalist casual daypacks and roll-tops to carry-on rolling backpacks and travel duffels — built for brands, distributors and travel retail.',
-    metaTitle: 'Everyday & Travel Backpacks OEM Manufacturer | Royalbudd',
-    metaDescription: 'OEM everyday & travel backpacks in water-resistant polyester: casual, roll-top, rolling backpacks and duffels. Original R&D in Jiangmen, 7–15 working day samples, 200-pc MOQ.',
+    metaTitle: 'Waterproof Backpack OEM/ODM Factory | Royalbudd',
+    metaDescription: 'Custom waterproof backpack and travel duffel bags in water-resistant polyester: roll-top, commuter and 40L duffels. 200 pcs MOQ, 7–15-day samples.',
     children: [],
   },
   {

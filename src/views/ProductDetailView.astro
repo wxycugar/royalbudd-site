@@ -38,13 +38,16 @@ const galleryItems = galleryImages.map((img: any) => ({
   fullSrc: urlFor(img).width(1200).url(),
   thumbSrc: urlFor(img).width(200).url(),
   imageKey: imageKey(img),
+  alt: String(img?.alt || product.title || '').trim(),
 }));
 const colorItems = (Array.isArray(product.colors) ? product.colors : []).map((color: any) => ({
   name: color?.name || color?.hex || (isDe ? 'Farbe' : 'Color'),
   hex: color?.hex || '#000000',
   imageSrc: color?.image ? urlFor(color.image).width(1200).url() : '',
   imageKey: color?.image ? imageKey(color.image) : '',
+  alt: String(color?.image?.alt || color?.name || product.title || '').trim(),
 }));
+const mainImageAlt = galleryItems[0]?.alt || product.title;
 const initialActiveColorIndex = colorItems.findIndex(
   (item: any) =>
     Boolean(item.imageSrc) &&
@@ -273,7 +276,8 @@ const breadcrumbAria = isDe ? 'Brotkrümelnavigation' : 'Breadcrumb';
                 id="mainImage"
                 src={mainImageSrc}
                 data-image-key={mainImageKey}
-                alt={product.title}
+                data-default-alt={mainImageAlt}
+                alt={mainImageAlt}
                 class="relative z-10 w-full h-full object-contain drop-shadow-[0_20px_50px_rgba(0,0,0,0.6)] transition-all duration-300"
               />
             </div>
@@ -282,8 +286,9 @@ const breadcrumbAria = isDe ? 'Brotkrümelnavigation' : 'Breadcrumb';
               {galleryItems.map((item, index) => (
                 <div class={`gallery-thumb ${index === 0 ? 'active' : ''} bg-[#111111] border border-gray-800 rounded-xl p-2 cursor-pointer aspect-square flex items-center justify-center transition-all`}
                      data-full-src={item.fullSrc}
+                     data-full-alt={item.alt}
                      data-image-key={item.imageKey}>
-                  <img src={item.thumbSrc} alt={thumbAlt} class="object-contain w-full h-full pointer-events-none"/>
+                  <img src={item.thumbSrc} alt={item.alt || thumbAlt} class="object-contain w-full h-full pointer-events-none"/>
                 </div>
               ))}
             </div>
@@ -328,6 +333,7 @@ const breadcrumbAria = isDe ? 'Brotkrümelnavigation' : 'Breadcrumb';
                       data-has-image={hasImage ? 'true' : 'false'}
                       data-color-name={item.name}
                       data-color-src={item.imageSrc}
+                      data-color-alt={item.alt}
                       data-image-key={item.imageKey}
                     ></button>
                   );
@@ -535,7 +541,7 @@ const breadcrumbAria = isDe ? 'Brotkrümelnavigation' : 'Breadcrumb';
                     {product.detailImages.map(img => (
                         <img
                             src={urlFor(img).width(1200).url()}
-                            alt={t.overview.detailAlt}
+                            alt={img?.alt || t.overview.detailAlt}
                             class="w-full block"
                             style="margin: 0; padding: 0;"
                         />
@@ -604,9 +610,10 @@ const breadcrumbAria = isDe ? 'Brotkrümelnavigation' : 'Breadcrumb';
             return Boolean(aSrc && bSrc && aSrc === bSrc);
         };
 
-        const setMainImage = (src, imageKey) => {
+        const setMainImage = (src, imageKey, alt) => {
             if (!src) return;
             mainImage.src = src;
+            mainImage.alt = alt || mainImage.dataset.defaultAlt || mainImage.alt || '';
             if (imageKey) mainImage.dataset.imageKey = imageKey;
             else delete mainImage.dataset.imageKey;
         };
@@ -633,7 +640,7 @@ const breadcrumbAria = isDe ? 'Brotkrümelnavigation' : 'Breadcrumb';
             thumb.addEventListener('click', function () {
                 const newSrc = this.getAttribute('data-full-src');
                 if (!newSrc) return;
-                setMainImage(newSrc, getImageKey(this));
+                setMainImage(newSrc, getImageKey(this), this.getAttribute('data-full-alt'));
                 clearThumbActive();
                 activateThumb(this);
 
@@ -650,7 +657,7 @@ const breadcrumbAria = isDe ? 'Brotkrümelnavigation' : 'Breadcrumb';
                 const colorSrc = this.getAttribute('data-color-src');
                 if (!hasImage || !colorSrc) return;
 
-                setMainImage(colorSrc, getImageKey(this));
+                setMainImage(colorSrc, getImageKey(this), this.getAttribute('data-color-alt'));
                 setSwatchActive(this);
                 clearThumbActive();
                 thumbs.forEach((thumb) => {
