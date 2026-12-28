@@ -1,0 +1,65 @@
+---
+// 文件：src/components/PortableTextTable.astro
+// 渲染 Sanity Portable Text 自定义 table 块（结构化块，非 Markdown 文本）
+// 数据形状：{ _type: 'table', caption?, headerRow?, rows: [{ cells: [string | { text } | PT span[]] }] }
+
+const { node } = Astro.props;
+
+function cellText(cell: any): string {
+  if (cell == null) return '';
+  if (typeof cell === 'string' || typeof cell === 'number') return String(cell);
+  if (Array.isArray(cell)) return cell.map(cellText).join('');
+  if (typeof cell === 'object') {
+    if (typeof cell.text === 'string') return cell.text;
+    if (Array.isArray(cell.children)) return cell.children.map(cellText).join('');
+  }
+  return '';
+}
+
+const rawRows = Array.isArray(node?.rows) ? node.rows : [];
+const rows = rawRows
+  .map((row: any) => ({
+    cells: (Array.isArray(row?.cells) ? row.cells : []).map((cell: any) =>
+      cellText(cell).replace(/<br\s*\/?>/gi, '\n').replace(/\s+$/g, '').replace(/^\s+/g, '').trim()
+    ),
+  }))
+  .filter((row: { cells: string[] }) => row.cells.some((cell) => cell.length > 0));
+
+const hasHeader = node?.headerRow !== false && rows.length > 1;
+const headerCells: string[] = hasHeader ? rows[0].cells : [];
+const bodyRows: Array<{ cells: string[] }> = hasHeader ? rows.slice(1) : rows;
+const caption = String(node?.caption || '').trim();
+---
+
+{
+  rows.length > 0 && (
+    <div
+      class="royal-table-scroll"
+      role="region"
+      aria-label={caption || 'Comparison table'}
+      tabindex="0"
+    >
+      <table class="royal-table">
+        {caption && <caption>{caption}</caption>}
+        {hasHeader && (
+          <thead>
+            <tr>
+              {headerCells.map((cell) => (
+                <th scope="col">{cell}</th>
+              ))}
+            </tr>
+          </thead>
+        )}
+        <tbody>
+          {bodyRows.map((row) => (
+            <tr>
+              {row.cells.map((cell) => (
+                <td>{cell}</td>
+              ))}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  )
+}

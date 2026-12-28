@@ -1,0 +1,7 @@
+---
+// 文章正文 H2：输出目录锚点 id + scroll-mt-28（防顶部固定导航遮挡）
+const { node } = Astro.props;
+const id = String(node?.id || '').trim();
+---
+
+<h2 id={id || undefined} class="scroll-mt-28"><slot /></h2>

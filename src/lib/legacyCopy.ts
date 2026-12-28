@@ -19,7 +19,8 @@ const LEGACY_REPLACEMENTS: Array<[RegExp, Replacement]> = [
   // Factory identity & contact
   [/PT\s+Playworks\s+Industry\s+Indonesia\s+Industry\s+Indonesia/gi, 'PT Playworks Industry Indonesia'],
   [/PT\s+PLAYWORKS\s+INDONESIA/gi, 'PT Playworks Industry Indonesia'],
-  [/PT\s+PLAYWORKS\b/gi, 'PT Playworks Industry Indonesia'],
+  // Negative lookahead: do not re-expand the already-correct full legal name produced above.
+  [/PT\s+PLAYWORKS\b(?!\s+Industry\s+Indonesia)/gi, 'PT Playworks Industry Indonesia'],
   [/(\+62)\s*812\s*1674(?![\d-])/g, '$1 812-1674-5764'],
   // Phase 5C: unify legal entity names and registered addresses in legacy CMS copy
   [/Jiangmen Royalbudd Luggage Co\.,?\s*Ltd\.?/gi, 'Royalbudd Bags (Jiangmen) Co., Ltd.'],
