@@ -1,15 +1,17 @@
 ---
 // 文件：src/pages/post/[slug].astro
 import Layout from '../../layouts/Layout.astro';
-// 💡 已移除多余的 Footer 引入
 import { PortableText } from "astro-portabletext";
 import PortableTextImage from '../../components/PortableTextImage.astro';
+import PortableTextTable from '../../components/PortableTextTable.astro';
+import PostH2 from '../../components/PostH2.astro';
 import { sanityClient } from "sanity:client";
 import imageUrlBuilder from "@sanity/image-url";
-import { getPosts } from '../../lib/catalog';
+import { getPosts, normalizeSlug, EXCLUDED_POST_SLUGS } from '../../lib/catalog';
 
 const builder = imageUrlBuilder(sanityClient);
 function urlFor(source: any) { return source ? builder.image(source).auto('format').url() : ''; }
+function urlForWidth(source: any, width: number) { return source ? builder.image(source).auto('format').width(width).url() : ''; }
 
 export async function getStaticPaths() {
   const posts = await getPosts();
@@ -25,6 +27,127 @@ const seo = post.seo || {};
 const pageTitle = seo.metaTitle || `${post.title} - Royalbudd`;
 // 如果没填 SEO 描述，优先使用文章摘要(excerpt)，否则使用通用兜底文案
 const pageDesc = seo.metaDescription || post.excerpt || `Read the latest insights and updates about ${post.title} from Royalbudd, your trusted global bag manufacturer.`;
+
+const SITE_ORIGIN = 'https://www.royalbudd.com';
+const canonicalURL = new URL(Astro.url.pathname, Astro.site || SITE_ORIGIN).href;
+
+// ── 分类胶囊与双日期（Published + Updated） ──────────────────────────────
+const postTypeLabel = post.postType === 'news' ? 'Factory News' : "Buyer's Guide";
+const toValidDate = (value: unknown): Date | null => {
+  if (!value) return null;
+  const date = new Date(value as string | number | Date);
+  return Number.isNaN(date.getTime()) ? null : date;
+};
+const formatPostDate = (date: Date | null): string =>
+  date
+    ? date.toLocaleDateString('en-US', {
+        month: 'long',
+        day: 'numeric',
+        year: 'numeric',
+        timeZone: 'UTC',
+      })
+    : '';
+const publishedDate = toValidDate(post.publishedAt) || toValidDate(post._createdAt);
+const updatedDate = toValidDate(post.updatedAt) || toValidDate(post._updatedAt) || publishedDate;
+const publishedDisplay = formatPostDate(publishedDate);
+const updatedDisplay = formatPostDate(updatedDate);
+const publishedIso = publishedDate ? publishedDate.toISOString() : '';
+const updatedIso = updatedDate ? updatedDate.toISOString() : publishedIso;
+
+// ── 侧栏「作者文章目录」：复用 getPosts() 全站文章列表（排除旧文，仅保留已发布 blog） ──
+const allPosts = await getPosts();
+const authorArticles = allPosts
+  .filter(
+    (item: any) =>
+      item?.postType === 'blog' && !EXCLUDED_POST_SLUGS.has(normalizeSlug(item?.slug))
+  )
+  .map((item: any) => ({
+    slug: normalizeSlug(item?.slug),
+    title: String(item?.title || '').trim(),
+    date: toValidDate(item?.publishedAt) || toValidDate(item?._createdAt),
+  }))
+  .filter((item) => Boolean(item.slug && item.title))
+  .sort((a, b) => (b.date?.getTime() || 0) - (a.date?.getTime() || 0));
+
+// ── 作者信息（David Han） ────────────────────────────────────────────────
+const authorBio =
+  "David has spent over 30 years on the bag manufacturing floor, from pattern engineering to bulk line management. Now based full-time in Tegal, Central Java, he leads daily production and product development at PT Playworks Industry Indonesia, working closely with material mills and sample rooms every week—and stays active supporting local children's homes and families in Tegal.";
+const authorRole = 'Director of Production & Product Development, PT Playworks Industry Indonesia';
+const authorReview = 'Reviewed by the Royalbudd Jiangmen R&D & QC team';
+const authorImage = `${SITE_ORIGIN}/images/authors/david-han.webp`;
+
+// ── 社媒分享链接（原生链接，无第三方追踪脚本） ───────────────────────────
+const encodedUrl = encodeURIComponent(canonicalURL);
+const encodedTitle = encodeURIComponent(post.title);
+const shareLinks = [
+  {
+    name: 'LinkedIn',
+    href: `https://www.linkedin.com/sharing/share-offsite/?url=${encodedUrl}`,
+  },
+  {
+    name: 'WhatsApp',
+    href: `https://wa.me/?text=${encodedTitle}%20${encodedUrl}`,
+  },
+  {
+    name: 'Facebook',
+    href: `https://www.facebook.com/sharer/sharer.php?u=${encodedUrl}`,
+  },
+];
+
+// ── 为 Portable Text body 中的 h2 生成唯一锚点 id（保留 scroll-mt-28） ──
+function slugifyHeading(text: string): string {
+  return String(text || '')
+    .normalize('NFKD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/&/g, ' and ')
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '');
+}
+
+const usedHeadingIds = new Map<string, number>();
+const bodyWithHeadingIds = (Array.isArray(post.body) ? post.body : []).map((block: any) => {
+  if (block?._type === 'block' && block.style === 'h2') {
+    const text = (Array.isArray(block.children) ? block.children : [])
+      .map((child: any) => child?.text || '')
+      .join('')
+      .replace(/\s+/g, ' ')
+      .trim();
+    const base = slugifyHeading(text) || 'section';
+    const seen = usedHeadingIds.get(base) || 0;
+    usedHeadingIds.set(base, seen + 1);
+    const id = seen === 0 ? base : `${base}-${seen + 1}`;
+    return { ...block, id };
+  }
+  return block;
+});
+
+// ── BlogPosting JSON-LD（含 datePublished / dateModified / author） ─────
+const blogPostingSchema: Record<string, any> = {
+  '@context': 'https://schema.org',
+  '@type': 'BlogPosting',
+  headline: post.title,
+  description: pageDesc,
+  url: canonicalURL,
+  mainEntityOfPage: { '@type': 'WebPage', '@id': canonicalURL },
+  inLanguage: 'en',
+  articleSection: postTypeLabel,
+  datePublished: publishedIso || undefined,
+  dateModified: updatedIso || publishedIso || undefined,
+  author: {
+    '@type': 'Person',
+    name: 'David Han',
+    alternateName: 'Han Yuquan',
+    jobTitle: 'Director of Production & Product Development',
+    image: authorImage,
+    worksFor: { '@id': `${SITE_ORIGIN}/#indonesia-factory` },
+  },
+  publisher: { '@id': `${SITE_ORIGIN}/#organization` },
+};
+if (post.mainImage) {
+  blogPostingSchema.image = urlForWidth(post.mainImage, 1200);
+}
+const jsonLdBlogPosting = JSON.stringify(blogPostingSchema).replace(/</g, '\\u003c');
 ---
 
 <Layout 
@@ -33,40 +156,223 @@ const pageDesc = seo.metaDescription || post.excerpt || `Read the latest insight
   keywords={seo.keywords}
 >
   <main class="bg-[#0a0a0a] min-h-screen pt-32 pb-24">
-    <div class="container mx-auto px-6 max-w-4xl">
+    <div class="container mx-auto px-6 max-w-6xl">
       
       <a href={post.postType === 'news' ? '/news' : '/blog'} class="inline-flex items-center text-gray-500 hover:text-[#D4AF37] text-xs font-bold uppercase tracking-widest mb-10 transition-colors">
         <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path></svg>
         Back to {post.postType === 'news' ? 'News' : 'Blog'}
       </a>
 
-      <header class="mb-12">
-        {post.publishedAt && <time class="text-[#D4AF37] font-bold text-sm tracking-widest uppercase block mb-4">{new Date(post.publishedAt).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' })}</time>}
-        <h1 class="text-3xl md:text-5xl font-black text-white leading-tight mb-8">{post.title}</h1>
-        {post.mainImage && (
-          <div class="aspect-video w-full rounded-3xl overflow-hidden border border-gray-800">
-            <img src={urlFor(post.mainImage)} alt={post.title} class="w-full h-full object-cover" />
-          </div>
-        )}
-      </header>
+      <div class="grid grid-cols-1 lg:grid-cols-[264px_minmax(0,1fr)] lg:gap-x-10 xl:gap-x-12 lg:items-start">
 
-      <article class="royal-rich-text">
-        {post.body && (
-           <PortableText value={post.body} components={{ type: { image: PortableTextImage } }} />
-        )}
-      </article>
+        <header class="mb-8 min-w-0 lg:col-start-2 lg:row-start-1 lg:mb-10">
+          <h1 class="text-3xl md:text-5xl font-black text-white leading-tight mb-8">{post.title}</h1>
+          {post.mainImage && (
+            <div class="aspect-video w-full rounded-3xl overflow-hidden border border-gray-800">
+              <img src={urlFor(post.mainImage)} alt={post.title} class="w-full h-full object-cover" />
+            </div>
+          )}
+        </header>
 
+        <aside 
+          class="blog-sidebar mb-10 min-w-0 lg:col-start-1 lg:row-start-1 lg:row-span-2 lg:sticky lg:top-24 lg:self-start lg:mb-0 lg:max-h-[calc(100vh-7rem)] lg:overflow-y-auto lg:pr-2"
+          aria-label="Article details"
+        >
+          <!-- 1. 类别胶囊 + 双日期 -->
+          <section class="pb-6">
+            <span class="inline-flex items-center rounded-full border border-[#D4AF37]/40 bg-[#D4AF37]/10 px-3 py-1 text-[10px] font-black uppercase tracking-[0.18em] text-[#D4AF37]">
+              {postTypeLabel}
+            </span>
+            <div class="mt-4 space-y-1 text-[13px] leading-relaxed text-gray-400">
+              {publishedDisplay && (
+                <p><span class="text-gray-500">Published</span> <time datetime={publishedIso}>{publishedDisplay}</time></p>
+              )}
+              {updatedDisplay && (
+                <p><span class="text-gray-500">Updated</span> <time datetime={updatedIso}>{updatedDisplay}</time></p>
+              )}
+            </div>
+          </section>
+
+          <!-- 2. 作者简介卡片 -->
+          <section class="border-t border-gray-800/80 pt-6 pb-6">
+            <div class="flex items-start gap-3">
+              <img
+                src="/images/authors/david-han.webp"
+                alt="David Han, Director of Production & Product Development at PT Playworks Industry Indonesia"
+                width="48"
+                height="48"
+                loading="lazy"
+                decoding="async"
+                class="h-12 w-12 shrink-0 rounded-full object-cover ring-1 ring-gray-700"
+              />
+              <div class="min-w-0">
+                <p class="text-sm font-bold text-white">By David Han</p>
+                <p class="mt-0.5 text-[11px] leading-snug text-gray-500">{authorRole}</p>
+              </div>
+            </div>
+            <p class="mt-4 text-xs leading-relaxed text-gray-400">{authorBio}</p>
+            <p class="mt-3 text-[11px] leading-snug text-gray-500">{authorReview}</p>
+          </section>
+
+          <!-- 3. 分享区 -->
+          <section class="border-t border-gray-800/80 pt-6 pb-6">
+            <p class="text-[10px] font-black uppercase tracking-[0.2em] text-gray-500">Share this article</p>
+            <div class="mt-3 flex flex-wrap items-center gap-2">
+              {shareLinks.map((link) => (
+                <a
+                  href={link.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={`Share on ${link.name}`}
+                  title={`Share on ${link.name}`}
+                  class="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-gray-800 bg-[#111111] text-gray-300 transition-colors hover:border-[#D4AF37]/50 hover:text-[#D4AF37] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D4AF37]"
+                >
+                  {link.name === 'LinkedIn' && (
+                    <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.125 2.062 2.062 0 0 1 0 4.125zM7.119 20.452H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/></svg>
+                  )}
+                  {link.name === 'WhatsApp' && (
+                    <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+                  )}
+                  {link.name === 'Facebook' && (
+                    <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                  )}
+                </a>
+              ))}
+              <button
+                type="button"
+                data-copy-link
+                aria-label="Copy link"
+                title="Copy link"
+                class="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-gray-800 bg-[#111111] text-gray-300 transition-colors hover:border-[#D4AF37]/50 hover:text-[#D4AF37] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D4AF37]"
+              >
+                <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+              </button>
+              <span data-copy-status class="text-[11px] font-semibold text-[#D4AF37] opacity-0 transition-opacity duration-200" role="status" aria-live="polite">Copied</span>
+            </div>
+          </section>
+
+          <!-- 4. 作者文章目录（跨文章页面跳转） -->
+          {authorArticles.length > 0 && (
+            <section class="border-t border-gray-800/80 pt-6">
+              <p class="text-[10px] font-black uppercase tracking-[0.2em] text-gray-500">ARTICLES BY DAVID HAN</p>
+              <nav class="mt-3" aria-label="Articles by David Han">
+                <ul class="border-l border-gray-800">
+                  {authorArticles.map((article) => {
+                    const isCurrent = article.slug === post.slug;
+                    return (
+                      <li>
+                        <a
+                          href={`/post/${article.slug}/`}
+                          aria-current={isCurrent ? 'page' : undefined}
+                          class:list={[
+                            'blog-toc-link block py-1.5 pl-3.5 pr-2 text-[13px] leading-snug text-gray-400 transition-colors hover:text-gray-200',
+                            { 'is-active': isCurrent },
+                          ]}
+                        >
+                          {article.title}
+                        </a>
+                      </li>
+                    );
+                  })}
+                </ul>
+              </nav>
+            </section>
+          )}
+        </aside>
+
+        <article class="royal-rich-text min-w-0 lg:col-start-2 lg:row-start-2">
+          {post.body && (
+             <PortableText
+               value={bodyWithHeadingIds}
+               components={{
+                 type: { image: PortableTextImage, table: PortableTextTable },
+                 block: { h2: PostH2 },
+               }}
+             />
+          )}
+        </article>
+
+      </div>
     </div>
   </main>
+
+  <script type="application/ld+json" is:inline set:html={jsonLdBlogPosting} />
+
+  <script is:inline>
+    (() => {
+      // ── 复制链接按钮 ──
+      const copyBtn = document.querySelector('[data-copy-link]');
+      const copyStatus = document.querySelector('[data-copy-status]');
+      if (copyBtn) {
+        let copyTimer;
+        const showCopied = () => {
+          if (!copyStatus) return;
+          copyStatus.classList.remove('opacity-0');
+          copyStatus.classList.add('opacity-100');
+          clearTimeout(copyTimer);
+          copyTimer = window.setTimeout(() => {
+            copyStatus.classList.add('opacity-0');
+            copyStatus.classList.remove('opacity-100');
+          }, 1800);
+        };
+        copyBtn.addEventListener('click', async () => {
+          let copied = false;
+          try {
+            await navigator.clipboard.writeText(window.location.href);
+            copied = true;
+          } catch (error) {
+            try {
+              const textarea = document.createElement('textarea');
+              textarea.value = window.location.href;
+              textarea.setAttribute('readonly', '');
+              textarea.style.position = 'fixed';
+              textarea.style.opacity = '0';
+              document.body.appendChild(textarea);
+              textarea.select();
+              copied = document.execCommand('copy');
+              document.body.removeChild(textarea);
+            } catch (fallbackError) {
+              copied = false;
+            }
+          }
+          if (copied) showCopied();
+        });
+      }
+    })();
+  </script>
   
   <style is:global>
     /* 继承我们在产品详情页写过的漂亮银白色富文本样式 */
     .royal-rich-text { color: #d1d5db; line-height: 1.8; font-size: 1.125rem; }
     .royal-rich-text p { margin-bottom: 1.5em; }
-    .royal-rich-text h2 { color: #ffffff; font-weight: bold; margin-top: 2em; margin-bottom: 1em; font-size: 1.8rem; }
+    .royal-rich-text h2 { color: #ffffff; font-weight: bold; margin-top: 2em; margin-bottom: 1em; font-size: 1.8rem; scroll-margin-top: 7rem; }
     .royal-rich-text h3 { color: #ffffff; font-weight: bold; margin-top: 1.5em; margin-bottom: 1em; font-size: 1.5rem; }
     .royal-rich-text ul { list-style-type: disc; padding-left: 1.5em; margin-bottom: 1.5em; }
     .royal-rich-text a { color: #D4AF37; text-decoration: underline; text-underline-offset: 4px; }
     .royal-rich-text img { border-radius: 1rem; margin-top: 2em; margin-bottom: 2em; }
+    .royal-rich-text blockquote { border-left: 3px solid #D4AF37; background: rgba(212, 175, 55, 0.06); border-radius: 0 0.75rem 0.75rem 0; padding: 1rem 1.25rem; margin: 0 0 1.25em; }
+    .royal-rich-text blockquote p { margin-bottom: 0.5em; }
+    .royal-rich-text blockquote p:last-child { margin-bottom: 0; }
+    .royal-rich-text code { background: rgba(255, 255, 255, 0.08); border: 1px solid rgba(255, 255, 255, 0.12); border-radius: 0.35rem; padding: 0.1em 0.35em; color: #f3e2b3; font-size: 0.9em; }
+    .royal-rich-text .royal-pt-figure { max-width: 680px; margin: 2em auto; }
+    .royal-rich-text figcaption { margin-top: 0.75em; color: #9ca3af; font-size: 0.875rem; line-height: 1.5; text-align: center; }
+    .royal-table-scroll { width: 100%; overflow-x: auto; margin: 2em 0; background: #111111; border: 1px solid #2a2a2a; border-radius: 0.9rem; -webkit-overflow-scrolling: touch; }
+    .royal-table-scroll:focus-visible { outline: 2px solid #D4AF37; outline-offset: 2px; }
+    .royal-table { width: 100%; min-width: 640px; border-collapse: collapse; font-size: 0.95rem; line-height: 1.6; }
+    .royal-table caption { caption-side: top; text-align: left; padding: 0.85rem 1rem; color: #D4AF37; font-size: 0.75rem; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; border-bottom: 1px solid #2a2a2a; }
+    .royal-table th, .royal-table td { padding: 0.75rem 1rem; border-bottom: 1px solid #262626; border-right: 1px solid #262626; text-align: left; vertical-align: top; white-space: pre-line; }
+    .royal-table th:last-child, .royal-table td:last-child { border-right: none; }
+    .royal-table thead th { color: #ffffff; background: rgba(212, 175, 55, 0.08); font-weight: 700; }
+    .royal-table tbody td:first-child { color: #ffffff; font-weight: 600; }
+    .royal-table tbody tr:nth-child(even) { background: rgba(255, 255, 255, 0.015); }
+    .royal-table tbody tr:last-child td { border-bottom: none; }
+    .blog-toc-link { border-left: 2px solid transparent; margin-left: -1px; }
+    .blog-toc-link:hover { color: #e5e7eb; }
+    .blog-toc-link.is-active { border-left-color: #D4AF37; color: #D4AF37; font-weight: 600; }
+    .blog-sidebar { scrollbar-width: thin; scrollbar-color: #2a2a2a transparent; }
+    @media (max-width: 640px) {
+      .royal-table { min-width: 580px; font-size: 0.875rem; }
+      .royal-table th, .royal-table td { padding: 0.6rem 0.75rem; }
+    }
   </style>
 </Layout>

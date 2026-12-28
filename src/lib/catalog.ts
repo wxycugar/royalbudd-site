@@ -308,11 +308,17 @@ export function getCatalog(): Promise<Catalog> {
 let postsPromise: Promise<NormalizedPost[]> | null = null;
 
 // Phase 5A: legacy Bangladesh facility announcement is excluded at query/build layer.
-const EXCLUDED_POST_SLUGS = new Set(['supply-chain-resilience']);
+export const EXCLUDED_POST_SLUGS = new Set(['supply-chain-resilience']);
 
 async function loadPosts(): Promise<NormalizedPost[]> {
   const rawPosts: any[] = await sanityClient.fetch(
-    `*[_type == "post"] | order(publishedAt desc)`
+    `*[_type == "post"] | order(publishedAt desc) {
+      ...,
+      _createdAt,
+      _updatedAt,
+      publishedAt,
+      updatedAt
+    }`
   );
   return (rawPosts || [])
     .map((post) => ({
