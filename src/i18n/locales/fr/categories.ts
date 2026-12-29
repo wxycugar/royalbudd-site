@@ -15,7 +15,7 @@ export const FR_CATEGORY_DEFS: CategoryDef[] = [
       'Sacs à dos professionnels OEM/ODM pour programmes d’entreprise, marques de distribution et navetteurs. La R&D interne et le prototypage rapide sont réalisés sur le site de Jiangmen, la production en série évolutive dans notre usine de production sous douane agréée à Java central, en Indonésie.',
     metaTitle: 'Fabricant OEM/ODM de sacs à dos professionnels | Royalbudd',
     metaDescription:
-      'Sacs à dos professionnels OEM en nylon balistique 1680D ou RPET recyclé conforme GRS avec compartiment informatique amortissant. R&D interne à Jiangmen, échantillons en 7–15 jours ouvrés, MOQ 200 pièces.',
+      'Sacs à dos professionnels OEM en nylon balistique 1680D ou RPET recyclé conforme GRS avec compartiment informatique amortissant. R&D à Jiangmen, MOQ 200 pièces.',
     children: [],
   },
   {

@@ -56,6 +56,18 @@ const initialActiveColorIndex = colorItems.findIndex(
 
 const seo = product.seo || {};
 const pageTitle = seo.metaTitle || `${product.title} - Royalbudd`;
+// 老品/缺失描述的兜底模板：包含产品名与 SKU 的动态唯一描述（仅详情页 meta 使用，索引策略不变）
+const MIN_META_DESCRIPTION = 120;
+const rawMetaDescription = String(seo.metaDescription || '').trim();
+const fallbackSuffixByLocale: Record<Locale, string> = {
+  en: ' — OEM/ODM manufacturing by Royalbudd: custom logo, 7–15-day samples, 200-pc MOQ.',
+  de: ' — OEM/ODM-Fertigung von Royalbudd: individuelles Logo, Muster in 7–15 Tagen, MOQ 200 Stk.',
+  fr: ' — fabrication OEM/ODM Royalbudd : logo personnalisé, échantillons en 7–15 jours, MOQ 200 pièces.',
+};
+const pageDescription =
+  rawMetaDescription.length >= MIN_META_DESCRIPTION
+    ? rawMetaDescription
+    : `${product.title}${product.sku ? ` (SKU ${product.sku})` : ''}${fallbackSuffixByLocale[locale]}`;
 const canonicalURL = new URL(Astro.url.pathname, Astro.site || SITE_URL).href;
 
 const hasB2B = Boolean(
@@ -88,7 +100,7 @@ if (hasB2B) {
     mpn: product.sku,
     brand: { '@type': 'Brand', name: 'Royalbudd' },
     manufacturer: { '@id': 'https://www.royalbudd.com/#organization' },
-    description: product.b2bDescription || seo.metaDescription || product.title,
+    description: product.b2bDescription || pageDescription || product.title,
     category: product.category?.title,
     url: canonicalURL,
     image: [product.mainImage, ...(product.gallery || [])]
@@ -201,7 +213,7 @@ const breadcrumbAria = locale === 'de' ? 'Brotkrümelnavigation' : locale === 'f
 <Layout
   locale={locale}
   title={pageTitle}
-  description={seo.metaDescription}
+  description={pageDescription}
   keywords={seo.keywords}
   noindex={noindex}
 >
