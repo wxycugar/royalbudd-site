@@ -13,7 +13,9 @@ const { locale = 'en' } = Astro.props;
 const subOrganizationDescription =
   locale === 'de'
     ? 'Royalbudds indonesische Serienfertigungsbasis in Zentraljava – lizenziertes Zolllager-Produktionswerk (Kawasan Berikat) für skalierbare OEM/ODM-Serienfertigung.'
-    : "Royalbudd's Indonesia Central Java Kawasan Berikat bonded mass-production base for scalable OEM/ODM production.";
+    : locale === 'fr'
+      ? "Base de production en série de Royalbudd à Java central, Indonésie — usine sous douane agréée (Kawasan Berikat) pour une production OEM/ODM à grande échelle."
+      : "Royalbudd's Indonesia Central Java Kawasan Berikat bonded mass-production base for scalable OEM/ODM production.";
 
 const organizationSchema = {
   '@context': 'https://schema.org',

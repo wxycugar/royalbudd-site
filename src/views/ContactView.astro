@@ -92,6 +92,85 @@ const copy = locale === 'de'
         privacyNote: 'Ihre Angaben werden ausschließlich zur Bearbeitung Ihrer Anfrage verwendet.',
       },
     }
+  : locale === 'fr'
+  ? {
+      seo: {
+        title: 'Contact et demande | Fabrication de sacs Royalbudd',
+        description:
+          'Contactez Royalbudd pour vos demandes OEM/ODM, échantillonnage et production. Écrivez à bert@royalbudd.com, contactez notre usine PT Playworks Industry Indonesia à Java central ou utilisez le formulaire de demande.',
+        keywords:
+          'contact Royalbudd, demande fabricant de sacs, contact fournisseur OEM de sacs, échantillonnage de sac à dos personnalisé, PT Playworks Industry Indonesia',
+      },
+      hero: {
+        eyebrow: 'Contact et demande',
+        title: 'Contact et demande',
+        intro:
+          'Transmettez-nous votre référence, votre marché cible et le volume estimé. Nos équipes à Jiangmen et en Indonésie étudient vos besoins et reviennent vers vous avec les prochaines étapes d’échantillonnage et de production.',
+      },
+      contact: {
+        heading: 'Contact direct',
+        emailLabel: 'E-mail',
+        emailNote: 'Adresse officielle pour les demandes OEM/ODM et les échantillons.',
+        hqPhoneLabel: 'TÉLÉPHONE / VENTES ET ACCUEIL',
+        hqPhone: '+86 15018899230',
+        hqPhoneContact: 'Contact : Annie',
+        hqPhoneNote: 'Siège Chine – R&D, opérations, ventes et accueil client.',
+        whatsappLabel: 'WhatsApp',
+        whatsappButton: 'Ouvrir WhatsApp',
+        whatsappNote: 'Canal direct pour les questions courtes.',
+        jiangmenLabel: 'SIÈGE CHINE · R&D, OPÉRATIONS ET VENTES',
+        jiangmenName: 'Royalbudd Bags (Jiangmen) Co., Ltd.',
+        jiangmenAddress: 'No. 21-2, Haitanwei, Zhoujun, Pengjiang District, Jiangmen, Guangdong 529000, China',
+        jiangmenContact: 'Annie',
+        jiangmenPhone: '+86 15018899230',
+        jiangmenText:
+          'Le siège de Jiangmen pilote la R&D, les opérations, les ventes et l’accueil client. Échantillons physiques en 7–15 jours ouvrés après paiement des frais d’échantillon et validation de l’artwork ; MOQ de 200 pièces par modèle.',
+        indonesiaLabel: 'Usine Indonésie',
+        indonesiaName: 'PT Playworks Industry Indonesia',
+        addressLabel: 'Adresse',
+        address: 'Jl. Raya Tegal-Pemalang KM 10, Maribaya, Kramat, Tegal, Central Java 52181, Indonesia',
+        contactLabel: 'Contact',
+        contactPerson: 'Directeur : Han Yuquan',
+        phoneLabel: 'Téléphone',
+        phone: '+62 812-1674-5764',
+        phoneLocal: 'Local : 0812-1674-5764',
+        indonesiaNote:
+          'Production en série OEM/ODM à grande échelle dans notre usine sous douane agréée (Kawasan Berikat) — MOQ de 500 pièces par modèle.',
+      },
+      form: {
+        title: 'Envoyer une demande',
+        intro: 'Les champs marqués d’un * sont obligatoires. Vos informations servent uniquement au traitement de votre demande.',
+        labels: {
+          name: 'Nom',
+          company: 'Société',
+          country: 'Pays',
+          email: 'E-mail',
+          phone: 'Téléphone / WhatsApp',
+          sku: 'Référence / Modèle (SKU)',
+          quantity: 'Quantité estimée',
+          targetMarket: 'Marché cible',
+          message: 'Personnalisation / Message',
+        },
+        placeholders: {
+          company: 'Nom de votre société',
+          country: 'ex. France',
+          email: 'nom@entreprise.fr',
+          phone: '+33 ... ou numéro WhatsApp',
+          sku: 'ex. RB-BP-001',
+          quantity: 'ex. 200 pièces (Chine) / 500 pièces (Indonésie)',
+          targetMarket: 'ex. UE, États-Unis, Royaume-Uni',
+          message: 'Procédé de marquage, matières, emballage, prix cible ou autres besoins ...',
+        },
+        skuHint: 'Prérempli automatiquement depuis une fiche produit ; vous pouvez le modifier.',
+        moqHint: 'MOQ : Chine 200 pièces / modèle · Indonésie 500 pièces / modèle',
+        submit: 'Envoyer la demande',
+        sending: 'Envoi en cours ...',
+        success: 'Merci. Votre demande a bien été reçue ; notre équipe revient vers vous.',
+        invalid: 'Veuillez vérifier les champs obligatoires et votre adresse e-mail.',
+        error: 'Votre demande n’a pas pu être envoyée. Veuillez réessayer ou écrire à bert@royalbudd.com.',
+        privacyNote: 'Vos informations sont utilisées uniquement pour traiter votre demande.',
+      },
+    }
   : {
       seo: {
         title: 'Contact & Inquiry | Royalbudd Bag Manufacturing',
@@ -409,9 +488,9 @@ const copy = locale === 'de'
 
         const formData = new FormData(form);
         const payload = {};
-        formData.forEach((value, key) => {
+        for (const [key, value] of formData.entries()) {
           if (typeof value === 'string') payload[key] = value;
-        });
+        }
 
         try {
           const response = await fetch('/api/inquiry', {

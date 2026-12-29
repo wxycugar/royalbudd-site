@@ -15,15 +15,15 @@ const sizeClass = compact ? 'text-[10px]' : 'text-[11px]';
 ---
 
 <div
-  class={`language-switch inline-flex items-center gap-1.5 ${sizeClass} font-bold uppercase tracking-wider whitespace-nowrap`}
+  class={`language-switch inline-flex items-center gap-1 ${sizeClass} font-bold uppercase tracking-wider whitespace-nowrap`}
   aria-label={t.label}
 >
   {switchState.en.active ? (
     <span aria-current="page" class="px-1.5 py-1 rounded text-white bg-white/5">{t.en}</span>
-  ) : switchState.en.disabled ? (
+  ) : switchState.en.disabled || !switchState.en.href ? (
     <span class="px-1.5 py-1 rounded text-gray-600 cursor-not-allowed" aria-disabled="true">{t.en}</span>
   ) : (
-    <a href={switchState.en.href || '/'} hreflang="en" class="px-1.5 py-1 rounded text-gray-400 hover:text-[#D4AF37] transition-colors">{t.en}</a>
+    <a href={switchState.en.href} hreflang="en" class="px-1.5 py-1 rounded text-gray-400 hover:text-[#D4AF37] transition-colors">{t.en}</a>
   )}
   <span class="text-gray-700" aria-hidden="true">|</span>
   {switchState.de.active ? (
@@ -32,9 +32,21 @@ const sizeClass = compact ? 'text-[10px]' : 'text-[11px]';
     <span
       class="px-1.5 py-1 rounded text-gray-600 cursor-not-allowed"
       aria-disabled="true"
-      title={t.unavailableTitle}
+      title={t.unavailableDe}
     >{t.de}</span>
   ) : (
     <a href={switchState.de.href} hreflang="de" class="px-1.5 py-1 rounded text-gray-400 hover:text-[#D4AF37] transition-colors">{t.de}</a>
+  )}
+  <span class="text-gray-700" aria-hidden="true">|</span>
+  {switchState.fr.active ? (
+    <span aria-current="page" class="px-1.5 py-1 rounded text-white bg-white/5">{t.fr}</span>
+  ) : switchState.fr.disabled || !switchState.fr.href ? (
+    <span
+      class="px-1.5 py-1 rounded text-gray-600 cursor-not-allowed"
+      aria-disabled="true"
+      title={t.unavailableFr}
+    >{t.fr}</span>
+  ) : (
+    <a href={switchState.fr.href} hreflang="fr" class="px-1.5 py-1 rounded text-gray-400 hover:text-[#D4AF37] transition-colors">{t.fr}</a>
   )}
 </div>

@@ -7,9 +7,11 @@ const PAGE_SIZE = 12;
 
 export async function getListingStaticPaths(locale: Locale = 'en') {
   const { products } = await getCatalog();
-  const visibleProducts =
-    locale === 'de' ? products.filter((p) => isLocalizedProductForLocale(p, 'de')) : products;
-  const defs = locale === 'de' ? getCategoryDefs('de') : CATEGORY_DEFS;
+  const isLocalized = locale !== 'en';
+  const visibleProducts = isLocalized
+    ? products.filter((p) => isLocalizedProductForLocale(p, locale))
+    : products;
+  const defs = isLocalized ? getCategoryDefs(locale) : CATEGORY_DEFS;
   const paths: { params: { page: string | undefined } }[] = [];
 
   const mainTotal = Math.max(1, Math.ceil(visibleProducts.length / PAGE_SIZE));
@@ -28,7 +30,7 @@ export async function getListingStaticPaths(locale: Locale = 'en') {
       }
     }
 
-    if (locale === 'de') continue;
+    if (isLocalized) continue;
     for (const child of cat.children) {
       const childProducts = catProducts.filter((p) => p.subCategorySlug === child.slug);
       if (childProducts.length === 0) continue;
@@ -50,6 +52,6 @@ export async function getProductDetailStaticPaths(locale: Locale = 'en') {
   const { products } = await getCatalog();
   if (locale === 'en') return products.map((product) => ({ params: { slug: product.slug } }));
   return products
-    .filter((product) => isLocalizedProductForLocale(product, 'de'))
+    .filter((product) => isLocalizedProductForLocale(product, locale))
     .map((product) => ({ params: { slug: product.slug } }));
 }

@@ -1,0 +1,31 @@
+// Table de correspondance des noms de couleurs en français (couche d’affichage uniquement, les noms Sanity d’origine ne sont pas modifiés)
+export const FR_COLOR_NAMES: Record<string, string> = {
+  Black: 'Noir',
+  Grey: 'Gris',
+  Gray: 'Gris',
+  'Navy Blue': 'Bleu marine',
+  Pink: 'Rose',
+  'Off-White': 'Blanc cassé',
+  Khaki: 'Kaki',
+  'Olive Green': 'Vert olive',
+  Beige: 'Beige',
+  'Dusty Pink': 'Rose poudré',
+  'Vintage Tan': 'Cognac vintage',
+  'Dark Brown': 'Marron foncé',
+  Espresso: 'Espresso',
+  Caramel: 'Caramel',
+  'Charcoal Grey': 'Gris anthracite',
+  Teal: 'Bleu pétrole',
+  Blue: 'Bleu',
+  White: 'Blanc',
+  Red: 'Rouge',
+  Green: 'Vert',
+  Brown: 'Marron',
+  Yellow: 'Jaune',
+  Orange: 'Orange',
+  Purple: 'Violet',
+  Silver: 'Argent',
+  Gold: 'Doré',
+};
+
+export default FR_COLOR_NAMES;
