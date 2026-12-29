@@ -69,12 +69,14 @@ const authorArticles = allPosts
   .filter((item) => Boolean(item.slug && item.title))
   .sort((a, b) => (b.date?.getTime() || 0) - (a.date?.getTime() || 0));
 
-// ── 作者信息（David Han） ────────────────────────────────────────────────
+// ── 作者信息（Han Yuquan） ────────────────────────────────────────────────
 const authorBio =
-  "David has spent over 30 years on the bag manufacturing floor, from pattern engineering to bulk line management. Now based full-time in Tegal, Central Java, he leads daily production and product development at PT Playworks Industry Indonesia, working closely with material mills and sample rooms every week—and stays active supporting local children's homes and families in Tegal.";
-const authorRole = 'Director of Production & Product Development, PT Playworks Industry Indonesia';
+  "Han Yuquan started on the cutting and sewing floor 28 years ago and now serves as General Manager across our China and Indonesia bag production bases. He oversees material sourcing, line balancing, layered QC (IQC to OQC), and AQL 2.5 pre-shipment standards—inspecting stitches, zippers, and bulk schedules firsthand so overseas buyers get consistent delivery.";
+const authorRole = 'General Manager · 28 Years in Bag Manufacturing (China & Indonesia)';
 const authorReview = 'Reviewed by the Royalbudd Jiangmen R&D & QC team';
-const authorImage = `${SITE_ORIGIN}/images/authors/david-han.webp`;
+const authorProfileHref = '/authors/han-yuquan/';
+const authorProfileUrl = `${SITE_ORIGIN}${authorProfileHref}`;
+const authorImage = `${SITE_ORIGIN}/images/authors/han-yuquan.webp`;
 
 // ── 社媒分享链接（原生链接，无第三方追踪脚本） ───────────────────────────
 const encodedUrl = encodeURIComponent(canonicalURL);
@@ -136,9 +138,11 @@ const blogPostingSchema: Record<string, any> = {
   dateModified: updatedIso || publishedIso || undefined,
   author: {
     '@type': 'Person',
-    name: 'David Han',
-    alternateName: 'Han Yuquan',
-    jobTitle: 'Director of Production & Product Development',
+    '@id': `${authorProfileUrl}#person`,
+    name: 'Han Yuquan',
+    alternateName: 'Hanyuquan',
+    jobTitle: 'General Manager, Bag Manufacturing & Quality Management',
+    url: authorProfileUrl,
     image: authorImage,
     worksFor: { '@id': `${SITE_ORIGIN}/#indonesia-factory` },
   },
@@ -196,21 +200,32 @@ const jsonLdBlogPosting = JSON.stringify(blogPostingSchema).replace(/</g, '\\u00
           <!-- 2. 作者简介卡片 -->
           <section class="border-t border-gray-800/80 pt-6 pb-6">
             <div class="flex items-start gap-3">
-              <img
-                src="/images/authors/david-han.webp"
-                alt="David Han, Director of Production & Product Development at PT Playworks Industry Indonesia"
-                width="48"
-                height="48"
-                loading="lazy"
-                decoding="async"
-                class="h-12 w-12 shrink-0 rounded-full object-cover ring-1 ring-gray-700"
-              />
+              <a
+                href={authorProfileHref}
+                aria-label="View Han Yuquan's author profile"
+                class="shrink-0 rounded-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D4AF37] focus-visible:ring-offset-2 focus-visible:ring-offset-[#0a0a0a]"
+              >
+                <img
+                  src="/images/authors/han-yuquan.webp"
+                  alt="Han Yuquan, General Manager, Bag Manufacturing & Quality Management"
+                  width="48"
+                  height="48"
+                  loading="lazy"
+                  decoding="async"
+                  class="h-12 w-12 rounded-full object-cover ring-1 ring-gray-700 transition-opacity hover:opacity-90"
+                />
+              </a>
               <div class="min-w-0">
-                <p class="text-sm font-bold text-white">By David Han</p>
+                <p class="text-sm font-bold">
+                  <a href={authorProfileHref} class="text-white transition-colors hover:text-[#D4AF37]">By Han Yuquan</a>
+                </p>
                 <p class="mt-0.5 text-[11px] leading-snug text-gray-500">{authorRole}</p>
               </div>
             </div>
             <p class="mt-4 text-xs leading-relaxed text-gray-400">{authorBio}</p>
+            <p class="mt-3">
+              <a href={authorProfileHref} class="inline-flex items-center text-xs font-bold text-[#D4AF37] transition-colors hover:text-[#E8C766]">View full profile &amp; capabilities →</a>
+            </p>
             <p class="mt-3 text-[11px] leading-snug text-gray-500">{authorReview}</p>
           </section>
 
@@ -254,8 +269,8 @@ const jsonLdBlogPosting = JSON.stringify(blogPostingSchema).replace(/</g, '\\u00
           <!-- 4. 作者文章目录（跨文章页面跳转） -->
           {authorArticles.length > 0 && (
             <section class="border-t border-gray-800/80 pt-6">
-              <p class="text-[10px] font-black uppercase tracking-[0.2em] text-gray-500">ARTICLES BY DAVID HAN</p>
-              <nav class="mt-3" aria-label="Articles by David Han">
+              <p class="text-[10px] font-black uppercase tracking-[0.2em] text-gray-500">ARTICLES BY HAN YUQUAN</p>
+              <nav class="mt-3" aria-label="Articles by Han Yuquan">
                 <ul class="border-l border-gray-800">
                   {authorArticles.map((article) => {
                     const isCurrent = article.slug === post.slug;

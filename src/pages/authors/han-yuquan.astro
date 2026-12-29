@@ -1,0 +1,359 @@
+---
+// 文件：src/pages/authors/han-yuquan.astro
+import Layout from '../../layouts/Layout.astro';
+import { getPosts, normalizeSlug, EXCLUDED_POST_SLUGS } from '../../lib/catalog';
+
+const SITE_ORIGIN = 'https://www.royalbudd.com';
+const PROFILE_PATH = '/authors/han-yuquan/';
+const PROFILE_URL = `${SITE_ORIGIN}${PROFILE_PATH}`;
+const AVATAR_PATH = '/images/authors/han-yuquan.webp';
+
+const pageTitle = 'Han Yuquan — General Manager, 28 Years in Bag Manufacturing | Royalbudd';
+const pageDesc =
+  'Meet Han Yuquan, General Manager with 28 years of frontline-to-executive bag manufacturing, material control, and IQC–OQC quality management across China and Indonesia.';
+const pageKeywords =
+  'Han Yuquan, Royalbudd General Manager, bag manufacturing quality management, AQL 2.5 inspection, OEM bag supplier China Indonesia, amfori BSCI bag factory';
+
+// ── 1. Profile Hero ────────────────────────────────────────────────────────
+const heroBadges = [
+  '28 Years Hands-On Experience',
+  'Frontline to General Manager',
+  'China & Indonesia Dual-Base',
+];
+const heroSummary =
+  "Han Yuquan began on the cutting and sewing floor and spent 28 years moving through every stage of bag production to his current role as General Manager. He still walks the lines to trace a defect back to its specific operation, and at management level he keeps quality, capacity and delivery schedules aligned across the company's China and Indonesia production bases.";
+
+// ── 2. 28-Year Career Path ─────────────────────────────────────────────────
+const careerStages = [
+  {
+    step: '01',
+    title: 'Frontline Foundation',
+    body: 'Hands-on work across cutting, sewing, assembly and finishing. He learned cycle times, machine behavior and the defects that surface at each station by doing the work himself, which still shapes how he reads a line today.',
+  },
+  {
+    step: '02',
+    title: 'Brand OEM Growth',
+    body: 'Long-term tenure at a large brand OEM bag factory. He managed production teams, ran daily floor scheduling and followed orders through the full cycle from sample approval to bulk delivery.',
+  },
+  {
+    step: '03',
+    title: 'Factory Management',
+    body: 'Progressed from production supervisor to production manager and then general manager. The scope widened to material planning, production scheduling, quality control, staff training and aligning plant standards with overseas customer requirements.',
+  },
+  {
+    step: '04',
+    title: 'China–Indonesia Dual-Base',
+    body: 'Today he coordinates capacity, team training and a unified quality standard between the Jiangmen R&D and small-batch base in China and the PT Playworks Industry Indonesia bonded mass-production facility in Central Java.',
+  },
+];
+
+// ── 3. Core Technical Capabilities ─────────────────────────────────────────
+const capabilities = [
+  {
+    step: '01',
+    title: 'Material & Component Control',
+    body: 'Works daily with 210D, 420D, 600D and 1680D nylon, polyester, Oxford fabric, canvas, PU/PVC, microfiber, genuine leather and recycled materials, along with lining, foam, webbing, zippers and hardware. He evaluates weight (GSM), density, abrasion, colorfastness, water repellency and cold resistance, and controls MRP material planning, incoming material checks and loss rates.',
+  },
+  {
+    step: '02',
+    title: 'Process & Line Management',
+    body: 'Covers the full production chain from cutting, sewing, lamination, ironing, hardware riveting, edge binding and zipper assembly through to packing. He breaks down operation times, balances line takt, locates bottlenecks and intercepts common defects inside the process rather than at final inspection.',
+  },
+  {
+    step: '03',
+    title: 'Quality Inspection & Testing Planning',
+    body: 'Established and runs the IQC → IPQC → FQC → OQC four-layer inspection system with AQL 2.5 sampling. He classifies critical, major and minor defects, prepares inspection instruction sheets and defect reference samples, and plans seam strength, zipper pull and cycle-life, hardware salt-spray corrosion, load drop, rubbing colorfastness, tensile tear and cold-resistance tests. Third-party inspections are followed through to closed-loop corrective action.',
+  },
+  {
+    step: '04',
+    title: 'Shop-Floor Flow & Traceability',
+    body: 'Tracks production scheduling, material readiness, first-pass yield and rework rates, and keeps 5S order, equipment maintenance and traceable production records in place so each batch can be checked back to its materials and line.',
+  },
+  {
+    step: '05',
+    title: 'Cross-Regional Dual-Base Operations',
+    body: 'Balances capacity and shipment handoffs between Jiangmen, China (MOQ 200 pcs/style, 7–15 working days sampling) and the Kawasan Berikat bonded base in Central Java, Indonesia (amfori BSCI fully unannounced audit, Grade B; MOQ 500 pcs/style; 30–55 working days bulk production).',
+  },
+];
+
+// ── 4. How Han Yuquan Supports Overseas Buyers ────────────────────────────
+const buyerSupport = [
+  {
+    step: '01',
+    title: 'Development',
+    body: 'Reviews style feasibility, material selection, process risk and sampling direction before tooling and fabric orders are committed.',
+  },
+  {
+    step: '02',
+    title: 'Quotation',
+    body: 'Provides a transparent cost breakdown built on materials, construction, labor time and loss rates.',
+  },
+  {
+    step: '03',
+    title: 'Bulk Production',
+    body: 'Follows production scheduling, material arrival and in-process quality, and shares progress and corrective actions with buyers as they happen.',
+  },
+  {
+    step: '04',
+    title: 'Inspection & Shipment',
+    body: 'Coordinates with customer and third-party inspections, and controls packing, container loading and shipment consistency.',
+  },
+  {
+    step: '05',
+    title: 'Long-Term Partnership',
+    body: 'Keeps standard specification files, inspection criteria and defect archives on record for each buyer to reduce repeated back-and-forth on repeat orders.',
+  },
+];
+
+// ── 5. Published Technical Guides（复用 getPosts()，仅英文 blog，排除旧文）──
+const toValidDate = (value: unknown): Date | null => {
+  if (!value) return null;
+  const date = new Date(value as string | number | Date);
+  return Number.isNaN(date.getTime()) ? null : date;
+};
+const formatPostDate = (date: Date | null): string =>
+  date
+    ? date.toLocaleDateString('en-US', {
+        month: 'long',
+        day: 'numeric',
+        year: 'numeric',
+        timeZone: 'UTC',
+      })
+    : '';
+
+const allPosts = await getPosts();
+const guides = allPosts
+  .filter((item: any) => {
+    const slug = normalizeSlug(item?.slug);
+    return (
+      item?.postType === 'blog' &&
+      Boolean(slug) &&
+      !EXCLUDED_POST_SLUGS.has(slug)
+    );
+  })
+  .map((item: any) => {
+    const date = toValidDate(item?.publishedAt) || toValidDate(item?._createdAt);
+    return {
+      slug: normalizeSlug(item?.slug),
+      title: String(item?.title || '').trim(),
+      excerpt: String(item?.excerpt || '').trim(),
+      date,
+    };
+  })
+  .filter((item) => Boolean(item.slug && item.title))
+  .sort((a, b) => (b.date?.getTime() || 0) - (a.date?.getTime() || 0))
+  .map((item) => ({
+    slug: item.slug,
+    title: item.title,
+    excerpt: item.excerpt,
+    publishedDisplay: formatPostDate(item.date),
+    publishedIso: item.date ? item.date.toISOString() : '',
+  }));
+
+// ── 6. ProfilePage + Person JSON-LD ────────────────────────────────────────
+const profilePageSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'ProfilePage',
+  '@id': `${PROFILE_URL}#profile-page`,
+  url: PROFILE_URL,
+  name: pageTitle,
+  description: pageDesc,
+  inLanguage: 'en',
+  mainEntity: {
+    '@type': 'Person',
+    '@id': `${PROFILE_URL}#person`,
+    name: 'Han Yuquan',
+    alternateName: 'Hanyuquan',
+    jobTitle: 'General Manager, Bag Manufacturing & Quality Management',
+    description:
+      'General Manager with 28 years of frontline-to-executive bag manufacturing experience, overseeing material control and IQC to OQC quality management across production bases in China and Indonesia.',
+    image: `${SITE_ORIGIN}${AVATAR_PATH}`,
+    url: PROFILE_URL,
+    worksFor: { '@id': `${SITE_ORIGIN}/#indonesia-factory` },
+    knowsAbout: [
+      'Bag material and component control',
+      'Bag manufacturing process and line balancing',
+      'Quality inspection planning (IQC, IPQC, FQC, OQC)',
+      'AQL 2.5 sampling standards',
+      'Zipper, hardware and textile testing',
+      'Shop-floor flow and traceability',
+      'China and Indonesia dual-base production operations',
+    ],
+  },
+};
+const jsonLdProfilePage = JSON.stringify(profilePageSchema).replace(/</g, '\\u003c');
+---
+
+<Layout title={pageTitle} description={pageDesc} keywords={pageKeywords}>
+  <Fragment slot="head">
+    <script type="application/ld+json" is:inline set:html={jsonLdProfilePage} />
+  </Fragment>
+
+  <main class="bg-[#0a0a0a] min-h-screen pt-32 pb-24">
+    <div class="container mx-auto px-6 max-w-5xl">
+
+      <section class="border-b border-gray-900 pb-12">
+        <div class="flex flex-col gap-6 sm:flex-row sm:items-center">
+          <img
+            src={AVATAR_PATH}
+            alt="Han Yuquan, General Manager at Royalbudd"
+            width="96"
+            height="96"
+            decoding="async"
+            class="h-24 w-24 shrink-0 rounded-full object-cover ring-2 ring-[#D4AF37]/40"
+          />
+          <div class="min-w-0">
+            <span class="inline-flex items-center rounded-full border border-[#D4AF37]/40 bg-[#D4AF37]/10 px-3 py-1 text-[10px] font-black uppercase tracking-[0.18em] text-[#D4AF37]">
+              Leadership Profile
+            </span>
+            <h1 class="mt-3 text-4xl font-black tracking-tight text-white md:text-5xl">Han Yuquan</h1>
+            <p class="mt-2 text-base leading-snug text-gray-400 md:text-lg">
+              General Manager · 28 Years in Bag &amp; Handbag Manufacturing
+            </p>
+          </div>
+        </div>
+
+        <ul class="mt-8 flex flex-wrap gap-2.5" aria-label="Profile highlights">
+          {heroBadges.map((badge) => (
+            <li class="inline-flex items-center rounded-full border border-gray-800 bg-[#111111] px-3.5 py-1.5 text-xs font-semibold text-gray-300">
+              {badge}
+            </li>
+          ))}
+        </ul>
+
+        <p class="mt-7 max-w-3xl text-base leading-relaxed text-gray-300 md:text-lg">{heroSummary}</p>
+      </section>
+
+      <section class="mt-16">
+        <div class="mb-8">
+          <span class="text-[10px] font-black uppercase tracking-[0.25em] text-[#D4AF37]">Career Path</span>
+          <h2 class="mt-3 text-2xl font-bold text-white md:text-3xl">28 Years, Floor to Management</h2>
+          <p class="mt-3 max-w-3xl leading-relaxed text-gray-400">
+            Four stages trace the route from an operator at the cutting table to the general manager responsible for two production bases.
+          </p>
+        </div>
+
+        <ol class="relative ml-1 space-y-5 border-l border-gray-800 pl-6">
+          {careerStages.map((stage) => (
+            <li class="relative rounded-2xl border border-gray-800 bg-[#111111] p-6">
+              <span aria-hidden="true" class="absolute -left-[30px] top-7 h-3 w-3 rounded-full bg-[#D4AF37] ring-4 ring-[#0a0a0a]"></span>
+              <div class="flex flex-wrap items-center gap-x-3 gap-y-1">
+                <span class="text-[10px] font-black tracking-[0.2em] text-[#D4AF37]">{stage.step}</span>
+                <h3 class="text-lg font-bold text-white">{stage.title}</h3>
+              </div>
+              <p class="mt-2.5 text-sm leading-relaxed text-gray-400">{stage.body}</p>
+            </li>
+          ))}
+        </ol>
+      </section>
+
+      <section class="mt-16">
+        <div class="mb-8">
+          <span class="text-[10px] font-black uppercase tracking-[0.25em] text-[#D4AF37]">Capabilities</span>
+          <h2 class="mt-3 text-2xl font-bold text-white md:text-3xl">Core Technical Capabilities</h2>
+          <p class="mt-3 max-w-3xl leading-relaxed text-gray-400">
+            The technical scope Han Yuquan manages directly, from raw material checks to shipment release.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 gap-5 md:grid-cols-2">
+          {capabilities.map((capability, index) => (
+            <article class:list={[
+              'rounded-2xl border border-gray-800 bg-[#111111] p-6',
+              { 'md:col-span-2': index === capabilities.length - 1 && capabilities.length % 2 === 1 },
+            ]}>
+              <span class="text-[10px] font-black tracking-[0.2em] text-[#D4AF37]">{capability.step}</span>
+              <h3 class="mt-2 text-lg font-bold text-white">{capability.title}</h3>
+              <p class="mt-2.5 text-sm leading-relaxed text-gray-400">{capability.body}</p>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <section class="mt-16">
+        <div class="mb-8">
+          <span class="text-[10px] font-black uppercase tracking-[0.25em] text-[#D4AF37]">Buyer Support</span>
+          <h2 class="mt-3 text-2xl font-bold text-white md:text-3xl">How Han Yuquan Supports Overseas Buyers</h2>
+          <p class="mt-3 max-w-3xl leading-relaxed text-gray-400">
+            Five stages of involvement from the first inquiry to repeat programs.
+          </p>
+        </div>
+
+        <ol class="space-y-3">
+          {buyerSupport.map((stage) => (
+            <li class="grid grid-cols-1 gap-2 rounded-2xl border border-gray-800 bg-[#111111] p-5 sm:grid-cols-[190px_minmax(0,1fr)] sm:gap-6 sm:p-6">
+              <div>
+                <span class="text-[10px] font-black tracking-[0.2em] text-[#D4AF37]">{stage.step}</span>
+                <h3 class="mt-1 text-base font-bold text-white">{stage.title}</h3>
+              </div>
+              <p class="text-sm leading-relaxed text-gray-400">{stage.body}</p>
+            </li>
+          ))}
+        </ol>
+      </section>
+
+      <section class="mt-16">
+        <div class="mb-8">
+          <span class="text-[10px] font-black uppercase tracking-[0.25em] text-[#D4AF37]">Articles</span>
+          <h2 class="mt-3 text-2xl font-bold text-white md:text-3xl">Published Technical Guides</h2>
+          <p class="mt-3 max-w-3xl leading-relaxed text-gray-400">
+            Sourcing guides written under Han Yuquan's name and reviewed with the Royalbudd Jiangmen R&amp;D and QC team.
+          </p>
+        </div>
+
+        {guides.length > 0 ? (
+          <div class="grid grid-cols-1 gap-5 md:grid-cols-2">
+            {guides.map((guide) => (
+              <a
+                href={`/post/${guide.slug}/`}
+                class="group flex flex-col rounded-2xl border border-gray-800 bg-[#111111] p-6 transition-colors hover:border-[#D4AF37]/50"
+              >
+                {guide.publishedDisplay && (
+                  <time datetime={guide.publishedIso} class="text-xs font-bold text-gray-500">
+                    {guide.publishedDisplay}
+                  </time>
+                )}
+                <h3 class="mt-2 text-lg font-bold leading-snug text-white transition-colors group-hover:text-[#D4AF37]">
+                  {guide.title}
+                </h3>
+                {guide.excerpt && (
+                  <p class="mt-3 flex-grow text-sm leading-relaxed text-gray-400">{guide.excerpt}</p>
+                )}
+                <span class="mt-5 inline-flex items-center text-xs font-bold uppercase tracking-wider text-[#D4AF37]">
+                  Read guide <span aria-hidden="true" class="ml-1.5">→</span>
+                </span>
+              </a>
+            ))}
+          </div>
+        ) : (
+          <p class="rounded-2xl border border-gray-800 bg-[#111111] p-6 text-sm text-gray-400">
+            Technical guides are being prepared for publication.
+          </p>
+        )}
+      </section>
+
+      <section class="mt-16 rounded-3xl border border-[#D4AF37]/30 bg-[#111111] p-8 md:p-12">
+        <span class="text-[10px] font-black uppercase tracking-[0.25em] text-[#D4AF37]">Direct Consultation</span>
+        <h2 class="mt-3 text-2xl font-bold text-white md:text-3xl">Discuss materials, sampling or audits directly.</h2>
+        <p class="mt-4 max-w-2xl text-sm leading-relaxed text-gray-400 md:text-base">
+          Buyers can contact Han Yuquan and the Royalbudd team directly on material selection advice, sampling arrangements and factory audit communication.
+        </p>
+        <div class="mt-8 flex flex-col gap-3 sm:flex-row">
+          <a
+            href="/contact/"
+            class="inline-flex items-center justify-center rounded-lg bg-[#D4AF37] px-6 py-3 text-sm font-bold text-gray-900 transition-colors hover:bg-[#C5A028]"
+          >
+            Contact the Team
+          </a>
+          <a
+            href="/manufacturing/indonesia/"
+            class="inline-flex items-center justify-center rounded-lg border border-gray-700 bg-[#0a0a0a] px-6 py-3 text-sm font-bold text-gray-200 transition-colors hover:border-[#D4AF37]/50 hover:text-[#D4AF37]"
+          >
+            Indonesia Facility
+          </a>
+        </div>
+      </section>
+
+    </div>
+  </main>
+</Layout>
