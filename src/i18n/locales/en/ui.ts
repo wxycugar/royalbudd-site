@@ -3,7 +3,9 @@ const enUi = {
     label: 'Language',
     en: 'EN',
     de: 'DE',
-    unavailableTitle: 'Noch nicht auf Deutsch verfügbar',
+    fr: 'FR',
+    unavailableDe: 'Noch nicht auf Deutsch verfügbar',
+    unavailableFr: 'Pas encore disponible en français',
   },
   header: {
     home: 'Home',

@@ -11,20 +11,29 @@ interface Props {
 const { locale = 'en' } = Astro.props;
 const currentYear = new Date().getFullYear();
 const t = getUi(locale).footer;
-const isDe = locale === 'de';
-const trustBadges = isDe
-  ? ['Kawasan Berikat', 'AQL 2.5 Qualitätskontrolle', 'amfori BSCI (Indonesien)', 'REACH-/GRS-Beschaffung']
-  : ['Kawasan Berikat', 'AQL 2.5 QC', 'amfori BSCI (Indonesia)', 'REACH / GRS Sourcing'];
+const isLocalized = locale !== 'en';
+const trustBadges =
+  locale === 'de'
+    ? ['Kawasan Berikat', 'AQL 2.5 Qualitätskontrolle', 'amfori BSCI (Indonesien)', 'REACH-/GRS-Beschaffung']
+    : locale === 'fr'
+      ? ['Kawasan Berikat', 'Contrôle qualité AQL 2.5', 'amfori BSCI (Indonésie)', 'Approvisionnement GRS / matières recyclées']
+      : ['Kawasan Berikat', 'AQL 2.5 QC', 'amfori BSCI (Indonesia)', 'REACH / GRS Sourcing'];
 const youtubeUrl = 'https://www.youtube.com/@RoyalbuddBags';
-const youtubeAriaLabel = isDe
-  ? 'Royalbudd auf YouTube (öffnet in neuem Tab)'
-  : 'Royalbudd on YouTube (opens in new tab)';
+const youtubeAriaLabel =
+  locale === 'de'
+    ? 'Royalbudd auf YouTube (öffnet in neuem Tab)'
+    : locale === 'fr'
+      ? "Royalbudd sur YouTube (s'ouvre dans un nouvel onglet)"
+      : 'Royalbudd on YouTube (opens in new tab)';
 const facebookUrl = 'https://www.facebook.com/royalbuddbags/';
-const facebookAriaLabel = isDe
-  ? 'Royalbudd auf Facebook (öffnet in neuem Tab)'
-  : 'Royalbudd on Facebook (opens in new tab)';
+const facebookAriaLabel =
+  locale === 'de'
+    ? 'Royalbudd auf Facebook (öffnet in neuem Tab)'
+    : locale === 'fr'
+      ? "Royalbudd sur Facebook (s'ouvre dans un nouvel onglet)"
+      : 'Royalbudd on Facebook (opens in new tab)';
 
-const productLinks: Array<{ href: string; label: string; topBorder?: boolean }> = isDe
+const productLinks: Array<{ href: string; label: string; topBorder?: boolean }> = isLocalized
   ? [
       { href: localePath(locale, '/products/'), label: t.links.allProducts },
       { href: localePath(locale, '/products/business-backpacks/'), label: t.links['business-backpacks'] },
@@ -116,7 +125,7 @@ const productLinks: Array<{ href: string; label: string; topBorder?: boolean }> 
 
       <div class="text-xs flex flex-col md:flex-row items-center gap-3 text-center md:text-left">
         <span>&copy; {currentYear} Royalbudd. {t.rights}</span>
-        {!isDe && (
+        {!isLocalized && (
           <>
             <span class="hidden md:inline text-gray-700">|</span>
             <a href="/privacy/" class="hover:text-[#D4AF37] transition-colors">{t.privacy}</a>

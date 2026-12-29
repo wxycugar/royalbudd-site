@@ -1,0 +1,273 @@
+---
+// Fichier : src/pages/fr/compliance.astro
+import Layout from '../../layouts/Layout.astro';
+import FinalCTA from '../../components/FinalCTA.astro';
+import { sanityClient } from "sanity:client";
+import { createImageUrlBuilder } from "@sanity/image-url";
+
+const builder = createImageUrlBuilder(sanityClient);
+function urlFor(source: any) { return source ? builder.image(source).auto('format').url() : ''; }
+
+// Seules les images ESG sont lues depuis Sanity ; tous les textes de conformité sont dans le code,
+// afin que des déclarations anciennes non vérifiées sur les certificats, issues des brouillons CMS, ne soient pas rendues.
+let pageData: any = {};
+try {
+  pageData = (await sanityClient.fetch(`*[_type == "compliancePage"][0]`)) || {};
+} catch {
+  pageData = {};
+}
+
+type CertificateField = { label: string; value: string };
+type CertificateAction = { label: string; href: string };
+type CertificateItem = {
+  title: string;
+  image: string;
+  imageAlt: string;
+  fields: CertificateField[];
+  ratingText?: string;
+  action?: CertificateAction;
+};
+
+const copy = {
+  seo: {
+    title: "Conformité & ESG | Fabrication de sacs avec deux entités juridiques | Royalbudd",
+    description:
+      "Conformité et assurance qualité chez Royalbudd : PT Playworks Industry Indonesia, usine de production agréée en zone franche sous douane (Kawasan Berikat), et Royalbudd Bags (Jiangmen) Co., Ltd. pour la R&D, l’approvisionnement en matières et l’accompagnement des audits tiers.",
+    keywords:
+      "conformité Royalbudd, fabrication de sacs deux entités juridiques, PT Playworks Industry Indonesia, Kawasan Berikat zone franche sous douane, Royalbudd Bags (Jiangmen), contrôle qualité AQL 2.5, audits tiers commandés par les acheteurs, matières conformes aux exigences réglementaires, matières recyclées conformes GRS",
+  },
+  hero: {
+    badge: "Conformité avec deux entités juridiques",
+    title: "Conformité et assurance qualité sur deux sites.",
+    intro:
+      "Royalbudd opère à travers deux entités de fabrication juridiquement indépendantes, en Chine et en Indonésie. Les sections suivantes présentent les responsabilités, les contrôles qualité, l’approvisionnement en matières et l’accompagnement des audits de chacune des deux entités.",
+  },
+  certificatesTitle: "Justificatifs",
+  viewDocumentLabel: "Voir le document (s’ouvre dans un nouvel onglet)",
+  entities: [
+    {
+      key: 'indonesia',
+      sectionLabel: "Volet A · Site de production Indonésie",
+      name: "PT Playworks Industry Indonesia",
+      positioning: "Production en série et export optimisé sur le plan douanier",
+      location: "Jl. Raya Tegal-Pemalang KM 10, Maribaya, Kramat, Tegal, Central Java 52181, Indonesia",
+      intro:
+        "Production OEM/ODM en série évolutive à partir de 500 pièces / modèle, sous surveillance douanière à Java central.",
+      highlights: [
+        {
+          title: "Usine de production agréée en zone franche sous douane (Kawasan Berikat)",
+          desc: "PT Playworks Industry Indonesia exploite une usine située à Java central, placée sous surveillance douanière (Kawasan Berikat). Le dédouanement des matières premières importées et des produits finis exportés est documenté de manière traçable ; les matières premières importées éligibles bénéficient de l’exemption de droits d’importation et de TVA/PPh 22.",
+        },
+        {
+          title: "Contrôle qualité interne à plusieurs niveaux et inspection AQL 2.5",
+          desc: "Les matières à réception, la production en cours et les produits finis font l’objet de plusieurs contrôles qualité internes. Le contrôle final avant expédition est réalisé selon AQL 2.5 pour l’aspect, la finition, la fonctionnalité et l’emballage.",
+        },
+        {
+          title: "Accompagnement des audits tiers commandés par les acheteurs",
+          desc: "Les audits et inspections réalisés par des tiers désignés par les acheteurs sont accompagnés sur demande, notamment les audits amfori BSCI, SGS et Intertek, dans le périmètre défini par l’acheteur.",
+        },
+      ],
+      certificates: [
+        {
+          title: "Usine de production agréée en zone franche sous douane (Kawasan Berikat)",
+          image: '/images/certs/pt-playworks-kawasan-berikat-2026.jpg',
+          imageAlt: "Décision d’agrément en zone franche sous douane n° 280/MK/WBC.10/2026 pour PT Playworks Industry Indonesia (aperçu page 1)",
+          fields: [
+            { label: "Titulaire du document", value: "PT Playworks Industry Indonesia" },
+            { label: "Autorité émettrice", value: "Ministry of Finance of the Republic of Indonesia (Kementerian Keuangan RI)" },
+            { label: "Numéro de référence", value: "Décret n° 280/MK/WBC.10/2026 (modifiant le décret n° 202/MK/WBC.10/2026)" },
+            { label: "Statut", value: "Actif / vérifié" },
+          ],
+        },
+        {
+          title: "Audit de conformité sociale amfori BSCI",
+          image: '/images/certs/pt-playworks-amfori-bsci-2026-2028.jpg',
+          imageAlt: "Rapport de suivi amfori BSCI pour PT Playworks Industry Indonesia (aperçu page 1)",
+          fields: [
+            { label: "Titulaire du document", value: "PT Playworks Industry Indonesia" },
+            { label: "Partenaire d’audit", value: "ABS Quality Evaluations Inc." },
+            { label: "Type d’audit", value: "Audit complet — entièrement inopiné" },
+            { label: "Identifiants de vérification", value: "amfori ID 360-000493-000 / Site amfori ID 360-000493-001 / Monitoring ID 26-0407197" },
+            { label: "Validité", value: "Valable jusqu’au 2028-06-03" },
+          ],
+          ratingText: "Note globale : B (audit inopiné)",
+          action: { label: "Demander le rapport d’audit complet", href: "/fr/request-audit/" },
+        },
+      ] as CertificateItem[],
+    },
+    {
+      key: 'jiangmen',
+      sectionLabel: "Volet B · Centre R&D et petites séries en Chine",
+      name: "Royalbudd Bags (Jiangmen) Co., Ltd.",
+      positioning: "R&D, prototypage rapide et petites séries haut de gamme",
+      location: "No. 21-2, Haitanwei, Zhoujun, Pengjiang District, Jiangmen, Guangdong 529000, China",
+      intro:
+        "Développement intégré, prototypage rapide et petites séries haut de gamme à partir de 200 pièces / modèle à Jiangmen, Guangdong.",
+      highlights: [
+        {
+          title: "Processus R&D, prototypage et contrôle qualité des petites séries à Jiangmen",
+          desc: "Royalbudd Bags (Jiangmen) Co., Ltd. coordonne l’évaluation 3D et technique sous 48 heures, les échantillons physiques en 7–15 jours ouvrés et les petites séries haut de gamme à partir de 200 pièces / modèle. Les contrôles à plusieurs niveaux comprennent la validation des matières sur l’échantillon de pré-production (PPS), l’approbation de l’échantillon et le contrôle final.",
+        },
+        {
+          title: "Approvisionnement conforme en matières et contrôle par lot",
+          desc: "Nous approvisionnons des matières de base conformes aux exigences des marchés visés ; des matières recyclées conformes GRS sont disponibles sur demande pour les programmes appropriés. Des essais par lot réalisés par des laboratoires accrédités peuvent être commandés conformément aux spécifications de la commande.",
+        },
+        {
+          title: "Audits vidéo et sur site planifiés par les acheteurs",
+          desc: "Les acheteurs peuvent convenir de visites vidéo en direct ou de visites sur site afin d’examiner l’atelier de prototypage, le contrôle des matières et les lignes de petites séries à Jiangmen, dans le cadre de la qualification des fournisseurs.",
+        },
+      ],
+      certificates: [] as CertificateItem[],
+    },
+  ],
+  esgTitle: "Pratiques environnementales et sociales",
+  esg: [
+    {
+      title: "Approvisionnement durable en matières",
+      desc: "Des matières recyclées conformes GRS et des options RPET sont disponibles sur demande pour les programmes appropriés ; s’y ajoutent des matières de base conformes aux exigences réglementaires des marchés visés. Des essais par lot réalisés par des tiers et la documentation correspondante peuvent être fournis selon les exigences du marché cible.",
+      image: pageData?.esgInitiatives?.[0]?.image || null,
+    },
+    {
+      title: "Normes de droit du travail et sécurité au travail",
+      desc: "Les deux entités appliquent le droit du travail local en Chine et en Indonésie, écartent tout recours au travail forcé et au travail des enfants et veillent à des conditions de travail sûres et ergonomiques dans le prototypage comme dans la production.",
+      image: pageData?.esgInitiatives?.[1]?.image || null,
+    },
+  ],
+};
+---
+
+<Layout
+  locale="fr"
+  title={copy.seo.title}
+  description={copy.seo.description}
+  keywords={copy.seo.keywords}
+>
+  <main class="bg-[#0a0a0a] min-h-screen">
+
+    <section class="relative pt-32 pb-20 overflow-hidden border-b border-gray-900">
+      <div class="container mx-auto px-6 relative z-10 text-center">
+        <span class="inline-block py-1.5 px-4 border border-green-500/40 bg-green-500/5 text-green-500 text-[10px] font-black tracking-[0.3em] uppercase rounded-full mb-8">
+          {copy.hero.badge}
+        </span>
+        <h1 class="text-4xl md:text-6xl font-black text-white mb-8 tracking-tighter leading-tight max-w-4xl mx-auto uppercase">
+          {copy.hero.title}
+        </h1>
+        <p class="text-gray-500 text-lg max-w-3xl mx-auto leading-relaxed">
+          {copy.hero.intro}
+        </p>
+      </div>
+      <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[600px] h-[600px] bg-green-900/10 blur-[120px] rounded-full pointer-events-none"></div>
+    </section>
+
+    {copy.entities.map((entity, index) => (
+      <section class={`py-20 border-t border-gray-900 ${index % 2 === 0 ? 'bg-[#0d0d0d]' : 'bg-[#111111]'}`}>
+        <div class="container mx-auto px-6">
+          <div class="max-w-4xl mb-12">
+            <span class="block text-green-500 text-[10px] font-black tracking-[0.25em] uppercase mb-4">{entity.sectionLabel}</span>
+            <h2 class="text-3xl md:text-5xl font-black text-white mb-3 leading-tight tracking-tight">{entity.name}</h2>
+            <p class="text-[#D4AF37] font-bold text-lg md:text-xl mb-3">{entity.positioning}</p>
+            <p class="text-gray-500 text-sm tracking-wider leading-relaxed">{entity.location}</p>
+            <p class="text-gray-400 leading-relaxed mt-5">{entity.intro}</p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            {entity.highlights.map((item) => (
+              <div class="bg-[#0a0a0a] border border-gray-800 rounded-2xl p-6 hover:border-[#D4AF37]/40 transition-colors">
+                <div class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-[#D4AF37]/10 text-[#D4AF37] mb-5">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                </div>
+                <h3 class="text-white font-bold text-lg mb-3 leading-snug">{item.title}</h3>
+                <p class="text-gray-400 text-sm leading-relaxed">{item.desc}</p>
+              </div>
+            ))}
+          </div>
+
+          {entity.certificates.length > 0 && (
+            <div class="mt-12">
+              <h3 class="text-xl font-bold text-white mb-6">{copy.certificatesTitle}</h3>
+              <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                {entity.certificates.map((cert: CertificateItem) => (
+                  <article class="bg-[#0a0a0a] border border-gray-800 rounded-2xl overflow-hidden flex flex-col sm:flex-row">
+                    <a
+                      href={cert.image}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={`${copy.viewDocumentLabel}: ${cert.title}`}
+                      class="sm:w-48 shrink-0 bg-white p-3 flex items-center justify-center relative group"
+                    >
+                      <img
+                        src={cert.image}
+                        alt={cert.imageAlt}
+                        loading="lazy"
+                        decoding="async"
+                        class="w-full h-auto max-h-[340px] object-contain"
+                      />
+                      <span class="absolute bottom-2 left-2 right-2 text-center bg-black/75 text-white text-[10px] font-bold uppercase tracking-wider px-2 py-1 rounded opacity-90 group-hover:bg-[#D4AF37] group-hover:text-black transition-colors">
+                        {copy.viewDocumentLabel}
+                      </span>
+                    </a>
+                    <div class="p-6 flex flex-col flex-1">
+                      <h4 class="text-white font-bold text-lg leading-snug mb-4">{cert.title}</h4>
+                      <dl class="space-y-3 text-sm">
+                        {cert.fields.map((field) => (
+                          <div>
+                            <dt class="text-gray-500 text-[10px] uppercase tracking-widest font-semibold">{field.label}</dt>
+                            <dd class="text-gray-300 leading-relaxed mt-0.5">{field.value}</dd>
+                          </div>
+                        ))}
+                      </dl>
+                      {cert.ratingText && (
+                        <p class="mt-4 text-[#D4AF37] text-sm font-bold">{cert.ratingText}</p>
+                      )}
+                      {cert.action && (
+                        <div class="mt-auto pt-5">
+                          <a
+                            href={cert.action.href}
+                            class="inline-flex items-center justify-center bg-[#D4AF37] text-gray-900 font-bold text-sm px-5 py-3 rounded-lg hover:bg-[#C5A028] transition-colors"
+                          >
+                            {cert.action.label}
+                          </a>
+                        </div>
+                      )}
+                    </div>
+                  </article>
+                ))}
+              </div>
+            </div>
+          )}
+
+        </div>
+      </section>
+    ))}
+
+    <section class="py-24 bg-[#0a0a0a] border-t border-gray-900">
+      <div class="container mx-auto px-6">
+        <div class="text-center mb-16">
+          <span class="block text-[#D4AF37] text-[10px] font-black tracking-[0.3em] uppercase mb-3">ESG</span>
+          <h2 class="text-3xl font-black text-white uppercase tracking-wider">{copy.esgTitle}</h2>
+          <div class="w-16 h-1 bg-[#D4AF37] mx-auto mt-6"></div>
+        </div>
+        <div class="flex flex-col gap-20">
+          {copy.esg.map((item, index) => (
+            <div class={`flex flex-col ${item.image ? (index % 2 === 1 ? 'md:flex-row-reverse' : 'md:flex-row') : ''} gap-12 items-center`}>
+              {item.image && (
+                <div class="w-full md:w-1/2 aspect-video bg-[#111111] border border-gray-800 rounded-3xl overflow-hidden relative group">
+                  <img src={urlFor(item.image)} alt={item.title} class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 opacity-80 group-hover:opacity-100" />
+                </div>
+              )}
+              <div class={item.image ? 'w-full md:w-1/2' : 'w-full max-w-3xl'}>
+                <div class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-[#D4AF37]/10 text-[#D4AF37] mb-6">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"></path></svg>
+                </div>
+                <h3 class="text-3xl font-black text-white mb-6 leading-tight">{item.title}</h3>
+                <p class="text-gray-400 text-lg leading-relaxed">{item.desc}</p>
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <FinalCTA locale="fr" />
+  </main>
+</Layout>

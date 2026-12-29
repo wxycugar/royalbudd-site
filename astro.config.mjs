@@ -30,8 +30,10 @@ export default defineConfig({
   }), sitemap({
     filter: (page) => {
       const { pathname } = new URL(page);
-      if (pathname.startsWith('/products/p/')) {
-        return INDEXABLE_PRODUCT_PATHS.has(pathname);
+      const localizedProductMatch = pathname.match(/^\/(?:de|fr)(\/products\/p\/.*)$/);
+      if (pathname.startsWith('/products/p/') || localizedProductMatch) {
+        const canonicalPath = localizedProductMatch ? localizedProductMatch[1] : pathname;
+        return INDEXABLE_PRODUCT_PATHS.has(canonicalPath);
       }
       return true;
     },

@@ -1,4 +1,4 @@
-export const LOCALES = ['en', 'de'] as const;
+export const LOCALES = ['en', 'de', 'fr'] as const;
 export type Locale = (typeof LOCALES)[number];
 export const DEFAULT_LOCALE: Locale = 'en';
 export const SITE_URL = 'https://www.royalbudd.com';
@@ -9,7 +9,9 @@ export function isLocale(value: unknown): value is Locale {
 
 export function getLocaleFromPath(pathname: string | undefined | null): Locale {
   const path = String(pathname || '/');
-  return path === '/de' || path.startsWith('/de/') ? 'de' : 'en';
+  if (path === '/fr' || path.startsWith('/fr/')) return 'fr';
+  if (path === '/de' || path.startsWith('/de/')) return 'de';
+  return 'en';
 }
 
 export function localePath(locale: Locale, path: string): string {

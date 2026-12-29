@@ -203,7 +203,8 @@ async function parsePayload(request) {
 
 function validateInquiry(data) {
   const formType = clean(data.form_type).toLowerCase() === 'audit' ? 'audit' : 'inquiry';
-  const locale = clean(data.locale).toLowerCase() === 'de' ? 'de' : 'en';
+  const rawLocale = clean(data.locale).toLowerCase();
+  const locale = ['en', 'de', 'fr'].includes(rawLocale) ? rawLocale : 'en';
   const required = formType === 'audit'
     ? ['company', 'email']
     : ['name', 'company', 'country', 'email', 'phone', 'message'];

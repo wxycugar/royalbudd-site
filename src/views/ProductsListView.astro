@@ -27,7 +27,7 @@ interface Props {
 const { locale = 'en', pageParam } = Astro.props;
 const t = getUi(locale).listing;
 const ui = getUi(locale);
-const isDe = locale === 'de';
+const isLocalized = locale !== 'en';
 
 const builder = imageUrlBuilder(sanityClient);
 const PAGE_SIZE = 12;
@@ -62,7 +62,7 @@ if (segments.length === 0) {
 }
 
 const { products: catalogProducts } = await getCatalog();
-const products = isDe ? getLocalizedPilotProducts(catalogProducts, 'de') : catalogProducts;
+const products = isLocalized ? getLocalizedPilotProducts(catalogProducts, locale) : catalogProducts;
 
 const currentCategory = getCategoryBySlugLocalized(locale, catSlug);
 const currentSubCategory = getChildCategoryBySlugLocalized(locale, catSlug, subCatSlug);
@@ -125,6 +125,23 @@ if (locale === 'de') {
     if (pageNum > 1) seoTitle += ` - Seite ${pageNum}`;
   } else if (pageNum > 1) {
     seoTitle = `Alle Taschenprodukte - Seite ${pageNum} | Royalbudd`;
+  }
+} else if (locale === 'fr') {
+  seoTitle = t.seo.allTitle;
+  seoDescription = t.seo.allDescription;
+  seoKeywords = t.seo.allKeywords;
+  if (currentSubCategory && currentCategory) {
+    seoTitle = `${currentSubCategory.title} - ${currentCategory.title} | Royalbudd`;
+    seoDescription = `Fabricant OEM/ODM de ${currentSubCategory.title.toLowerCase()} dans la gamme ${currentCategory.title}. R&D et échantillonnage à Jiangmen, Chine (7–15 jours ouvrés), MOQ 200 pièces en Chine et 500 pièces en Indonésie ; production en série dans notre usine sous douane (Kawasan Berikat) à Java central, Indonésie.`;
+    seoKeywords = `${currentSubCategory.title}, ${currentCategory.title}, fabricant OEM de sacs, sacs personnalisés Chine`;
+    if (pageNum > 1) seoTitle += ` - Page ${pageNum}`;
+  } else if (currentCategory) {
+    seoTitle = currentCategory.metaTitle;
+    seoDescription = currentCategory.metaDescription;
+    seoKeywords = `${currentCategory.title}, fabricant OEM de sacs, sacs personnalisés Chine, usine de sacs Jiangmen, usine de sacs Indonésie, usine sous douane Kawasan Berikat`;
+    if (pageNum > 1) seoTitle += ` - Page ${pageNum}`;
+  } else if (pageNum > 1) {
+    seoTitle = `Tous les sacs - Page ${pageNum} | Royalbudd`;
   }
 } else {
   seoTitle = 'All Bag Products | OEM Bag Manufacturer | Royalbudd';

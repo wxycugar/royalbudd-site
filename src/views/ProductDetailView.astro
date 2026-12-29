@@ -1,5 +1,5 @@
 ---
-// 产品详情共享视图（英文与德语共用；德语仅渲染有完整覆盖层的试点产品）
+// 产品详情共享视图（英文、德语、法语共用；德语/法语仅渲染有完整覆盖层的活跃 B2B 产品）
 import Layout from '../layouts/Layout.astro';
 import FinalCTA from '../components/FinalCTA.astro';
 import LogoMoldTimeline from '../components/LogoMoldTimeline.astro';
@@ -18,7 +18,7 @@ interface Props {
 
 const { locale = 'en', slugParam } = Astro.props;
 const t = getUi(locale).productDetail;
-const isDe = locale === 'de';
+const isLocalized = locale !== 'en';
 
 const builder = imageUrlBuilder(sanityClient);
 function urlFor(source: any) { return builder.image(source).auto('format'); }
@@ -41,7 +41,7 @@ const galleryItems = galleryImages.map((img: any) => ({
   alt: String(img?.alt || product.title || '').trim(),
 }));
 const colorItems = (Array.isArray(product.colors) ? product.colors : []).map((color: any) => ({
-  name: color?.name || color?.hex || (isDe ? 'Farbe' : 'Color'),
+  name: color?.name || color?.hex || (locale === 'de' ? 'Farbe' : locale === 'fr' ? 'Couleur' : 'Color'),
   hex: color?.hex || '#000000',
   imageSrc: color?.image ? urlFor(color.image).width(1200).url() : '',
   imageKey: color?.image ? imageKey(color.image) : '',
@@ -61,13 +61,15 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site || SITE_URL).href;
 const hasB2B = Boolean(
   product.fobRange || product.b2bSpecs?.length || product.faqs?.length || product.originOptions?.length
 );
-// 英文遗留老品（非 24 款核心 B2B 产品）保留页面可访问，但不参与索引
-const noindex = !isDe && !hasB2B;
+// 仅英文遗留老品（非活跃 B2B 产品）不参与索引；DE/FR 本地化活跃产品页必须可索引
+const noindex = locale === 'en' && !hasB2B;
 
 function formatFob(range: any) {
   if (!range) return '';
-  if (isDe) {
-    const fmt = (n: number) => Number(n).toLocaleString('de-DE', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  if (locale === 'de' || locale === 'fr') {
+    const intlLocale = locale === 'de' ? 'de-DE' : 'fr-FR';
+    const fmt = (n: number) =>
+      Number(n).toLocaleString(intlLocale, { minimumFractionDigits: 2, maximumFractionDigits: 2 });
     return `${fmt(range.min)}–${fmt(range.max)} ${range.currency || 'USD'} / ${range.unit}`;
   }
   const symbol = range.currency === 'USD' ? '$' : `${range.currency} `;
@@ -111,7 +113,7 @@ if (hasB2B) {
   if (!fob) {
     additionalProperty.push({
       '@type': 'PropertyValue',
-      name: isDe ? 'Preisgestaltung' : 'Pricing',
+      name: locale === 'de' ? 'Preisgestaltung' : locale === 'fr' ? 'Tarification' : 'Pricing',
       value: t.customQuote,
     });
   }
@@ -135,7 +137,7 @@ const jsonLdFaq =
     : '';
 
 const toAbsoluteUrl = (path: string) => new URL(path, Astro.site || SITE_URL).href;
-const categorySlugForCrumb = isDe
+const categorySlugForCrumb = isLocalized
   ? (product.categorySlugs || []).find((s: string) => ['business-backpacks', 'school-backpacks', 'everyday-travel-backpacks'].includes(s)) || product.category?.value
   : product.category?.value;
 const categoryCrumb = categorySlugForCrumb
@@ -187,13 +189,13 @@ function stripBadgeIcon(value: unknown, fallback: string) {
     .trim();
   return cleaned || fallback;
 }
-const badgeSupportLabel = isDe ? t.badgeSupport : stripBadgeIcon(product.tag2, t.badgeSupport);
-const badgeLabel = isDe ? t.badgeBlank : stripBadgeIcon(product.tag3, t.badgeBlank);
+const badgeSupportLabel = isLocalized ? t.badgeSupport : stripBadgeIcon(product.tag2, t.badgeSupport);
+const badgeLabel = isLocalized ? t.badgeBlank : stripBadgeIcon(product.tag3, t.badgeBlank);
 const fobReferenceLine = fob
   ? `${formatMessage(t.fobReferenceLinePrefix, { basis: fob.basis })}${t.fobNoteSuffix}`
   : '';
-const thumbAlt = isDe ? 'Vorschaubild' : 'Thumb';
-const breadcrumbAria = isDe ? 'Brotkrümelnavigation' : 'Breadcrumb';
+const thumbAlt = locale === 'de' ? 'Vorschaubild' : locale === 'fr' ? 'Vignette' : 'Thumb';
+const breadcrumbAria = locale === 'de' ? 'Brotkrümelnavigation' : locale === 'fr' ? "Fil d'Ariane" : 'Breadcrumb';
 ---
 
 <Layout
@@ -307,7 +309,7 @@ const breadcrumbAria = isDe ? 'Brotkrümelnavigation' : 'Breadcrumb';
             ) : hasB2B ? (
               <span>{t.customQuote}<span class="block text-gray-500 text-xs font-semibold tracking-normal mt-2">{t.customQuoteSub}</span></span>
             ) : (
-              product.price || (isDe ? 'Preis auf Anfrage' : 'Inquire for Price')
+              product.price || (locale === 'de' ? 'Preis auf Anfrage' : locale === 'fr' ? 'Prix sur demande' : 'Inquire for Price')
             )}
           </div>
 
@@ -619,24 +621,24 @@ const breadcrumbAria = isDe ? 'Brotkrümelnavigation' : 'Breadcrumb';
         };
 
         const clearThumbActive = () => {
-            thumbs.forEach((t) => t.classList.remove(...THUMB_ACTIVE_CLASSES));
+            for (const t of thumbs) t.classList.remove(...THUMB_ACTIVE_CLASSES);
         };
         const activateThumb = (thumb) => {
             thumb.classList.add(...THUMB_ACTIVE_CLASSES);
         };
 
         const setSwatchActive = (activeSwatch) => {
-            colorSwatches.forEach((c) => {
+            for (const c of colorSwatches) {
                 const isActive = c === activeSwatch;
                 const hasImage = c.dataset.hasImage === 'true';
                 c.classList.toggle('ring-gray-400', isActive);
                 c.classList.toggle('ring-transparent', !isActive);
                 c.classList.toggle('hover:ring-gray-600', hasImage && !isActive);
                 c.setAttribute('aria-pressed', isActive ? 'true' : 'false');
-            });
+            }
         };
 
-        thumbs.forEach((thumb) => {
+        for (const thumb of thumbs) {
             thumb.addEventListener('click', function () {
                 const newSrc = this.getAttribute('data-full-src');
                 if (!newSrc) return;
@@ -649,9 +651,9 @@ const breadcrumbAria = isDe ? 'Brotkrümelnavigation' : 'Breadcrumb';
                 );
                 setSwatchActive(matchedSwatch || null);
             });
-        });
+        }
 
-        colorSwatches.forEach((swatch) => {
+        for (const swatch of colorSwatches) {
             swatch.addEventListener('click', function () {
                 const hasImage = this.dataset.hasImage === 'true';
                 const colorSrc = this.getAttribute('data-color-src');
@@ -660,11 +662,11 @@ const breadcrumbAria = isDe ? 'Brotkrümelnavigation' : 'Breadcrumb';
                 setMainImage(colorSrc, getImageKey(this), this.getAttribute('data-color-alt'));
                 setSwatchActive(this);
                 clearThumbActive();
-                thumbs.forEach((thumb) => {
+                for (const thumb of thumbs) {
                     if (sameImage(thumb, this)) activateThumb(thumb);
-                });
+                }
             });
-        });
+        }
     });
   </script>
 

@@ -17,11 +17,11 @@ const whatsappLink = 'https://wa.me/8618872711490';
 const coreCategories = getCategoriesByGroupLocalized(locale, 'core');
 const supportingCategories = locale === 'en' ? getCategoriesByGroupLocalized(locale, 'supporting') : [];
 const secondaryCategories = locale === 'en' ? getCategoriesByGroupLocalized(locale, 'secondary') : [];
-const isDe = locale === 'de';
-const desktopNavClass = isDe ? 'hidden lg:flex items-center gap-4 xl:gap-6' : 'hidden lg:flex items-center gap-8';
-const desktopLinkClass = `font-bold text-gray-300 hover:text-[#D4AF37] transition-colors uppercase tracking-wider whitespace-nowrap ${isDe ? 'text-[13px] xl:text-sm' : 'text-sm'}`;
-const productMenuClass = isDe ? 'w-72' : 'w-72';
-const manufacturingMenuClass = isDe ? 'w-64' : 'w-56';
+const isLocalized = locale !== 'en';
+const desktopNavClass = isLocalized ? 'hidden lg:flex items-center gap-4 xl:gap-6' : 'hidden lg:flex items-center gap-8';
+const desktopLinkClass = `font-bold text-gray-300 hover:text-[#D4AF37] transition-colors uppercase tracking-wider whitespace-nowrap ${isLocalized ? 'text-[13px] xl:text-sm' : 'text-sm'}`;
+const productMenuClass = isLocalized ? 'w-72' : 'w-72';
+const manufacturingMenuClass = isLocalized ? 'w-64' : 'w-56';
 ---
 
 <header class="fixed w-full top-0 z-50 bg-[#0a0a0a]/90 backdrop-blur-md border-b border-white/5 transition-all duration-300">
@@ -32,7 +32,7 @@ const manufacturingMenuClass = isDe ? 'w-64' : 'w-56';
     </a>
 
     <nav class={desktopNavClass}>
-      <a href={localePath(locale, '/')} class={`${desktopLinkClass} ${isDe ? '' : 'text-white'}`}>{t.home}</a>
+      <a href={localePath(locale, '/')} class={`${desktopLinkClass} ${isLocalized ? '' : 'text-white'}`}>{t.home}</a>
 
       <div class="group relative py-6">
         <a href={localePath(locale, '/products/')} class={`${desktopLinkClass} flex items-center`}>
@@ -87,7 +87,7 @@ const manufacturingMenuClass = isDe ? 'w-64' : 'w-56';
       <a href={localePath(locale, '/compliance/')} class={desktopLinkClass}>{t.complianceEsg}</a>
       <a href={localePath(locale, '/rd/')} class={desktopLinkClass}>{t.rd}</a>
 
-      {!isDe && (
+      {!isLocalized && (
         <div class="group relative py-6">
           <button class={`${desktopLinkClass} flex items-center`} type="button">
             {t.newsBlog}
@@ -111,7 +111,7 @@ const manufacturingMenuClass = isDe ? 'w-64' : 'w-56';
       </a>
     </div>
 
-    <button id="mobile-menu-btn" class="lg:hidden text-gray-300 hover:text-[#D4AF37] transition-colors focus:outline-none" aria-label={isDe ? 'Menü' : 'Menu'} type="button">
+    <button id="mobile-menu-btn" class="lg:hidden text-gray-300 hover:text-[#D4AF37] transition-colors focus:outline-none" aria-label={locale === 'de' ? 'Menü' : 'Menu'} type="button">
       <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
         <path id="menu-icon-path" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
       </svg>
@@ -171,7 +171,7 @@ const manufacturingMenuClass = isDe ? 'w-64' : 'w-56';
       <a href={localePath(locale, '/compliance/')} class="text-lg font-bold text-white border-b border-gray-800 py-3">{t.complianceEsg}</a>
       <a href={localePath(locale, '/rd/')} class="text-lg font-bold text-white border-b border-gray-800 py-3">{t.rd}</a>
 
-      {!isDe && (
+      {!isLocalized && (
         <>
           <div class="border-b border-gray-800 py-3">
             <button class="mobile-dropdown-btn w-full flex justify-between items-center text-lg font-bold text-white focus:outline-none" type="button">
@@ -211,7 +211,7 @@ const manufacturingMenuClass = isDe ? 'w-64' : 'w-56';
       }
 
       const dropdownBtns = document.querySelectorAll('.mobile-dropdown-btn');
-      dropdownBtns.forEach(dropBtn => {
+      for (const dropBtn of dropdownBtns) {
           dropBtn.addEventListener('click', () => {
               const content = dropBtn.nextElementSibling;
               const svg = dropBtn.querySelector('svg');
@@ -220,6 +220,6 @@ const manufacturingMenuClass = isDe ? 'w-64' : 'w-56';
               svg.classList.toggle('rotate-180');
               svg.classList.toggle('text-[#D4AF37]');
           });
-      });
+      }
   });
 </script>

@@ -1,5 +1,5 @@
 ---
-// 江门 + 印尼双基地分工对比模块（英文 / 德语复用）
+// 江门 + 印尼双基地分工对比模块（英文 / 德语 / 法语复用）
 import type { Locale } from '../i18n/config';
 
 interface Props {
@@ -7,9 +7,9 @@ interface Props {
 }
 
 const { locale = 'en' } = Astro.props;
-const isDe = locale === 'de';
 
-const copy = isDe
+const copy =
+  locale === 'de'
   ? {
       eyebrow: 'China + Indonesien (China+1) · Aufgabenteilung',
       title: 'Eine Lieferkette, zwei spezialisierte Standorte.',
@@ -72,6 +72,73 @@ const copy = isDe
           {
             title: 'Hauptkategorien',
             desc: 'Business-Rucksäcke, Schulrucksäcke, Outdoor-Taschen und Werkzeugtaschen.',
+          },
+        ],
+      },
+    }
+  : locale === 'fr'
+  ? {
+      eyebrow: 'Chine + Indonésie (China+1) · Répartition des tâches',
+      title: 'Une chaîne d’approvisionnement, deux sites spécialisés.',
+      intro:
+        'Le modèle China+1 de Royalbudd sépare le développement et la petite série haut de gamme à Jiangmen de la production en série à Java central. Les deux sites appliquent une norme qualité commune et une spécification centrale unique.',
+      china: {
+        badge: 'HUB : CN',
+        title: 'Jiangmen, Chine',
+        subtitle: 'Centre R&D et petite série',
+        note: 'MOQ standard : 200 pièces par modèle',
+        points: [
+          {
+            title: 'R&D et design intégrés',
+            desc: 'Analyse du Tech Pack, modélisation 3D CAO, patronage et sélection des matières pilotés depuis Jiangmen.',
+          },
+          {
+            title: 'Évaluation 3D et technique sous 48 heures',
+            desc: 'Les maquettes 3D et évaluations techniques vous sont retournées sous 48 heures après analyse du Tech Pack.',
+          },
+          {
+            title: 'Échantillons physiques en 7–15 jours ouvrés',
+            desc: 'Échantillonnage après paiement des frais d’échantillon et validation de l’artwork.',
+          },
+          {
+            title: 'Mise en œuvre complexe haut de gamme',
+            desc: 'Constructions complexes, applications de logo et développement de ferrures.',
+          },
+          {
+            title: 'Petites séries flexibles · MOQ 200 pièces',
+            desc: 'Commandes pilotes et multicolores à partir de 200 pièces par modèle.',
+          },
+          {
+            title: 'Chaîne d’approvisionnement et sourcing matières',
+            desc: 'Approvisionnement centralisé et contrôle pré-export avant expédition vers notre usine de Java central.',
+          },
+        ],
+      },
+      indonesia: {
+        badge: 'SITE : ID',
+        title: 'Java central, Indonésie',
+        subtitle: 'PT Playworks Industry Indonesia · Site de production en série',
+        note: 'MOQ standard : 500 pièces par modèle',
+        points: [
+          {
+            title: 'Site de 10 580 m² · 390+ collaborateurs',
+            desc: 'Site dédié à la production en série avec une capacité mensuelle de 100 000+ pièces.',
+          },
+          {
+            title: 'Production en série OEM/ODM à grande échelle · MOQ 500 pièces',
+            desc: 'Commandes en volume à partir de 500 pièces par modèle en 30–55 jours ouvrés après validation de l’échantillon et acompte.',
+          },
+          {
+            title: 'Usine sous douane agréée (Kawasan Berikat)',
+            desc: 'Tissus, fermetures éclair et ferrures importés bénéficient de l’exonération des droits d’importation et de la TVA/PPh 22, ainsi qu’un dédouanement accéléré.',
+          },
+          {
+            title: 'Optimisation tarifaire pour les programmes américains',
+            desc: 'Production exemptée de la Section 301 américaine pour les commandes à destination des États-Unis.',
+          },
+          {
+            title: 'Catégories principales',
+            desc: 'Sacs à dos d’affaires, cartables, sacs outdoor et sacs à outils.',
           },
         ],
       },

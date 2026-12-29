@@ -13,7 +13,7 @@ import type {
 export type { Locale };
 
 export type UiDictionary = typeof import('./locales/en/ui').default;
-export type GermanProductOverlay = {
+export type LocalizedProductOverlay = {
   sku: string;
   slug: string;
   title: string;
@@ -35,6 +35,8 @@ export type GermanProductOverlay = {
   quickSpecs: PilotQuickSpecs;
   cardTitle: string;
 };
+export type GermanProductOverlay = LocalizedProductOverlay;
+export type FrenchProductOverlay = LocalizedProductOverlay;
 
 export type BasePilotProductContent = PilotProductContent;
 
