@@ -164,6 +164,32 @@ if (locale === 'de') {
   }
 }
 
+// 分页页（第 2 页起）生成含页码与当页产品范围的唯一 meta description，避免与第 1 页重复
+if (pageNum > 1) {
+  const rangeStart = start + 1;
+  const rangeEnd = start + pageProducts.length;
+  const isSingle = rangeStart === rangeEnd;
+  const range = isSingle ? String(rangeStart) : `${rangeStart}–${rangeEnd}`;
+  const singularProductWord = locale === 'de' ? 'Produkt' : locale === 'fr' ? 'produit' : 'product';
+  const productWord = isSingle ? singularProductWord : t.productsWord;
+  const categoryLabelRaw = currentSubCategory?.title || currentCategory?.title || '';
+  const label =
+    locale === 'fr' && categoryLabelRaw
+      ? categoryLabelRaw.charAt(0).toLowerCase() + categoryLabelRaw.slice(1)
+      : categoryLabelRaw;
+  seoDescription = formatMessage(
+    label ? t.seo.categoryPageDescription : t.seo.allPageDescription,
+    {
+      page: pageNum,
+      totalPages,
+      range,
+      total: totalProducts,
+      productWord,
+      label,
+    }
+  );
+}
+
 const paginationButtons: { type: string; num: number | null }[] = [];
 for (let n = 1; n <= totalPages; n++) {
   const show = n === 1 || n === totalPages || Math.abs(n - pageNum) <= 2;

@@ -162,6 +162,10 @@ const deUi: UiDictionary = {
       allTitle: 'Alle Taschenprodukte | OEM-Taschenhersteller | Royalbudd',
       allDescription:
         'OEM/ODM-Taschen von Royalbudd: Business-, Schul-, Alltags- und Reiserucksäcke, Laptoptaschen, Messenger-Bags, Sport- und Outdoor-Taschen sowie Werkzeugtaschen.',
+      allPageDescription:
+        'Seite {page} von {totalPages}: {productWord} {range} von {total} OEM/ODM-Taschen von Royalbudd — Rucksäcke, Reisetaschen und Modelle mit individuellem Logo, MOQ 200 Stk.',
+      categoryPageDescription:
+        'Seite {page} von {totalPages}: {productWord} {range} von {total} OEM/ODM {label} von Royalbudd — individuelles Logo, Muster in 7–15 Werktagen und MOQ 200 Stk. in Jiangmen.',
       allKeywords:
         'OEM Taschenhersteller, individueller Rucksackhersteller, Business Rucksack Fabrik, Taschenlieferant China',
     },

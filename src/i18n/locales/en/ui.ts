@@ -160,6 +160,10 @@ const enUi = {
       allTitle: 'All Bag Products | OEM Bag Manufacturer | Royalbudd',
       allDescription:
         'Browse Royalbudd OEM/ODM bags: business, school, everyday & travel backpacks, laptop briefcases, messenger bags, sports & outdoor bags and tool bags.',
+      allPageDescription:
+        'Page {page} of {totalPages}: browse {productWord} {range} of {total} OEM/ODM bags from Royalbudd — backpacks, duffels and custom-logo styles with a 200-pc MOQ.',
+      categoryPageDescription:
+        'Page {page} of {totalPages}: browse {productWord} {range} of {total} OEM/ODM {label} from Royalbudd — custom logo, 7–15 working day samples and 200-pc MOQ in Jiangmen.',
       allKeywords:
         'OEM bag manufacturer, custom backpack manufacturer, business backpack factory, bag supplier China',
     },

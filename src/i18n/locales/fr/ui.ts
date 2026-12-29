@@ -161,7 +161,11 @@ const frUi: UiDictionary = {
     seo: {
       allTitle: 'Tous les sacs | Fabricant de sacs OEM | Royalbudd',
       allDescription:
-        'Sacs OEM/ODM Royalbudd : sacs à dos professionnels, scolaires, quotidiens et de voyage, mallettes pour ordinateur portable, sacs messager, sacs de sport et outdoor, sacs à outils.',
+        'Sacs OEM/ODM Royalbudd : sacs à dos professionnels, scolaires, quotidiens et de voyage, sacs outdoor et sacs à outils. R&D à Jiangmen, MOQ 200 pièces.',
+      allPageDescription:
+        'Page {page} sur {totalPages} : {productWord} {range} sur {total} de la gamme OEM/ODM Royalbudd — sacs à dos, sacs de voyage et modèles avec logo personnalisé, MOQ 200 pièces.',
+      categoryPageDescription:
+        'Page {page} sur {totalPages} : {productWord} {range} sur {total} de {label} OEM/ODM Royalbudd — logo personnalisé, échantillons en 7–15 jours ouvrés, MOQ 200 pièces.',
       allKeywords:
         'fabricant de sacs OEM, fabricant de sacs à dos personnalisés, usine de sacs à dos professionnels, fournisseur de sacs Chine',
     },
