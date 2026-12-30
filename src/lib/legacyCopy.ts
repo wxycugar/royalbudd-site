@@ -18,9 +18,11 @@ const LEGACY_REPLACEMENTS: Array<[RegExp, Replacement]> = [
   [/\b25\s*[–\-—~]\s*30\s*days?\b/gi, '30–55 working days'],
   // Factory identity & contact
   [/PT\s+Playworks\s+Industry\s+Indonesia\s+Industry\s+Indonesia/gi, 'PT Playworks Industry Indonesia'],
-  [/PT\s+PLAYWORKS\s+INDONESIA/gi, 'PT Playworks Industry Indonesia'],
+  // Only legacy ALL-CAPS shorthand is expanded; mixed-case authored copy (e.g.
+  // "PT Playworks Year-End ..." or "PT Playworks Indonesia") is left verbatim.
+  [/PT\s+PLAYWORKS\s+INDONESIA/g, 'PT Playworks Industry Indonesia'],
   // Negative lookahead: do not re-expand the already-correct full legal name produced above.
-  [/PT\s+PLAYWORKS\b(?!\s+Industry\s+Indonesia)/gi, 'PT Playworks Industry Indonesia'],
+  [/PT\s+PLAYWORKS\b(?!\s+Industry\s+Indonesia)/g, 'PT Playworks Industry Indonesia'],
   [/(\+62)\s*812\s*1674(?![\d-])/g, '$1 812-1674-5764'],
   // Phase 5C: unify legal entity names and registered addresses in legacy CMS copy
   [/Jiangmen Royalbudd Luggage Co\.,?\s*Ltd\.?/gi, 'Royalbudd Bags (Jiangmen) Co., Ltd.'],
@@ -45,7 +47,9 @@ const LEGACY_REPLACEMENTS: Array<[RegExp, Replacement]> = [
   ],
   [/duty-free trade advantages of /gi, 'tariff-optimized production of '],
   [/ \(such as Indonesia and Bangladesh\)\. This strategic distribution/gi, ' (Central Java). This strategic distribution'],
-  [/\bSoutheast Asia\b/g, 'Indonesia'],
+  // NOTE: no global "Southeast Asia" -> "Indonesia" catch-all here; sourcing guides
+  // legitimately compare China vs. Southeast Asia hubs (Vietnam/Cambodia), and no
+  // active Sanity document relies on that rewrite.
   [
     /Indonesian and Bangladesh Bases \(The Muscle\)/gi,
     'Indonesia Base (The Muscle)',
