@@ -7,7 +7,7 @@ import PortableTextTable from '../../components/PortableTextTable.astro';
 import PostH2 from '../../components/PostH2.astro';
 import { sanityClient } from "sanity:client";
 import imageUrlBuilder from "@sanity/image-url";
-import { getPosts, normalizeSlug, EXCLUDED_POST_SLUGS } from '../../lib/catalog';
+import { getPosts } from '../../lib/catalog';
 
 const builder = imageUrlBuilder(sanityClient);
 function urlFor(source: any) { return source ? builder.image(source).auto('format').url() : ''; }
@@ -54,21 +54,6 @@ const updatedDisplay = formatPostDate(updatedDate);
 const publishedIso = publishedDate ? publishedDate.toISOString() : '';
 const updatedIso = updatedDate ? updatedDate.toISOString() : publishedIso;
 
-// ── 侧栏「作者文章目录」：复用 getPosts() 全站文章列表（排除旧文，仅保留已发布 blog） ──
-const allPosts = await getPosts();
-const authorArticles = allPosts
-  .filter(
-    (item: any) =>
-      item?.postType === 'blog' && !EXCLUDED_POST_SLUGS.has(normalizeSlug(item?.slug))
-  )
-  .map((item: any) => ({
-    slug: normalizeSlug(item?.slug),
-    title: String(item?.title || '').trim(),
-    date: toValidDate(item?.publishedAt) || toValidDate(item?._createdAt),
-  }))
-  .filter((item) => Boolean(item.slug && item.title))
-  .sort((a, b) => (b.date?.getTime() || 0) - (a.date?.getTime() || 0));
-
 // ── 作者信息（Han Yuquan） ────────────────────────────────────────────────
 const authorBio =
   "Han Yuquan started on the cutting and sewing floor 28 years ago and now serves as General Manager across our China and Indonesia bag production bases. He oversees material sourcing, line balancing, layered QC (IQC to OQC), and AQL 2.5 pre-shipment standards—inspecting stitches, zippers, and bulk schedules firsthand so overseas buyers get consistent delivery.";
@@ -96,7 +81,7 @@ const shareLinks = [
   },
 ];
 
-// ── 为 Portable Text body 中的 h2 生成唯一锚点 id（保留 scroll-mt-28） ──
+// ── 为 Portable Text body 中的 h2 生成唯一锚点 id（保留 scroll-mt-28），并提取本页目录 ──
 function slugifyHeading(text: string): string {
   return String(text || '')
     .normalize('NFKD')
@@ -107,7 +92,8 @@ function slugifyHeading(text: string): string {
     .replace(/^-+|-+$/g, '');
 }
 
-const usedHeadingIds = new Map<string, number>();
+const usedHeadingIds = new Set<string>();
+const tocItems: Array<{ id: string; text: string }> = [];
 const bodyWithHeadingIds = (Array.isArray(post.body) ? post.body : []).map((block: any) => {
   if (block?._type === 'block' && block.style === 'h2') {
     const text = (Array.isArray(block.children) ? block.children : [])
@@ -116,9 +102,14 @@ const bodyWithHeadingIds = (Array.isArray(post.body) ? post.body : []).map((bloc
       .replace(/\s+/g, ' ')
       .trim();
     const base = slugifyHeading(text) || 'section';
-    const seen = usedHeadingIds.get(base) || 0;
-    usedHeadingIds.set(base, seen + 1);
-    const id = seen === 0 ? base : `${base}-${seen + 1}`;
+    let id = base;
+    let suffix = 2;
+    while (usedHeadingIds.has(id)) {
+      id = `${base}-${suffix}`;
+      suffix += 1;
+    }
+    usedHeadingIds.add(id);
+    tocItems.push({ id, text: text || 'Section' });
     return { ...block, id };
   }
   return block;
@@ -266,29 +257,25 @@ const jsonLdBlogPosting = JSON.stringify(blogPostingSchema).replace(/</g, '\\u00
             </div>
           </section>
 
-          <!-- 4. 作者文章目录（跨文章页面跳转） -->
-          {authorArticles.length > 0 && (
+          <!-- 4. 本页章节目录（ON THIS PAGE） -->
+          {tocItems.length > 0 && (
             <section class="border-t border-gray-800/80 pt-6">
-              <p class="text-[10px] font-black uppercase tracking-[0.2em] text-gray-500">ARTICLES BY HAN YUQUAN</p>
-              <nav class="mt-3" aria-label="Articles by Han Yuquan">
+              <p class="text-[10px] font-black uppercase tracking-[0.2em] text-gray-500">ON THIS PAGE</p>
+              <nav class="mt-3" aria-label="On this page">
                 <ul class="border-l border-gray-800">
-                  {authorArticles.map((article) => {
-                    const isCurrent = article.slug === post.slug;
-                    return (
-                      <li>
-                        <a
-                          href={`/post/${article.slug}/`}
-                          aria-current={isCurrent ? 'page' : undefined}
-                          class:list={[
-                            'blog-toc-link block py-1.5 pl-3.5 pr-2 text-[13px] leading-snug text-gray-400 transition-colors hover:text-gray-200',
-                            { 'is-active': isCurrent },
-                          ]}
-                        >
-                          {article.title}
-                        </a>
-                      </li>
-                    );
-                  })}
+                  {tocItems.map((item, index) => (
+                    <li>
+                      <a
+                        href={`#${item.id}`}
+                        class:list={[
+                          'blog-toc-link block py-1.5 pl-3.5 pr-2 text-[13px] leading-snug text-gray-400 transition-colors hover:text-gray-200',
+                          { 'is-active': index === 0 },
+                        ]}
+                      >
+                        {item.text}
+                      </a>
+                    </li>
+                  ))}
                 </ul>
               </nav>
             </section>
@@ -353,6 +340,49 @@ const jsonLdBlogPosting = JSON.stringify(blogPostingSchema).replace(/</g, '\\u00
           if (copied) showCopied();
         });
       }
+
+      // ── 本页目录（ON THIS PAGE）滚动高亮 ──
+      const tocNav = document.querySelector('nav[aria-label="On this page"]');
+      const tocLinks = tocNav ? Array.from(tocNav.querySelectorAll('.blog-toc-link[href^="#"]')) : [];
+      if (tocLinks.length > 0) {
+        const items = tocLinks
+          .map((link) => {
+            const id = decodeURIComponent(link.getAttribute('href').slice(1));
+            const heading = document.getElementById(id);
+            return heading ? { id, link, heading } : null;
+          })
+          .filter(Boolean);
+        if (items.length > 0) {
+          const linkById = new Map(items.map((item) => [item.id, item.link]));
+          let currentId = items[0].id;
+          const setActive = (id) => {
+            items.forEach(({ link }) => {
+              const isActive = link === linkById.get(id);
+              link.classList.toggle('is-active', isActive);
+              if (isActive) link.setAttribute('aria-current', 'location');
+              else link.removeAttribute('aria-current');
+            });
+          };
+          setActive(currentId);
+
+          const visibleIds = new Set();
+          const observer = new IntersectionObserver(
+            (observerEntries) => {
+              observerEntries.forEach((entry) => {
+                if (entry.isIntersecting) visibleIds.add(entry.target.id);
+                else visibleIds.delete(entry.target.id);
+              });
+              const next = items.find(({ id }) => visibleIds.has(id));
+              if (next && next.id !== currentId) {
+                currentId = next.id;
+                setActive(currentId);
+              }
+            },
+            { rootMargin: '-112px 0px -60% 0px', threshold: 0 }
+          );
+          items.forEach(({ heading }) => observer.observe(heading));
+        }
+      }
     })();
   </script>
   
@@ -381,6 +411,8 @@ const jsonLdBlogPosting = JSON.stringify(blogPostingSchema).replace(/</g, '\\u00
     .royal-table tbody td:first-child { color: #ffffff; font-weight: 600; }
     .royal-table tbody tr:nth-child(even) { background: rgba(255, 255, 255, 0.015); }
     .royal-table tbody tr:last-child td { border-bottom: none; }
+    html { scroll-behavior: smooth; }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
     .blog-toc-link { border-left: 2px solid transparent; margin-left: -1px; }
     .blog-toc-link:hover { color: #e5e7eb; }
     .blog-toc-link.is-active { border-left-color: #D4AF37; color: #D4AF37; font-weight: 600; }
