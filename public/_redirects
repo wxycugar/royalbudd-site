@@ -42,9 +42,11 @@
 /products/p/professional-women-s-laptop-tote-bag-private-label /products/p/professional-womens-laptop-tote-bag/ 301
 /products/p/professional-women-s-laptop-tote-bag-private-label/ /products/p/professional-womens-laptop-tote-bag/ 301
 
-# ===== 含大写/下划线的文章 slug → 全小写短横线 =====
-/post/2026_Bag_Sourcing_Trends /post/2026-bag-sourcing-trends/ 301
-/post/2026_Bag_Sourcing_Trends/ /post/2026-bag-sourcing-trends/ 301
+# ===== 已下线的旧文章 2026 Bag Sourcing Trends（含旧大小写/下划线 slug）→ 博客列表 =====
+/post/2026-bag-sourcing-trends /blog/ 301
+/post/2026-bag-sourcing-trends/ /blog/ 301
+/post/2026_Bag_Sourcing_Trends /blog/ 301
+/post/2026_Bag_Sourcing_Trends/ /blog/ 301
 
 # ===== Phase 5A：旧孟加拉工厂页 → 印尼工厂页 =====
 /manufacturing/bangladesh /manufacturing/indonesia/ 301
