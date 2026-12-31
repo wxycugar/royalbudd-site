@@ -19,13 +19,15 @@ export const FRENCH_PRODUCT_SLUGS = Object.values(FR_PRODUCT_OVERLAYS).map((item
 export const FRENCH_PRODUCT_SKU_SET = new Set<string>(FRENCH_PRODUCT_SKUS);
 export const FRENCH_PRODUCT_SLUG_SET = new Set<string>(FRENCH_PRODUCT_SLUGS);
 
-// 7 core static pages
+// 9 core static pages
 const CORE_STATIC_PATHS = [
   '/',
   '/manufacturing/china/',
   '/manufacturing/indonesia/',
   '/compliance/',
-  '/rd/',
+  '/oem-odm/',
+  '/backpack-manufacturer/',
+  '/school-backpack-manufacturer/',
   '/request-audit/',
   '/contact/',
 ];
@@ -58,7 +60,7 @@ function localePathFor(locale: 'de' | 'fr', enPath: string): string {
 
 const ALL_EN_PATHS = [...CORE_STATIC_PATHS, ...LISTING_PATHS, ...PRODUCT_PATHS];
 
-// 39 route triplets: EN path + DE path + FR path
+// 41 route triplets: EN path + DE path + FR path
 export const ROUTE_TRIPLETS: RouteTriplet[] = ALL_EN_PATHS.map((en) => ({
   en,
   de: localePathFor('de', en),

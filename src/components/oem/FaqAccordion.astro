@@ -1,0 +1,32 @@
+---
+import type { FaqSection } from '../../data/oemOdmContent/types';
+
+interface Props {
+  faq: FaqSection;
+}
+
+const { faq } = Astro.props;
+---
+
+<section class="py-20 md:py-24 border-t border-gray-900" aria-labelledby="oem-faq-title">
+  <div class="container mx-auto px-6">
+    <div class="max-w-3xl">
+      <span class="text-[#D4AF37] text-[10px] font-black tracking-[0.3em] uppercase mb-3 block">{faq.eyebrow}</span>
+      <h2 id="oem-faq-title" class="text-3xl md:text-4xl lg:text-[2.6rem] font-black text-white tracking-tight leading-[1.12] mb-10">{faq.title}</h2>
+    </div>
+
+    <div class="space-y-4 max-w-4xl">
+      {faq.items.map((item) => (
+        <details class="group bg-[#111111] border border-gray-800 rounded-2xl overflow-hidden open:border-[#D4AF37]/50 transition-colors">
+          <summary class="w-full text-left px-6 md:px-8 py-6 flex justify-between items-center cursor-pointer list-none [&::-webkit-details-marker]:hidden">
+            <span class="text-base md:text-lg font-bold text-gray-200 pr-8">{item.question}</span>
+            <svg class="w-6 h-6 text-[#D4AF37] shrink-0 transition-transform duration-300 group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+            </svg>
+          </summary>
+          <div class="px-6 md:px-8 pb-6 text-gray-400 text-sm md:text-base leading-relaxed">{item.answer}</div>
+        </details>
+      ))}
+    </div>
+  </div>
+</section>

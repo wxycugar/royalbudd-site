@@ -1,0 +1,220 @@
+---
+import Layout from '../layouts/Layout.astro';
+import FinalCTA from '../components/FinalCTA.astro';
+import OemHero from '../components/oem/OemHero.astro';
+import SectionHeading from '../components/oem/SectionHeading.astro';
+import FaqAccordion from '../components/oem/FaqAccordion.astro';
+import SchemaJsonLd from '../components/oem/SchemaJsonLd.astro';
+import { getOemOdmContent } from '../data/oemOdmContent';
+import type { Locale } from '../i18n/config';
+
+interface Props {
+  locale?: Locale;
+}
+
+const { locale = 'en' } = Astro.props;
+const content = getOemOdmContent(locale).oemOdm;
+const jiangmenSteps = content.sop.steps.filter((step) => step.location === 'jiangmen');
+const indonesiaSteps = content.sop.steps.filter((step) => step.location === 'indonesia');
+---
+
+<Layout
+  locale={locale}
+  title={content.seo.title}
+  description={content.seo.description}
+  keywords={content.seo.keywords}
+>
+  <main class="bg-[#0a0a0a] min-h-screen">
+    <OemHero hero={content.hero} breadcrumb={content.breadcrumb} locale={locale} />
+
+    <!-- Definitions -->
+    <section class="py-20 md:py-24">
+      <div class="container mx-auto px-6">
+        <SectionHeading eyebrow={content.glossary.eyebrow} title={content.glossary.title} intro={content.glossary.intro} />
+        <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-5">
+          {content.glossary.items.map((item, index) => (
+            <article class="bg-[#111111] border border-gray-800 rounded-2xl p-6 hover:border-[#D4AF37]/40 transition-colors">
+              <span class="text-[#D4AF37] font-black text-xs tracking-[0.18em] block mb-3">{String(index + 1).padStart(2, '0')}</span>
+              <h3 class="text-white font-bold text-lg mb-3">{item.term}</h3>
+              <p class="text-gray-400 text-sm leading-relaxed">{item.definition}</p>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <!-- 8-step SOP -->
+    <section class="py-20 md:py-24 bg-[#0d0d0d] border-t border-gray-900">
+      <div class="container mx-auto px-6">
+        <SectionHeading eyebrow={content.sop.eyebrow} title={content.sop.title} intro={content.sop.intro} />
+
+        <div class="space-y-12">
+          <div>
+            <div class="flex flex-wrap items-center gap-3 mb-6">
+              <span class="inline-flex items-center rounded-full border border-[#D4AF37]/40 bg-[#D4AF37]/10 px-3 py-1 text-[10px] font-black uppercase tracking-[0.18em] text-[#D4AF37]">01–06</span>
+              <h3 class="text-white font-bold text-lg md:text-xl">{content.sop.jiangmenLabel}</h3>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-5">
+              {jiangmenSteps.map((step) => (
+                <article class="bg-[#111111] border border-gray-800 border-l-4 border-l-[#D4AF37] rounded-2xl p-6 hover:border-[#D4AF37]/50 transition-colors">
+                  <div class="flex items-center justify-between gap-3 mb-3">
+                    <span class="text-[#D4AF37] font-black text-sm tracking-[0.16em]">{step.step}</span>
+                    <span class="text-[9px] font-black uppercase tracking-[0.14em] text-gray-500 text-right">{step.stageLabel}</span>
+                  </div>
+                  <h4 class="text-white font-bold text-lg leading-snug mb-3">{step.title}</h4>
+                  <p class="text-gray-400 text-sm leading-relaxed">{step.description}</p>
+                </article>
+              ))}
+            </div>
+          </div>
+
+          <div>
+            <div class="flex flex-wrap items-center gap-3 mb-6">
+              <span class="inline-flex items-center rounded-full border border-[#D4AF37]/40 bg-[#D4AF37]/10 px-3 py-1 text-[10px] font-black uppercase tracking-[0.18em] text-[#D4AF37]">07–08</span>
+              <h3 class="text-white font-bold text-lg md:text-xl">{content.sop.indonesiaLabel}</h3>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+              {indonesiaSteps.map((step) => (
+                <article class="bg-[#111111] border border-gray-800 border-l-4 border-l-[#D4AF37] rounded-2xl p-6 hover:border-[#D4AF37]/50 transition-colors">
+                  <div class="flex items-center justify-between gap-3 mb-3">
+                    <span class="text-[#D4AF37] font-black text-sm tracking-[0.16em]">{step.step}</span>
+                    <span class="text-[9px] font-black uppercase tracking-[0.14em] text-gray-500 text-right">{step.stageLabel}</span>
+                  </div>
+                  <h4 class="text-white font-bold text-lg leading-snug mb-3">{step.title}</h4>
+                  <p class="text-gray-400 text-sm leading-relaxed">{step.description}</p>
+                </article>
+              ))}
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Jiangmen sample room gallery -->
+    <section class="py-20 md:py-24 border-t border-gray-900">
+      <div class="container mx-auto px-6">
+        <SectionHeading eyebrow={content.gallery.eyebrow} title={content.gallery.title} intro={content.gallery.intro} />
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          {content.gallery.items.map((item) => (
+            <figure class="group bg-[#111111] border border-gray-800 rounded-2xl overflow-hidden">
+              <div class="aspect-[4/5] overflow-hidden bg-[#0a0a0a]">
+                <img
+                  src={item.src}
+                  alt={item.alt}
+                  width={item.width}
+                  height={item.height}
+                  loading="lazy"
+                  decoding="async"
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                />
+              </div>
+              <figcaption class="p-5">
+                <span class="text-[#D4AF37] text-[10px] font-black uppercase tracking-[0.2em] block mb-2">{item.label}</span>
+                <span class="text-gray-300 text-sm leading-relaxed block">{item.caption}</span>
+              </figcaption>
+            </figure>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <!-- Responsibility matrix -->
+    <section class="py-20 md:py-24 bg-[#0d0d0d] border-t border-gray-900">
+      <div class="container mx-auto px-6">
+        <SectionHeading eyebrow={content.matrix.eyebrow} title={content.matrix.title} intro={content.matrix.intro} />
+        <div class="overflow-x-auto rounded-3xl border border-gray-800 bg-[#111111]">
+          <table class="w-full min-w-[860px] text-left border-collapse">
+            <thead>
+              <tr class="border-b border-gray-800">
+                {content.matrix.columns.map((column) => (
+                  <th scope="col" class="px-6 py-5 text-[#D4AF37] text-xs font-black uppercase tracking-[0.16em] align-top">{column}</th>
+                ))}
+              </tr>
+            </thead>
+            <tbody>
+              {content.matrix.rows.map((row) => (
+                <tr class="border-b border-gray-800/70 last:border-b-0 align-top">
+                  <th scope="row" class="px-6 py-5 text-white font-bold text-sm leading-snug w-[20%]">{row.stage}</th>
+                  <td class="px-6 py-5 text-gray-300 text-sm leading-relaxed">{row.jiangmen}</td>
+                  <td class="px-6 py-5 text-gray-300 text-sm leading-relaxed">{row.indonesia}</td>
+                  <td class="px-6 py-5 text-gray-400 text-sm leading-relaxed">{row.buyer}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Exceptions + delivery attachments -->
+    <section class="py-20 md:py-24 border-t border-gray-900">
+      <div class="container mx-auto px-6">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+          <div>
+            <SectionHeading eyebrow={content.exceptions.eyebrow} title={content.exceptions.title} intro={content.exceptions.intro} />
+            <div class="space-y-4">
+              {content.exceptions.items.map((item) => (
+                <article class="bg-[#111111] border border-gray-800 rounded-2xl p-6">
+                  <div class="flex items-center gap-3 mb-3">
+                    <span class="text-[#D4AF37] font-black text-sm tracking-[0.16em]">{item.number}</span>
+                    <h3 class="text-white font-bold text-lg leading-snug">{item.title}</h3>
+                  </div>
+                  <p class="text-gray-400 text-sm leading-relaxed">{item.description}</p>
+                </article>
+              ))}
+            </div>
+          </div>
+
+          <div>
+            <SectionHeading eyebrow={content.attachments.eyebrow} title={content.attachments.title} intro={content.attachments.intro} />
+            <ol class="space-y-4">
+              {content.attachments.items.map((item) => (
+                <li class="bg-[#111111] border border-gray-800 rounded-2xl p-6 flex gap-4">
+                  <span class="text-[#D4AF37] font-black text-sm tracking-[0.16em] shrink-0 pt-0.5">{item.number}</span>
+                  <div>
+                    <h3 class="text-white font-bold text-base leading-snug mb-2">{item.title}</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">{item.description}</p>
+                  </div>
+                </li>
+              ))}
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Production leadership endorsement -->
+    <section class="py-14 md:py-16 bg-[#111111] border-t border-gray-900">
+      <div class="container mx-auto px-6">
+        <div class="max-w-5xl mx-auto bg-[#0a0a0a] border border-gray-800 border-l-4 border-l-[#D4AF37] rounded-3xl p-7 md:p-10">
+          <span class="text-[#D4AF37] text-[10px] font-black tracking-[0.3em] uppercase block mb-5">{content.endorsement.eyebrow}</span>
+          <blockquote class="text-gray-200 text-lg md:text-xl leading-relaxed font-medium mb-8">“{content.endorsement.quote}”</blockquote>
+          <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-5">
+            <div class="flex items-center gap-4">
+              <img
+                src="/images/authors/han-yuquan.webp"
+                alt={content.endorsement.name}
+                width="64"
+                height="64"
+                loading="lazy"
+                decoding="async"
+                class="h-16 w-16 rounded-full object-cover border border-gray-700"
+              />
+              <div>
+                <p class="text-white font-bold text-base">{content.endorsement.name}</p>
+                <p class="text-gray-400 text-xs md:text-sm leading-snug mt-1">{content.endorsement.role}</p>
+              </div>
+            </div>
+            <a href={content.endorsement.href} class="text-[#D4AF37] text-xs font-black uppercase tracking-[0.16em] hover:text-[#E8C766] transition-colors shrink-0">
+              {content.endorsement.linkLabel}
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <FaqAccordion faq={content.faq} />
+    <FinalCTA locale={locale} />
+    <SchemaJsonLd locale={locale} schema={content.schema} breadcrumb={content.breadcrumb} faqItems={content.faq.items} />
+  </main>
+</Layout>
