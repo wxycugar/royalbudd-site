@@ -1,0 +1,134 @@
+---
+import Layout from '../layouts/Layout.astro';
+import FinalCTA from '../components/FinalCTA.astro';
+import OemHero from '../components/oem/OemHero.astro';
+import SectionHeading from '../components/oem/SectionHeading.astro';
+import ProductCards from '../components/oem/ProductCards.astro';
+import FaqAccordion from '../components/oem/FaqAccordion.astro';
+import SchemaJsonLd from '../components/oem/SchemaJsonLd.astro';
+import { getOemOdmContent } from '../data/oemOdmContent';
+import { localePath, type Locale } from '../i18n/config';
+
+interface Props {
+  locale?: Locale;
+}
+
+const { locale = 'en' } = Astro.props;
+const content = getOemOdmContent(locale).backpackManufacturer;
+---
+
+<Layout
+  locale={locale}
+  title={content.seo.title}
+  description={content.seo.description}
+  keywords={content.seo.keywords}
+>
+  <main class="bg-[#0a0a0a] min-h-screen">
+    <OemHero hero={content.hero} breadcrumb={content.breadcrumb} locale={locale} />
+
+    <!-- Capacity & MOQ stats -->
+    <section class="py-16 md:py-20 bg-[#111111] border-b border-gray-900">
+      <div class="container mx-auto px-6">
+        <SectionHeading eyebrow={content.stats.eyebrow} title={content.stats.title} intro={content.stats.intro} />
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          {content.stats.items.map((item) => (
+            <div class="bg-[#0a0a0a] border border-gray-800 rounded-2xl p-5 md:p-6">
+              <div class="text-[#D4AF37] text-2xl md:text-3xl font-black tracking-tight mb-2">{item.value}</div>
+              <div class="text-gray-400 text-xs md:text-sm leading-snug">{item.label}</div>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <!-- Backpack categories -->
+    <section class="py-20 md:py-24">
+      <div class="container mx-auto px-6">
+        <SectionHeading eyebrow={content.categories.eyebrow} title={content.categories.title} intro={content.categories.intro} />
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          {content.categories.items.map((item) => (
+            <article class="bg-[#111111] border border-gray-800 rounded-2xl p-7 flex flex-col hover:border-[#D4AF37]/50 transition-colors">
+              <span class="inline-flex self-start items-center rounded-full border border-[#D4AF37]/30 bg-[#D4AF37]/5 text-[#D4AF37] text-[10px] font-black uppercase tracking-[0.18em] px-3 py-1 mb-4">{item.tag}</span>
+              <h3 class="text-white font-bold text-xl md:text-2xl mb-3 leading-snug">{item.title}</h3>
+              <p class="text-gray-400 text-sm md:text-base leading-relaxed mb-6 flex-grow">{item.description}</p>
+              <a href={localePath(locale, item.href)} class="text-[#D4AF37] text-xs font-black uppercase tracking-[0.16em] hover:text-[#E8C766] transition-colors">{item.linkLabel}</a>
+            </article>
+          ))}
+        </div>
+        <p class="mt-8 text-sm text-gray-400">
+          {content.categories.note}
+          <a href={localePath(locale, content.categories.noteLinkHref)} class="text-[#D4AF37] font-bold hover:text-[#E8C766] transition-colors ml-1">{content.categories.noteLinkLabel}</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- Materials, hardware & branding -->
+    <section class="py-20 md:py-24 bg-[#0d0d0d] border-t border-gray-900">
+      <div class="container mx-auto px-6">
+        <SectionHeading eyebrow={content.customization.eyebrow} title={content.customization.title} intro={content.customization.intro} />
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+          {content.customization.groups.map((group) => (
+            <article class="bg-[#111111] border border-gray-800 rounded-2xl p-6 flex flex-col">
+              <h3 class="text-white font-bold text-lg mb-3">{group.title}</h3>
+              <p class="text-gray-400 text-sm leading-relaxed mb-5 flex-grow">{group.description}</p>
+              <div class="flex flex-wrap gap-2">
+                {group.options.map((option) => (
+                  <span class="text-[11px] font-semibold text-gray-300 border border-gray-700 rounded-full px-3 py-1">{option}</span>
+                ))}
+              </div>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <!-- Dual base comparison -->
+    <section class="py-20 md:py-24 border-t border-gray-900">
+      <div class="container mx-auto px-6">
+        <SectionHeading eyebrow={content.dualBase.eyebrow} title={content.dualBase.title} intro={content.dualBase.intro} />
+        <div class="overflow-x-auto rounded-3xl border border-gray-800 bg-[#111111]">
+          <table class="w-full min-w-[760px] text-left border-collapse">
+            <thead>
+              <tr class="border-b border-gray-800">
+                {content.dualBase.columns.map((column) => (
+                  <th scope="col" class="px-6 py-5 text-[#D4AF37] text-xs font-black uppercase tracking-[0.16em] align-top">{column}</th>
+                ))}
+              </tr>
+            </thead>
+            <tbody>
+              {content.dualBase.rows.map((row) => (
+                <tr class="border-b border-gray-800/70 last:border-b-0 align-top">
+                  <th scope="row" class="px-6 py-5 text-white font-bold text-sm leading-snug w-[20%]">{row.dimension}</th>
+                  <td class="px-6 py-5 text-gray-300 text-sm leading-relaxed">{row.china}</td>
+                  <td class="px-6 py-5 text-gray-300 text-sm leading-relaxed">{row.indonesia}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p class="text-gray-500 text-xs leading-relaxed mt-4 max-w-4xl">{content.dualBase.note}</p>
+      </div>
+    </section>
+
+    <!-- Quality control -->
+    <section class="py-20 md:py-24 bg-[#0d0d0d] border-t border-gray-900">
+      <div class="container mx-auto px-6">
+        <SectionHeading eyebrow={content.qc.eyebrow} title={content.qc.title} intro={content.qc.intro} />
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          {content.qc.stages.map((stage) => (
+            <article class="bg-[#111111] border border-gray-800 border-t-4 border-t-[#D4AF37] rounded-2xl p-6">
+              <div class="text-[#D4AF37] font-black text-2xl tracking-tight mb-3">{stage.code}</div>
+              <h3 class="text-white font-bold text-base leading-snug mb-3">{stage.title}</h3>
+              <p class="text-gray-400 text-sm leading-relaxed">{stage.description}</p>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <ProductCards products={content.products} locale={locale} />
+    <FaqAccordion faq={content.faq} />
+    <FinalCTA locale={locale} />
+    <SchemaJsonLd locale={locale} schema={content.schema} breadcrumb={content.breadcrumb} faqItems={content.faq.items} />
+  </main>
+</Layout>

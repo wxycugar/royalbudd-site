@@ -1,0 +1,53 @@
+---
+import type { Locale } from '../../i18n/config';
+import { localePath } from '../../i18n/config';
+import SectionHeading from './SectionHeading.astro';
+import type { ProductSection } from '../../data/oemOdmContent/types';
+
+interface Props {
+  products: ProductSection;
+  locale?: Locale;
+}
+
+const { products, locale = 'en' } = Astro.props;
+const gridClass = products.items.length >= 4 ? 'sm:grid-cols-2 lg:grid-cols-4' : 'sm:grid-cols-2 lg:grid-cols-3';
+---
+
+<section class="py-20 md:py-24 border-t border-gray-900">
+  <div class="container mx-auto px-6">
+    <SectionHeading eyebrow={products.eyebrow} title={products.title} intro={products.intro} />
+
+    <div class={`grid grid-cols-1 ${gridClass} gap-6`}>
+      {products.items.map((item) => (
+        <article class="group bg-[#111111] border border-gray-800 rounded-2xl overflow-hidden hover:border-[#D4AF37]/50 transition-colors flex flex-col">
+          <a href={localePath(locale, item.href)} class="block bg-white relative overflow-hidden">
+            <div class="aspect-[4/5] w-full flex items-center justify-center p-4">
+              <img
+                src={item.image}
+                alt={item.imageAlt}
+                width={item.width}
+                height={item.height}
+                loading="lazy"
+                decoding="async"
+                class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500"
+              />
+            </div>
+          </a>
+          <div class="p-6 flex flex-col flex-grow">
+            <div class="flex flex-wrap items-center gap-2 mb-3">
+              <span class="text-[10px] font-black tracking-[0.16em] uppercase text-[#D4AF37]">{item.sku}</span>
+              {item.tags.map((tag) => (
+                <span class="text-[10px] font-bold uppercase tracking-[0.12em] text-gray-400 border border-gray-700 rounded-full px-2.5 py-1">{tag}</span>
+              ))}
+            </div>
+            <h3 class="text-white font-bold text-base md:text-lg leading-snug mb-3">{item.title}</h3>
+            <p class="text-gray-400 text-sm leading-relaxed mb-5 flex-grow">{item.description}</p>
+            <a href={localePath(locale, item.href)} class="text-[#D4AF37] text-xs font-black uppercase tracking-[0.16em] hover:text-[#E8C766] transition-colors">
+              {products.linkLabel}
+            </a>
+          </div>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>

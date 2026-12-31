@@ -14,10 +14,10 @@ const t = getUi(locale).footer;
 const isLocalized = locale !== 'en';
 const trustBadges =
   locale === 'de'
-    ? ['Kawasan Berikat', 'AQL 2.5 Qualitätskontrolle', 'amfori BSCI (Indonesien)', 'REACH-/GRS-Beschaffung']
+    ? ['Kawasan Berikat', 'AQL 2.5 Qualitätskontrolle', 'amfori BSCI (Indonesien)', 'GRS-konforme Beschaffung']
     : locale === 'fr'
       ? ['Kawasan Berikat', 'Contrôle qualité AQL 2.5', 'amfori BSCI (Indonésie)', 'Approvisionnement GRS / matières recyclées']
-      : ['Kawasan Berikat', 'AQL 2.5 QC', 'amfori BSCI (Indonesia)', 'REACH / GRS Sourcing'];
+      : ['Kawasan Berikat', 'AQL 2.5 QC', 'amfori BSCI (Indonesia)', 'GRS-Compliant Sourcing'];
 const youtubeUrl = 'https://www.youtube.com/@RoyalbuddBags';
 const youtubeAriaLabel =
   locale === 'de'
@@ -39,7 +39,9 @@ const productLinks: Array<{ href: string; label: string; topBorder?: boolean }> 
       { href: localePath(locale, '/products/business-backpacks/'), label: t.links['business-backpacks'] },
       { href: localePath(locale, '/products/school-backpacks/'), label: t.links['school-backpacks'] },
       { href: localePath(locale, '/products/everyday-travel-backpacks/'), label: t.links['everyday-travel-backpacks'] },
-      { href: localePath(locale, '/rd/'), label: t.links.rd, topBorder: true },
+      { href: localePath(locale, '/oem-odm/'), label: t.links.oemOdm, topBorder: true },
+      { href: localePath(locale, '/backpack-manufacturer/'), label: t.links.backpackManufacturer },
+      { href: localePath(locale, '/school-backpack-manufacturer/'), label: t.links.schoolBackpackManufacturer },
       { href: localePath(locale, '/compliance/'), label: t.links.compliance },
       { href: localePath(locale, '/contact/'), label: getUi(locale).header.contactInquiry },
     ]
@@ -50,7 +52,9 @@ const productLinks: Array<{ href: string; label: string; topBorder?: boolean }> 
       { href: '/products/everyday-travel-backpacks/', label: t.links['everyday-travel-backpacks'] },
       { href: '/products/laptop-briefcases/', label: t.links['laptop-briefcases'] },
       { href: '/products/messenger-bags/', label: t.links['messenger-bags'] },
-      { href: '/rd/', label: t.links.rd, topBorder: true },
+      { href: '/oem-odm/', label: t.links.oemOdm, topBorder: true },
+      { href: '/backpack-manufacturer/', label: t.links.backpackManufacturer },
+      { href: '/school-backpack-manufacturer/', label: t.links.schoolBackpackManufacturer },
       { href: '/compliance/', label: t.links.compliance },
       { href: '/faq/', label: t.links.faq },
       { href: localePath(locale, '/contact/'), label: getUi(locale).header.contactInquiry },

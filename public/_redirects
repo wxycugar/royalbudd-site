@@ -3,6 +3,14 @@
 # Cloudflare Workers Static Assets 读取 dist/_redirects（由 public/_redirects 构建复制）
 # 每条同时提供不带尾斜杠与带尾斜杠变体，确保外部旧链接直接 301 到最终地址
 
+# ===== R&D 升级为 OEM/ODM：旧 /rd/ 页面 → 对应语种 /oem-odm/ =====
+/rd /oem-odm/ 301
+/rd/ /oem-odm/ 301
+/de/rd /de/oem-odm/ 301
+/de/rd/ /de/oem-odm/ 301
+/fr/rd /fr/oem-odm/ 301
+/fr/rd/ /fr/oem-odm/ 301
+
 # ===== 旧分类页 → 规范核心/配套类目 =====
 /products/backpacks /products/ 301
 /products/backpacks/ /products/ 301

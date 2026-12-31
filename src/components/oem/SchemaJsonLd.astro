@@ -1,0 +1,80 @@
+---
+import { localePath, SITE_URL, type Locale } from '../../i18n/config';
+import type { BreadcrumbInfo, FaqItem, SchemaInfo } from '../../data/oemOdmContent/types';
+
+interface Props {
+  locale?: Locale;
+  schema: SchemaInfo;
+  breadcrumb: BreadcrumbInfo;
+  faqItems: FaqItem[];
+}
+
+const { locale = 'en', schema, breadcrumb, faqItems } = Astro.props;
+
+const siteOrigin = String(Astro.site || SITE_URL).replace(/\/+$/, '');
+const canonicalUrl = new URL(Astro.url.pathname, siteOrigin).href;
+const homeUrl = new URL(localePath(locale, '/'), siteOrigin).href;
+const contactUrl = new URL(localePath(locale, '/contact/'), siteOrigin).href;
+
+const serviceSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Service',
+  '@id': `${canonicalUrl}#service`,
+  name: schema.serviceName,
+  serviceType: schema.serviceType,
+  description: schema.description,
+  url: canonicalUrl,
+  provider: {
+    '@type': 'Organization',
+    '@id': `${siteOrigin}/#organization`,
+    name: 'Royalbudd',
+    url: siteOrigin,
+  },
+  areaServed: 'Worldwide',
+  availableChannel: {
+    '@type': 'ServiceChannel',
+    serviceUrl: contactUrl,
+  },
+};
+
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    {
+      '@type': 'ListItem',
+      position: 1,
+      name: breadcrumb.home,
+      item: homeUrl,
+    },
+    {
+      '@type': 'ListItem',
+      position: 2,
+      name: breadcrumb.current,
+      item: canonicalUrl,
+    },
+  ],
+};
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqItems.map((item) => ({
+    '@type': 'Question',
+    name: item.question,
+    acceptedAnswer: {
+      '@type': 'Answer',
+      text: item.answer,
+    },
+  })),
+};
+
+const serialize = (data: unknown) => JSON.stringify(data).replace(/</g, '\\u003c');
+const serviceJson = serialize(serviceSchema);
+const breadcrumbJson = serialize(breadcrumbSchema);
+const faqJson = serialize(faqSchema);
+---
+
+<script type="application/ld+json" is:inline set:html={serviceJson} />
+<script type="application/ld+json" is:inline set:html={breadcrumbJson} />
+<script type="application/ld+json" is:inline set:html={faqJson} />

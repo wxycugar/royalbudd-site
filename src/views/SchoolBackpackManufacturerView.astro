@@ -1,0 +1,140 @@
+---
+import Layout from '../layouts/Layout.astro';
+import FinalCTA from '../components/FinalCTA.astro';
+import OemHero from '../components/oem/OemHero.astro';
+import SectionHeading from '../components/oem/SectionHeading.astro';
+import ProductCards from '../components/oem/ProductCards.astro';
+import FaqAccordion from '../components/oem/FaqAccordion.astro';
+import SchemaJsonLd from '../components/oem/SchemaJsonLd.astro';
+import { getOemOdmContent } from '../data/oemOdmContent';
+import { localePath, type Locale } from '../i18n/config';
+
+interface Props {
+  locale?: Locale;
+}
+
+const { locale = 'en' } = Astro.props;
+const content = getOemOdmContent(locale).schoolBackpackManufacturer;
+---
+
+<Layout
+  locale={locale}
+  title={content.seo.title}
+  description={content.seo.description}
+  keywords={content.seo.keywords}
+>
+  <main class="bg-[#0a0a0a] min-h-screen">
+    <OemHero hero={content.hero} breadcrumb={content.breadcrumb} locale={locale} />
+
+    <!-- Back-to-school MOQ & timing -->
+    <section class="py-16 md:py-20 bg-[#111111] border-b border-gray-900">
+      <div class="container mx-auto px-6">
+        <SectionHeading eyebrow={content.season.eyebrow} title={content.season.title} intro={content.season.intro} />
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
+          {content.season.items.map((item) => (
+            <div class="bg-[#0a0a0a] border border-gray-800 rounded-2xl p-5">
+              <div class="text-[#D4AF37] text-2xl font-black tracking-tight mb-2">{item.value}</div>
+              <div class="text-gray-400 text-xs leading-snug">{item.label}</div>
+            </div>
+          ))}
+        </div>
+        <p class="text-gray-500 text-xs leading-relaxed mt-5 max-w-4xl">{content.season.note}</p>
+      </div>
+    </section>
+
+    <!-- Age-stage matrix -->
+    <section class="py-20 md:py-24">
+      <div class="container mx-auto px-6">
+        <SectionHeading eyebrow={content.ageMatrix.eyebrow} title={content.ageMatrix.title} intro={content.ageMatrix.intro} />
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          {content.ageMatrix.items.map((item) => (
+            <article class="bg-[#111111] border border-gray-800 rounded-2xl p-7 flex flex-col">
+              <span class="inline-flex self-start items-center rounded-full border border-[#D4AF37]/30 bg-[#D4AF37]/5 text-[#D4AF37] text-[10px] font-black uppercase tracking-[0.18em] px-3 py-1 mb-4">{item.stage}</span>
+              <h3 class="text-white font-bold text-xl mb-3 leading-snug">{item.title}</h3>
+              <p class="text-gray-400 text-sm leading-relaxed mb-5">{item.description}</p>
+              <ul class="space-y-2.5 mt-auto">
+                {item.features.map((feature) => (
+                  <li class="flex items-start gap-2.5 text-sm text-gray-300">
+                    <svg class="w-4 h-4 text-[#D4AF37] mt-0.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" d="M5 13l4 4L19 7"></path>
+                    </svg>
+                    <span>{feature}</span>
+                  </li>
+                ))}
+              </ul>
+            </article>
+          ))}
+        </div>
+        <div class="mt-8">
+          <a href={localePath(locale, content.ageMatrix.linkHref)} class="inline-flex items-center text-[#D4AF37] text-xs font-black uppercase tracking-[0.16em] hover:text-[#E8C766] transition-colors">
+            {content.ageMatrix.linkLabel}
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ergonomics & durability -->
+    <section class="py-20 md:py-24 bg-[#0d0d0d] border-t border-gray-900">
+      <div class="container mx-auto px-6">
+        <SectionHeading eyebrow={content.features.eyebrow} title={content.features.title} intro={content.features.intro} />
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+          {content.features.items.map((item) => (
+            <article class="bg-[#111111] border border-gray-800 rounded-2xl p-6">
+              <h3 class="text-white font-bold text-lg leading-snug mb-3">{item.title}</h3>
+              <p class="text-gray-400 text-sm leading-relaxed">{item.description}</p>
+            </article>
+          ))}
+        </div>
+        <p class="mt-6 bg-[#111111] border border-gray-800 border-l-4 border-l-[#D4AF37] rounded-xl p-5 text-gray-400 text-sm leading-relaxed max-w-4xl">{content.features.note}</p>
+      </div>
+    </section>
+
+    <!-- School crest & customization -->
+    <section class="py-20 md:py-24 border-t border-gray-900">
+      <div class="container mx-auto px-6">
+        <SectionHeading eyebrow={content.branding.eyebrow} title={content.branding.title} intro={content.branding.intro} />
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+          {content.branding.groups.map((group) => (
+            <article class="bg-[#111111] border border-gray-800 rounded-2xl p-6 flex flex-col">
+              <h3 class="text-white font-bold text-lg mb-3">{group.title}</h3>
+              <p class="text-gray-400 text-sm leading-relaxed mb-5 flex-grow">{group.description}</p>
+              <div class="flex flex-wrap gap-2">
+                {group.options.map((option) => (
+                  <span class="text-[11px] font-semibold text-gray-300 border border-gray-700 rounded-full px-3 py-1">{option}</span>
+                ))}
+              </div>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <!-- Jiangmen sampling + Indonesia bulk process -->
+    <section class="py-20 md:py-24 bg-[#0d0d0d] border-t border-gray-900">
+      <div class="container mx-auto px-6">
+        <SectionHeading eyebrow={content.process.eyebrow} title={content.process.title} intro={content.process.intro} />
+        <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-5 gap-5">
+          {content.process.steps.map((step) => (
+            <article class="bg-[#111111] border border-gray-800 rounded-2xl p-6">
+              <div class="w-10 h-10 rounded-full bg-[#D4AF37] text-gray-900 font-black text-sm flex items-center justify-center mb-4">{step.number}</div>
+              <h3 class="text-white font-bold text-base leading-snug mb-3">{step.title}</h3>
+              <p class="text-gray-400 text-sm leading-relaxed">{step.description}</p>
+            </article>
+          ))}
+        </div>
+        <div class="mt-8 flex flex-col sm:flex-row flex-wrap gap-4">
+          {content.process.links.map((link) => (
+            <a href={localePath(locale, link.href)} class="inline-flex items-center justify-center border border-[#D4AF37]/50 text-[#D4AF37] font-bold text-sm px-5 py-3 rounded-xl hover:bg-[#D4AF37]/10 transition-colors">
+              {link.label}
+            </a>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <ProductCards products={content.products} locale={locale} />
+    <FaqAccordion faq={content.faq} />
+    <FinalCTA locale={locale} />
+    <SchemaJsonLd locale={locale} schema={content.schema} breadcrumb={content.breadcrumb} faqItems={content.faq.items} />
+  </main>
+</Layout>
